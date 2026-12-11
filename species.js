@@ -335891,5 +335891,3915 @@ export const CATALOG = [
   "reserved": false,
   "id": 333,
   "citation": "Consp. fung. (Leipzig): 142 (1805)"
+},
+{
+  "name": "Entoloma clypeatum",
+  "author": "(L.) P. Kumm.",
+  "family": "Entolomataceae",
+  "genus": "Entoloma",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Entolomataceae",
+    "Entoloma"
+  ],
+  "summary": [
+    "Agaricales",
+    "Entolomataceae",
+    "Entoloma"
+  ],
+  "edibility": "edible_with_caution",
+  "hymenium": "gills",
+  "where": [
+    "ground",
+    "grass"
+  ],
+  "color": [
+    "brown",
+    "dark"
+  ],
+  "capFrom": 3.0,
+  "capTo": 12.0,
+  "stipeHeightFrom": 4.0,
+  "stipeHeightTo": 12.0,
+  "stipeThickFrom": 0.5,
+  "stipeThickTo": 2.0,
+  "fruitingFrom": 4,
+  "fruitingTo": 6,
+  "label": {
+    "bg": "обикновена сливовка",
+    "cs": "závojenka podtrnka",
+    "da": "flammet rødblad",
+    "de": "Schild-Rötling",
+    "en": "shield pinkgill",
+    "es": "rodófilo en escudo",
+    "et": "kilp-punalehik",
+    "fi": "savurusokas",
+    "fr": "entolome en bouclier",
+    "hu": "tövisaljagomba",
+    "ja": "ハルシメジ",
+    "lt": "skydinė gijabudė",
+    "nl": "harde voorjaarssatijnzwam",
+    "pl": "dzwonkówka tarczowata",
+    "ro": "scutul pieptănușului",
+    "ru": "энтолома лесная",
+    "sk": "hodvábnica jarná",
+    "sl": "užitna rdečelistka",
+    "sv": "mörkrödling",
+    "uk": "ентолома садова їстівна",
+    "zh": "晶蓋粉褶蕈"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Festfleischiger Frühlings-Rötling"
+    ],
+    "en": [],
+    "es": [
+      "macica"
+    ],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "mousseron des haies"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [
+      "シメジモドキ"
+    ],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "wieruszka tarczowata"
+    ],
+    "pt": [],
+    "ro": [
+      "bureți de prun"
+    ],
+    "ru": [
+      "энтолома садовая",
+      "энтолома щитовидная"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "mörk rödskivling"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=193495",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=193495",
+      "https://api.gbif.org/v1/species/3345846",
+      "https://www.catalogueoflife.org/data/taxon/39ZBW",
+      "https://www.wikidata.org/wiki/Q1328691",
+      "https://www.inaturalist.org/taxa/344650",
+      "https://www.first-nature.com/fungi/entoloma-clypeatum.php",
+      "https://de.wikipedia.org/wiki/Schild-R%C3%B6tling",
+      "https://fr.wikipedia.org/wiki/Entoloma_clypeatum",
+      "https://pl.wikipedia.org/wiki/Dzwonk%C3%B3wka_tarczowata",
+      "https://sk.wikipedia.org/wiki/Hodv%C3%A1bnica_jarn%C3%A1",
+      "https://hu.wikipedia.org/wiki/T%C3%B6visaljagomba",
+      "https://botany.cz/cs/entoloma-clypeatum/",
+      "https://www.mykoweb.cz/houba/entoloma-clypeatum",
+      "https://api.gbif.org/v1/species/3345846/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [
+      "https://manatarka.org/entoloma-clypeatum/"
+    ],
+    "cs": [
+      "https://botany.cz/cs/entoloma-clypeatum/",
+      "https://www.mykoweb.cz/houba/entoloma-clypeatum",
+      "https://api.gbif.org/v1/species/3345846/vernacularNames"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/3345846/vernacularNames"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Schild-R%C3%B6tling",
+      "https://api.gbif.org/v1/species/3345846/vernacularNames"
+    ],
+    "es": [
+      "https://es.wikipedia.org/wiki/Entoloma_clypeatum",
+      "https://api.gbif.org/v1/species/3345846/vernacularNames"
+    ],
+    "et": [
+      "https://et.wikipedia.org/wiki/Kilp-punalehik"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Savurusokas",
+      "https://api.gbif.org/v1/species/3345846/vernacularNames"
+    ],
+    "fr": [
+      "https://fr.wikipedia.org/wiki/Entoloma_clypeatum",
+      "https://api.gbif.org/v1/species/3345846/vernacularNames"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/T%C3%B6visaljagomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AB%E3%82%B7%E3%83%A1%E3%82%B8",
+      "https://api.gbif.org/v1/species/3345846/vernacularNames"
+    ],
+    "ko": [],
+    "lt": [
+      "https://lt.wikipedia.org/wiki/Skydin%C4%97_gijabud%C4%97"
+    ],
+    "lv": [],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Harde_voorjaarssatijnzwam",
+      "https://api.gbif.org/v1/species/3345846/vernacularNames"
+    ],
+    "no": [],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Dzwonk%C3%B3wka_tarczowata"
+    ],
+    "pt": [],
+    "ro": [
+      "https://ro.wikipedia.org/wiki/Entoloma_clypeatum"
+    ],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D1%82%D0%BE%D0%BB%D0%BE%D0%BC%D0%B0_%D0%BB%D0%B5%D1%81%D0%BD%D0%B0%D1%8F"
+    ],
+    "sk": [
+      "https://sk.wikipedia.org/wiki/Hodv%C3%A1bnica_jarn%C3%A1",
+      "https://botany.cz/cs/entoloma-clypeatum/"
+    ],
+    "sl": [
+      "https://www.gobe.si/Gobe/EntolomaClypeatum"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/M%C3%B6rkr%C3%B6dling",
+      "https://api.gbif.org/v1/species/3345846/vernacularNames"
+    ],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%95%D0%BD%D1%82%D0%BE%D0%BB%D0%BE%D0%BC%D0%B0_%D1%81%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0_%D1%97%D1%81%D1%82%D1%96%D0%B2%D0%BD%D0%B0"
+    ],
+    "zh": [
+      "https://api.taicol.tw/v2/taxon?scientific_name=Entoloma%20clypeatum",
+      "https://api.gbif.org/v1/species/3345846/vernacularNames"
+    ],
+    "zh-hans": []
+  },
+  "added": "2026-12-10",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum_1.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/29410010/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum_2.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/270414202/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum_3.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/270414254/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum_4.webp",
+      "author": "Liubov Ilminska",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/380243251/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum_5.webp",
+      "author": "narwa",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/515852074/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum@1600.webp",
+      "basedOn": [],
+      "existingMark": "Generated via image-generator using the mushroom-plate-prompt skill onto ingest/data/background.webp, with the cursive 'Gemini' mark at bottom right."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum_1.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29410010/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum_2.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/270414202/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum_3.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/270414254/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum_4.webp",
+      "author": "Liubov Ilminska",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/380243251/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Entolomataceae/Entoloma_clypeatum/Entoloma_clypeatum_5.webp",
+      "author": "narwa",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/515852074/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر صفائحي متوسط الحجم يثمر في الربيع وينمو منفرداً أو في مجموعات على التربة وبين الأعشاب تحت أشجار وشجيرات الفصيلة الوردية. وهو واسع الانتشار وشائع في أنحاء أوروبا، كما يوجد في أمريكا الشمالية وشرق آسيا، مفضّلاً البساتين والحدائق والمنتزهات والأسيجة النباتية وحواف الغابات المفتوحة.",
+      "cap": "قطرها ٣–١٢ سم وأحياناً حتى ١٥ سم؛ جرسية إلى مخروطية محدّبة ذات حافة ملتفة نحو الداخل في الصغر، وسرعان ما تنبسط إلى محدّبة عريضة أو مسطّحة مع سرة مركزية بارزة وعريضة ومستديرة وحافة متموجة مفصّصة غالباً ما تتشقق شعاعياً مع التقدم في العمر. ملساء ذات ألياف شعاعية دقيقة مدمجة، شديدة التأثر بالرطوبة (هيغروفانية): بنية رمادية داكنة إلى بنية داكنة دخانية أو بنية مغرية ودهنية قليلاً عند البلل، وتجف إلى بيج رمادي باهت أو مغري مبيض بلمعان حريري.",
+      "hymenium": "صفائح متوسطة التباعد، عريضة، ملتصقة بالساق إلى متعرجة عندها، ذات حواف غير منتظمة متموجة ومسنّنة بدقة؛ مبيضة إلى رمادية باهتة في الصغر، وتتحول إلى وردي لحمي باهت أو وردي مائل للبني مع نضج الأبواغ، من دون درجات صفراء. الخلايا الدعامية رباعية الأبواغ وهراوية الشكل، بأبعاد ٣٠–٥٥ × ١٠–٢٠ ميكرومتر؛ والسيستيدات غائبة.",
+      "stipe": "طولها ٤–١٢ سم وسمكها ٠٫٥–٢ سم، وقد تصل أحياناً إلى ١٥ سم طولاً؛ أسطوانية غير منتظمة، غالباً ما تكون منحنية أو ملتوية قليلاً، مبيضة ذات ألياف حريرية طولية بنية باهتة وقد تصفرّ قليلاً عند اللمس. صلبة ومتماسكة، وتصبح محشوة بلبّ قطني في المركز مع التقدم في العمر، من دون حلقة أو غمد.",
+      "flesh": "متماسك وصلب في القبعة، وليفي في الساق؛ أبيض، ذو طبقة بنية رقيقة مباشرة تحت قشرة القبعة، ويميل إلى الرمادي عند تشبّعه بالماء، ولا يتغير لونه عند القطع. الرائحة والطعم دقيقيان بوضوح إلى ما يشبه الخيار، وقد يميلان أحياناً إلى التزنّخ الخفيف في الأجسام الثمرية المسنّة.",
+      "sporePrint": "وردية إلى بنية وردية. الأبواغ مضلّعة ذات خمس إلى سبع أوجه، ملساء، وغير نشوية، بأبعاد ٨–١٢ × ٧–١٠ ميكرومتر.",
+      "habitat": "يثمر في الربيع وأوائل الصيف، أساساً من أبريل إلى يونيو وأحياناً من مارس أو حتى يوليو، منفرداً أو في مجموعات أو أقواس على التربة وبين الأعشاب. يوجد في البساتين والحدائق والمنتزهات والأسيجة النباتية والمراعي وحواف الغابات في ارتباط مع نباتات خشبية من الفصيلة الوردية (Rosaceae)، بما في ذلك الزعرور (Crataegus)، والبرقوق الشوكي والبرقوق والكرز (Prunus)، والتفاح (Malus)، والكمثرى (Pyrus).",
+      "uses": "يُؤكل في أجزاء من وسط أوروبا وغربها بعد طهيه جيداً، رغم أن طعمه الدقيقي لا يلقى استحسان الجميع. وهو سام أو مشكوك في سلامته نيئاً، وقد نُسبت حادثة تسمم معدي معوي وقعت عام ٢٠٠٤ في تركيا إلى أجسام ثمرية جُمعت من أحد البساتين؛ وبسبب الخطر الكبير للخلط بينه وبين أنواع شديدة السمّية، تنصح كثير من الأدلة بتجنّب أكله.",
+      "confusion": "فطر Entoloma sinuatum شديد السمّية، وأكبر حجماً وأكثر متانة، ويثمر أساساً من الصيف إلى الخريف في الغابات النفضية تحت البلوط والزان والنير، وتميل صفائحه الفتية إلى الاصفرار. وفطر Inosperma erubescens قاتل السمّية ويثمر في الربيع في مواطن مشابهة، لكنه يتميز بقبعة مخروطية تتشقق شعاعياً، ويفتقر إلى الرائحة الدقيقية، ويتلطخ بلون أحمر آجري على القبعة والصفائح واللحم. وفطر Entoloma vernum سام، وأصغر حجماً وأنحف، وذو قبعة بنية رمادية أغمق وساق داكنة مجوفة، بلا رائحة دقيقية، ويثمر أساساً في الغابات. وفطر Entoloma rhodopolium سام وأكثر هشاشة، ويثمر في أواخر الصيف والخريف في الغابات النفضية، وله قبعة ملساء ورائحة غير مستساغة. أما Calocybe gambosa فصالح للأكل ويثمر أيضاً في الربيع برائحة دقيقية قوية، لكن صفائحه مزدحمة وتبقى بيضاء إلى كريمية وطبعة أبواغه بيضاء ذات أبواغ إهليلجية ملساء. وتشمل الأنواع الربيعية القريبة تحت الفصيلة الوردية (Rosaceae) كلاً من Entoloma sepium، ذي القبعة الأفتح واللحم الذي يتلطخ بالاحمرار، وEntoloma aprile، الأصغر والأكثر هشاشة والذي ينمو أساساً تحت الدردار والنير.",
+      "notes": "على خلاف معظم فطريات الميكوريزا الخارجية، تخترق خيوطه الفطرية خلايا الجذور الدقيقة للعائل وتدمّرها إلى حد كبير، مما يمنح العلاقة طابعاً متطفلاً جزئياً؛ وقد لوحظ في بساتين الفاكهة ذات النواة الحجرية أن هذا التفاعل الجذري يحدّ من أضرار تعفن الجذور الفطري. كما يظهر شكل نادر رمادي باهت على نحو متفرق في أوروبا.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Пролетна пластинчата гъба със среден размер, растяща поединично или на групи върху почва и в трева под дървета и храсти от семейство Розоцветни. Широко разпространена и обичайна в цяла Европа, среща се и в Северна Америка и Източна Азия, като предпочита овощни градини, паркове, живи плетове, дворове и светли горски покрайнини.",
+      "cap": "С диаметър 3–12 см, понякога до 15 см; в младост звънчевидна до конично-изпъкнала с подвит ръб, скоро се разперва до широко изпъкнала или плоска с изразена широка заоблена централна гърбица и вълновиден, нарязан, с възрастта често радиално напукващ се ръб. Гладка, с фини враснали радиални влакна, силно хигрофанна: при влажно време тъмно сиво-кафява до бистрова или охрено-кафява и леко мазна, а при изсъхване бледо сиво-бежова или белезникаво-охрена с копринен блясък.",
+      "hymenium": "Ламелите са умерено гъсти, широки, прираснали до врязани, с неравен, вълновиден, фино назъбен ръб; в младост белезникави до бледосиви, а при узряване на спорите стават мръсно меснорозови до кафеникаво-розови, без жълти оттенъци. Базидиите са четириспорови и бухалковидни, 30–55 × 10–20 µm; цистиди липсват.",
+      "stipe": "Високо 4–12 см и дебело 0,5–2 см, понякога до 15 см високо; неправилно цилиндрично, често извито или леко усукано, белезникаво с надлъжни бледокафеникави копринени влакна, като при допир понякога леко пожълтява. Плътно и твърдо, с възрастта в центъра става памучесто запълнено, без пръстен и волва.",
+      "flesh": "Плътно и компактно в гуглата, влакнесто в пънчето; бяло, тънко кафеникаво непосредствено под кожицата на гуглата и сивкаво при прогизване с вода, без да променя цвета си при разрязване. Миризмата и вкусът са отчетливо брашнести до краставични, при по-старите плодни тела понякога леко гранясали.",
+      "sporePrint": "Розов до розово-кафяв. Спорите са ъгловати с пет до седем стени, гладки и неамилоидни, с размери 8–12 × 7–10 µm.",
+      "habitat": "Плододава през пролетта и ранното лято, главно от април до юни и понякога от март или до юли, поединично, на групи или в дъги върху почва и в трева. Среща се в овощни градини, градини, паркове, живи плетове, пасища и горски покрайнини в асоциация с дървесни видове от Розоцветни (Rosaceae), включително глог (Crataegus), трънка, слива и череша (Prunus), ябълка (Malus) и круша (Pyrus).",
+      "uses": "Консумира се в части от Централна и Западна Европа след щателна термична обработка, макар брашнестият ѝ вкус да не се харесва на всички. В сурово състояние е отровна или съмнителна, а през 2004 г. в Турция е отчетен случай на стомашно-чревно отравяне, приписан на плодни тела, събрани в овощна градина; поради високия риск от объркване със силно отровни видове много определители не препоръчват консумацията ѝ.",
+      "confusion": "Отровен родофилус (Entoloma sinuatum) е силно отровна, по-едра и по-масивна гъба, плододава предимно от лятото до есента в широколистни гори под дъб, бук и габър, а младите ѝ ламели имат жълтеникав оттенък. Вълчи зъб (Inosperma erubescens) е смъртоносно отровна и плододава през пролетта в сходни местообитания, но има конична, радиално напукваща се гугла, няма брашнена миризма и се обагря тухленочервено по гуглата, ламелите и месото. Entoloma vernum е отровна, по-дребна и по-стройна, с по-тъмна сиво-кафява гугла, кухо тъмно пънче и без брашнена миризма, като плододава предимно в гори. Entoloma rhodopolium е отровна, по-крехка, плододава в късното лято и есента в широколистни гори и има гладка гугла с неприятна миризма. Майска гъба (Calocybe gambosa) е ядлива и също плододава през пролетта със силна брашнена миризма, но има гъсти ламели, които остават бели до кремави, и бял споров прашец с гладки елипсовидни спори. Близкородствените пролетни видове под Розоцветни (Rosaceae) включват Entoloma sepium с по-бледа гугла и почервеняващо месо, както и Entoloma aprile, която е по-дребна и по-крехка и расте главно под бряст и габър.",
+      "notes": "За разлика от повечето ектомикоризни гъби, хифите ѝ проникват в клетките на фините корени на гостоприемника и до голяма степен ги разрушават, което придава на връзката отчасти паразитен характер; в костилкови овощни градини е отбелязано, че това кореново взаимодействие намалява щетите от гъбно кореново гниене. В Европа спорадично се среща рядка бледосива форма.",
+      "names": [],
+      "sourceUrls": [
+        "https://manatarka.org/entoloma-clypeatum/"
+      ],
+      "label": "обикновена сливовка"
+    },
+    "cs": {
+      "description": "Jarní středně velká lupenatá houba, která roste jednotlivě nebo ve skupinách a trsech na půdě a v trávě pod stromy a keři z čeledi růžovitých. Je rozšířená a hojná po celé Evropě, vyskytuje se také v Severní Americe a východní Asii a dává přednost sadům, parkům, živým plotům, zahradám a světlým okrajům lesů.",
+      "cap": "3–12 cm v průměru, výjimečně až 15 cm; v mládí zvoncovitý až kuželovitě vyklenutý s podvinutým okrajem, brzy rozložený do široce vyklenutého až plochého tvaru s výrazným širokým zaobleným středovým hrbolem a ve stáří zvlněným, laločnatým, často radiálně rozpukaným okrajem. Povrch je hladký s jemnými vrostlými radiálními vlákny a silně hygrofánní: za vlhka tmavě šedohnědý až bistrový či okrově hnědý a mírně mastný, za sucha vybledající do světle šedobéžové až bělavě okrové barvy s hedvábným leskem.",
+      "hymenium": "Středně husté, široké, přirostlé až zoubkem vykrojené lupeny s nerovným, zvlněným, jemně zubatým ostřím; v mládí bělavé až světle šedé, při dozrávání výtrusů špinavě masově růžové až hnědorůžové, bez žlutých odstínů. Bazidie jsou čtyřvýtrusé a kyjovité, 30–55 × 10–20 µm; cystidy chybějí.",
+      "stipe": "4–12 cm vysoký a 0,5–2 cm tlustý, výjimečně až 15 cm vysoký; nepravidelně válcovitý, často prohnutý nebo mírně zkroucený, bělavý s podélnými světle nahnědlými hedvábnými vlákny, po otlačení někdy slabě žloutnoucí. Zprvu plný a pevný, ve stáří uvnitř vatovitě vycpaný, bez prstenu a pochvy.",
+      "flesh": "V klobouku pevná a hutná, ve třeni vláknitá; bílá, těsně pod pokožkou klobouku úzce nahnědlá a za vlhka nasáklá do šeda, na řezu neměnná. Vůně i chuť jsou výrazně moučné až okurkové, u starších plodnic někdy slabě žluklé.",
+      "sporePrint": "Růžový až růžovohnědý. Výtrusy jsou hranaté s pěti až sedmi ploškami, hladké a neamyloidní, o velikosti 8–12 × 7–10 µm.",
+      "habitat": "Plodí na jaře a začátkem léta, hlavně od dubna do června, občas již od března nebo až do července, jednotlivě, ve skupinách nebo v obloucích na půdě a v trávě. Roste v sadech, zahradách, parcích, živých plotech, na pastvinách a okrajích lesů ve spojení s dřevinami z čeledi růžovitých, zejména s hlohem (Crataegus), trnkou, slivoní a třešní (Prunus), jabloní (Malus) a hrušní (Pyrus).",
+      "uses": "V některých částech střední a západní Evropy se po důkladné tepelné úpravě konzumuje, ačkoli její moučná chuť nevyhovuje každému. Za syrova je jedovatá nebo podezřelá a v roce 2004 byla v Turecku připsána případu gastrointestinální otravy po konzumaci plodnic nasbíraných v sadu; vzhledem k vysokému riziku záměny se silně jedovatými druhy ji mnohé atlasy ke sběru nedoporučují.",
+      "confusion": "Závojenka olovová (Entoloma sinuatum) je silně jedovatá, větší a mohutnější, plodí hlavně od léta do podzimu v listnatých lesích pod duby, buky a habry a v mládí má lupeny se žlutavým nádechem. Vláknice začervenalá (Inosperma erubescens) je smrtelně jedovatá a plodí na jaře na podobných stanovištích, má však kuželovitý, radiálně pukající klobouk, postrádá moučnou vůni a na klobouku, lupenech i dužnině se zbarvuje cihlově červeně. Entoloma vernum je jedovatý, menší a štíhlejší druh s tmavším šedohnědým kloboukem, dutým tmavým třeněm a bez moučné vůně, plodící převážně v lesích. Entoloma rhodopolium je jedovatý, křehčí druh, který plodí koncem léta a na podzim v listnatých lesích a má hladký klobouk s nepříjemným pachem. Čirůvka májovka (Calocybe gambosa) je jedlá a plodí rovněž na jaře se silnou moučnou vůní, má však husté lupeny zůstávající bílé až krémové a bílý výtrusný prach s hladkými elipsoidními výtrusy. K blízce příbuzným jarním druhům pod růžovitými patří Entoloma sepium se světlejším kloboukem a červenající dužninou a Entoloma aprile, který je menší a křehčí a roste hlavně pod jilmy a habry.",
+      "notes": "Na rozdíl od většiny ektomykorhizních hub její hyfy pronikají do buněk jemných kořenů hostitele a z velké části je rozrušují, což dodává tomuto soužití částečně parazitický ráz; v sadech peckovin bylo pozorováno, že tato kořenová interakce snižuje poškození způsobené houbovou hnilobou kořenů. V Evropě se vzácně a roztroušeně vyskytuje světle šedá forma.",
+      "names": [],
+      "sourceUrls": [
+        "https://botany.cz/cs/entoloma-clypeatum/",
+        "https://www.mykoweb.cz/houba/entoloma-clypeatum",
+        "https://api.gbif.org/v1/species/3345846/vernacularNames"
+      ],
+      "label": "závojenka podtrnka"
+    },
+    "da": {
+      "description": "En forårsfruktificerende, mellemstor bladhat, der vokser enkeltvis eller i knipper på jorden og i græs under træer og buske i rosenfamilien. Den er udbredt og almindelig i hele Europa og forekommer også i Nordamerika og Østasien, hvor den foretrækker frugtplantager, parker, levende hegn, haver og lyse skovbryn.",
+      "cap": "3–12 cm bred, lejlighedsvis op til 15 cm; klokkeformet til kegleformet-hvælvet med indrullet rand som ung, snart bredt hvælvet til udbredt med en tydelig, bred, afrundet midtpukkel og en bølget, lappet, med alderen ofte radiært opsprækkende rand. Glat med fine indvoksede radiære fibre, stærkt hygrofan: mørkt gråbrun til bister- eller okkerbrun og let fedtet i fugtigt vejr, tørrende til blegt gråbeige eller hvidligt okker med silkeagtig glans.",
+      "hymenium": "Middeltætte, brede, tilvoksede til udrandede lameller med ujævn, bølget, fint tandet æg; hvidlige til blegt grå som unge, senere smudsigt kødrøde til brunligt rosa ved sporemodning, uden gule nuancer. Basidierne er firesporede og kølleformede, 30–55 × 10–20 µm; cystider mangler.",
+      "stipe": "4–12 cm høj og 0,5–2 cm tyk, lejlighedsvis op til 15 cm høj; uregelmæssigt cylindrisk, ofte krum eller let snoet, hvidlig med blegt brunlige, silkeagtige længdefibre og ved berøring til tider let gulnende. Massiv og fast, med alderen vatagtigt fyldt i midten, uden ring eller pose.",
+      "flesh": "Fast og kompakt i hatten, fibret i stokken; hvidt, tyndt brunligt lige under hathuden og gråligt i vanddrukken tilstand, uforanderligt ved gennemskæring. Lugt og smag er tydeligt mel- til agurkagtige, hos ældre frugtlegemer undertiden svagt harske.",
+      "sporePrint": "Rosa til rosabrunt. Sporerne er kantede med fem til syv flader, glatte og inamyloide og måler 8–12 × 7–10 µm.",
+      "habitat": "Fruktificerer om foråret og i forsommeren, hovedsageligt fra april til juni og lejlighedsvis fra marts eller ind i juli, enkeltvis, i grupper eller i buer på jorden og i græs. Forekommer i frugtplantager, haver, parker, levende hegn, på græsmarker og i skovbryn i tilknytning til vedagtige Rosaceae, herunder hvidtjørn (Crataegus), slåen, blomme og kirsebær (Prunus), æble (Malus) og pære (Pyrus).",
+      "uses": "Spises i dele af Mellem- og Vesteuropa efter grundig tilberedning, skønt den melagtige smag ikke falder i alles smag. Som rå er den giftig eller mistænkt giftig, og en mave-tarmforgiftning i Tyrkiet i 2004 blev tilskrevet frugtlegemer indsamlet i en frugtplantage; på grund af den store risiko for forveksling med stærkt giftige arter fraråder mange håndbøger at spise den.",
+      "confusion": "Giftig rødblad (Entoloma sinuatum) er stærkt giftig, større og kraftigere, vokser hovedsageligt fra sommer til efterår i løvskove under eg, bøg og avnbøg og har gulligt tonede lameller som ung. Giftig trævlhat (Inosperma erubescens) er dødeligt giftig og vokser om foråret på lignende voksesteder, men har en kegleformet, radiært opsprækkende hat, mangler mellugt og rødmer teglrødt på hat, lameller og kød. Entoloma vernum er giftig, mindre og slankere, med en mørkere gråbrun hat, en hul mørk stok og ingen mellugt, og vokser overvejende i skov. Entoloma rhodopolium er giftig, mere skør, fruktificerer i sensommeren og efteråret i løvskove og har en glat hat samt en ubehagelig lugt. Vårmusseron (Calocybe gambosa) er spiselig og vokser ligeledes om foråret med en kraftig mellugt, men har tætstillede lameller, der forbliver hvide til cremefarvede, samt hvidt sporeaftryk med glatte, ellipsoide sporer. Nærtstående forårsarter under Rosaceae omfatter Entoloma sepium, der har en blegere hat og kød, som rødmer, samt Entoloma aprile, der er mindre og mere skør og hovedsageligt vokser under elm og avnbøg.",
+      "notes": "I modsætning til de fleste ektomykorrhizadannende svampe trænger hyferne ind i og ødelægger i vid udstrækning cellerne i værtens fine rødder, hvilket giver samlivet en delvist parasitisk karakter; i stenfrugtplantager er det bemærket, at denne rodinteraktion mindsker skader fra svampebetinget rodråd. En sjælden blegt grå form forekommer sporadisk i Europa.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3345846/vernacularNames"
+      ],
+      "label": "flammet rødblad"
+    },
+    "de": {
+      "description": "Ein im Frühjahr fruktifizierender, mittelgroßer Blätterpilz, der einzeln oder büschelig auf dem Boden und im Gras unter Bäumen und Sträuchern aus der Familie der Rosengewächse wächst. Er ist in ganz Europa weit verbreitet und häufig und kommt auch in Nordamerika sowie Ostasien vor, wobei er Obstgärten, Parks, Hecken, Gärten und lichte Waldränder bevorzugt.",
+      "cap": "3–12 cm breit, gelegentlich bis 15 cm; jung glockenförmig bis kegelig-gewölbt mit eingerolltem Rand, bald breit gewölbt bis flach ausgebreitet mit einem deutlichen, breiten, abgerundeten Mittelbuckel und im Alter welligem, gelapptem, oft radial einreißendem Rand. Glatt mit feinen, eingewachsenen radialen Fasern, stark hygrophan: feucht dunkel graubraun bis bister- oder ockerbraun und leicht schmierig, trocken zu blass graubeige oder weißlich-ocker mit seidigem Glanz ausblassend.",
+      "hymenium": "Mäßig entfernt stehende, breite, angewachsene bis ausgebuchtet angewachsene Lamellen mit unebener, welliger, fein gezähnelter Schneide; jung weißlich bis blassgrau, bei Sporenreife schmutzig fleischrosa bis bräunlich-rosa verfärbend, ohne Gelbtöne. Die Basidien sind viersporig und keulig, 30–55 × 10–20 µm; Zystiden fehlen.",
+      "stipe": "4–12 cm lang und 0,5–2 cm dick, gelegentlich bis 15 cm lang; unregelmäßig zylindrisch, oft gebogen oder leicht verdreht, weißlich mit blassbräunlichen, seidigen Längsfasern und bei Berührung gelegentlich leicht gilbend. Voll und fest, im Alter in der Mitte wattig ausgestopft, ohne Ring oder Volva.",
+      "flesh": "Im Hut fest und kompakt, im Stiel faserig; weiß, unmittelbar unter der Huthaut dünn bräunlich und wasserdurchtränkt gräulich, im Schnitt unveränderlich. Geruch und Geschmack sind deutlich mehlig bis gurkenartig, bei älteren Fruchtkörpern mitunter schwach ranzig.",
+      "sporePrint": "Rosa bis rosabraun. Die Sporen sind eckig mit fünf bis sieben Flächen, glatt und inamyloid, 8–12 × 7–10 µm groß.",
+      "habitat": "Fruktifiziert im Frühjahr und Frühsommer, hauptsächlich von April bis Juni, gelegentlich schon ab März oder bis in den Juli hinein, einzeln, gesellig oder in Bögen auf dem Boden und im Gras. Kommt in Obstgärten, Gärten, Parks, Hecken, auf Weiden und an Waldrändern in Gemeinschaft mit verholzten Rosengewächsen (Rosaceae) vor, darunter Weißdorn (Crataegus), Schlehe, Pflaume und Kirsche (Prunus), Apfel (Malus) sowie Birne (Pyrus).",
+      "uses": "In Teilen Mittel- und Westeuropas nach gründlichem Durchgaren gegessen, obwohl der mehlige Geschmack nicht allgemein beliebt ist. Roh ist der Pilz giftig oder giftverdächtig, und ein Magen-Darm-Vergiftungsfall aus dem Jahr 2004 in der Türkei wurde auf Fruchtkörper aus einem Obstgarten zurückgeführt; wegen der hohen Verwechslungsgefahr mit stark giftigen Arten raten viele Bestimmungsbücher vom Verzehr ab.",
+      "confusion": "Der Riesen-Rötling (Entoloma sinuatum) ist stark giftig, größer und kräftiger, erscheint vor allem vom Sommer bis in den Herbst in Laubwäldern unter Eiche, Buche und Hainbuche und besitzt jung gelblich getönte Lamellen. Der Ziegelrote Risspilz (Inosperma erubescens) ist tödlich giftig und wächst im Frühjahr an ähnlichen Standorten, hat jedoch einen kegeligen, radial einreißenden Hut, keinen Mehlgeruch und verfärbt sich an Hut, Lamellen und Fleisch ziegelrot. Entoloma vernum ist giftig, kleiner und schlanker, mit dunkler graubraunem Hut, hohlem, dunklem Stiel und ohne Mehlgeruch, und wächst überwiegend im Wald. Entoloma rhodopolium ist giftig, zerbrechlicher, fruktifiziert im Spätsommer und Herbst in Laubwäldern und hat einen glatten Hut sowie einen unangenehmen Geruch. Der Mairitterling (Calocybe gambosa) ist essbar und erscheint ebenfalls im Frühjahr mit starkem Mehlgeruch, hat jedoch gedrängt stehende Lamellen, die weiß bis cremefarben bleiben, sowie weißes Sporenpulver mit glatten, ellipsoiden Sporen. Nahe verwandte Frühjahrsarten unter Rosengewächsen sind Entoloma sepium mit blasserem Hut und rötendem Fleisch sowie Entoloma aprile, die kleiner und zerbrechlicher ist und hauptsächlich unter Ulme und Hainbuche wächst.",
+      "notes": "Anders als bei den meisten ektomykorrhizabildenden Pilzen dringen die Hyphen in die Zellen der feinen Wirtswurzeln ein und zerstören sie weitgehend, wodurch die Verbindung einen teils parasitischen Charakter erhält; in Steinobstgärten wurde beobachtet, dass diese Wurzelinteraktion Schäden durch pilzliche Wurzelfäule verringert. In Europa tritt vereinzelt eine seltene blassgraue Form auf.",
+      "names": [
+        "Festfleischiger Frühlings-Rötling"
+      ],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Schild-R%C3%B6tling",
+        "https://api.gbif.org/v1/species/3345846/vernacularNames"
+      ],
+      "label": "Schild-Rötling"
+    },
+    "en": {
+      "description": "A spring-fruiting, medium-sized agaric that grows singly or in clusters on soil and in grass beneath trees and shrubs of the rose family. Widespread and common across Europe, it also occurs in North America and East Asia, favouring orchards, parks, hedgerows, gardens, and open woodland edges.",
+      "cap": "3–12 cm across, occasionally to 15 cm; bell-shaped to conical-convex with an inrolled margin when young, soon expanding to broadly convex or flat with a prominent, broad, rounded central umbo and a wavy, lobed, often radially splitting margin in age. Smooth with fine innate radial fibrils, strongly hygrophanous: dark grey-brown to bistre or ochraceous-brown and slightly greasy when moist, drying to pale grey-beige or whitish-ochre with a silky sheen.",
+      "hymenium": "Moderately spaced, broad, adnate to emarginate gills with uneven, wavy, finely toothed edges; whitish to pale grey when young, turning dirty flesh-pink to brownish-pink as the spores mature, without yellow tones. Basidia are four-spored and clavate, 30–55 × 10–20 µm; cystidia are absent.",
+      "stipe": "4–12 cm tall and 0.5–2 cm thick, occasionally up to 15 cm tall; irregularly cylindrical, often curved or slightly twisted, whitish with longitudinal pale brownish silky fibrils and sometimes yellowing slightly on handling. Solid and firm, becoming cottony-stuffed at the centre with age, without a ring or volva.",
+      "flesh": "Firm and compact in the cap, fibrous in the stem; white, thinly brownish directly beneath the cap cuticle and greyish when waterlogged, unchanging when cut. Odour and taste are distinctly farinaceous to cucumber-like, sometimes mildly rancid in older fruit bodies.",
+      "sporePrint": "Pink to pinkish-brown. Spores are angular with five to seven facets, smooth, and inamyloid, measuring 8–12 × 7–10 µm.",
+      "habitat": "Fruits in spring and early summer, mainly from April to June and occasionally from March or into July, singly, in groups, or in arcs on soil and in grass. Occurs in orchards, gardens, parks, hedgerows, pastures, and woodland margins in association with woody Rosaceae including hawthorn (Crataegus), blackthorn, plum, and cherry (Prunus), apple (Malus), and pear (Pyrus).",
+      "uses": "Eaten in parts of Central and Western Europe when thoroughly cooked, though its mealy flavour is not universally liked. It is toxic or suspect when raw, and a 2004 gastrointestinal poisoning incident in Turkey was attributed to fruit bodies collected in an orchard; because of the high risk of confusion with severely poisonous species, many guides advise against eating it.",
+      "confusion": "Entoloma sinuatum is severely poisonous, larger and stouter, fruits mainly from summer to autumn in deciduous woodland under oak, beech, and hornbeam, and has young gills tinged yellowish. Inosperma erubescens is deadly poisonous and fruits in spring in similar habitats, but has a conical, radially splitting cap, lacks a mealy smell, and stains brick-red on the cap, gills, and flesh. Entoloma vernum is poisonous, smaller and more slender, with a darker grey-brown cap, a hollow dark stem, and no mealy odour, fruiting mainly in woodland. Entoloma rhodopolium is poisonous, more fragile, fruits in late summer and autumn in deciduous woods, and has a smooth cap with an unpleasant odour. Calocybe gambosa is edible and also fruits in spring with a strong mealy smell, but has crowded gills that stay white to cream and a white spore print with smooth ellipsoid spores. Closely related spring species under Rosaceae include Entoloma sepium, with a paler cap and flesh that stains reddish, and Entoloma aprile, which is smaller and more fragile and grows mainly under elm and hornbeam.",
+      "notes": "Unlike most ectomycorrhizal fungi, its hyphae penetrate and largely destroy the cells of fine host roots, giving the association a partly parasitic character; in stone-fruit orchards this root interaction has been noted to reduce damage from fungal root rot. A rare pale grey form occurs sporadically in Europe.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=193495",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=193495",
+        "https://api.gbif.org/v1/species/3345846",
+        "https://www.catalogueoflife.org/data/taxon/39ZBW",
+        "https://www.wikidata.org/wiki/Q1328691",
+        "https://www.inaturalist.org/taxa/344650",
+        "https://www.first-nature.com/fungi/entoloma-clypeatum.php",
+        "https://de.wikipedia.org/wiki/Schild-R%C3%B6tling",
+        "https://fr.wikipedia.org/wiki/Entoloma_clypeatum",
+        "https://pl.wikipedia.org/wiki/Dzwonk%C3%B3wka_tarczowata",
+        "https://sk.wikipedia.org/wiki/Hodv%C3%A1bnica_jarn%C3%A1",
+        "https://hu.wikipedia.org/wiki/T%C3%B6visaljagomba",
+        "https://botany.cz/cs/entoloma-clypeatum/",
+        "https://www.mykoweb.cz/houba/entoloma-clypeatum",
+        "https://api.gbif.org/v1/species/3345846/vernacularNames"
+      ],
+      "label": "shield pinkgill"
+    },
+    "es": {
+      "description": "Seta de láminas de tamaño mediano y fructificación primaveral que crece de forma aislada o en grupos sobre el suelo y entre la hierba bajo árboles y arbustos de la familia de las rosáceas. Ampliamente distribuida y común en toda Europa, también se encuentra en América del Norte y Asia Oriental, prefiriendo huertos frutales, parques, setos, jardines y lindes de bosques abiertos.",
+      "cap": "De 3–12 cm de diámetro, ocasionalmente hasta 15 cm; acampanado a cónico-convexo con el margen enrollado en ejemplares jóvenes, extendiéndose pronto hasta hacerse ampliamente convexo o plano, con un mamelón central ancho, redondeado y prominente y un margen ondulado, lobulado y a menudo agrietado radialmente con la edad. Liso con finas fibrillas radiales innatas, fuertemente higrófano: de color pardo grisáceo oscuro a bistre o pardo ocráceo y ligeramente grasiento en tiempo húmedo, aclarándose al secarse a gris beige pálido u ocre blanquecino con un brillo sedoso.",
+      "hymenium": "Láminas moderadamente espaciadas, anchas, adnatas a escotadas, con arista irregular, ondulada y finamente denticulada; blanquecinas a gris pálido al principio, tornándose rosa carne sucio o rosa parduzco al madurar las esporas, sin tonos amarillos. Basidios tetraspóricos y claviformes, de 30–55 × 10–20 µm; cistidios ausentes.",
+      "stipe": "De 4–12 cm de altura y 0,5–2 cm de grosor, ocasionalmente hasta 15 cm de altura; irregularmente cilíndrico, a menudo curvado o ligeramente retorcido, blanquecino con fibrillas sedosas longitudinales pardo pálidas y a veces amarilleando ligeramente al manipularlo. Macizo y firme, volviéndose esponjoso-algodonoso en el centro con la edad, sin anillo ni volva.",
+      "flesh": "Firme y compacta en el sombrero, fibrosa en el pie; blanca, finamente parduzca justo bajo la cutícula del sombrero y grisácea cuando está empapada de agua, inmutable al corte. Olor y sabor claramente harinosos a pepino, a veces ligeramente rancios en ejemplares maduros.",
+      "sporePrint": "Rosa a pardo rosáceo. Las esporas son angulosas con cinco a siete caras, lisas e inamiloides, de 8–12 × 7–10 µm.",
+      "habitat": "Fructifica en primavera y principios del verano, principalmente de abril a junio y ocasionalmente desde marzo o hasta julio, de forma aislada, en grupos o en arcos sobre el suelo y entre la hierba. Aparece en huertos frutales, jardines, parques, setos, pastos y bordes de bosques, en asociación con rosáceas leñosas como espino albar (Crataegus), endrino, ciruelo y cerezo (Prunus), manzano (Malus) y peral (Pyrus).",
+      "uses": "Consumida en partes de Europa central y occidental cuando se cocina completamente, aunque su sabor harinoso no agrada a todo el mundo. Es tóxica o sospechosa en crudo, y un caso de intoxicación gastrointestinal ocurrido en 2004 en Turquía se atribuyó a carpóforos recogidos en un huerto; debido al alto riesgo de confusión con especies gravemente venenosas, muchas guías desaconsejan su consumo.",
+      "confusion": "La seta engañosa (Entoloma sinuatum) es gravemente tóxica, más grande y robusta, fructifica sobre todo de verano a otoño en bosques de frondosas bajo robles, hayas y carpes, y tiene las láminas jóvenes teñidas de amarillento. El inócibe de Patouillard (Inosperma erubescens) es mortal y fructifica en primavera en hábitats similares, pero presenta un sombrero cónico que se agrieta radialmente, carece de olor harinoso y se mancha de rojo ladrillo en el sombrero, las láminas y la carne. Entoloma vernum es tóxica, más pequeña y esbelta, con sombrero pardo grisáceo más oscuro, pie hueco oscuro y sin olor harinoso, fructificando principalmente en bosques. Entoloma rhodopolium es tóxica, más frágil, fructifica a finales de verano y en otoño en bosques de frondosas y tiene un sombrero liso con olor desagradable. La seta de San Jorge (Calocybe gambosa) es comestible y también fructifica en primavera con un fuerte olor harinoso, pero posee láminas apretadas que permanecen blancas a crema y una esporada blanca con esporas elipsoidales lisas. Entre las especies primaverales estrechamente emparentadas bajo rosáceas se incluyen Entoloma sepium, con sombrero más pálido y carne que enrojece, y Entoloma aprile, más pequeña y frágil, que crece principalmente bajo olmos y carpes.",
+      "notes": "A diferencia de la mayoría de los hongos ectomicorrícicos, sus hifas penetran y destruyen en gran medida las células de las raíces finas del hospedador, confiriendo a la asociación un carácter parcialmente parásito; en huertos de frutales de hueso se ha observado que esta interacción radicular reduce los daños causados por la podredumbre fúngica de las raíces. En Europa aparece esporádicamente una forma rara de color gris pálido.",
+      "names": [
+        "macica"
+      ],
+      "sourceUrls": [
+        "https://es.wikipedia.org/wiki/Entoloma_clypeatum",
+        "https://api.gbif.org/v1/species/3345846/vernacularNames"
+      ],
+      "label": "rodófilo en escudo"
+    },
+    "et": {
+      "description": "Kevadel viljuv keskmise suurusega lehikseen, mis kasvab üksikult või kogumikena mullal ja rohus roosõieliste sugukonda kuuluvate puude ja põõsaste all. Liik on laialt levinud ja tavaline kogu Euroopas ning esineb ka Põhja-Ameerikas ja Ida-Aasias, eelistades viljapuuaedu, parke, hekke, aedu ja valgusrikkaid metsaservu.",
+      "cap": "3–12 cm lai, harva kuni 15 cm; noorelt kellukjas kuni koonilis-kumer sisserullunud servaga, peagi laialt kumer või lame, silmapaistva laia ümara keskkühmu ning vanemalt lainelise, hõlmise ja sageli radiaalselt lõheneva servaga. Sile, peente sissekasvanud radiaalsete kiududega, tugevalt hügrofaanne: niiskena tume-hallikaspruun kuni bister- või ookerpruun ja kergelt rasvane, kuivades kahvatub kahvatu-hallikasbeežiks või valkjasookriks siidja läikega.",
+      "hymenium": "Keskmise tihedusega, laiad, jalale külge kasvanud kuni sälguga külge kasvanud eoslehed ebaühtlase, lainelise, peenelt hambulise servaga; noorelt valkjad kuni kahvatuhallid, eoste valmides määrdunud liharoosaks kuni pruunikasroosaks värvuvad, ilma kollaste toonideta. Basiidiumid on neljaeoselised ja nuiakujulised, 30–55 × 10–20 µm; tsüstiidid puuduvad.",
+      "stipe": "4–12 cm pikk ja 0,5–2 cm jäme, harva kuni 15 cm pikk; ebakorrapäraselt silinderjas, sageli kõver või kergelt keerdunud, valkjas, kahvatupruunide siidjate pikikiududega ja puudutamisel vahel kergelt kolletuv. Täis ja tugev, vanemalt seest vatjalt täidetud, ilma rõnga ja tupeta.",
+      "flesh": "Kübaras tugev ja tihe, jalas kiuline; valge, vahetult kübaranaha all õhukeselt pruunikas ja vettinuna hallikas, lõikekohal värvust ei muuda. Lõhn ja maitse on selgelt jahused kuni kurgilaadsed, vanematel viljakehadel vahel kergelt rääsunud.",
+      "sporePrint": "Roosa kuni roosakaspruun. Eosed on nurgelised, viie kuni seitsme tahuga, siledad ja mitteamüloidsed, mõõtmetega 8–12 × 7–10 µm.",
+      "habitat": "Viljub kevadel ja varasuvel, peamiselt aprillist juunini, harva juba märtsis või juulini, üksikult, rühmadena või kaarena mullal ja rohus. Esineb viljapuuaedades, aedades, parkides, hekkides, karjamaadel ja metsaservadel koos puitunud roosõielistega (Rosaceae), sealhulgas viirpuu (Crataegus), laukapuu, ploomipuu ja kirsipuu (Prunus), õunapuu (Malus) ning pirnipuu (Pyrus).",
+      "uses": "Kesk- ja Lääne-Euroopa osades süüakse põhjalikult kuumtöödelduna, kuigi jahune maitse ei meeldi kõigile. Toorelt on seen mürgine või kahtlane ning 2004. aastal Türgis toimunud seedetrakti mürgistusjuhtum omistati viljapuuaiast korjatud viljakehadele; suure riski tõttu ajada see segi raskelt mürgiste liikidega ei soovita paljud määrajad seda süüa.",
+      "confusion": "Hiid-punalehik (Entoloma sinuatum) on raskelt mürgine, suurem ja jässakam, viljub peamiselt suvest sügiseni lehtmetsades tamme, pöögi ja valgepöögi all ning selle noored eoslehed on kollaka tooniga. Punakas narmasnutt (Inosperma erubescens) on surmavalt mürgine ja viljub kevadel samalaadsetes kasvukohtades, kuid sellel on kooniline, radiaalselt lõhenev kübar, puudub jahulõhn ning kübar, eoslehed ja seeneliha värvuvad telliskivipunaseks. Entoloma vernum on mürgine, väiksem ja saledam, tumedama hallikaspruuni kübara, õõnsa tumeda jala ning jahulõhnata, kasvades peamiselt metsades. Entoloma rhodopolium on mürgine, hapram, viljub hilissuvel ja sügisel lehtmetsades ning sellel on sile kübar ja ebameeldiv lõhn. Kevad-võluheinik (Calocybe gambosa) on söödav ja viljub samuti kevadel tugeva jahulõhnaga, kuid sellel on tihedad eoslehed, mis jäävad valgeks kuni kreemikaks, ning valge eosetolm siledate ellipsoidsete eostega. Lähedased roosõieliste all kasvavad kevadliigid on kahvatuma kübara ja punetava seenelihaga Entoloma sepium ning väiksem ja hapram Entoloma aprile, mis kasvab peamiselt jalaka ja valgepöögi all.",
+      "notes": "Erinevalt enamikust ektomükoriisat moodustavatest seentest tungivad hüüfid peremeestaime peenjuurte rakkudesse ja hävitavad neid suurel määral, andes kooselule osaliselt parasiitse iseloomu; luuviljaliste aedades on täheldatud, et see juurekoostoime vähendab seenhaigustest tingitud juuremädaniku kahjustusi. Euroopas esineb juhuslikult haruldane kahvatuhall vorm.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Kilp-punalehik"
+      ],
+      "label": "kilp-punalehik"
+    },
+    "fa": {
+      "description": "قارچی تیغه‌دار با اندازه متوسط و رویش بهاری است که به‌صورت تکی یا دسته‌ای روی خاک و در میان علف‌ها، زیر درختان و درختچه‌های تیره گل‌سرخیان می‌روید. این گونه در سراسر اروپا گسترده و رایج است و در آمریکای شمالی و شرق آسیا نیز یافت می‌شود؛ باغ‌های میوه، پارک‌ها، پرچین‌ها، باغچه‌ها و حاشیه باز جنگل‌ها را ترجیح می‌دهد.",
+      "cap": "قطر کلاهک ۳–۱۲ سانتی‌متر و گاهی تا ۱۵ سانتی‌متر است؛ در جوانی زنگوله‌ای تا مخروطی-محدب با لبه به‌درون‌خمیده است و به‌زودی به شکل محدب پهن یا مسطح درمی‌آید و در مرکز برجستگی پهن و گرد مشخصی دارد و لبه‌اش با افزایش سن موج‌دار، لب‌دار و اغلب به‌صورت شعاعی ترک‌خورده می‌شود. سطح آن صاف با رشته‌های شعاعی ظریف درونی و به‌شدت رطوبت‌پذیر است؛ در حالت مرطوب خاکستری-قهوه‌ای تیره تا قهوه‌ای سوخته یا اخرایی-قهوه‌ای و اندکی چرب است و هنگام خشک شدن به خاکستری-بژ روشن یا اخرایی مایل به سفید با درخشش ابریشمی تغییر رنگ می‌دهد.",
+      "hymenium": "تیغه‌ها با فاصله متوسط، پهن، پیوسته تا دندانه‌دار به ساقه، با لبه‌های نامنظم، موج‌دار و ریزدندانه‌دار هستند؛ در جوانی سفید مایل به خاکستری روشن‌اند و با رسیدن هاگ‌ها به صورتی گوشتی چرک تا صورتی-قهوه‌ای تغییر رنگ می‌دهند و هیچ ته‌رنگ زردی ندارند. بازیدی‌ها چهارهاگی و گرزمانند به ابعاد ۳۰–۵۵ × ۱۰–۲۰ میکرومتر هستند؛ سیستیدی وجود ندارد.",
+      "stipe": "ارتفاع ساقه ۴–۱۲ سانتی‌متر و ضخامت آن ۰٫۵–۲ سانتی‌متر است و گاهی ارتفاعش به ۱۵ سانتی‌متر می‌رسد؛ استوانه‌ای نامنظم، اغلب خمیده یا اندکی پیچ‌خورده، مایل به سفید با رشته‌های طولی ابریشمی قهوه‌ای روشن است و گاهی بر اثر لمس اندکی زرد می‌شود. سفت و توپر است و با افزایش سن در مرکز پنبه‌ای-پرشده می‌شود و حلقه یا وولوا ندارد.",
+      "flesh": "گوشت در کلاهک سفت و متراکم و در ساقه رشته‌ای است؛ سفیدرنگ بوده و درست زیر پوستک کلاهک لایه نازک قهوه‌ای دارد و در حالت آب‌کشیده خاکستری می‌شود، اما هنگام برش تغییر رنگ نمی‌دهد. بو و طعم آن به‌طور مشخص آردی تا شبیه خیار است و در اندام‌های بارده مسن‌تر گاهی اندکی بوی ماندگی و تندی می‌دهد.",
+      "sporePrint": "صورتی تا صورتی-قهوه‌ای. هاگ‌ها زاویه‌دار با پنج تا هفت وجه، صاف و غیرآمیلوئید هستند و ابعادشان ۸–۱۲ × ۷–۱۰ میکرومتر است.",
+      "habitat": "در بهار و اوایل تابستان، عمدتاً از آوریل تا ژوئن و گاهی از مارس یا تا ژوئیه، به‌صورت تکی، گروهی یا در ردیف‌های کمانی روی خاک و میان علف‌ها میوه می‌دهد. در باغ‌های میوه، باغچه‌ها، پارک‌ها، پرچین‌ها، چراگاه‌ها و حاشیه جنگل‌ها در هم‌زیستی با گیاهان چوبی تیره گل‌سرخیان از جمله زالزالک (Crataegus)، آلوچه وحشی، آلو و گیلاس (Prunus)، سیب (Malus) و گلابی (Pyrus) می‌روید.",
+      "uses": "در بخش‌هایی از اروپای مرکزی و غربی پس از پخت کامل خورده می‌شود، هرچند طعم آردی آن مورد پسند همه نیست. به‌صورت خام سمی یا مشکوک است و یک مورد مسمومیت گوارشی در سال ۲۰۰۴ در ترکیه به اندام‌های بارده جمع‌آوری‌شده از یک باغ میوه نسبت داده شد؛ به دلیل خطر بالای اشتباه گرفتن با گونه‌های به‌شدت سمی، بسیاری از راهنماها از خوردن آن برحذر می‌دارند.",
+      "confusion": "گونه Entoloma sinuatum به‌شدت سمی، بزرگ‌تر و تنومندتر است، عمدتاً از تابستان تا پاییز در جنگل‌های پهن‌برگ زیر بلوط، راش و ممرز میوه می‌دهد و تیغه‌های جوان آن ته‌رنگ زرد دارد. گونه Inosperma erubescens کشنده است و در بهار در زیستگاه‌های مشابه می‌روید، اما کلاهکی مخروطی با ترک‌های شعاعی دارد، بوی آردی ندارد و روی کلاهک، تیغه‌ها و گوشت به رنگ قرمز آجری لکه‌دار می‌شود. گونه Entoloma vernum سمی، کوچک‌تر و باریک‌تر است، کلاهک خاکستری-قهوه‌ای تیره‌تر و ساقه توخالی تیره دارد، بدون بوی آردی است و عمدتاً در جنگل می‌روید. گونه Entoloma rhodopolium سمی و شکننده‌تر است، در اواخر تابستان و پاییز در جنگل‌های پهن‌برگ میوه می‌دهد و کلاهک صاف و بوی ناخوشایندی دارد. گونه Calocybe gambosa خوراکی است و در بهار با بوی آردی قوی می‌روید، اما تیغه‌های متراکمی دارد که سفید تا کرم می‌مانند و نقش هاگ آن سفید با هاگ‌های بیضوی صاف است. گونه‌های بهاری خویشاوند نزدیک زیر گیاهان تیره گل‌سرخیان شامل Entoloma sepium با کلاهک روشن‌تر و گوشتی که مایل به قرمز لکه‌دار می‌شود و Entoloma aprile هستند که کوچک‌تر و شکننده‌تر بوده و عمدتاً زیر نارون و ممرز می‌روید.",
+      "notes": "برخلاف بیشتر قارچ‌های اکتومیکوریز، ریسه‌های آن به درون یاخته‌های ریشه‌های ظریف میزبان نفوذ کرده و بخش بزرگی از آن‌ها را تخریب می‌کنند که به این هم‌زیستی ماهیتی تا حدی انگلی می‌بخشد؛ در باغ‌های میوه‌های هسته‌دار گزارش شده است که این برهم‌کنش ریشه‌ای آسیب ناشی از پوسیدگی قارچی ریشه را کاهش می‌دهد. یک شکل نادر به رنگ خاکستری روشن نیز به‌صورت پراکنده در اروپا دیده می‌شود.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Keväällä itiöemiä tuottava keskikokoinen helttasieni, joka kasvaa yksittäin tai ryhminä maassa ja nurmikolla ruusukasvien heimoon kuuluvien puiden ja pensaiden alla. Laji on laajalle levinnyt ja yleinen koko Euroopassa, ja sitä esiintyy myös Pohjois-Amerikassa ja Itä-Aasiassa; se suosii hedelmätarhoja, puistoja, pensasaitoja, puutarhoja ja valoisia metsänreunoja.",
+      "cap": "3–12 cm leveä, joskus jopa 15 cm; nuorena kellomainen tai kartiomaisen kupera ja sisäänkiertyneeltä reunaltaan ehyt, pian leveän kupera tai laakeneva, keskeltä selvästi leveäkuhmuinen ja vanhemmiten aaltoreunainen, liuskainen sekä usein säteittäisesti halkeileva. Sileä, hienosti säteittäisesti sisäänkasvaneesti säikeinen ja voimakkaasti kosteusmuuntuva: kosteana tumman harmaanruskea, bistrenruskea tai okranruskea ja hieman rasvainen, kuivuessaan vaalean harmaanbeigeksi tai valkeahkon okraksi haalistuva ja silkkikiiltoinen.",
+      "hymenium": "Melko harvat, leveät, tasatyviset tai kolotyviset heltat, joiden terä on epätasainen, aaltoileva ja hienohampainen; nuorena valkeahkot tai vaaleanharmaat, itiöiden kypsyessä likaisen lihanpunaisiksi tai ruskehtavan vaaleanpunaisiksi muuttuvat ilman keltaisia sävyjä. Basidit ovat neli-itiöisiä ja nuijamaisia, 30–55 × 10–20 µm; kystidit puuttuvat.",
+      "stipe": "4–12 cm pitkä ja 0,5–2 cm paksu, joskus jopa 15 cm pitkä; epäsäännöllisen tasapaksu, usein käyrä tai hieman kiertynyt, valkeahko, vaaleanruskehtavien silkkisten pitkittäissäikeiden kirjavoima ja kosketuksesta joskus hieman kellertyvä. Täyteinen ja kiinteä, vanhemmiten keskustastaan pumpulimaisen täytteinen, ilman rengasta tai tuppea.",
+      "flesh": "Lakissa kiinteää ja tiivistä, jalassa säikeistä; valkoista, aivan pintakelmun alla ohuesti ruskehtavaa ja vettyneenä harmahtavaa, leikkauspinnoiltaan muuttumatonta. Tuoksu ja maku ovat selvästi jauhomaisia tai kurkkumaisia, vanhemmissa itiöemissä joskus lievästi eltaantuneita.",
+      "sporePrint": "Vaaleanpunainen tai punertavanruskea. Itiöt ovat kulmikkaita, viisi–seitsentahkoisia, sileitä ja ei-amyloideja, kooltaan 8–12 × 7–10 µm.",
+      "habitat": "Tuottaa itiöemiä keväällä ja alkukesällä, pääasiassa huhtikuusta kesäkuuhun ja joskus jo maaliskuussa tai heinäkuuhun saakka, yksittäin, ryhminä tai kaarina maassa ja ruohikossa. Esiintyy hedelmätarhoissa, puutarhoissa, puistoissa, pensasaidoissa, laitumilla ja metsänreunoilla puuvartisten ruusukasvien (Rosaceae) yhteydessä, mukaan lukien orapihlaja (Crataegus), oratuomi, luumu ja kirsikka (Prunus), omena (Malus) sekä päärynä (Pyrus).",
+      "uses": "Syödään osissa Keski- ja Länsi-Eurooppaa huolellisesti kypsennettynä, vaikkakaan jauhomainen maku ei miellytä kaikkia. Raakana sieni on myrkyllinen tai epäilyttävä, ja Turkissa vuonna 2004 sattunut ruoansulatuskanavan myrkytystapaus yhdistettiin hedelmätarhasta kerättyihin itiöemiin; vakavasti myrkyllisiin lajeihin sekoittamisen suuren riskin vuoksi monet oppaat varoittavat syömästä sitä.",
+      "confusion": "Isorusokas (Entoloma sinuatum) on vakavasti myrkyllinen, kookkaampi ja vankempi, kasvaa pääasiassa kesästä syksyyn lehtimetsissä tammen, pyökin ja valkopyökin alla ja sen nuoret heltat ovat kellertäväsävyiset. Myrkkyrisakas (Inosperma erubescens) on tappavan myrkyllinen ja kasvaa keväällä samankaltaisilla kasvupaikoilla, mutta sen lakki on kartiomainen ja säteittäisesti halkeileva, jauhomainen tuoksu puuttuu ja lakki, heltat sekä malto punertuvat tiilenpunaisiksi. Entoloma vernum on myrkyllinen, pienempi ja hennompi, lakiltaan tummemman harmaanruskea, jalaltaan ontto ja tumma sekä vailla jauhomaista tuoksua, ja se kasvaa lähinnä metsissä. Entoloma rhodopolium on myrkyllinen, hauraampi, kasvaa loppukesällä ja syksyllä lehtimetsissä ja sillä on sileä lakki sekä epämiellyttävä tuoksu. Kevätkaunolakki (Calocybe gambosa) on syötävä ja kasvaa niin ikään keväällä voimakkaasti jauholle tuoksuen, mutta sen tiheät heltat pysyvät valkoisina tai kermanvärisinä ja itiöpöly on valkoista ja itiöt sileitä sekä soikeita. Läheisiä ruusukasvien alla kasvavia kevätlajeja ovat vaaleampilakkinen ja punertuvamaltoinen Entoloma sepium sekä pienempi ja hauraampi Entoloma aprile, joka kasvaa pääasiassa jalavan ja valkopyökin alla.",
+      "notes": "Toisin kuin useimmilla ektomykorritsasienillä, sienirihmat tunkeutuvat isäntäkasvin hienojuurten soluihin ja tuhoavat niitä laajalti, mikä antaa suhteelle osittain loismaisen luonteen; kivihedelmätarhoissa tämän juurivuorovaikutuksen on havaittu vähentävän sieniperäisen juurilahon aiheuttamia tuhoja. Euroopassa tavataan satunnaisesti harvinaista vaaleanharmaata muotoa.",
+      "names": [],
+      "sourceUrls": [
+        "https://fi.wikipedia.org/wiki/Savurusokas",
+        "https://api.gbif.org/v1/species/3345846/vernacularNames"
+      ],
+      "label": "savurusokas"
+    },
+    "fr": {
+      "description": "Un champignon à lames de taille moyenne, à fructification printanière, poussant isolément ou en touffes sur le sol et dans l'herbe sous des arbres et arbustes de la famille des rosacées. Répandu et commun dans toute l'Europe, il est également présent en Amérique du Nord et en Asie de l'Est, privilégiant les vergers, les parcs, les haies, les jardins et les lisières de bois clairs.",
+      "cap": "De 3–12 cm de diamètre, parfois jusqu'à 15 cm ; campanulé à conico-convexe avec une marge enroulée dans la jeunesse, s'étalant vite en forme largement convexe ou plane avec un mamelon central large, arrondi et proéminent, et une marge ondulée, lobée et souvent fendillée radialement avec l'âge. Lisse avec de fines fibrilles radiales innées, fortement hygrophane : gris-brun foncé à bistre ou brun ochracé et légèrement gras par temps humide, pâlissant au sec en gris-beige pâle ou ocre blanchâtre avec un reflet soyeux.",
+      "hymenium": "Lames moyennement espacées, larges, adnées à émarginées, à arête irrégulière, ondulée et finement denticulée ; blanchâtres à gris pâle dans la jeunesse, virant au rose chair sale ou au rose brunâtre à maturité des spores, sans nuances jaunes. Basides tétrasporiques et clavées, de 30–55 × 10–20 µm ; cystides absentes.",
+      "stipe": "De 4–12 cm de hauteur et 0,5–2 cm d'épaisseur, parfois jusqu'à 15 cm de haut ; irrégulièrement cylindrique, souvent courbé ou légèrement tordu, blanchâtre avec des fibrilles soyeuses longitudinales brunâtre pâle et jaunissant parfois légèrement à la manipulation. Plein et ferme, devenant farci-cotonneux au centre avec l'âge, sans anneau ni volve.",
+      "flesh": "Ferme et compacte dans le chapeau, fibreuse dans le pied ; blanche, finement brunâtre juste sous la cuticule du chapeau et grisâtre lorsqu'elle est gorgée d'eau, immuable à la coupe. Odeur et saveur nettement farineuses à odeur de concombre, parfois légèrement rances chez les vieux carpophores.",
+      "sporePrint": "Rose à brun rosâtre. Les spores sont anguleuses à cinq à sept faces, lisses et inamyloïdes, mesurant 8–12 × 7–10 µm.",
+      "habitat": "Fructifie au printemps et au début de l'été, principalement d'avril à juin et occasionnellement dès mars ou jusqu'en juillet, isolément, en groupes ou en arcs sur le sol et dans l'herbe. Se rencontre dans les vergers, les jardins, les parcs, les haies, les pâturages et les lisières forestières, en association avec des rosacées ligneuses telles que l'aubépine (Crataegus), le prunellier, le prunier et le cerisier (Prunus), le pommier (Malus) et le poirier (Pyrus).",
+      "uses": "Consommé dans certaines régions d'Europe centrale et occidentale lorsqu'il est bien cuit, bien que sa saveur farineuse ne plaise pas à tout le monde. Il est toxique ou suspect cru, et un cas d'intoxication gastro-intestinale survenu en 2004 en Turquie a été attribué à des carpophores récoltés dans un verger ; en raison du risque élevé de confusion avec des espèces gravement toxiques, de nombreux guides déconseillent sa consommation.",
+      "confusion": "L'entolome livide (Entoloma sinuatum) est gravement toxique, plus grand et plus robuste, fructifie surtout de l'été à l'automne dans les bois de feuillus sous chênes, hêtres et charmes, et présente des lames teintées de jaunâtre dans la jeunesse. L'inocybe de Patouillard (Inosperma erubescens) est mortel et fructifie au printemps dans des habitats similaires, mais il possède un chapeau conique se fendant radialement, n'a pas d'odeur farineuse et se tache de rouge brique sur le chapeau, les lames et la chair. Entoloma vernum est toxique, plus petit et plus grêle, avec un chapeau gris-brun plus sombre, un pied creux foncé et sans odeur farineuse, poussant surtout en forêt. Entoloma rhodopolium est toxique, plus fragile, fructifie à la fin de l'été et en automne dans les bois de feuillus et présente un chapeau lisse ainsi qu'une odeur désagréable. Le mousseron (Calocybe gambosa) est comestible et fructifie également au printemps avec une forte odeur farineuse, mais il a des lames serrées qui restent blanches à crème et une sporée blanche à spores ellipsoïdes lisses. Parmi les espèces printanières étroitement apparentées sous les rosacées figurent Entoloma sepium, au chapeau plus pâle et à chair rougissante, et Entoloma aprile, plus petit et plus fragile, poussant principalement sous les ormes et les charmes.",
+      "notes": "Contrairement à la plupart des champignons ectomycorhiziens, ses hyphes pénètrent et détruisent en grande partie les cellules des fines racines de l'hôte, conférant à l'association un caractère partiellement parasite ; dans les vergers d'arbres à noyau, cette interaction racinaire a été observée comme réduisant les dégâts dus au pourridié fongique des racines. Une forme gris pâle rare apparaît sporadiquement en Europe.",
+      "names": [
+        "mousseron des haies"
+      ],
+      "sourceUrls": [
+        "https://fr.wikipedia.org/wiki/Entoloma_clypeatum",
+        "https://api.gbif.org/v1/species/3345846/vernacularNames"
+      ],
+      "label": "entolome en bouclier"
+    },
+    "he": {
+      "description": "פטריית דפים בינונית המניבה באביב וגדלה ביחידות או בקבוצות על קרקע ובעשב תחת עצים ושיחים ממשפחת הוורדניים. היא נפוצה ושכיחה ברחבי אירופה, ומופיעה גם בצפון אמריקה ובמזרח אסיה, תוך העדפה למטעים, פארקים, משוכות, גינות ושולי חורש פתוחים.",
+      "cap": "קוטרו 3–12 ס\"מ ולעיתים עד 15 ס\"מ; בצעירותו פעמוני עד חרוטי-קמור עם שוליים גלולים פנימה, ומתרחב במהרה לקמור רחב או שטוח עם פיטם מרכזי בולט, רחב ומעוגל ושוליים גליים, מפורצים ולעיתים קרובות מתפצלים באופן רדיאלי בהתבגרות. חלק ובעל סיבים רדיאליים עדינים וטבועים, היגרופאני מאוד: בלחות צבעו אפור-חום כהה עד חום-פיח או חום-אוכרה והוא מעט שמנוני, ובייבוש מתבהר לאפור-בז' חיוור או לבנבן-אוכרה בעל ברק משיי.",
+      "hymenium": "דפים מרווחים במידה בינונית, רחבים, צמודים עד מפורצים לרגל, בעלי שוליים בלתי אחידים, גליים ומשוננים בעדינות; לבנבנים עד אפור חיוור בצעירותם, והופכים לוורוד-בשר עכור עד ורוד-חום עם הבשלת הנבגים, ללא גוונים צהובים. הבסידיות בעלות ארבעה נבגים ובצורת אלה, בגודל 30–55 × 10–20 µm; ציסטידיות נעדרות.",
+      "stipe": "גובהה 4–12 ס\"מ ועובייה 0.5–2 ס\"מ, לעיתים עד 15 ס\"מ בגובה; גלילית באופן בלתי אחיד, לעיתים קרובות כפופה או מפותלת קלות, לבנבנה עם סיבים משיים אורכיים בצבע חום חיוור ולעיתים מצהיבה קלות במגע. מוצקה ויציבה, ועם הגיל הופכת ממולאת צמרית במרכזה, ללא טבעת וללא נרתיק.",
+      "flesh": "מוצק ודחוס בכובע, סיבי ברגל; לבן, חום בדקות ממש מתחת לקרום הכובע ואפרפר כשהוא ספוג מים, ואינו משנה את צבעו בחיתוך. הריח והטעם קמחיים מובהקים עד דמויי מלפפון, ולעיתים מעופשים קלות בגופי פרי מבוגרים.",
+      "sporePrint": "ורוד עד חום-ורדרד. הנבגים זוויתיים בעלי חמש עד שבע פאות, חלקים ולא עמילניים, בגודל 8–12 × 7–10 µm.",
+      "habitat": "מניבה באביב ובתחילת הקיץ, בעיקר מאפריל עד יוני ולעיתים ממרץ או עד יולי, ביחידות, בקבוצות או בקשתות על קרקע ובעשב. מצויה במטעים, גינות, פארקים, משוכות, שדות מרעה ושולי יער בזיקה לוורדניים (Rosaceae) עציים, בהם עוזרר (Crataegus), שזיף הבר, שזיף ודובדבן (Prunus), תפוח (Malus) ואגס (Pyrus).",
+      "uses": "נאכלת בחלקים ממרכז ומערב אירופה לאחר בישול יסודי, אם כי טעמה הקמחי אינו אהוב על הכול. היא רעילה או חשודה כרעילה כשהיא נאה, ובשנת 2004 יוחס אירוע הרעלת מערכת עיכול בטורקיה לגופי פרי שנאספו במטע; בשל הסיכון הגבוה לבלבול עם מינים רעילים קשים, מדריכים רבים ממליצים להימנע מאכילתה.",
+      "confusion": "Entoloma sinuatum רעילה קשה, גדולה וחסונה יותר, מניבה בעיקר מהקיץ עד הסתיו ביערות נשירים תחת אלון, אשור וקרפינוס, ודפיה הצעירים בעלי גוון צהבהב. Inosperma erubescens רעילה קטלנית ומניבה באביב בבתי גידול דומים, אך כובעה חרוטי ומתפצל רדיאלית, היא חסרת ריח קמחי ומכתימה באדום-לבנים בכובע, בדפים ובבשר. Entoloma vernum רעילה, קטנה ודקה יותר, בעלת כובע אפור-חום כהה יותר, רגל כהה חלולה וללא ריח קמחי, ומניבה בעיקר ביערות. Entoloma rhodopolium רעילה ושבירה יותר, מניבה בסוף הקיץ ובסתיו ביערות נשירים ובעלת כובע חלק וריח בלתי נעים. Calocybe gambosa אכילה ומניבה גם היא באביב בריח קמחי חזק, אך דפיה צפופים ונשארים לבנים עד שמנת והדפס הנבגים שלה לבן עם נבגים אליפסואידיים חלקים. מיני אביב קרובים תחת ורדניים (Rosaceae) כוללים את Entoloma sepium, בעלת כובע בהיר יותר ובשר המכתים באדמדם, ואת Entoloma aprile, שהיא קטנה ושבירה יותר וגדלה בעיקר תחת בוקיצה וקרפינוס.",
+      "notes": "בניגוד לרוב הפטריות האקטומיקוריזיות, קוריה חודרים לתאי השורשים הדקים של הפונדקאי והורסים אותם במידה רבה, דבר המקנה לקשר אופי טפילי חלקי; במטעי פירות גלעיניים צוין כי יחסי גומלין אלה בשורשים מפחיתים נזק מריקבון שורשים פטרייתי. צורה נדירה בצבע אפור חיוור מופיעה באירופה באופן ספורדי.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "वसंत में उगने वाला एक मध्यम आकार का गिल्सदार मशरूम है जो रोज़ेसी (गुलाब कुल) के पेड़ों और झाड़ियों के नीचे मिट्टी और घास में अकेले या गुच्छों में उगता है। यह यूरोप भर में व्यापक और सामान्य है, तथा उत्तरी अमेरिका और पूर्वी एशिया में भी पाया जाता है, जहाँ यह फलोद्यानों, पार्कों, बाड़ों, बगीचों और खुले वन किनारों को पसंद करता है।",
+      "cap": "व्यास 3–12 cm, कभी-कभी 15 cm तक; युवा अवस्था में घंटी के आकार की से शंक्वाकार-उत्तल और भीतर की ओर मुड़े किनारे वाली होती है, जो शीघ्र ही चौड़ी उत्तल या चपटी हो जाती है तथा केंद्र में एक स्पष्ट, चौड़ा, गोल उभार लिए होती है और आयु बढ़ने पर किनारा लहरदार, पालियुक्त और प्रायः त्रिज्या रूप से फट जाता है। सतह चिकनी और सूक्ष्म अंतर्निहित त्रिज्या रेशों वाली तथा अत्यधिक आर्द्रताग्राही होती है: नम होने पर गहरा भूरा-धूसर से गहरा कत्थई या गेरुआ-भूरा और हल्का चिकना दिखता है, तथा सूखने पर रेशमी चमक के साथ हल्का धूसर-मटमैला या सफेदी लिए गेरुआ हो जाता है।",
+      "hymenium": "मध्यम दूरी पर स्थित, चौड़े, डंठल से जुड़े (adnate) से खांचेदार (emarginate) गिल्स, जिनके किनारे असमान, लहरदार और महीन दांतेदार होते हैं; युवा अवस्था में सफेदी लिए से हल्के धूसर रहते हैं और बीजाणु परिपक्व होने पर बिना किसी पीलेपन के मटमैले मांसल-गुलाबी से भूरे-गुलाबी हो जाते हैं। बेसिडियम चार-बीजाणु वाले और गदाकार होते हैं, जिनका आकार 30–55 × 10–20 µm होता है; सिस्टिडिया अनुपस्थित होते हैं।",
+      "stipe": "ऊँचाई 4–12 cm और मोटाई 0.5–2 cm, कभी-कभी 15 cm तक ऊँचा; अनियमित रूप से बेलनाकार, प्रायः मुड़ा हुआ या हल्का ऐंठा हुआ, सफेदी लिए और लंबवत हल्के भूरे रेशमी रेशों वाला, जो छूने पर कभी-कभी हल्का पीला पड़ जाता है। ठोस और मजबूत होता है, जो आयु बढ़ने पर केंद्र में रुई जैसा भरा हो जाता है; इसमें छल्ला या वोलवा नहीं होता।",
+      "flesh": "गूदा टोपी में मजबूत और सघन तथा डंठल में रेशेदार होता है; सफेद, टोपी की ऊपरी त्वचा के ठीक नीचे पतला भूरा और पानी भर जाने पर धूसर दिखता है, तथा काटने पर रंग नहीं बदलता। गंध और स्वाद स्पष्ट रूप से आटे जैसा से खीरे जैसा होता है, जो पुराने फलन-कायों में कभी-कभी हल्का बासी हो सकता है।",
+      "sporePrint": "गुलाबी से गुलाबी-भूरा। बीजाणु पाँच से सात फलकों वाले कोणीय, चिकने और अ-ऐमिलॉइड होते हैं, जिनका आकार 8–12 × 7–10 µm होता है।",
+      "habitat": "वसंत और प्रारंभिक ग्रीष्म में, मुख्यतः अप्रैल से जून तक और कभी-कभी मार्च से या जुलाई तक, मिट्टी और घास में अकेले, समूहों में या चापाकार पंक्तियों में फलता है। यह फलोद्यानों, बगीचों, पार्कों, बाड़ों, चरागाहों और वन किनारों में काष्ठीय रोज़ेसी पौधों के साथ उगता है, जिनमें हॉथॉर्न (Crataegus), ब्लैकथॉर्न, आलूबुखारा और चेरी (Prunus), सेब (Malus) तथा नाशपाती (Pyrus) शामिल हैं।",
+      "uses": "मध्य और पश्चिमी यूरोप के कुछ भागों में अच्छी तरह पकाकर खाया जाता है, हालाँकि इसका आटे जैसा स्वाद सभी को पसंद नहीं आता। कच्चा होने पर यह विषाक्त या संदिग्ध है, और 2004 में तुर्की में एक फलोद्यान से एकत्रित फलन-कायों से जठरांत्र विषाक्तता की घटना जुड़ी पाई गई थी; गंभीर रूप से विषाक्त प्रजातियों के साथ भ्रम के उच्च जोखिम के कारण कई मार्गदर्शिकाएँ इसे खाने से मना करती हैं।",
+      "confusion": "Entoloma sinuatum गंभीर रूप से विषाक्त, बड़ा और अधिक स्थूल होता है, मुख्यतः ग्रीष्म से शरद ऋतु तक ओक, बीच और हॉर्नबीम के नीचे पर्णपाती वनों में उगता है, और इसके युवा गिल्स में पीलापन होता है। Inosperma erubescens घातक रूप से विषाक्त है और वसंत में समान आवासों में उगता है, लेकिन इसकी टोपी शंक्वाकार और त्रिज्या रूप से फटने वाली होती है, इसमें आटे जैसी गंध नहीं होती, और टोपी, गिल्स तथा गूदे पर ईंट-लाल दाग पड़ जाते हैं। Entoloma vernum विषाक्त, छोटा और अधिक पतला होता है, इसकी टोपी गहरी धूसर-भूरी और डंठल खोखला व गहरा होता है, इसमें आटे जैसी गंध नहीं होती, और यह मुख्यतः वनों में उगता है। Entoloma rhodopolium विषाक्त और अधिक नाजुक होता है, उत्तर ग्रीष्म और शरद ऋतु में पर्णपाती वनों में उगता है, और इसकी टोपी चिकनी तथा गंध अप्रिय होती है। Calocybe gambosa खाद्य है और वसंत में तेज आटे जैसी गंध के साथ उगता है, लेकिन इसके गिल्स सघन होते हैं जो सफेद से क्रीम रंग के ही रहते हैं और इसकी बीजाणु छाप सफेद होती है जिसमें चिकने दीर्घवृत्ताकार बीजाणु होते हैं। रोज़ेसी के नीचे उगने वाली निकट संबंधी वसंत प्रजातियों में Entoloma sepium शामिल है, जिसकी टोपी हल्की होती है और गूदा लालिमा लिए दागदार हो जाता है, तथा Entoloma aprile है, जो छोटा और अधिक नाजुक होता है और मुख्यतः एल्म तथा हॉर्नबीम के नीचे उगता है।",
+      "notes": "अधिकांश एक्टोमाइकोराइज़ल कवकों के विपरीत, इसके कवकतंतु मेज़बान की महीन जड़ों की कोशिकाओं में प्रवेश कर उन्हें बड़े पैमाने पर नष्ट कर देते हैं, जिससे इस सहजीवन को आंशिक रूप से परजीवी स्वरूप मिलता है; गुठलीदार फलों के बगीचों में इस जड़ पारस्परिक क्रिया से कवकजनित जड़ सड़न की क्षति कम होते देखी गई है। यूरोप में कभी-कभार एक दुर्लभ हल्का धूसर रूप भी पाया जाता है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Proljetna gljiva srednje veličine s listićima koja raste pojedinačno ili u busenima na tlu i u travi pod stablima i grmovima iz porodice ruža. Široko je rasprostranjena i česta diljem Europe, a javlja se i u Sjevernoj Americi te istočnoj Aziji, najčešće u voćnjacima, parkovima, živicama, vrtovima i na otvorenim rubovima šuma.",
+      "cap": "Promjera 3–12 cm, iznimno do 15 cm; u mladosti zvonolik do stožasto izbočen s podvrnutim rubom, uskoro se raširi u široko izbočen ili ravan klobuk s izraženom, širokom, zaobljenom središnjom grbom i u starosti valovitim, režnjevitim, često zrakasto raspucanim rubom. Glatka površina s finim sraslim zrakastim vlakancima, izrazito higrofana: za vlažnog vremena tamnosivosmeđa do bistro-smeđa ili oker-smeđa i blago masna, a sušenjem blijedi u blijedosivobež ili bjelkasto-oker sa svilenkastim sjajem.",
+      "hymenium": "Umjereno razmaknuti, široki, prirasli do izrezano prirasli listići s neravnom, valovitom i sitno nazubljenom oštricom; u mladosti bjelkasti do blijedosivi, a sazrijevanjem spora postaju prljavo mesnatoružičasti do smećkastoružičasti, bez žutih tonova. Bazidiji su četverosporni i batinasti, veličine 30–55 × 10–20 µm; cistide nedostaju.",
+      "stipe": "Visok 4–12 cm i debeo 0,5–2 cm, iznimno do 15 cm visok; nepravilno valjkast, često savijen ili blago uvrnut, bjelkast s uzdužnim blijedosmećkastim svilenkastim vlakancima, na dodir ponekad blago požuti. Pun i čvrst, u starosti u sredini vatenasto ispunjen, bez prstena i ovojnice.",
+      "flesh": "U klobuku čvrsto i kompaktno, u stručku vlaknasto; bijelo, tanko smećkasto neposredno ispod kožice klobuka i sivkasto kad je natopljeno vodom, na presjeku ne mijenja boju. Miris i okus izrazito su brašnasti do krastavčasti, kod starijih plodnih tijela ponekad blago užegli.",
+      "sporePrint": "Ružičast do ružičastosmeđ. Spore su uglate s pet do sedam ploha, glatke i neamiloidne, veličine 8–12 × 7–10 µm.",
+      "habitat": "Plodonosi u proljeće i rano ljeto, uglavnom od travnja do lipnja, a povremeno već od ožujka ili sve do srpnja, pojedinačno, u skupinama ili u lukovima na tlu i u travi. Raste u voćnjacima, vrtovima, parkovima, živicama, na pašnjacima i rubovima šuma u zajednici s drvenastim vrstama porodice ruža, uključujući glog (Crataegus), trninu, šljivu i trešnju (Prunus), jabuku (Malus) te krušku (Pyrus).",
+      "uses": "U dijelovima srednje i zapadne Europe jede se nakon temeljite termičke obrade, premda njezin brašnasti okus ne odgovara svakome. Sirova je otrovna ili sumnjiva, a slučaj gastrointestinalnog trovanja u Turskoj 2004. godine pripisan je plodnim tijelima ubranim u voćnjaku; zbog visokog rizika od zamjene s jako otrovnim vrstama mnogi priručnici ne preporučuju njezinu konzumaciju.",
+      "confusion": "Olovasta rudoliska (Entoloma sinuatum) jako je otrovna, veća i krupnija, plodonosi uglavnom od ljeta do jeseni u listopadnim šumama pod hrastom, bukvom i grabom, a mladi su joj listići žućkastog tona. Crvenkasta cjepača (Inosperma erubescens) smrtno je otrovna i plodonosi u proljeće na sličnim staništima, ali ima stožast, zrakasto raspucan klobuk, nema brašnasti miris te na klobuku, listićima i mesu poprima ciglastocrvene mrlje. Entoloma vernum otrovna je, manja i vitkija vrsta tamnijeg sivosmeđeg klobuka, šupljeg tamnog stručka i bez brašnastog mirisa, koja plodonosi uglavnom u šumama. Entoloma rhodopolium otrovna je i krhkija vrsta koja plodonosi kasno ljeti i u jesen u listopadnim šumama te ima gladak klobuk neugodnog mirisa. Bijela đurđevača (Calocybe gambosa) jestiva je i također plodonosi u proljeće uz jak brašnasti miris, ali ima guste listiće koji ostaju bijeli do kremasti te bijeli otisak spora s glatkim elipsoidnim sporama. Blisko srodne proljetne vrste pod ružama uključuju Entoloma sepium sa svjetlijim klobukom i mesom koje crveni te Entoloma aprile, koja je manja i krhkija te raste uglavnom pod brijestom i grabom.",
+      "notes": "Za razliku od većine ektomikoriznih gljiva, njezine hife prodiru u stanice finih korijena domaćina i uvelike ih razaraju, što tom suživotu daje djelomično parazitski karakter; u voćnjacima koštičavog voća zabilježeno je da ta korijenska interakcija smanjuje štete od gljivične truleži korijena. U Europi se sporadično javlja rijetka blijedosiva forma.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Tavaszi termőidejű, közepes termetű lemezes gomba, amely egyesével vagy csoportosan nő talajon és fűben a rózsafélék családjába tartozó fák és cserjék alatt. Európa-szerte elterjedt és gyakori, Észak-Amerikában és Kelet-Ázsiában is előfordul; gyümölcsösökben, parkokban, sövények mentén, kertekben és napos erdőszéleken kedveli a termőhelyeket.",
+      "cap": "3–12 cm, ritkán akár 15 cm átmérőjű; fiatalon harang alakú vagy kúposan domború, begöngyölt széllel, majd hamar kiterül szélesen domborúvá vagy lapossá, közepén feltűnő, széles, lekerekített púppal, idősen hullámos, karéjos, gyakran sugarasan berepedező széllel. Sima, finoman benőtten szálas, erősen higrofán: nedvesen sötét szürkésbarna, füstbarna vagy okkerbarna és kissé zsíros tapintású, kiszáradva halvány szürkésbézsre vagy fehéresokkerre fakul selymes fénnyel.",
+      "hymenium": "A lemezek közepesen sűrűk, szélesek, tönkhöz nőttek vagy foggal lefutók, élük egyenetlen, hullámos, finoman fogazott; fiatalon fehéresek vagy halványszürkék, a spórák érésével piszkos húsrózsaszínűre vagy barnásrózsaszínűre színeződnek, sárga árnyalat nélkül. A bazídiumok négyspórásak, bunkó alakúak, 30–55 × 10–20 µm méretűek; cisztídiumok nincsenek.",
+      "stipe": "4–12 cm magas és 0,5–2 cm vastag, ritkán akár 15 cm magas; szabálytalanul hengeres, gyakran görbült vagy kissé csavarodott, fehéres, hosszanti halványbarnás selymes szálakkal, érintésre néha kissé sárgul. Tömör és kemény, idősen közepe vattásan kitöltötté válik, gallérja és bocskora nincs.",
+      "flesh": "A kalapban kemény és tömör, a tönkben szálas; fehér, közvetlenül a kalapbőr alatt vékonyan barnás, átázva szürkés, vágásra nem színeződik el. Szaga és íze kifejezetten lisztszerű vagy uborkára emlékeztető, idősebb termőtestekben néha enyhén avas.",
+      "sporePrint": "Rózsaszín vagy rózsásbarna. A spórák szögletesek, öt–hét oldalúak, simák, nem amiloidok, méretük 8–12 × 7–10 µm.",
+      "habitat": "Tavasszal és kora nyáron terem, főként áprilistól júniusig, ritkábban márciustól vagy júliusig, egyesével, csoportokban vagy ívekben talajon és fűben. Gyümölcsösökben, kertekben, parkokban, sövények mentén, legelőkön és erdőszéleken fordul elő fás szárú rózsafélékkel (Rosaceae), köztük galagonyával (Crataegus), kökénnyel, szilvával és cseresznyével (Prunus), almával (Malus) és körtével (Pyrus) társulva.",
+      "uses": "Közép- és Nyugat-Európa egyes részein alaposan megfőzve fogyasztják, bár lisztes íze nem mindenki számára kedvelt. Nyersen mérgező vagy gyanús, és 2004-ben Törökországban egy gyümölcsösben gyűjtött termőtestekhez kötött gyomor-bélrendszeri mérgezéses esetet jegyeztek fel; a súlyosan mérgező fajokkal való összetévesztés nagy kockázata miatt sok határozókönyv nem ajánlja fogyasztását.",
+      "confusion": "A nagy döggomba (Entoloma sinuatum) súlyosan mérgező, nagyobb és zömökebb, főként nyártól őszig terem lombhullató erdőkben tölgy, bükk és gyertyán alatt, fiatal lemezei pedig sárgás árnyalatúak. A téglavörös susulyka (Inosperma erubescens) halálosan mérgező, és tavasszal hasonló élőhelyeken terem, de kalapja kúpos és sugarasan berepedező, nincs lisztszerű szaga, kalapja, lemezei és húsa pedig téglavörösre színeződik. Az Entoloma vernum mérgező, kisebb és karcsúbb, kalapja sötétebb szürkésbarna, tönkje üreges és sötét, nincs lisztszerű szaga, és főként erdőkben terem. Az Entoloma rhodopolium mérgező, törékenyebb, nyár végén és ősszel terem lombos erdőkben, kalapja sima, szaga kellemetlen. A májusi pereszke (Calocybe gambosa) ehető, szintén tavasszal terem erős lisztszaggal, de sűrű lemezei fehérek vagy krémszínűek maradnak, spórapora pedig fehér, sima, ellipszoid spórákkal. A rózsafélék (Rosaceae) alatt növő, közeli rokon tavaszi fajok közé tartozik az Entoloma sepium, amelynek kalapja halványabb, húsa pedig vörösödő, valamint az Entoloma aprile, amely kisebb és törékenyebb, és főként szil és gyertyán alatt nő.",
+      "notes": "A legtöbb ektomikorrhizás gombával ellentétben hifái behatolnak a gazdanövény finom gyökereinek sejtjeibe és nagyrészt elpusztítják azokat, ami részben élősködő jelleget ad a kapcsolatnak; csonthéjas gyümölcsösökben megfigyelték, hogy ez a gyökérkapcsolat csökkenti a gombás gyökérrothadás okozta károkat. Európában szórványosan egy ritka halványszürke alakja is előfordul.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/T%C3%B6visaljagomba"
+      ],
+      "label": "tövisaljagomba"
+    },
+    "id": {
+      "description": "Jamur berlamela berukuran sedang yang berbuah pada musim semi, tumbuh tunggal atau berkelompok di tanah dan rerumputan di bawah pohon serta semak famili mawar. Tersebar luas dan umum di seluruh Eropa, jamur ini juga ditemukan di Amerika Utara dan Asia Timur, terutama menyukai kebun buah, taman, pagar tanaman, pekarangan, dan tepi hutan yang terbuka.",
+      "cap": "Diameter 3–12 cm, sesekali hingga 15 cm; saat muda berbentuk lonceng hingga kerucut-cembung dengan tepi menggulung ke dalam, segera melebar menjadi cembung lebar atau datar dengan umbo tengah yang menonjol, lebar, dan membulat, serta tepi yang bergelombang, berlekuk, dan sering terbelah secara radial saat tua. Permukaannya halus dengan serat radial halus yang menyatu, sangat higrofanus: berwarna abu-abu kecokelatan gelap hingga cokelat tua atau cokelat oker dan sedikit licin saat lembap, lalu mengering menjadi abu-abu krem pucat atau oker keputihan dengan kilau seperti sutra.",
+      "hymenium": "Lamela berjarak sedang, lebar, melekat pada tangkai hingga berlekuk (emarginate) dengan tepi tidak rata, bergelombang, dan bergerigi halus; berwarna keputihan hingga abu-abu pucat saat muda, berubah menjadi merah muda daging kusam hingga merah muda kecokelatan saat spora matang, tanpa rona kuning. Basidium berspora empat dan berbentuk gada, berukuran 30–55 × 10–20 µm; sistidia tidak ada.",
+      "stipe": "Tinggi 4–12 cm dan tebal 0,5–2 cm, sesekali hingga 15 cm; silindris tidak beraturan, sering melengkung atau sedikit terpilin, berwarna keputihan dengan serat sutra memanjang kecokelatan pucat dan terkadang sedikit menguning saat disentuh. Padat dan kukuh, menjadi berisi seperti kapas di bagian tengah seiring bertambahnya usia, tanpa cincin maupun volva.",
+      "flesh": "Daging kukuh dan padat pada tudung, berserat pada tangkai; berwarna putih, kecokelatan tipis tepat di bawah kutikula tudung dan keabu-abuan saat jenuh air, tidak berubah warna saat dipotong. Bau dan rasanya jelas seperti tepung hingga mentimun, terkadang sedikit tengik pada tubuh buah yang lebih tua.",
+      "sporePrint": "Merah muda hingga cokelat kemerahan. Spora bersudut dengan lima hingga tujuh sisi, halus, dan inamiloid, berukuran 8–12 × 7–10 µm.",
+      "habitat": "Berbuah pada musim semi dan awal musim panas, terutama dari April hingga Juni dan sesekali sejak Maret atau hingga Juli, secara tunggal, berkelompok, atau membentuk lengkungan di tanah dan rerumputan. Tumbuh di kebun buah, pekarangan, taman, pagar tanaman, padang rumput, dan tepi hutan dalam asosiasi dengan tumbuhan berkayu Rosaceae termasuk hawthorn (Crataegus), blackthorn, plum, dan ceri (Prunus), apel (Malus), serta pir (Pyrus).",
+      "uses": "Dikonsumsi di sebagian wilayah Eropa Tengah dan Barat apabila dimasak hingga benar-benar matang, meskipun rasa tepungnya tidak disukai semua orang. Jamur ini beracun atau patut dicurigai bila mentah, dan sebuah insiden keracunan saluran cerna pada tahun 2004 di Turki dikaitkan dengan tubuh buah yang dikumpulkan di kebun buah; karena tingginya risiko tertukar dengan spesies yang sangat beracun, banyak panduan menyarankan untuk tidak memakannya.",
+      "confusion": "Entoloma sinuatum sangat beracun, lebih besar dan lebih kekar, berbuah terutama dari musim panas hingga musim gugur di hutan gugur di bawah pohon ek, beech, dan hornbeam, serta memiliki lamela muda yang bernuansa kekuningan. Inosperma erubescens mematikan dan berbuah pada musim semi di habitat serupa, tetapi memiliki tudung kerucut yang terbelah secara radial, tidak berbau tepung, dan menimbulkan noda merah bata pada tudung, lamela, serta dagingnya. Entoloma vernum beracun, lebih kecil dan lebih ramping, dengan tudung abu-abu kecokelatan lebih gelap, tangkai gelap yang berongga, tanpa bau tepung, dan berbuah terutama di hutan. Entoloma rhodopolium beracun, lebih rapuh, berbuah pada akhir musim panas dan musim gugur di hutan gugur, serta memiliki tudung halus dengan bau tidak sedap. Calocybe gambosa dapat dimakan dan juga berbuah pada musim semi dengan bau tepung yang kuat, tetapi memiliki lamela rapat yang tetap berwarna putih hingga krem dan jejak spora putih dengan spora elipsoid yang halus. Spesies musim semi berkerabat dekat di bawah Rosaceae meliputi Entoloma sepium, dengan tudung lebih pucat dan daging yang bernoda kemerahan, serta Entoloma aprile, yang lebih kecil dan lebih rapuh serta tumbuh terutama di bawah pohon elm dan hornbeam.",
+      "notes": "Berbeda dengan sebagian besar jamur ektomikoriza, hifanya menembus dan sebagian besar merusak sel-sel akar halus inang, sehingga memberi sifat parasit parsial pada asosiasi tersebut; di kebun buah berbiji keras, interaksi akar ini tercatat dapat mengurangi kerusakan akibat busuk akar jamur. Bentuk langka berwarna abu-abu pucat sesekali ditemukan di Eropa.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Fungo a lamelle di medie dimensioni a fruttificazione primaverile, che cresce isolato o in gruppi sul terreno e nell'erba sotto alberi e arbusti della famiglia delle rosacee. Diffuso e comune in tutta Europa, è presente anche in Nord America e nell'Asia orientale, prediligendo frutteti, parchi, siepi, giardini e margini di boschi aperti.",
+      "cap": "Di 3–12 cm di diametro, occasionalmente fino a 15 cm; campanulato o conico-convesso con margine involuto da giovane, presto espanso fino a largamente convesso o piano, con un umbone centrale largo, arrotondato e prominente e un margine ondulato, lobato e spesso fessurato radialmente con l'età. Liscio con fini fibrille radiali innate, fortemente igrofano: bruno-grigiastro scuro fino a bistro o bruno-ocraceo e leggermente untuoso a tempo umido, schiarendosi con l'asciutto al grigio-beige pallido o ocra biancastro con lucentezza sericea.",
+      "hymenium": "Lamelle moderatamente spaziate, larghe, adnate o smarginate, con filo irregolare, ondulato e finemente dentellato; biancastre o grigio pallido da giovani, viranti al rosa carne sporco o rosa brunastro a maturazione delle spore, senza sfumature gialle. I basidi sono tetrasporici e clavati, di 30–55 × 10–20 µm; i cistidi sono assenti.",
+      "stipe": "Alto 4–12 cm e spesso 0,5–2 cm, occasionalmente fino a 15 cm di altezza; irregolarmente cilindrico, spesso ricurvo o leggermente ritorto, biancastro con fibrille sericee longitudinali bruno pallido e talvolta leggermente ingiallente al tocco. Pieno e sodo, poi bambagioso-farcito al centro con l'età, privo di anello e di volva.",
+      "flesh": "Soda e compatta nel cappello, fibrosa nel gambo; bianca, sottilmente brunastra subito sotto la cuticola del cappello e grigiastra se imbibita d'acqua, immutabile al taglio. Odore e sapore nettamente farinosi fino a ricordare il cetriolo, talvolta leggermente rancidi negli esemplari maturi.",
+      "sporePrint": "Da rosa a bruno-rosato. Le spore sono angolose con cinque-sette facce, lisce e inamiloidi, di 8–12 × 7–10 µm.",
+      "habitat": "Fruttifica in primavera e all'inizio dell'estate, principalmente da aprile a giugno e occasionalmente da marzo o fino a luglio, isolato, in gruppi o in archi sul terreno e nell'erba. Cresce in frutteti, giardini, parchi, siepi, pascoli e margini boschivi in associazione con rosacee legnose tra cui biancospino (Crataegus), pruno selvatico, susino e ciliegio (Prunus), melo (Malus) e pero (Pyrus).",
+      "uses": "Consumato in alcune zone dell'Europa centrale e occidentale se ben cotto, sebbene il suo sapore farinoso non sia apprezzato da tutti. È velenoso o sospetto da crudo, e un episodio di intossicazione gastrointestinale avvenuto nel 2004 in Turchia è stato attribuito a carpofori raccolti in un frutteto; a causa dell'elevato rischio di confusione con specie gravemente velenose, molte guide ne sconsigliano il consumo.",
+      "confusion": "L'entoloma livido (Entoloma sinuatum) è gravemente velenoso, più grande e robusto, fruttifica soprattutto dall'estate all'autunno nei boschi di latifoglie sotto querce, faggi e carpini e presenta lamelle giovani sfumate di giallastro. L'inocibe erubescente (Inosperma erubescens) è mortale e fruttifica in primavera in habitat simili, ma ha un cappello conico che si fessura radialmente, è privo di odore farinoso e si macchia di rosso mattone su cappello, lamelle e carne. Entoloma vernum è velenoso, più piccolo e slanciato, con cappello bruno-grigiastro più scuro, gambo cavo scuro e privo di odore farinoso, e fruttifica principalmente nei boschi. Entoloma rhodopolium è velenoso, più fragile, fruttifica a fine estate e in autunno nei boschi di latifoglie e ha un cappello liscio con odore sgradevole. Il prugnolo (Calocybe gambosa) è commestibile e fruttifica anch'esso in primavera con un forte odore farinoso, ma ha lamelle fitte che restano bianche o crema e impronta sporale bianca con spore ellissoidali lisce. Specie primaverili strettamente affini sotto rosacee includono Entoloma sepium, con cappello più chiaro e carne che arrossa, ed Entoloma aprile, più piccolo e fragile, che cresce principalmente sotto olmi e carpini.",
+      "notes": "A differenza della maggior parte dei funghi ectomicorrizici, le sue ife penetrano e distruggono in larga misura le cellule delle radici sottili dell'ospite, conferendo all'associazione un carattere parzialmente parassitario; nei frutteti di drupacee è stato osservato che questa interazione radicale riduce i danni causati dal marciume radicale fungino. Una rara forma grigio pallido compare sporadicamente in Europa.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "春に発生する中型のハラタケ型キノコで、バラ科の樹木や低木の下の地上や草地に単生または群生します。ヨーロッパ全域に広く普通に見られるほか、北アメリカや東アジアにも分布し、果樹園、公園、生け垣、庭園、明るい林縁などを好みます。",
+      "cap": "径3–12 cm、まれに15 cmに達します。幼時は釣鐘形から円錐状まんじゅう形で縁が内巻きですが、まもなく広いまんじゅう形から平らに開き、中央に顕著で幅広い丸みのある突起をもち、老成すると縁は波打って裂片状になり、しばしば放射状に裂けます。表面は平滑で微細な埋生放射状繊維があり、強い吸湿性を示します。湿時は暗灰褐色から焦げ茶色または黄土褐色でやや脂っぽく、乾くと絹糸状の光沢を帯びた淡灰ベージュ色または帯白黄土色になります。",
+      "hymenium": "ひだはやや疎で幅広く、直生から湾生し、縁は不揃いに波打って細かい鋸歯状になります。幼時は帯白色から淡灰色ですが、胞子の成熟につれて汚れた肉桃色から褐桃色へ変わり、黄色味は帯びません。担子器は4胞子性でこん棒形、30–55 × 10–20 µmであり、シスチジアは欠きます。",
+      "stipe": "高さ4–12 cm、太さ0.5–2 cm、まれに高さ15 cmに達します。不規則な円柱形で、しばしば湾曲したりわずかにねじれたりし、帯白色の表面に淡褐色の縦の絹糸状繊維をもち、触れるとわずかに黄変することがあります。中実で硬く、老成すると髄部が綿状になり、つばやつぼはありません。",
+      "flesh": "肉は傘では硬く引き締まり、柄では繊維質です。白色で、傘の表皮直下はごく薄く褐色を帯び、水分を多く含むと灰色がかりますが、傷つけても変色しません。臭いと味は明瞭な小麦粉臭からキュウリ様で、老成した子実体ではわずかに油臭くなることがあります。",
+      "sporePrint": "桃色から桃褐色です。胞子は5–7面をもつ多角形で平滑、非アミロイド性であり、大きさは8–12 × 7–10 µmです。",
+      "habitat": "春から初夏にかけて、主に4月から6月、まれに3月からあるいは7月まで、地上や草地に単生、群生、または弧状に並んで発生します。果樹園、庭園、公園、生け垣、牧草地、林縁などで、サンザシ属（Crataegus）、スピノサスモモ・スモモ・サクラ類（Prunus）、リンゴ属（Malus）、ナシ属（Pyrus）などの木本性バラ科植物と結びついて生育します。",
+      "uses": "中央ヨーロッパや西ヨーロッパの一部では十分に加熱して食用とされますが、粉臭い風味は好みが分かれます。生食では有毒または有毒の疑いがあり、2004年にトルコで起きた胃腸中毒事例は果樹園で採集された子実体によるものとされました。強毒種と誤認する危険が高いため、多くの図鑑では食用を勧めていません。",
+      "confusion": "イッポンシメジ（Entoloma sinuatum）は強毒で、より大型かつ肉厚であり、主に夏から秋にナラ類、ブナ、シデ類の下の広葉樹林に発生し、幼時のひだが黄色味を帯びます。アセタケモドキ（Inosperma erubescens）は猛毒で、春に同様の環境に発生しますが、傘は円錐形で放射状に裂け、粉臭がなく、傘・ひだ・肉がレンガ赤色に変色します。Entoloma vernumは有毒で、より小型かつ細身であり、傘はより暗い灰褐色、柄は暗色で中空、粉臭がなく、主に林内に発生します。Entoloma rhodopoliumは有毒でより脆く、晩夏から秋に広葉樹林に発生し、平滑な傘と不快臭をもちます。ユキワリ（Calocybe gambosa）は食用で春に強い粉臭を伴って発生しますが、ひだが密で白色からクリーム色のまま変わらず、胞子紋は白色で胞子は平滑な楕円形です。バラ科の下に発生する近縁の春生種には、傘がより淡色で肉が赤変するEntoloma sepiumや、より小型で脆く主にニレ類やシデ類の下に発生するEntoloma aprileがあります。",
+      "notes": "多くの外生菌根性菌とは異なり、本種の菌糸は宿主の細根の細胞内に侵入してその大部分を破壊するため、部分的に寄生性の性格を帯びます。核果類の果樹園では、この根との相互作用によって菌類性の根腐れ被害が軽減されることが報告されています。ヨーロッパではまれに淡灰色の型が散発的に見られます。",
+      "names": [
+        "シメジモドキ"
+      ],
+      "sourceUrls": [
+        "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AB%E3%82%B7%E3%83%A1%E3%82%B8",
+        "https://api.gbif.org/v1/species/3345846/vernacularNames"
+      ],
+      "label": "ハルシメジ"
+    },
+    "ko": {
+      "description": "봄에 발생하는 중간 크기의 주름버섯으로, 장미과 나무와 관목 아래의 흙이나 풀밭에서 홀로 또는 무리 지어 자랍니다. 유럽 전역에 널리 흔하게 분포하며 북아메리카와 동아시아에서도 나타나고, 과수원, 공원, 생울타리, 정원 및 탁 트인 숲 가장자리를 선호합니다.",
+      "cap": "지름은 3–12 cm이며 드물게 15 cm에 이릅니다. 어릴 때는 종 모양에서 원뿔형 볼록 모양이며 가장자리가 안쪽으로 말려 있으나, 곧 넓은 볼록 모양이나 편평한 모양으로 펴지고 가운데에 뚜렷하고 넓으며 둥근 볼록이 생기며, 노숙하면 가장자리가 물결 모양으로 갈라지고 종종 방사상으로 찢어집니다. 표면은 매끄럽고 미세한 내재 방사상 섬유질이 있으며 흡습성이 매우 강해, 젖었을 때는 어두운 회갈색에서 짙은 갈색 또는 황토갈색을 띠고 약간 기름기가 돌다가 마르면 비단 광택이 나는 연한 회베이지색이나 백황토색으로 바뀝니다.",
+      "hymenium": "주름살은 성긴 편이고 폭이 넓으며 대에 붙은형에서 홈형이고, 가장자리가 고르지 않게 물결지며 미세한 톱니 모양입니다. 어릴 때는 흰색에서 연한 회색이다가 포자가 성숙하면서 노란 기운 없이 탁한 살분홍색에서 갈분홍색으로 변합니다. 담자기는 4포자성 곤봉형으로 30–55 × 10–20 µm이며, 낭상체는 없습니다.",
+      "stipe": "높이 4–12 cm, 굵기 0.5–2 cm이며 드물게 높이 15 cm까지 자랍니다. 불규칙한 원통형으로 흔히 굽거나 약간 비틀려 있으며, 흰색 바탕에 연한 갈색의 세로 비단 섬유질이 있고 만지면 때때로 약간 누렇게 변합니다. 속이 차고 단단하며 노숙하면 가운데가 솜처럼 차게 되고, 턱받이나 대주머니는 없습니다.",
+      "flesh": "살은 갓에서는 단단하고 치밀하며 대에서는 섬유질입니다. 흰색이며 갓 표피 바로 아래는 얇게 갈색을 띠고 물기를 머금으면 회색빛이 돌지만, 자를 때 색이 변하지 않습니다. 냄새와 맛은 뚜렷한 밀가루 향에서 오이 향이 나며, 오래된 자실체에서는 때때로 약간 쩐내가 납니다.",
+      "sporePrint": "분홍색에서 분홍갈색입니다. 포자는 5–7개의 면을 가진 각진 형태이며 매끄럽고 비아밀로이드성이며 크기는 8–12 × 7–10 µm입니다.",
+      "habitat": "봄과 초여름, 주로 4월에서 6월 사이에 발생하며 드물게 3월부터 또는 7월까지 흙과 풀밭에 홀로, 무리 지어, 또는 호를 그리며 자랍니다. 과수원, 정원, 공원, 생울타리, 목초지, 숲 가장자리에서 산사나무속(Crataegus), 블랙손·자두나무·벚나무류(Prunus), 사과나무속(Malus), 배나무속(Pyrus) 등 목본성 장미과 식물과 공생하여 나타납니다.",
+      "uses": "중앙유럽과 서유럽 일부 지역에서는 충분히 익혀 식용하지만, 밀가루 같은 풍미는 호불호가 갈립니다. 생것일 때는 독성이 있거나 독성이 의심되며, 2004년 튀르키예의 한 과수원에서 채집한 자실체로 인한 위장관 중독 사례가 보고되었습니다. 맹독성 종과 혼동할 위험이 크기 때문에 많은 도감에서는 식용을 권하지 않습니다.",
+      "confusion": "삿갓외대버섯(Entoloma sinuatum)은 강한 독버섯으로 더 크고 튼튼하며, 주로 여름부터 가을까지 참나무, 너도밤나무, 서어나무 아래의 활엽수림에서 발생하고 어린 주름살이 노란빛을 띱니다. 붉은땀버섯(Inosperma erubescens)은 치명적인 독버섯으로 봄에 비슷한 서식지에서 발생하지만, 갓이 원뿔형이며 방사상으로 갈라지고 밀가루 냄새가 없으며 갓, 주름살, 살이 벽돌색으로 붉게 물듭니다. Entoloma vernum은 독버섯으로 더 작고 가늘며 갓이 더 어두운 회갈색이고 대가 어둡고 속이 비어 있으며 밀가루 냄새가 없고 주로 숲속에서 발생합니다. Entoloma rhodopolium은 독버섯으로 더 부서지기 쉬우며 늦여름과 가을에 활엽수림에서 발생하고 매끄러운 갓과 불쾌한 냄새를 가집니다. 봄송이버섯(Calocybe gambosa)은 식용 버섯으로 봄에 강한 밀가루 냄새와 함께 발생하지만, 주름살이 빽빽하고 흰색에서 크림색을 유지하며 포자문이 흰색이고 포자가 매끄러운 타원형입니다. 장미과 아래에서 발생하는 가까운 봄철 유사종으로는 갓이 더 옅고 살이 붉게 물드는 Entoloma sepium과, 더 작고 연약하며 주로 느릅나무와 서어나무 아래에서 자라는 Entoloma aprile이 있습니다.",
+      "notes": "대부분의 외생균근성 버섯과 달리 균사가 숙주 세근의 세포 안으로 침투해 상당 부분을 파괴하므로 공생 관계가 부분적으로 기생성 성격을 띱니다. 핵과류 과수원에서는 이러한 뿌리 상호작용이 곰팡이성 뿌리썩음병 피해를 줄이는 것으로 보고되었습니다. 유럽에서는 드물게 연한 회색을 띠는 변이형이 산발적으로 나타납니다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Vidutinio dydžio pavasarį derantis lakštabudinis grybas, augantis pavieniui arba kupetomis dirvožemyje ir žolėje po erškėtinių šeimos medžiais bei krūmais. Plačiai paplitęs ir dažnas visoje Europoje, taip pat aptinkamas Šiaurės Amerikoje ir Rytų Azijoje; mėgsta sodus, parkus, gyvatvores, daržus ir retų miškų pakraščius.",
+      "cap": "3–12 cm skersmens, kartais iki 15 cm; jaunas varpiškas arba kūgiškai iškilas su užlenktu kraštu, netrukus išsiskleidžia į plačiai iškilą arba plokščią su ryškiu, plačiu, suapvalintu centriniu gūbreliu ir banguotu, skiautėtu, senstant dažnai spinduliškai skilinėjančiu kraštu. Lygus, su smulkiais įaugusiais spinduliniais plaušeliais, smarkiai higrofaniškas: drėgnu oru tamsiai pilkai rudas, rusvai tamsus arba ochriškai rudas ir šiek tiek riebaluotas, o išdžiūvęs pašviesėja iki šviesiai pilkai smėlinio arba balsvai ochrinio su šilkiniu blizgesiu.",
+      "hymenium": "Lakšteliai vidutiniškai reti, platūs, priaugę arba įlenkti, nelygiais, banguotais, smulkiai dantytais pakraščiais; jauni balsvi arba šviesiai pilki, sporoms bręstant tampa nešvariai kūno rausvi arba rudai rausvi, be gelsvo atspalvio. Bazidijos ketursporės, buožiškos, 30–55 × 10–20 µm; cistidžių nėra.",
+      "stipe": "4–12 cm aukščio ir 0,5–2 cm storio, kartais iki 15 cm aukščio; netaisyklingai cilindriškas, dažnai išlinkęs arba šiek tiek susisukęs, balsvas su išilginiais šviesiai rusvais šilkiniais plaušeliais, liečiant kartais šiek tiek pagelsta. Pilnaviduris ir tvirtas, senstant viduryje pasidaro vatiškai purus, be rinkio ir išnaros.",
+      "flesh": "Kepurėlėje tvirta ir tanki, kote plaušinga; balta, tiesiai po kepurėlės odele plonai rusva, o permirkusi pilkšva, perpjauta spalvos nekeičia. Kvapas ir skonis ryškiai miltų ar agurkų, senuose vaisiakūniuose kartais šiek tiek apkartę.",
+      "sporePrint": "Rausvas arba rausvai rudas. Sporos kampuotos, penkių–septynių briaunų, lygios ir neamiloidinės, 8–12 × 7–10 µm dydžio.",
+      "habitat": "Dera pavasarį ir vasaros pradžioje, daugiausia nuo balandžio iki birželio, kartais jau nuo kovo arba iki liepos, pavieniui, grupėmis arba lankais dirvožemyje ir žolėje. Auga soduose, daržuose, parkuose, gyvatvorėse, ganyklose ir miškų pakraščiuose, bendrijoje su sumedėjusiais erškėtiniais, įskaitant gudobeles (Crataegus), dygiasias slyvas, slyvas ir vyšnias (Prunus), obelis (Malus) bei kriaušes (Pyrus).",
+      "uses": "Dalyje Vidurio ir Vakarų Europos valgomas gerai išvirtas ar iškeptas, nors jo miltiškas skonis patinka ne visiems. Žalias yra nuodingas arba įtartinas, o 2004 m. Turkijoje užfiksuotas apsinuodijimo virškinamojo trakto sutrikimais atvejis buvo susietas su sode surinktais vaisiakūniais; dėl didelės rizikos supainioti su labai nuodingomis rūšimis daugelis žinynų jo valgyti nepataria.",
+      "confusion": "Stambioji gijabudė (Entoloma sinuatum) yra smarkiai nuodinga, didesnė ir stambesnė, dera daugiausia nuo vasaros iki rudens lapuočių miškuose po ąžuolais, bukais ir skroblais, o jos jauni lakšteliai turi gelsvą atspalvį. Rausvėjančioji plaušabudė (Inosperma erubescens) yra mirtinai nuodinga ir dera pavasarį panašiose augavietėse, tačiau jos kepurėlė kūgiška ir spinduliškai skilinėja, ji neturi miltų kvapo, o kepurėlė, lakšteliai ir trama nusidažo plytų raudonumo spalva. Entoloma vernum yra nuodinga, mažesnė ir lieknesnė, tamsesne pilkai ruda kepurėle, tuščiaviduriu tamsiu kotu, be miltų kvapo, dera daugiausia miškuose. Entoloma rhodopolium yra nuodinga, trapesnė, dera vasaros pabaigoje ir rudenį lapuočių miškuose, jos kepurėlė lygi, o kvapas nemalonus. Pavasarinė balteklė (Calocybe gambosa) yra valgoma ir taip pat dera pavasarį su stipriu miltų kvapu, bet turi tankius baltus arba kreminius išliekančius lakštelius ir baltą sporų atspaudą su lygiomis elipsoidinėmis sporomis. Tarp artimų pavasarinių rūšių po erškėtiniais yra Entoloma sepium, kurios kepurėlė šviesesnė, o trama parausta, ir mažesnė bei trapesnė Entoloma aprile, auganti daugiausia po guobomis ir skroblais.",
+      "notes": "Skirtingai nei daugumos ektomikorizinių grybų, jo hifai įsiskverbia į smulkių augalo šeimininko šaknų ląsteles ir didžiąja dalimi jas suardo, suteikdami sąveikai iš dalies parazitinį pobūdį; kaulavaisių soduose pastebėta, kad ši šaknų sąveika mažina grybinio šaknų puvinio daromą žalą. Europoje sporadiškai pasitaiko reta šviesiai pilka forma.",
+      "names": [],
+      "sourceUrls": [
+        "https://lt.wikipedia.org/wiki/Skydin%C4%97_gijabud%C4%97"
+      ],
+      "label": "skydinė gijabudė"
+    },
+    "lv": {
+      "description": "Vidēja lieluma pavasarī augoša lapiņu sēne, kas aug pa vienai vai ceros uz augsnes un zālē zem rožu dzimtas kokiem un krūmiem. Plaši izplatīta un bieža visā Eiropā, sastopama arī Ziemeļamerikā un Austrumāzijā, dodot priekšroku augļu dārziem, parkiem, dzīvžogiem, dārziem un gaišu mežu malām.",
+      "cap": "3–12 cm plata, reizēm līdz 15 cm; jaunībā zvanveida līdz koniski izliekta ar ieritinātu malu, drīz izplešas par plaši izliektu vai plakanu ar izteiktu, platu, noapaļotu centrālu pauguru un viļņainu, daivainu, vecumā bieži radiāli plaisājošu malu. Gluda ar smalkām ieaugušām radiālām šķiedriņām, izteikti higrofāna: mitrā laikā tumši pelēkbrūna līdz tumšbrūnai vai okerbrūnai un nedaudz taukaina, izžūstot kļūst gaiši pelēkbēša vai bālgani okeraina ar zīdainu spīdumu.",
+      "hymenium": "Vidēji retas, platas, pieaugušas līdz ar zobiņu pieaugušas lapiņas ar nevienmērīgu, viļņainu, smalki zobainu šķautni; jaunībā bālganas līdz gaiši pelēkas, sporām nogatavojoties kļūst netīri miesas rozā līdz brūngani rozā, bez dzelteniem toņiem. Bazīdijas četrsporu, vālesveida, 30–55 × 10–20 µm; cistīdu nav.",
+      "stipe": "4–12 cm garš un 0,5–2 cm resns, reizēm līdz 15 cm garš; neregulāri cilindrisks, bieži izliekts vai viegli savīts, bālgans ar gareniskām gaiši brūnganām zīdainām šķiedriņām, aizskarot dažkārt viegli dzeltē. Blīvs un stingrs, vecumā vidū kļūst vataini pildīts, bez gredzena un maksts.",
+      "flesh": "Cepurītē stingrs un blīvs, kātiņā šķiedrains; balts, tieši zem cepurītes virsmiziņas plāni brūngans un samircis pelēcīgs, griezumā krāsu nemaina. Smarža un garša izteikti miltaina līdz gurķu smaržai, vecākos augļķermeņos reizēm nedaudz sasmakusi.",
+      "sporePrint": "Rozā līdz rozīgi brūns. Sporas stūrainas ar piecām līdz septiņām šķautnēm, gludas un neamiloīdas, 8–12 × 7–10 µm lielas.",
+      "habitat": "Aug pavasarī un vasaras sākumā, galvenokārt no aprīļa līdz jūnijam un reizēm jau no marta vai līdz jūlijam, pa vienai, grupās vai lokos uz augsnes un zālē. Sastopama augļu dārzos, dārzos, parkos, dzīvžogos, ganībās un mežmalās saistībā ar koksnainiem rožu dzimtas augiem, tostarp vilkābelēm (Crataegus), dzeloņu plūmēm, plūmēm un ķiršiem (Prunus), ābelēm (Malus) un bumbierēm (Pyrus).",
+      "uses": "Daļā Centrāleiropas un Rietumeiropas tiek ēsta rūpīgi termiski apstrādāta, lai gan tās miltainā garša nepatīk visiem. Svaigā veidā tā ir indīga vai aizdomīga, un 2004. gada kuņģa un zarnu trakta saindēšanās gadījums Turcijā tika saistīts ar augļu dārzā salasītiem augļķermeņiem; augstā riska dēļ sajaukt ar smagi indīgām sugām daudzi noteicēji to neiesaka ēst.",
+      "confusion": "Milzu sārtlapīte (Entoloma sinuatum) ir smagi indīga, lielāka un drukna, aug galvenokārt no vasaras līdz rudenim lapu koku mežos zem ozoliem, dižskābaržiem un skābaržiem, un tās jaunajām lapiņām ir dzeltenīga nokrāsa. Patujāra šķiedrgalvīte (Inosperma erubescens) ir nāvīgi indīga un aug pavasarī līdzīgos biotopos, bet tai ir koniska, radiāli plaisājoša cepurīte, nav miltu smaržas, un cepurīte, lapiņas un mīkstums iekrāsojas ķieģeļsarkani. Entoloma vernum ir indīga, mazāka un slaidāka, ar tumšāku pelēkbrūnu cepurīti, dobu tumšu kātiņu un bez miltu smaržas, aug galvenokārt mežos. Entoloma rhodopolium ir indīga, trauslāka, aug vasaras beigās un rudenī lapu koku mežos, un tai ir gluda cepurīte ar nepatīkamu smaržu. Maija auzene (Calocybe gambosa) ir ēdama un arī aug pavasarī ar spēcīgu miltu smaržu, bet tai ir ciešas lapiņas, kas saglabājas baltas līdz krēmkrāsas, un balts sporu nospiedums ar gludām elipsoidālām sporām. Cieši radniecīgas pavasara sugas zem rožu dzimtas augiem ir Entoloma sepium ar gaišāku cepurīti un mīkstumu, kas iekrāsojas sarkanīgs, un Entoloma aprile, kas ir mazāka un trauslāka un aug galvenokārt zem gobām un skābaržiem.",
+      "notes": "Atšķirībā no vairuma ektomikorizas sēņu, tās hifas iekļūst saimniekauga smalko sakņu šūnās un lielā mērā tās noārda, piešķirot mijiedarbībai daļēji parazītisku raksturu; kauleņkoku augļu dārzos novērots, ka šī sakņu mijiedarbība mazina sēņu izraisītās sakņu puves postījumus. Eiropā sporādiski sastopama reta gaiši pelēka forma.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "nl": {
+      "description": "Een in het voorjaar vruchtlichamen vormende, middelgrote plaatjeszwam die alleenstaand of in bundels op de bodem en in het gras onder bomen en struiken uit de rozenfamilie groeit. De soort is wijdverspreid en algemeen in heel Europa en komt ook voor in Noord-Amerika en Oost-Azië, met een voorkeur voor boomgaarden, parken, heggen, tuinen en lichte bosranden.",
+      "cap": "3–12 cm breed, soms tot 15 cm; jong klokvormig tot kegelvormig-gewelfd met een ingerolde rand, al snel uitspreidend tot breed gewelfd of vlak met een duidelijke, brede, afgeronde centrale bult en op latere leeftijd een golvende, gelobde, vaak radiaal inscheurende rand. Glad met fijne ingegroeide radiale vezels, sterk hygrofaan: vochtig donker grijsbruin tot bister- of okerbruin en licht vettig, bij opdrogen verblekend tot bleek grijsbeige of witachtig-oker met een zijdeachtige glans.",
+      "hymenium": "Matig uiteenstaande, brede, aangehechte tot uitgebocht aangehechte plaatjes met ongelijke, golvende, fijn getande sneden; jong witachtig tot bleekgrijs, bij het rijpen van de sporen verkleurend naar vuil vleesroze tot bruinachtig roze, zonder gele tinten. De basidiën zijn viersporig en knotsvormig, 30–55 × 10–20 µm; cystiden ontbreken.",
+      "stipe": "4–12 cm hoog en 0,5–2 cm dik, soms tot 15 cm hoog; onregelmatig cilindrisch, vaak gebogen of licht gedraaid, witachtig met bleekbruine zijdeachtige lengtevezels en bij aanraking soms licht vergelend. Vol en stevig, bij ouderdom in het midden wollig gevuld, zonder ring of beurs.",
+      "flesh": "Stevig en compact in de hoed, vezelig in de steel; wit, direct onder de hoedhuid dun bruinachtig en bij verzadiging met water grijsachtig, onveranderlijk bij doorsnijden. Geur en smaak zijn duidelijk melig tot komkommerachtig, bij oudere vruchtlichamen soms licht ranzig.",
+      "sporePrint": "Roze tot rozebruin. De sporen zijn hoekig met vijf tot zeven vlakken, glad en inamyloïde, en meten 8–12 × 7–10 µm.",
+      "habitat": "Vormt vruchtlichamen in het voorjaar en de vroege zomer, voornamelijk van april tot juni en soms al vanaf maart of tot in juli, alleenstaand, in groepen of in bogen op de bodem en in het gras. Komt voor in boomgaarden, tuinen, parken, heggen, weilanden en bosranden in associatie met houtige Rosaceae, waaronder meidoorn (Crataegus), sleedoorn, pruim en kers (Prunus), appel (Malus) en peer (Pyrus).",
+      "uses": "Wordt in delen van Midden- en West-Europa na grondige verhitting gegeten, al wordt de melige smaak niet door iedereen gewaardeerd. Rauw is de paddenstoel giftig of verdacht, en een maag-darmvergiftiging in 2004 in Turkije werd toegeschreven aan vruchtlichamen uit een boomgaard; vanwege het grote risico op verwisseling met ernstig giftige soorten raden veel gidsen het eten ervan af.",
+      "confusion": "De Giftige satijnzwam (Entoloma sinuatum) is ernstig giftig, groter en forser, vormt voornamelijk van de zomer tot de herfst vruchtlichamen in loofbossen onder eik, beuk en haagbeuk en heeft jong gelig getinte plaatjes. De Giftige vezelkop (Inosperma erubescens) is dodelijk giftig en groeit in het voorjaar op vergelijkbare standplaatsen, maar heeft een kegelvormige, radiaal inscheurende hoed, mist een melige geur en verkleurt baksteenrood op hoed, plaatjes en vlees. Entoloma vernum is giftig, kleiner en slanker, met een donkerder grijsbruine hoed, een holle donkere steel en zonder melige geur, en groeit hoofdzakelijk in bossen. Entoloma rhodopolium is giftig, breekbaarder, groeit in de nazomer en herfst in loofbossen en heeft een gladde hoed en een onaangename geur. De Voorjaarspronkridder (Calocybe gambosa) is eetbaar en verschijnt eveneens in het voorjaar met een sterke melige geur, maar heeft dicht opeenstaande plaatjes die wit tot crèmekleurig blijven en een witte sporenprint met gladde, ellipsoïde sporen. Nauw verwante voorjaarssoorten onder Rosaceae zijn Entoloma sepium, met een blekere hoed en rood verkleurend vlees, en Entoloma aprile, die kleiner en breekbaarder is en vooral onder iep en haagbeuk groeit.",
+      "notes": "In tegenstelling tot de meeste ectomycorrhizavormende paddenstoelen dringen de hyfen de cellen van fijne waardwortels binnen en vernietigen deze grotendeels, waardoor de relatie een deels parasitair karakter krijgt; in steenvruchtboomgaarden is waargenomen dat deze wortelinteractie schade door schimmelwortelrot vermindert. In Europa komt sporadisch een zeldzame bleekgrijze vorm voor.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Harde_voorjaarssatijnzwam",
+        "https://api.gbif.org/v1/species/3345846/vernacularNames"
+      ],
+      "label": "harde voorjaarssatijnzwam"
+    },
+    "no": {
+      "description": "En vårfruktifiserende, middels stor skivesopp som vokser enkeltvis eller i klynger på jord og i gress under trær og busker i rosefamilien. Den er vidt utbredt og vanlig i hele Europa og forekommer også i Nord-Amerika og Øst-Asia, der den foretrekker frukthager, parker, hekker, hager og åpne skogkanter.",
+      "cap": "3–12 cm bred, av og til opptil 15 cm; klokkeformet til kjegleformet-hvelvet med innrullet kant som ung, snart bredt hvelvet til flat med en tydelig, bred, avrundet midtpukkel og en bølget, fliket, med alderen ofte radiært oppsprukket kant. Glatt med fine innvokste radiære fibre, sterkt hygrofan: mørkt gråbrun til bister- eller okerbrun og lett fettete i fuktig vær, tørkende til blekt gråbeige eller hvitaktig oker med silkeglans.",
+      "hymenium": "Middels fjerne, brede, tilvokste til utrandede skiver med ujevn, bølget, fint tannet egg; hvitaktige til blekt grå som unge, senere skittent kjøttrosa til brunlig rosa når sporene modnes, uten gule toner. Basidiene er firesporede og kølleformede, 30–55 × 10–20 µm; cystider mangler.",
+      "stipe": "4–12 cm høy og 0,5–2 cm tykk, av og til opptil 15 cm høy; uregelmessig sylindrisk, ofte krum eller lett vridd, hvitaktig med blekbrune silkeglinsende lengdefibre og noen ganger svakt gulnende ved berøring. Kompakt og fast, med alderen bomullsaktig fylt i midten, uten ring eller slire.",
+      "flesh": "Fast og kompakt i hatten, trevlete i stilken; hvitt, tynt brunlig rett under hatthuden og gråaktig når det er vanntrukket, uforanderlig ved gjennomskjæring. Lukt og smak er tydelig mel- til agurkaktige, hos eldre fruktlegemer til tider svakt harske.",
+      "sporePrint": "Rosa til rosabrunt. Sporene er kantete med fem til sju flater, glatte og inamyloide, og måler 8–12 × 7–10 µm.",
+      "habitat": "Fruktifiserer om våren og forsommeren, hovedsakelig fra april til juni og av og til fra mars eller inn i juli, enkeltvis, i grupper eller i buer på jord og i gress. Forekommer i frukthager, hager, parker, hekker, beitemarker og skogkanter i samliv med vedaktige Rosaceae, blant annet hagtorn (Crataegus), slåpetorn, plomme og kirsebær (Prunus), eple (Malus) og pære (Pyrus).",
+      "uses": "Spises i deler av Mellom- og Vest-Europa etter grundig varmebehandling, selv om den melaktige smaken ikke faller i smak hos alle. Rå er soppen giftig eller mistenkt giftig, og en mage-tarmforgiftning i Tyrkia i 2004 ble tilskrevet fruktlegemer samlet i en frukthage; på grunn av den store faren for forveksling med sterkt giftige arter fraråder mange soppbøker å spise den.",
+      "confusion": "Giftrødspore (Entoloma sinuatum) er sterkt giftig, større og kraftigere, vokser hovedsakelig fra sommer til høst i løvskog under eik, bøk og agnbøk, og har gulaktig tonede skiver som ung. Vårtrevlesopp (Inosperma erubescens) er dødelig giftig og vokser om våren på lignende voksesteder, men har en kjegleformet, radiært oppsprukket hatt, mangler mellukt og anløper teglrødt på hatt, skiver og kjøtt. Entoloma vernum er giftig, mindre og spinklere, med mørkere gråbrun hatt, hul mørk stilk og uten mellukt, og vokser mest i skog. Entoloma rhodopolium er giftig, skjørere, fruktifiserer på sensommeren og høsten i løvskog og har glatt hatt og ubehagelig lukt. Vårfagerhatt (Calocybe gambosa) er spiselig og vokser også om våren med sterk mellukt, men har tette skiver som forblir hvite til kremfargede og hvitt sporeavtrykk med glatte, ellipsoide sporer. Nært beslektede vårarter under Rosaceae omfatter Entoloma sepium, med blekere hatt og kjøtt som rødner, og Entoloma aprile, som er mindre og skjørere og hovedsakelig vokser under alm og agnbøk.",
+      "notes": "I motsetning til de fleste ektomykorrhizadannende sopper trenger hyfene inn i og ødelegger i stor grad cellene i vertens finrøtter, noe som gir samlivet en delvis parasittisk karakter; i steinfrukthager er det observert at denne rotinteraksjonen reduserer skader fra soppforårsaket rotråte. En sjelden blekgrå form forekommer sporadisk i Europa.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "pl": {
+      "description": "Wiosenny, średniej wielkości grzyb blaszkowy rosnący pojedynczo lub w kępkach na ziemi i w trawie pod drzewami i krzewami z rodziny różowatych. Jest szeroko rozpowszechniony i pospolity w całej Europie, występuje również w Ameryce Północnej i Azji Wschodniej, preferując sady, parki, żywopłoty, ogrody oraz świetliste skraje lasów.",
+      "cap": "Średnicy 3–12 cm, wyjątkowo do 15 cm; za młodu dzwonkowaty do stożkowato-wypukłego z podwiniętym brzegiem, wkrótce rozpostarty do szeroko wypukłego lub płaskiego z wyraźnym, szerokim, zaokrąglonym garbkiem pośrodku oraz falistym, płatowatym, z wiekiem często promieniście popękanym brzegiem. Gładki, pokryty drobnymi wrośniętymi promienistymi włókienkami, silnie higrofaniczny: w stanie wilgotnym ciemnoszarobrązowy do bistrowego lub ochrowobrązowego i lekko tłustawy, przy wysychaniu blednący do jasnoszarobeżowego lub białawoochrowego z jedwabistym połyskiem.",
+      "hymenium": "Blaszki średnio gęste, szerokie, przyrośnięte do wykrojonych ząbkiem, o nierównym, falistym, drobno ząbkowanym ostrzu; za młodu białawe do jasnoszarych, w miarę dojrzewania zarodników brudnocielistoróżowe do brązoworóżowych, bez żółtych odcieni. Podstawki czterozarodnikowe, maczugowate, o wymiarach 30–55 × 10–20 µm; cystyd brak.",
+      "stipe": "Wysokości 4–12 cm i grubości 0,5–2 cm, wyjątkowo do 15 cm wysokości; nieregularnie walcowaty, często wygięty lub lekko skręcony, białawy z podłużnymi jasnobrązawymi jedwabistymi włókienkami, po uciśnięciu niekiedy lekko żółknący. Pełny i jędrny, z wiekiem watowato wypełniony w środku, bez pierścienia i pochwy.",
+      "flesh": "W kapeluszu jędrny i zwarty, w trzonie włóknisty; biały, cienko brązowawy bezpośrednio pod skórką kapelusza i szarawy po nasiąknięciu wodą, niezmieniający barwy po przekrojeniu. Zapach i smak wyraźnie mączne do ogórkowych, u starszych owocników niekiedy lekko zjełczałe.",
+      "sporePrint": "Różowy do różowobrązowego. Zarodniki kanciaste z pięcioma do siedmiu ściankami, gładkie i nieamyloidalne, o wymiarach 8–12 × 7–10 µm.",
+      "habitat": "Owocnikuje wiosną i wczesnym latem, głównie od kwietnia do czerwca, a sporadycznie już od marca lub jeszcze w lipcu, pojedynczo, w grupach lub w łukach na ziemi i w trawie. Występuje w sadach, ogrodach, parkach, żywopłotach, na pastwiskach i skrajach lasów w powiązaniu z drzewiastymi przedstawicielami różowatych, w tym z głogiem (Crataegus), tarniną, śliwą i wiśnią (Prunus), jabłonią (Malus) oraz gruszą (Pyrus).",
+      "uses": "W części Europy Środkowej i Zachodniej bywa spożywany po dokładnej obróbce termicznej, choć jego mączny smak nie każdemu odpowiada. Na surowo jest trujący lub podejrzany, a w 2004 roku w Turcji przypisano mu przypadek zatrucia żołądkowo-jelitowego po spożyciu owocników zebranych w sadzie; ze względu na wysokie ryzyko pomylenia z gatunkami silnie trującymi wiele przewodników odradza jego zbieranie.",
+      "confusion": "Dzwonkówka trująca (Entoloma sinuatum) jest silnie trująca, większa i masywniejsza, owocnikuje głównie od lata do jesieni w lasach liściastych pod dębami, bukami i grabami, a jej młode blaszki mają żółtawy odcień. Włókniak ceglasty (Inosperma erubescens) jest śmiertelnie trujący i owocnikuje wiosną w podobnych siedliskach, ma jednak stożkowaty, promieniście pękający kapelusz, nie pachnie mącznie, a jego kapelusz, blaszki i miąższ przebarwiają się ceglastoczerwono. Entoloma vernum jest trujący, mniejszy i smuklejszy, o ciemniejszym szarobrązowym kapeluszu, pustym ciemnym trzonie i bez mącznego zapachu, owocnikujący głównie w lasach. Entoloma rhodopolium jest trujący, bardziej kruchy, owocnikuje późnym latem i jesienią w lasach liściastych i ma gładki kapelusz o nieprzyjemnym zapachu. Gęśnica wiosenna (Calocybe gambosa) jest jadalna i również owocnikuje wiosną, silnie pachnąc mąką, ma jednak gęste blaszki pozostające białe do kremowych oraz biały wysyp zarodników z gładkimi elipsoidalnymi zarodnikami. Do blisko spokrewnionych gatunków wiosennych rosnących pod różowatymi należą Entoloma sepium o jaśniejszym kapeluszu i czerwieniejącym miąższu oraz Entoloma aprile, który jest mniejszy i bardziej kruchy i rośnie głównie pod wiązami i grabami.",
+      "notes": "W przeciwieństwie do większości grzybów ektomikoryzowych jego strzępki wnikają do komórek drobnych korzeni żywiciela i w dużej mierze je niszczą, co nadaje temu współżyciu częściowo pasożytniczy charakter; w sadach drzew pestkowych zaobserwowano, że ta interakcja korzeniowa ogranicza szkody powodowane przez grzybową zgniliznę korzeni. W Europie sporadycznie występuje rzadka jasnoszara forma.",
+      "names": [
+        "wieruszka tarczowata"
+      ],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Dzwonk%C3%B3wka_tarczowata"
+      ],
+      "label": "dzwonkówka tarczowata"
+    },
+    "pt": {
+      "description": "Cogumelo de lâminas de porte médio e frutificação primaveril que cresce isoladamente ou em grupos no solo e na relva sob árvores e arbustos da família das rosáceas. Amplamente distribuído e comum em toda a Europa, ocorre também na América do Norte e na Ásia Oriental, preferindo pomares, parques, sebes, jardins e orlas de bosques abertos.",
+      "cap": "Com 3–12 cm de diâmetro, ocasionalmente até 15 cm; campanulado a cónico-convexo com margem enrolada quando jovem, alargando rapidamente para amplamente convexo ou plano, com um umbo central largo, arredondado e proeminente e margem ondulada, lobada e frequentemente fendida radialmente com a idade. Liso com finas fibrilas radiais inatas, fortemente higrófano: castanho-acinzentado escuro a bistre ou castanho-ocráceo e ligeiramente untuoso quando húmido, secando para cinzento-bege pálido ou ocre-esbranquiçado com brilho sedoso.",
+      "hymenium": "Lâminas moderadamente espaçadas, largas, adnatas a emarginadas, com aresta irregular, ondulada e finamente denticulada; esbranquiçadas a cinzento-pálidas quando jovens, tornando-se rosa-carne sujo a rosa-acastanhado à medida que os esporos amadurecem, sem tons amarelos. Os basídios são tetraspóricos e claviformes, com 30–55 × 10–20 µm; os cistídios estão ausentes.",
+      "stipe": "Com 4–12 cm de altura e 0,5–2 cm de espessura, ocasionalmente até 15 cm de altura; irregularmente cilíndrico, frequentemente curvado ou ligeiramente torcido, esbranquiçado com fibrilas sedosas longitudinais castanho-pálidas e amarelecendo por vezes ligeiramente ao manuseamento. Maciço e firme, tornando-se algodoado-esponjoso no centro com a idade, sem anel nem volva.",
+      "flesh": "Firme e compacta no chapéu, fibrosa no estipe; branca, finamente acastanhada logo abaixo da cutícula do chapéu e acinzentada quando encharcada, imutável ao corte. Odor e sabor nitidamente farináceos a pepino, por vezes ligeiramente rançosos em carpóforos mais velhos.",
+      "sporePrint": "Rosa a castanho-rosado. Os esporos são angulosos com cinco a sete faces, lisos e inamiloides, medindo 8–12 × 7–10 µm.",
+      "habitat": "Frutifica na primavera e no início do verão, principalmente de abril a junho e ocasionalmente a partir de março ou até julho, isoladamente, em grupos ou em arcos no solo e na relva. Ocorre em pomares, jardins, parques, sebes, pastagens e orlas de bosques, em associação com rosáceas lenhosas, incluindo pilriteiro (Crataegus), abrunheiro-bravo, ameixoeira e cerejeira (Prunus), macieira (Malus) e pereira (Pyrus).",
+      "uses": "Consumido em partes da Europa Central e Ocidental quando bem cozinhado, embora o seu sabor farináceo não agrade a todos. É tóxico ou suspeito em cru, e um caso de intoxicação gastrointestinal em 2004 na Turquia foi atribuído a carpóforos colhidos num pomar; devido ao elevado risco de confusão com espécies gravemente venenosas, muitos guias desaconselham o seu consumo.",
+      "confusion": "O cogumelo-impostor (Entoloma sinuatum) é gravemente venenoso, maior e mais robusto, frutifica sobretudo do verão ao outono em bosques de folhosas sob carvalhos, faias e carpas, e tem lâminas jovens tingidas de amarelado. Inosperma erubescens é mortal e frutifica na primavera em habitats semelhantes, mas tem chapéu cónico que se fende radialmente, não tem odor farináceo e mancha-se de vermelho-tijolo no chapéu, nas lâminas e na carne. Entoloma vernum é venenoso, mais pequeno e mais esguio, com chapéu castanho-acinzentado mais escuro, estipe oco escuro e sem odor farináceo, frutificando principalmente em bosques. Entoloma rhodopolium é venenoso, mais frágil, frutifica no final do verão e no outono em bosques de folhosas e apresenta chapéu liso com odor desagradável. O cogumelo-de-São-Jorge (Calocybe gambosa) é comestível e também frutifica na primavera com forte odor farináceo, mas possui lâminas apertadas que permanecem brancas a creme e esporada branca com esporos elipsoides lisos. Espécies primaveris estreitamente aparentadas sob rosáceas incluem Entoloma sepium, com chapéu mais pálido e carne que se mancha de avermelhado, e Entoloma aprile, mais pequeno e mais frágil, que cresce sobretudo sob ulmeiros e carpas.",
+      "notes": "Ao contrário da maioria dos fungos ectomicorrízicos, as suas hifas penetram e destroem em grande parte as células das raízes finas do hospedeiro, conferindo à associação um carácter parcialmente parasita; em pomares de fruteiras de caroço, tem sido observado que esta interação radicular reduz os danos provocados pela podridão fúngica das raízes. Uma forma cinzento-pálida rara ocorre esporadicamente na Europa.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă cu lamele de talie medie, cu fructificare de primăvară, care crește solitar sau în grupuri pe sol și prin iarbă sub arbori și arbuști din familia rozaceelor. Larg răspândită și comună în întreaga Europă, apare și în America de Nord și Asia de Est, preferând livezile, parcurile, gardurile vii, grădinile și marginile de păduri luminoase.",
+      "cap": "Cu diametrul de 3–12 cm, ocazional până la 15 cm; campanulat până la conic-convex cu marginea răsfrântă spre interior la exemplarele tinere, extinzându-se rapid la larg convex sau plan, cu un mamelon central lat, rotunjit și proeminent și o margine ondulată, lobată și adesea crăpată radial la maturitate. Neted cu fibrile radiale fine, înnăscute, puternic higrofan: brun-cenușiu închis până la bistru sau brun-ocraceu și ușor unsuros pe vreme umedă, decolorându-se la uscare spre gri-bej pal sau ocru-albicios cu luciu mătăsos.",
+      "hymenium": "Lamele moderat distanțate, late, adnate până la emarginate, cu muchia neregulată, ondulată și fin dințată; albicioase până la cenușiu pal în tinerețe, devenind roz-cărniu murdar până la roz-bruniu pe măsură ce sporii se maturizează, fără nuanțe galbene. Bazidiile sunt tetrasporice și clavate, de 30–55 × 10–20 µm; cistidele lipsesc.",
+      "stipe": "Înalt de 4–12 cm și gros de 0,5–2 cm, ocazional până la 15 cm înălțime; neregulat cilindric, adesea curbat sau ușor răsucit, albicios cu fibrile mătăsoase longitudinale brun-deschis și îngălbenind uneori ușor la atingere. Plin și ferm, devenind umplut cu o măduvă vătoasă în centru odată cu vârsta, fără inel sau volvă.",
+      "flesh": "Fermă și compactă în pălărie, fibroasă în picior; albă, subțire brunie chiar sub cuticula pălăriei și cenușie când este îmbibată cu apă, neschimbătoare la tăiere. Mirosul și gustul sunt distinct făinoase spre castravete, uneori ușor râncede la corpurile fructifere bătrâne.",
+      "sporePrint": "Roz până la brun-rozaliu. Sporii sunt angulari, cu cinci până la șapte fețe, netezi și inamiloizi, măsurând 8–12 × 7–10 µm.",
+      "habitat": "Fructifică primăvara și la începutul verii, în principal din aprilie până în iunie și ocazional din martie sau până în iulie, solitar, în grupuri sau în arcuri pe sol și în iarbă. Apare în livezi, grădini, parcuri, garduri vii, pășuni și la margini de pădure, în asociere cu rozacee lemnoase precum păducel (Crataegus), porumbar, prun și cireș (Prunus), măr (Malus) și păr (Pyrus).",
+      "uses": "Consumată în unele părți ale Europei Centrale și de Vest atunci când este bine gătită, deși gustul său făinos nu este pe placul tuturor. Este toxică sau suspectă în stare crudă, iar un incident de intoxicație gastrointestinală din 2004 din Turcia a fost atribuit unor corpuri fructifere culese dintr-o livadă; din cauza riscului ridicat de confuzie cu specii grav otrăvitoare, multe ghiduri nu recomandă consumul său.",
+      "confusion": "Ciuperca pieptănușului (Entoloma sinuatum) este grav otrăvitoare, mai mare și mai robustă, fructifică mai ales din vară până toamna în păduri de foioase sub stejari, fagi și carpeni și are lamelele tinere cu tentă gălbuie. Buretele cărămiziu (Inosperma erubescens) este mortal și fructifică primăvara în habitate similare, dar are pălărie conică ce se crapă radial, nu are miros făinos și se pătează în roșu-cărămiziu pe pălărie, lamele și carne. Entoloma vernum este otrăvitoare, mai mică și mai zveltă, cu pălărie brun-cenușie mai închisă, picior gol și închis la culoare și fără miros făinos, fructificând mai ales în păduri. Entoloma rhodopolium este otrăvitoare, mai fragilă, fructifică spre sfârșitul verii și toamna în păduri de foioase și are pălăria netedă cu miros neplăcut. Buretele lui Sfântul Gheorghe (Calocybe gambosa) este comestibil și fructifică tot primăvara cu un miros puternic de făină, dar are lamele dese care rămân albe până la crem și o amprentă sporală albă cu spori elipsoidali netezi. Speciile de primăvară strâns înrudite de sub rozacee includ Entoloma sepium, cu pălărie mai deschisă și carne care se pătează în roșcat, și Entoloma aprile, mai mică și mai fragilă, care crește în principal sub ulmi și carpeni.",
+      "notes": "Spre deosebire de majoritatea ciupercilor ectomicorizice, hifele sale pătrund și distrug în mare parte celulele rădăcinilor fine ale gazdei, conferind asocierii un caracter parțial parazit; în livezile de pomi sâmburoși s-a observat că această interacțiune radiculară reduce pagubele provocate de putregaiul fungic al rădăcinilor. O formă rară, gri pal, apare sporadic în Europa.",
+      "names": [
+        "bureți de prun"
+      ],
+      "sourceUrls": [
+        "https://ro.wikipedia.org/wiki/Entoloma_clypeatum"
+      ],
+      "label": "scutul pieptănușului"
+    },
+    "ru": {
+      "description": "Весенний пластинчатый гриб среднего размера, растущий одиночно или группами на почве и в траве под деревьями и кустарниками семейства розоцветных. Широко распространён и обычен по всей Европе, встречается также в Северной Америке и Восточной Азии, предпочитая сады, парки, живые изгороди, огороды и светлые опушки.",
+      "cap": "Диаметром 3–12 см, изредка до 15 см; в молодости колокольчатая или коническо-выпуклая с подвёрнутым краем, вскоре раскрывается до широковыпуклой или распростёртой с заметным широким округлым бугорком в центре и волнистым, лопастным, с возрастом часто радиально растрескивающимся краем. Гладкая, с тонкими вросшими радиальными волокнами, сильно гигрофанная: во влажную погоду тёмно-серо-коричневая до бистровой или охристо-коричневой и слегка маслянистая, при подсыхании бледно-серо-бежевая или беловато-охристая с шелковистым блеском.",
+      "hymenium": "Пластинки средней частоты, широкие, приросшие до выемчатых, с неровным, волнистым, мелкозубчатым краем; у молодых плодовых тел беловатые или бледно-серые, по мере созревания спор становятся грязно-мясо-розовыми или коричневато-розовыми, без жёлтых оттенков. Базидии четырёхспоровые, булавовидные, 30–55 × 10–20 мкм; цистиды отсутствуют.",
+      "stipe": "Высотой 4–12 см и толщиной 0,5–2 см, изредка до 15 см в высоту; неправильно-цилиндрическая, часто изогнутая или слегка перекрученная, беловатая с продольными бледно-коричневатыми шелковистыми волокнами, при прикосновении иногда слегка желтеет. Плотная и твёрдая, с возрастом в центре становится ватно-выполненной, без кольца и вольвы.",
+      "flesh": "В шляпке плотная и мясистая, в ножке волокнистая; белая, тонким слоем коричневатая непосредственно под кожицей шляпки и сероватая при переувлажнении, на срезе цвет не меняет. Запах и вкус отчётливо мучнистые до огуречных, у старых плодовых тел иногда слегка прогорклые.",
+      "sporePrint": "От розового до розовато-коричневого. Споры угловатые с пятью–семью гранями, гладкие, неамилоидные, размером 8–12 × 7–10 мкм.",
+      "habitat": "Плодоносит весной и в начале лета, главным образом с апреля по июнь, изредка с марта или до июля, одиночно, группами или дугами на почве и в траве. Встречается в плодовых садах, садах, парках, живых изгородях, на пастбищах и опушках лесов в симбиозе с древесными розоцветными (Rosaceae), включая боярышник (Crataegus), тёрн, сливу и вишню (Prunus), яблоню (Malus) и грушу (Pyrus).",
+      "uses": "В некоторых регионах Центральной и Западной Европы употребляется в пищу после тщательной термической обработки, хотя его мучнистый вкус нравится не всем. В сыром виде гриб ядовит или подозрителен, а в 2004 году в Турции был зафиксирован случай желудочно-кишечного отравления, связанный с плодовыми телами, собранными в плодовом саду; из-за высокого риска спутать его с сильно ядовитыми видами многие справочники не рекомендуют его к сбору.",
+      "confusion": "Энтолома ядовитая (Entoloma sinuatum) сильно ядовита, крупнее и массивнее, плодоносит преимущественно с лета до осени в лиственных лесах под дубом, буком и грабом, а её молодые пластинки имеют желтоватый оттенок. Волоконница краснеющая (Inosperma erubescens) смертельно ядовита и плодоносит весной в сходных местообитаниях, но отличается конической, радиально растрескивающейся шляпкой, отсутствием мучного запаха и кирпично-красным окрашиванием на шляпке, пластинках и в мякоти. Entoloma vernum — ядовитый, более мелкий и стройный вид с более тёмной серо-коричневой шляпкой, полой тёмной ножкой и без мучного запаха, плодоносящий главным образом в лесах. Entoloma rhodopolium — ядовитый, более хрупкий вид, плодоносит в конце лета и осенью в лиственных лесах и имеет гладкую шляпку и неприятный запах. Майский гриб (Calocybe gambosa) съедобен и тоже плодоносит весной с сильным мучным запахом, но имеет частые пластинки, остающиеся белыми или кремовыми, и белый споровый порошок с гладкими эллипсоидными спорами. К близкородственным весенним видам, растущим под розоцветными (Rosaceae), относятся Entoloma sepium с более бледной шляпкой и краснеющей мякотью, а также Entoloma aprile — более мелкий и хрупкий вид, растущий преимущественно под вязом и грабом.",
+      "notes": "В отличие от большинства эктомикоризных грибов, его гифы проникают в клетки тонких корней растения-хозяина и в значительной степени разрушают их, что придаёт этому взаимодействию отчасти паразитический характер; в косточковых садах отмечалось, что такое корневое взаимодействие снижает ущерб от грибной корневой гнили. В Европе изредка встречается редкая бледно-серая форма.",
+      "names": [
+        "энтолома садовая",
+        "энтолома щитовидная"
+      ],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D1%82%D0%BE%D0%BB%D0%BE%D0%BC%D0%B0_%D0%BB%D0%B5%D1%81%D0%BD%D0%B0%D1%8F"
+      ],
+      "label": "энтолома лесная"
+    },
+    "sk": {
+      "description": "Jarná stredne veľká lupeňovitá huba, ktorá rastie jednotlivo alebo v trsoch na pôde a v tráve pod stromami a krami z čeľade ružovitých. Je rozšírená a hojná po celej Európe, vyskytuje sa aj v Severnej Amerike a východnej Ázii a uprednostňuje sady, parky, živé ploty, záhrady a svetlé okraje lesov.",
+      "cap": "3–12 cm široký, zriedkavo až 15 cm; za mladi zvoncovitý až kužeľovito klenutý s podvinutým okrajom, čoskoro rozprestretý do široko klenutého až plochého tvaru s výrazným, širokým, zaobleným stredovým hrboľom a v starobe zvlneným, laločnatým, často lúčovito rozpukaným okrajom. Povrch je hladký s jemnými vrastenými lúčovitými vláknami, silno hygrofánny: za vlhka tmavosivohnedý až bistrový alebo okrovohnedý a mierne mastný, za sucha vybledajúci do bledosivobéžovej až belavookrovej farby s hodvábnym leskom.",
+      "hymenium": "Stredne husté, široké, prirastené až zúbkom vykrojené lupene s nerovným, zvlneným, jemne zúbkatým ostrím; za mladi belavé až bledosivé, pri dozrievaní výtrusov špinavo mäsovoružové až hnedoružové, bez žltých tónov. Bazídiá sú štvorvýtrusné a kyjakovité, 30–55 × 10–20 µm; cystidy chýbajú.",
+      "stipe": "4–12 cm vysoký a 0,5–2 cm hrubý, zriedkavo až 15 cm vysoký; nepravidelne valcovitý, často prehnutý alebo mierne skrútený, belavý s pozdĺžnymi bledo hnedastými hodvábnymi vláknami, pri dotyku niekedy slabo žltnúci. Plný a pevný, v starobe v strede vatovito vypchatý, bez prsteňa a pošvy.",
+      "flesh": "V klobúku pevná a kompaktná, v hlúbiku vláknitá; biela, priamo pod pokožkou klobúka tenko hnedastá a pri nasiaknutí vodou sivastá, na reze nemenná. Vôňa a chuť sú výrazne múčne až uhorkové, v starších plodniciach niekedy mierne zatuchnuté.",
+      "sporePrint": "Ružový až ružovohnedý. Výtrusy sú hranaté s piatimi až siedmimi plôškami, hladké a neamyloidné, s rozmermi 8–12 × 7–10 µm.",
+      "habitat": "Plodí na jar a začiatkom leta, najmä od apríla do júna a ojedinele už od marca alebo až do júla, jednotlivo, v skupinách alebo v oblúkoch na pôde a v tráve. Vyskytuje sa v sadoch, záhradách, parkoch, živých plotoch, na pasienkoch a okrajoch lesov v spojení s drevinami z čeľade ružovitých vrátane hlohu (Crataegus), trnky, slivky a čerešne (Prunus), jablone (Malus) a hrušky (Pyrus).",
+      "uses": "V niektorých častiach strednej a západnej Európy sa po dôkladnej tepelnej úprave konzumuje, hoci jej múčna chuť nevyhovuje každému. V surovom stave je jedovatá alebo podozrivá a v roku 2004 jej bol v Turecku pripísaný prípad gastrointestinálnej otravy z plodníc nazbieraných v sade; pre vysoké riziko zámeny so silne jedovatými druhmi ju mnohé príručky neodporúčajú konzumovať.",
+      "confusion": "Hodvábnica veľká (Entoloma sinuatum) je silne jedovatá, väčšia a mohutnejšia, plodí najmä od leta do jesene v listnatých lesoch pod dubmi, bukmi a hrabmi a za mladi má lupene so žltkastým nádychom. Vláknica Patouillardova (Inosperma erubescens) je smrteľne jedovatá a plodí na jar na podobných stanovištiach, má však kužeľovitý, lúčovito pukajúci klobúk, chýba jej múčna vôňa a na klobúku, lupeňoch aj dužine sa sfarbuje tehlovočerveno. Entoloma vernum je jedovatý, menší a štíhlejší druh s tmavším sivohnedým klobúkom, dutým tmavým hlúbikom a bez múčnej vône, plodí najmä v lesoch. Entoloma rhodopolium je jedovatý, krehkejší druh, ktorý plodí koncom leta a na jeseň v listnatých lesoch a má hladký klobúk s nepríjemným zápachom. Čírovnica májová (Calocybe gambosa) je jedlá a plodí taktiež na jar so silnou múčnou vôňou, má však husté lupene zostávajúce biele až krémové a biely výtrusný prach s hladkými elipsoidnými výtrusmi. K blízko príbuzným jarným druhom pod ružovitými patria Entoloma sepium so svetlejším klobúkom a červenejúcou dužinou a Entoloma aprile, ktorý je menší a krehkejší a rastie najmä pod brestami a hrabmi.",
+      "notes": "Na rozdiel od väčšiny ektomykoríznych húb jej hýfy prenikajú do buniek jemných koreňov hostiteľa a z veľkej časti ich rozrušujú, čo dáva tomuto spolužitiu čiastočne parazitický charakter; v sadoch kôstkovín sa zaznamenalo, že táto koreňová interakcia znižuje škody spôsobené hubovou hnilobou koreňov. V Európe sa ojedinele vyskytuje vzácna bledosivá forma.",
+      "names": [],
+      "sourceUrls": [
+        "https://sk.wikipedia.org/wiki/Hodv%C3%A1bnica_jarn%C3%A1",
+        "https://botany.cz/cs/entoloma-clypeatum/"
+      ],
+      "label": "hodvábnica jarná"
+    },
+    "sl": {
+      "description": "Pomladanska, srednje velika lističarka, ki raste posamično ali v šopih na tleh in v travi pod drevesi in grmi iz družine rožnic. Razširjena in pogosta je po vsej Evropi, pojavlja pa se tudi v Severni Ameriki in vzhodni Aziji, najraje v sadovnjakih, parkih, živih mejah, vrtovih in na svetlih gozdnih robovih.",
+      "cap": "Premera 3–12 cm, izjemoma do 15 cm; mlad zvonast do stožčasto izbočen s podvihanim robom, kmalu razprostrt v široko izbočenega do zravnanega z izrazito, široko, zaobljeno osrednjo grbo ter v starosti valovitim, krpastim in pogosto žarkasto razpokanim robom. Površina je gladka z drobnimi vraščenimi žarkastimi vlakenci in močno higrofana: v vlažnem vremenu temno sivorjava do bistrova ali okrasto rjava in rahlo mastna, v suhem pa zbledi v bledo sivobež do belkasto okrasto s svilnatim leskom.",
+      "hymenium": "Srednje gosti, široki, prirasli do izrezano prirasli lističi z neenakomerno, valovito in drobno nazobčano ostrinko; mladi belkasti do bledo sivi, z dozorevanjem trosov postanejo umazano mesnato rožnati do rjavkasto rožnati, brez rumenih odtenkov. Bazidiji so štiritrosni in kijasti, veliki 30–55 × 10–20 µm; cistid ni.",
+      "stipe": "Visok 4–12 cm in debel 0,5–2 cm, izjemoma do 15 cm visok; nepravilno valjast, pogosto ukrivljen ali rahlo zavit, belkast z vzdolžnimi bledo rjavkastimi svilnatimi vlakenci, na otip včasih rahlo porumeni. Poln in čvrst, v starosti v sredini vatasto polnjen, brez obročka in nožnice.",
+      "flesh": "V klobuku čvrsto in kompaktno, v betu vlaknato; belo, neposredno pod kožico klobuka tanko rjavkasto in pri razmočenosti sivkasto, na prerezu ne spreminja barve. Vonj in okus sta izrazito mokasta do kumarična, pri starejših trosnjakih včasih rahlo žarka.",
+      "sporePrint": "Rožnat do rožnatorjav. Trosi so oglati s petimi do sedmimi ploskvami, gladki in neamiloidni, veliki 8–12 × 7–10 µm.",
+      "habitat": "Obrodi spomladi in zgodaj poleti, predvsem od aprila do junija, občasno že od marca ali vse do julija, posamično, v skupinah ali v lokih na tleh in v travi. Raste v sadovnjakih, vrtovih, parkih, živih mejah, na pašnikih in gozdnih robovih v povezavi z lesnatimi rožnicami, vključno z glogom (Crataegus), črnim trnom, slivo in češnjo (Prunus), jablano (Malus) ter hruško (Pyrus).",
+      "uses": "V nekaterih delih srednje in zahodne Evrope jo uživajo dobro toplotno obdelano, čeprav njen mokasti okus ni vsem všeč. Surova je strupena ali sumljiva, leta 2004 pa so ji v Turčiji pripisali primer prebavne zastrupitve s trosnjaki, nabranimi v sadovnjaku; zaradi velikega tveganja zamenjave s hudo strupenimi vrstami številni priročniki uživanje odsvetujejo.",
+      "confusion": "Velika rdečelistka (Entoloma sinuatum) je hudo strupena, večja in krepkejša, obrodi predvsem od poletja do jeseni v listnatih gozdovih pod hrasti, bukvami in gabri, njeni mladi lističi pa imajo rumenkast nadih. Rdečkasta razcepljenka (Inosperma erubescens) je smrtno strupena in obrodi spomladi na podobnih rastiščih, vendar ima stožčast, žarkasto razpokan klobuk, nima mokastega vonja ter se na klobuku, lističih in mesu obarva opečnato rdeče. Entoloma vernum je strupena, manjša in vitkejša vrsta s temnejšim sivorjavim klobukom, votlim temnim betom in brez mokastega vonja, ki obrodi predvsem v gozdovih. Entoloma rhodopolium je strupena in krhkejša vrsta, ki obrodi pozno poleti in jeseni v listnatih gozdovih ter ima gladek klobuk z neprijetnim vonjem. Majniška lepoglavka (Calocybe gambosa) je užitna in prav tako obrodi spomladi z močnim mokastim vonjem, vendar ima goste lističe, ki ostanejo beli do smetanasti, ter bel trosni prah z gladkimi elipsoidnimi trosi. Med tesno sorodne spomladanske vrste pod rožnicami spadata Entoloma sepium s svetlejšim klobukom in rdečečim mesom ter Entoloma aprile, ki je manjša in krhkejša ter raste predvsem pod bresti in gabri.",
+      "notes": "Za razliko od večine ektomikoriznih gliv njene hife prodirajo v celice drobnih korenin gostitelja in jih v veliki meri uničujejo, kar daje sožitju delno zajedavski značaj; v sadovnjakih koščičastega sadja so opazili, da ta koreninska interakcija zmanjšuje škodo zaradi glivične gnilobe korenin. V Evropi se občasno pojavlja redka bledo siva oblika.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gobe.si/Gobe/EntolomaClypeatum"
+      ],
+      "label": "užitna rdečelistka"
+    },
+    "sr": {
+      "description": "Пролећна гљива средње величине са листићима која расте појединачно или у бусенима на земљишту и у трави испод дрвећа и жбуња из породице ружа. Широко је распрострањена и честа широм Европе, а јавља се и у Северној Америци и источној Азији, највише у воћњацима, парковима, живим оградама, баштама и на отвореним ободима шума.",
+      "cap": "Пречника 3–12 cm, повремено до 15 cm; у младости звонаст до купасто испупчен са подвијеним ободом, убрзо се шири у широко испупчен или раван шешир са израженим, широким, заобљеним средишњим испупчењем и у старости таласастим, режњевитим, често зракасто испуцалим ободом. Гладак са финим ураслим зракастим влаканцима, изразито хигрофан: по влажном времену тамносивосмеђ до бистро-смеђ или окер-смеђ и благо мастан, а сушењем бледи у бледосивобеж или беличасто-окер са свиленкастим сјајем.",
+      "hymenium": "Умерено размакнути, широки, прирасли до урезано прирасли листићи са неравном, таласастом, фино назубљеном оштрицом; у младости беличасти до бледосиви, сазревањем спора постају прљаво меснаторужичасти до смећкасторужичасти, без жутих тонова. Базидије су четвороспорне и батинасте, 30–55 × 10–20 µm; цистиде недостају.",
+      "stipe": "Висине 4–12 cm и дебљине 0,5–2 cm, повремено до 15 cm висине; неправилно ваљкаста, често савијена или благо уврнута, беличаста са уздужним бледосмећкастим свиленкастим влаканцима, на додир понекад благо пожути. Пуна и чврста, у старости у средини ватасто испуњена, без прстена и волве.",
+      "flesh": "Чврсто и компактно у шеширу, влакнасто у дршци; бело, танко смећкасто непосредно испод кожице шешира и сивкасто када је натопљено водом, на пресеку не мења боју. Мирис и укус су изразито брашнасти до краставчасти, код старијих плодних тела понекад благо ужегли.",
+      "sporePrint": "Ружичаст до ружичастосмеђ. Споре су угласте са пет до седам плоха, глатке и неамилоидне, димензија 8–12 × 7–10 µm.",
+      "habitat": "Плодоноси у пролеће и рано лето, углавном од априла до јуна, а повремено већ од марта или до јула, појединачно, у групама или у луковима на земљишту и у трави. Јавља се у воћњацима, баштама, парковима, живим оградама, на пашњацима и ободима шума у заједници са дрвенастим врстама из породице ружа, укључујући глог (Crataegus), трњину, шљиву и трешњу (Prunus), јабуку (Malus) и крушку (Pyrus).",
+      "uses": "У деловима средње и западне Европе једе се након темељне термичке обраде, иако њен брашнасти укус не прија свакоме. Сирова је отровна или сумњива, а случај гастроинтестиналног тровања у Турској 2004. године приписан је плодним телима убраним у воћњаку; због великог ризика од замене са јако отровним врстама многи приручници не препоручују њену конзумацију.",
+      "confusion": "Оловаста рудолиска (Entoloma sinuatum) је јако отровна, већа и крупнија, плодоноси углавном од лета до јесени у листопадним шумама под храстом, буквом и грабом, а млади листићи имају жућкаст тон. Црвенкаста цепача (Inosperma erubescens) је смртно отровна и плодоноси у пролеће на сличним стаништима, али има купаст, зракасто испуцао шешир, нема брашнаст мирис и поприма цигластоцрвену боју на шеширу, листићима и месу. Entoloma vernum је отровна, мања и виткија врста са тамнијим сивосмеђим шеширом, шупљом тамном дршком и без брашнастог мириса, која плодоноси углавном у шумама. Entoloma rhodopolium је отровна, крхкија врста која плодоноси касно лети и у јесен у листопадним шумама и има гладак шешир непријатног мириса. Ђурђевача (Calocybe gambosa) је јестива и такође плодоноси у пролеће са јаким брашнастим мирисом, али има густе листиће који остају бели до кремасти и бели отисак спора са глатким елипсоидним спорама. Блиско сродне пролећне врсте под ружама обухватају Entoloma sepium са светлијим шеширом и месом које црвени, као и Entoloma aprile, која је мања и крхкија и расте углавном под брестом и грабом.",
+      "notes": "За разлику од већине ектомикоризних гљива, њене хифе продиру у ћелије финих корена домаћина и у великој мери их разарају, што том суживоту даје делимично паразитски карактер; у воћњацима коштичавог воћа забележено је да ова коренска интеракција смањује штете од гљивичне трулежи корена. У Европи се спорадично јавља ретка бледосива форма.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En vårväxande, medelstor skivling som växer enstaka eller i klungor på marken och i gräs under träd och buskar i rosfamiljen. Den är spridd och vanlig i hela Europa och förekommer även i Nordamerika och Östasien, där den föredrar fruktträdgårdar, parker, häckar, trädgårdar och ljusa skogsbryn.",
+      "cap": "3–12 cm bred, ibland upp till 15 cm; klocklik till kägelformigt välvd med inrullad kant som ung, snart brett välvd eller utbredd med en tydlig, bred, rundad mittpuckel och med åldern en vågig, flikig, ofta radiärt uppsprickande kant. Slät med fina inväxta radiära trådar, starkt hygrofan: mörkt gråbrun till bister- eller ockrabrun och svagt klibbig i fuktigt väder, torkande till blekt gråbeige eller vitaktigt ockra med sidenaktig glans.",
+      "hymenium": "Medelglesa, breda, vidväxta till urnupna skivor med ojämn, vågig, fint tandad egg; vitaktiga till blekt grå som unga, senare smutsigt köttrosa till brunaktigt rosa när sporerna mognar, utan gula toner. Basidierna är fyrsporiga och klubblika, 30–55 × 10–20 µm; cystider saknas.",
+      "stipe": "4–12 cm hög och 0,5–2 cm tjock, ibland upp till 15 cm hög; oregelbundet cylindrisk, ofta böjd eller lätt vriden, vitaktig med blekbruna sidenaktiga längstrådar och vid beröring ibland svagt gulnande. Tät och fast, med åldern bomullsaktigt fylld i mitten, utan ring eller strumpa.",
+      "flesh": "Fast och kompakt i hatten, trådigt i foten; vitt, tunt brunaktigt direkt under hatthuden och gråaktigt när det är vattenmättat, oföränderligt i snitt. Lukt och smak är tydligt mjöliga till gurkliknande, hos äldre fruktkroppar ibland svagt härskna.",
+      "sporePrint": "Rosa till rosabrunt. Sporerna är kantiga med fem till sju sidor, släta och inamyloida och mäter 8–12 × 7–10 µm.",
+      "habitat": "Bildar fruktkroppar på våren och försommaren, främst från april till juni och ibland från mars eller in i juli, enstaka, i grupper eller i bågar på marken och i gräs. Förekommer i fruktträdgårdar, trädgårdar, parker, häckar, betesmarker och skogsbryn i samliv med vedartade växter inom Rosaceae, däribland hagtorn (Crataegus), slån, plommon och körsbär (Prunus), äpple (Malus) och päron (Pyrus).",
+      "uses": "Äts i delar av Central- och Västeuropa efter noggrann tillagning, även om den mjöliga smaken inte uppskattas av alla. Som rå är den giftig eller misstänkt giftig, och en mag-tarmförgiftning i Turkiet 2004 tillskrevs fruktkroppar plockade i en fruktträdgård; på grund av den stora risken för förväxling med starkt giftiga arter avråder många svampböcker från att äta den.",
+      "confusion": "Bolmörtsskivling (Entoloma sinuatum) är starkt giftig, större och kraftigare, växer främst från sommar till höst i lövskog under ek, bok och avenbok och har gulaktigt tonade skivor som ung. Gifttråding (Inosperma erubescens) är dödligt giftig och växer på våren i liknande miljöer, men har en kägelformig, radiärt uppsprickande hatt, saknar mjöllukt och rodnar tegelrött på hatt, skivor och kött. Entoloma vernum är giftig, mindre och spensligare, med mörkare gråbrun hatt, ihålig mörk fot och utan mjöllukt, och växer främst i skog. Entoloma rhodopolium är giftig, skörare, växer på sensommaren och hösten i lövskog och har en slät hatt med obehaglig lukt. Vårmusseron (Calocybe gambosa) är ätlig och växer också på våren med stark mjöllukt, men har tätt sittande skivor som förblir vita till gräddvita samt vitt sporavtryck med släta, ellipsoida sporer. Närstående vårarter under Rosaceae är Entoloma sepium, med blekare hatt och kött som rodnar, samt Entoloma aprile, som är mindre och skörare och främst växer under alm och avenbok.",
+      "notes": "Till skillnad från de flesta ektomykorrhizabildande svampar tränger hyferna in i och förstör till stor del cellerna i värdväxtens finrötter, vilket ger samlivet en delvis parasitisk karaktär; i stenfruktodlingar har denna rotinteraktion noterats minska skador av svamporsakad rotröta. En sällsynt blekgrå form förekommer sporadiskt i Europa.",
+      "names": [
+        "mörk rödskivling"
+      ],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/M%C3%B6rkr%C3%B6dling",
+        "https://api.gbif.org/v1/species/3345846/vernacularNames"
+      ],
+      "label": "mörkrödling"
+    },
+    "tr": {
+      "description": "İlkbaharda meyve veren, gülgiller familyasına ait ağaç ve çalıların altında toprak üzerinde ve çimlerde tek tek veya kümeler hâlinde yetişen orta boylu bir lamelli mantardır. Avrupa genelinde yaygın ve sık görülür; Kuzey Amerika ve Doğu Asya'da da bulunur, meyve bahçelerini, parkları, çit kenarlarını, bahçeleri ve açık orman kenarlarını tercih eder.",
+      "cap": "3–12 cm, nadiren 15 cm çapındadır; gençken çan şeklinde veya konik-dışbükey ve kenarı içe kıvrıktır, kısa sürede genişçe dışbükey veya düzleşmiş hâle gelir; ortasında belirgin, geniş ve yuvarlak bir tümsek bulunur, yaşlandıkça kenarı dalgalı, loplu ve sıkça ışınsal olarak çatlayan bir yapı alır. Pürüzsüz, ince içsel ışınsal lifli ve belirgin biçimde higrofandır: nemliyken koyu gri-kahverengi ile bistr veya aşıboyası kahverengisi arasında ve hafif yağlıdır, kuruduğunda ipeksi parlaklıkta soluk gri-bej veya beyazımsı aşıboyası rengine döner.",
+      "hymenium": "Lameller orta sıklıkta, geniş, sapa yapışık veya girintili olup kenarları düzensiz, dalgalı ve ince dişlidir; gençken beyazımsı ile soluk gri arasında, sporlar olgunlaştıkça sarı tonlar olmaksızın kirli et pembesi ile kahverengimsi pembe arasına döner. Bazidiyumlar dört sporlu ve çomak şeklindedir, 30–55 × 10–20 µm boyutundadır; sistidiyum bulunmaz.",
+      "stipe": "4–12 cm uzunluğunda ve 0,5–2 cm kalınlığındadır, nadiren 15 cm uzunluğa ulaşır; düzensiz silindirik, sıkça eğri veya hafif bükülmüştür; beyazımsı zemin üzerinde boylamasına soluk kahverengimsi ipeksi lifler taşır ve dokunulduğunda bazen hafifçe sararır. İçi dolu ve serttir, yaşlandıkça ortası pamuksu dolgu hâlini alır; halkası ve volvası yoktur.",
+      "flesh": "Şapkada sert ve sıkı, sapta liflidir; beyaz renklidir, şapka derisinin hemen altında ince kahverengimsi bir katman gösterir, suya doyduğunda grimsi olur ve kesildiğinde renk değiştirmez. Kokusu ve tadı belirgin biçimde unsu ile salatalık benzeri arasındadır, yaşlı meyve gövdelerinde bazen hafifçe bayat ve ekşimsi olabilir.",
+      "sporePrint": "Pembeden pembemsi kahverengiye kadardır. Sporlar beş ila yedi yüzeyli köşeli, pürüzsüz ve amiloid olmayıp 8–12 × 7–10 µm boyutundadır.",
+      "habitat": "İlkbahar ve yaz başında, başlıca Nisan'dan Haziran'a, nadiren Mart'tan veya Temmuz'a kadar toprak üzerinde ve çimlerde tek tek, gruplar veya yaylar hâlinde meyve verir. Meyve bahçelerinde, bahçelerde, parklarda, çit kenarlarında, meralarda ve orman kenarlarında alıç (Crataegus), çakal eriği, erik ve kiraz (Prunus), elma (Malus) ve armut (Pyrus) dâhil odunsu gülgiller (Rosaceae) ile birliktelik içinde görülür.",
+      "uses": "Orta ve Batı Avrupa'nın bazı bölgelerinde iyice pişirilerek tüketilir, ancak unsu tadı herkesçe beğenilmez. Çiğ olarak zehirli veya şüphelidir ve 2004 yılında Türkiye'de bir meyve bahçesinden toplanan meyve gövdelerine bağlanan bir mide-bağırsak zehirlenmesi vakası bildirilmiştir; ağır zehirli türlerle karıştırılma riskinin yüksek olması nedeniyle birçok rehber tüketilmemesini önerir.",
+      "confusion": "Ağulu kıvrıkbaş mantarı (Entoloma sinuatum) ağır zehirlidir, daha iri ve sağlam yapılıdır, başlıca yazdan sonbahara kadar yapraklı ormanlarda meşe, kayın ve gürgen altında meyve verir ve genç lamelleri sarımsı tonludur. Ağlak kümbet mantarı (Inosperma erubescens) ölümcül zehirlidir ve ilkbaharda benzer yaşam alanlarında meyve verir, ancak konik ve ışınsal olarak çatlayan şapkası vardır, unsu kokusu yoktur ve şapka, lameller ile etli kısımda tuğla kırmızısı lekelenir. Entoloma vernum zehirlidir, daha küçük ve narindir, daha koyu gri-kahverengi bir şapkaya ve içi boş koyu bir sapa sahiptir, unsu kokusu yoktur ve başlıca ormanlarda meyve verir. Entoloma rhodopolium zehirlidir, daha kırılgandır, yaz sonunda ve sonbaharda yapraklı ormanlarda meyve verir ve hoş olmayan kokulu pürüzsüz bir şapkaya sahiptir. Kokulu beyaz cincile (Calocybe gambosa) yenilebilir ve ilkbaharda güçlü unsu kokuyla meyve verir, ancak beyazdan kreme dönen sık lamellere ve pürüzsüz elipsoit sporlu beyaz spor izine sahiptir. Gülgiller (Rosaceae) altında yetişen yakın akraba ilkbahar türleri arasında daha soluk şapkalı ve kızaran etli kısma sahip Entoloma sepium ile daha küçük ve kırılgan olan, başlıca karaağaç ve gürgen altında yetişen Entoloma aprile bulunur.",
+      "notes": "Çoğu ektomikorizal mantarın aksine hifleri konukçu bitkinin ince kök hücrelerine nüfuz eder ve onları büyük ölçüde tahrip eder, bu da ilişkiye kısmen parazit bir nitelik kazandırır; sert çekirdekli meyve bahçelerinde bu kök etkileşiminin mantar kaynaklı kök çürüklüğü zararını azalttığı gözlemlenmiştir. Avrupa'da seyrek olarak soluk gri bir formu da görülür.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Весняний пластинчастий гриб середнього розміру, що росте поодинці або групами на ґрунті й у траві під деревами та кущами родини розових. Широко розповсюджений і звичайний по всій Європі, трапляється також у Північній Америці та Східній Азії, віддаючи перевагу садам, паркам, живоплотам, присадибним ділянкам і світлим узліссям.",
+      "cap": "Діаметром 3–12 см, зрідка до 15 см; у молодому віці дзвоникоподібна або конічно-опукла із загнутим краєм, невдовзі розпростирається до широкоопуклої або плоскої з помітним широким округлим горбиком у центрі та хвилястим, лопатевим, із віком часто радіально розтрісканим краєм. Гладка, з тонкими врослими радіальними волокнами, сильно гігрофанна: у вологу погоду темно-сіро-коричнева до бістрової або вохристо-коричневої та злегка масляниста, при підсиханні блідо-сіро-бежева або білувато-вохриста із шовковистим блиском.",
+      "hymenium": "Пластинки помірної густоти, широкі, прирослі до виїмчастих, із нерівним, хвилястим, дрібнозубчастим краєм; у молодих плодових тіл білуваті або блідо-сірі, у міру дозрівання спор стають брудно-м'ясо-рожевими або коричнювато-рожевими, без жовтих відтінків. Базидії чотириспорові, булавоподібні, 30–55 × 10–20 мкм; цистиди відсутні.",
+      "stipe": "Заввишки 4–12 см і завтовшки 0,5–2 см, зрідка до 15 см заввишки; неправильно-циліндрична, часто вигнута або злегка скручена, білувата з поздовжніми блідо-коричнюватими шовковистими волокнами, при дотику іноді злегка жовтіє. Щільна й тверда, із віком у центрі стає ватно-виповненою, без кільця та вольви.",
+      "flesh": "У шапинці щільна й компактна, у ніжці волокниста; біла, тонким шаром коричнювата безпосередньо під шкіркою шапинки та сірувата при перезволоженні, на зрізі колір не змінює. Запах і смак виразно борошнисті до огіркових, у старих плодових тіл іноді злегка згірклі.",
+      "sporePrint": "Від рожевого до рожевувато-коричневого. Спори кутасті з п'ятьма–сімома гранями, гладкі, неамілоїдні, розміром 8–12 × 7–10 мкм.",
+      "habitat": "Плодоносить навесні та на початку літа, переважно з квітня по червень, зрідка з березня або до липня, поодинці, групами чи дугами на ґрунті й у траві. Трапляється у плодових садах, садах, парках, живоплотах, на пасовищах і узліссях у симбіозі з деревними розоцвітими (Rosaceae), зокрема з глодом (Crataegus), тереном, сливою та вишнею (Prunus), яблунею (Malus) і грушею (Pyrus).",
+      "uses": "У деяких регіонах Центральної та Західної Європи вживається в їжу після ретельної термічної обробки, хоча його борошнистий смак подобається не всім. У сирому вигляді гриб отруйний або підозрілий, а у 2004 році в Туреччині зафіксовано випадок шлунково-кишкового отруєння, пов'язаний із плодовими тілами, зібраними в плодовому саду; через високий ризик сплутати його із сильно отруйними видами багато довідників не рекомендують його вживати.",
+      "confusion": "Ентолома отруйна (Entoloma sinuatum) сильно отруйна, більша й масивніша, плодоносить переважно з літа до осені в листяних лісах під дубом, буком і грабом, а її молоді пластинки мають жовтуватий відтінок. Іноцибе патуйяра (Inosperma erubescens) смертельно отруйна й плодоносить навесні в подібних місцезростаннях, проте має конічну, радіально розтріскану шапинку, позбавлена борошнистого запаху та забарвлюється у цегляно-червоний колір на шапинці, пластинках і в м'якуші. Entoloma vernum — отруйний, дрібніший і стрункіший вид із темнішою сіро-коричневою шапинкою, порожнистою темною ніжкою та без борошнистого запаху, який плодоносить переважно в лісах. Entoloma rhodopolium — отруйний, тендітніший вид, що плодоносить наприкінці літа та восени в листяних лісах і має гладку шапинку та неприємний запах. Рядовка травнева (Calocybe gambosa) їстівна й також плодоносить навесні із сильним борошнистим запахом, але має густі пластинки, які залишаються білими або кремовими, і білий споровий порошок із гладкими еліпсоїдними спорами. До близькоспоріднених весняних видів під розоцвітими (Rosaceae) належать Entoloma sepium зі світлішою шапинкою та м'якушем, що червоніє, і Entoloma aprile — дрібніший і тендітніший вид, який росте переважно під в'язом і грабом.",
+      "notes": "На відміну від більшості ектомікоризних грибів, його гіфи проникають у клітини тонких коренів рослини-хазяїна та значною мірою руйнують їх, що надає цьому зв'язку частково паразитичного характеру; у кісточкових садах зазначалося, що така коренева взаємодія зменшує шкоду від грибної кореневої гнилі. У Європі спорадично трапляється рідкісна блідо-сіра форма.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%95%D0%BD%D1%82%D0%BE%D0%BB%D0%BE%D0%BC%D0%B0_%D1%81%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0_%D1%97%D1%81%D1%82%D1%96%D0%B2%D0%BD%D0%B0"
+      ],
+      "label": "ентолома садова їстівна"
+    },
+    "zh": {
+      "description": "一種於春季出菇的中型傘菌，單生或叢生於薔薇科喬木與灌木下的土壤和草地中。廣泛且常見於歐洲各地，亦分布於北美洲與東亞，偏好果園、公園、樹籬、庭園及開闊林緣。",
+      "cap": "菌蓋直徑3–12 cm，偶達15 cm；幼時呈鐘形至圓錐狀凸面，邊緣內捲，很快開展為寬凸面或平展，中央具明顯、寬圓的臍突，老熟後邊緣呈波浪狀、具裂片，並常呈放射狀開裂。表面平滑，具細微內生放射狀纖維，具強烈吸濕性：濕潤時呈深灰褐色至暗褐色或赭褐色且略帶油膩感，乾燥後轉為淡灰米色或白赭色並帶絲光澤。",
+      "hymenium": "菌褶疏密適中、寬闊，直生至彎生，褶緣不整齊、呈波浪狀並具細齒；幼時呈白色至淡灰色，隨孢子成熟轉為污肉粉紅色至褐粉紅色，不帶黃色調。擔子具四孢、呈棍棒狀，大小30–55 × 10–20 µm；無囊狀體。",
+      "stipe": "菌柄高4–12 cm、粗0.5–2 cm，偶可高至15 cm；呈不規則圓柱形，常彎曲或微扭轉，白色表面具縱向淡褐色絲狀纖維，觸碰時有時略微泛黃。質地實心而堅韌，老熟後中心轉為棉絮狀填充，無菌環與菌托。",
+      "flesh": "菌肉在菌蓋處堅實緊密，在菌柄處呈纖維質；白色，菌蓋表皮正下方略帶薄層褐色，浸水時呈灰色，切開不變色。氣味與味道明顯呈麵粉味至小黃瓜味，老熟子實體有時略帶酸敗味。",
+      "sporePrint": "粉紅色至粉褐色。孢子呈五至七面角形，平滑，非類澱粉質，大小8–12 × 7–10 µm。",
+      "habitat": "於春季及初夏出菇，主要在4月至6月，偶見於3月或延續至7月，單生、群生或成弧形排列於土壤和草地中。生長於果園、庭園、公園、樹籬、牧草地及林緣，與木本薔薇科植物共生，包括山楂屬（Crataegus）、黑刺李、李樹與櫻桃等（Prunus）、蘋果屬（Malus）以及梨屬（Pyrus）。",
+      "uses": "在中歐與西歐部分地區經徹底煮熟後可食用，但其麵粉風味並非人人喜愛。生食有毒或具毒性疑慮，2004年土耳其曾有一宗腸胃道中毒事件被歸因於採自果園的子實體；由於極易與劇毒種類混淆，許多圖鑑均不建議食用。",
+      "confusion": "毒粉褶菌（Entoloma sinuatum）具劇毒，體型較大且粗壯，主要於夏至秋季生於櫟樹、山毛櫸與鵝耳櫪下的闊葉林中，且幼時菌褶帶黃色調。紅星絲蓋傘（Inosperma erubescens）具致命劇毒，亦於春季生於相似環境，但菌蓋呈圓錐形且放射狀開裂，無麵粉味，且菌蓋、菌褶與菌肉皆會變為磚紅色。Entoloma vernum有毒，體型較小而纖細，菌蓋呈較深的灰褐色，菌柄中空且色深，無麵粉味，主要生於林內。Entoloma rhodopolium有毒且較脆弱，於夏末至秋季生於闊葉林中，菌蓋平滑並帶不快氣味。白樁菇（Calocybe gambosa）可食，亦於春季出菇並具強烈麵粉味，但菌褶密集且始終維持白色至奶油色，孢子印為白色且孢子平滑呈橢圓形。生於薔薇科下的近緣春季種尚包括Entoloma sepium（菌蓋較淡，菌肉會變紅）以及Entoloma aprile（體型較小且脆弱，主要生於榆樹與鵝耳櫪下）。",
+      "notes": "與多數外生菌根真菌不同，其菌絲會穿透並大量破壞宿主細根細胞，使此共生關係帶有部分寄生性質；在核果類果園中，已有紀錄指出此根部交互作用可減輕真菌性根腐病造成的損害。歐洲偶爾可見罕見的淡灰色型零星出現。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.taicol.tw/v2/taxon?scientific_name=Entoloma%20clypeatum",
+        "https://api.gbif.org/v1/species/3345846/vernacularNames"
+      ],
+      "label": "晶蓋粉褶蕈"
+    },
+    "zh-hans": {
+      "description": "一种春季出菇的中等体型伞菌，单生或簇生于蔷薇科乔木和灌木下的土壤与草地中。它在欧洲各地广泛分布且十分常见，也见于北美洲和东亚，偏爱果园、公园、树篱、庭园以及开阔的林缘地带。",
+      "cap": "菌盖直径3–12 cm，偶尔可达15 cm；幼时呈钟形至圆锥状凸起，边缘内卷，很快展开为宽凸面或平展状，中央有明显、宽阔而圆钝的脐突，成熟后边缘呈波浪状、浅裂，常呈放射状开裂。表面平滑，具纤细的内生放射状纤维，吸湿性很强：湿润时呈深灰褐色至深褐色或赭褐色并略带油腻感，干燥后转为浅灰米色或白赭色，表面具丝绢光泽。",
+      "hymenium": "菌褶疏密适中、宽阔，直生至弯生，褶缘不齐、呈波浪状并具细齿；幼时近白色至浅灰色，随孢子成熟转为污肉粉红色至褐粉红色，不带黄色色调。担子具四孢，呈棍棒状，尺寸为30–55 × 10–20 µm；无囊状体。",
+      "stipe": "菌柄高4–12 cm、粗0.5–2 cm，偶尔高达15 cm；不规则圆柱形，常弯曲或略微扭转，近白色，表面具纵向浅褐色丝状纤维，碰触后有时略微泛黄。质地坚实，老熟后中央呈棉絮状填充，无菌环和菌托。",
+      "flesh": "菌肉在菌盖中坚实紧密，在菌柄中呈纤维质；白色，菌盖表皮正下方有薄层褐色，吸水后呈灰色，切开不变色。气味和味道明显带有面粉味至黄瓜味，老熟子实体有时略显哈喇味。",
+      "sporePrint": "粉红色至粉褐色。孢子呈五至七面角形，平滑，非淀粉质，大小为8–12 × 7–10 µm。",
+      "habitat": "春季至初夏出菇，主要在4月至6月，偶尔提前至3月或延续到7月，单生、群生或成弧形生于土壤和草地中。见于果园、庭园、公园、树篱、牧草地和林缘，与木本蔷薇科植物共生，包括山楂属（Crataegus）、黑刺李、李树和樱桃等（Prunus）、苹果属（Malus）以及梨属（Pyrus）。",
+      "uses": "在中欧和西欧部分地区经彻底烹煮后有人食用，不过其面粉风味并非人人接受。生食有毒或存在毒性疑虑，2004年土耳其曾发生一起胃肠中毒事件，被归因于采自果园的子实体；由于与剧毒种类混淆的风险很高，许多图鉴均建议不要食用。",
+      "confusion": "Entoloma sinuatum剧毒，个体更大更粗壮，主要在夏季至秋季生于栎树、水青冈和鹅耳枥下的阔叶林中，幼时菌褶略带黄色。Inosperma erubescens具致命毒性，同样在春季生于相似生境，但菌盖呈圆锥形且易放射状开裂，无面粉气味，菌盖、菌褶和菌肉均会变成砖红色。Entoloma vernum有毒，体型更小更纤细，菌盖呈更深的灰褐色，菌柄深色且中空，无面粉气味，主要生于林内。Entoloma rhodopolium有毒且质地较脆，夏末至秋季生于阔叶林中，菌盖平滑且有难闻气味。香杏丽蘑（Calocybe gambosa）可食，也在春季出菇并有浓烈面粉味，但菌褶致密且始终保持白色至奶油色，孢子印为白色，孢子平滑呈椭圆形。生于蔷薇科下的近缘春季物种还包括Entoloma sepium，其菌盖较浅且菌肉会染红；以及Entoloma aprile，体型更小且脆弱，主要生于榆树和鹅耳枥下。",
+      "notes": "与大多数外生菌根真菌不同，其菌丝会侵入并大量破坏宿主细根细胞，使这种共生关系带有部分寄生特征；在核果类果园中，这种根部互作被观察到可减轻真菌性根腐病造成的危害。欧洲偶尔还会零星出现一种罕见的浅灰色型。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus clypeatus",
+      "author": "L.",
+      "year": 1753,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Amanita clypeata",
+      "author": "(L.) Roussel",
+      "year": 1796,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Rhodophyllus clypeatus",
+      "author": "(L.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Hyporrhodius clypeatus",
+      "author": "(L.) J. Schröt.",
+      "year": 1889,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus fertilis",
+      "author": "Pers.",
+      "year": 1801,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Entoloma fertile",
+      "author": "(Pers.) Sacc.",
+      "year": 1887,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus prunarii",
+      "author": "Schulzer",
+      "year": 1879,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 334,
+  "citation": "Führ. Pilzk. (Zerbst): 98 (1871)"
+},
+{
+  "name": "Xerocomellus chrysenteron",
+  "author": "(Bull.) Šutara",
+  "family": "Boletaceae",
+  "genus": "Xerocomellus",
+  "order": "Boletales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Boletales",
+    "Boletaceae",
+    "Xerocomellus"
+  ],
+  "summary": [
+    "Boletales",
+    "Boletaceae",
+    "Xerocomellus"
+  ],
+  "edibility": "edible",
+  "hymenium": "tubes",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "yellow",
+    "red"
+  ],
+  "capFrom": 3.0,
+  "capTo": 10.0,
+  "stipeHeightFrom": 3.0,
+  "stipeHeightTo": 10.0,
+  "stipeThickFrom": 0.5,
+  "stipeThickTo": 2.0,
+  "fruitingFrom": 6,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "hřib žlutomasý",
+    "da": "rødsprukken rørhat",
+    "de": "Gemeiner Rotfußröhrling",
+    "en": "red cracking bolete",
+    "es": "boleto de carne amarilla",
+    "et": "punajalg-sametpuravik",
+    "fi": "rusoruututatti",
+    "fr": "bolet à chair jaune",
+    "he": "לבדית זהובת בשר",
+    "hu": "aranytinóru",
+    "it": "porcino dorato",
+    "ja": "キッコウアワタケ",
+    "ko": "해그물버섯",
+    "lt": "auksakotis aksombaravykis",
+    "lv": "raibā samtbeka",
+    "nl": "roodsteelfluweelboleet",
+    "no": "ruterørsopp",
+    "pl": "suchogrzybek złotopory",
+    "ro": "hrib de mușchi",
+    "ru": "моховик трещиноватый",
+    "sk": "suchohríb žltomäsový",
+    "sl": "rdečebetni polstenec",
+    "sv": "rutsopp",
+    "uk": "моховик тріщинуватий",
+    "zh": "光柄絨蓋牛肝菌",
+    "zh-hans": "红小绒盖牛肝菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "suchohřib žlutomasý",
+      "babka"
+    ],
+    "da": [],
+    "de": [
+      "Rotfußröhrling",
+      "Echter Rotfußröhrling"
+    ],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [
+      "ruututatti"
+    ],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "arany tinóru"
+    ],
+    "id": [],
+    "it": [
+      "boleto dorato"
+    ],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "auksakotis švelniabaravykis"
+    ],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "podgrzybek złotopory",
+      "borowik złotawy"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "моховик желтомясый"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "紅絨蓋牛肝菌"
+    ],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=511893",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=511893",
+      "https://www.gbif.org/species/2519413",
+      "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+      "https://www.wikidata.org/wiki/Q254161",
+      "https://en.wikipedia.org/wiki/Xerocomellus_chrysenteron",
+      "https://www.first-nature.com/fungi/xerocomellus-chrysenteron.php",
+      "https://boletales.com/genera/xerocomus/x-chrysenteron/",
+      "https://www.myko.cz/myko-atlas/Xerocomellus-chrysenteron/",
+      "https://botany.cz/cs/xerocomellus-chrysenteron/",
+      "https://sk.wikipedia.org/wiki/Suchohr%C3%ADb_%C5%BEltom%C3%A4sov%C3%BD",
+      "https://www.inaturalist.org/taxa/438013"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Xerocomellus-chrysenteron/",
+      "https://botany.cz/cs/xerocomellus-chrysenteron/",
+      "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+      "https://www.wikidata.org/wiki/Q254161",
+      "https://www.gbif.org/species/2519413"
+    ],
+    "da": [
+      "https://www.gbif.org/species/2519413",
+      "https://www.inaturalist.org/taxa/438013"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Gemeiner_Rotfu%C3%9Fr%C3%B6hrling",
+      "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+      "https://www.gbif.org/species/2519413",
+      "https://www.wikidata.org/wiki/Q254161"
+    ],
+    "es": [
+      "https://www.gbif.org/species/2519413",
+      "https://www.inaturalist.org/taxa/438013"
+    ],
+    "et": [
+      "https://et.wikipedia.org/wiki/Punajalg-sametpuravik",
+      "https://www.gbif.org/species/2519413",
+      "https://www.inaturalist.org/taxa/438013"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Rusoruututatti",
+      "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+      "https://www.gbif.org/species/2519413"
+    ],
+    "fr": [
+      "https://fr.wikipedia.org/wiki/Bolet_%C3%A0_chair_jaune",
+      "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+      "https://www.gbif.org/species/2519413"
+    ],
+    "he": [
+      "https://www.gbif.org/species/2519413",
+      "https://www.inaturalist.org/taxa/438013"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Arany_tin%C3%B3ru",
+      "https://www.gbif.org/species/2519413",
+      "https://www.wikidata.org/wiki/Q254161"
+    ],
+    "id": [],
+    "it": [
+      "https://www.gbif.org/species/2519413",
+      "https://www.inaturalist.org/taxa/438013"
+    ],
+    "ja": [
+      "https://www.gbif.org/species/2519413",
+      "https://www.inaturalist.org/taxa/438013"
+    ],
+    "ko": [
+      "https://www.gbif.org/species/2519413",
+      "https://www.inaturalist.org/taxa/438013"
+    ],
+    "lt": [
+      "https://lt.wikipedia.org/wiki/Auksakotis_aksombaravykis",
+      "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+      "https://www.gbif.org/species/2519413",
+      "https://www.inaturalist.org/taxa/438013"
+    ],
+    "lv": [
+      "https://lv.wikipedia.org/wiki/Raib%C4%81_samtbeka",
+      "https://www.gbif.org/species/2519413",
+      "https://www.inaturalist.org/taxa/438013"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Roodsteelfluweelboleet",
+      "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+      "https://www.gbif.org/species/2519413"
+    ],
+    "no": [
+      "https://no.wikipedia.org/wiki/Ruter%C3%B8rsopp",
+      "https://www.gbif.org/species/2519413",
+      "https://www.wikidata.org/wiki/Q254161"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Suchogrzybek_z%C5%82otopory",
+      "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+      "https://www.gbif.org/species/2519413",
+      "https://www.wikidata.org/wiki/Q254161"
+    ],
+    "pt": [],
+    "ro": [
+      "https://www.wikidata.org/wiki/Q254161"
+    ],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%85%D0%BE%D0%B2%D0%B8%D0%BA_%D1%82%D1%80%D0%B5%D1%89%D0%B8%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D1%8B%D0%B9",
+      "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+      "https://www.gbif.org/species/2519413"
+    ],
+    "sk": [
+      "https://sk.wikipedia.org/wiki/Suchohr%C3%ADb_%C5%BEltom%C3%A4sov%C3%BD",
+      "https://botany.cz/cs/xerocomellus-chrysenteron/",
+      "https://www.gbif.org/species/2519413",
+      "https://www.inaturalist.org/taxa/438013"
+    ],
+    "sl": [
+      "https://sl.wikipedia.org/wiki/Rde%C4%8Debetni_polstenec",
+      "https://www.gbif.org/species/2519413",
+      "https://www.inaturalist.org/taxa/438013"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Rutsopp",
+      "https://www.gbif.org/species/2519413",
+      "https://www.inaturalist.org/taxa/438013"
+    ],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%85%D0%BE%D0%B2%D0%B8%D0%BA_%D1%82%D1%80%D1%96%D1%89%D0%B8%D0%BD%D1%83%D0%B2%D0%B0%D1%82%D0%B8%D0%B9",
+      "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+      "https://www.gbif.org/species/2519413"
+    ],
+    "zh": [
+      "https://zh.wikipedia.org/wiki/%E7%BA%A2%E7%BB%92%E7%9B%96%E7%89%9B%E8%82%9D%E8%8F%8C",
+      "https://www.wikidata.org/wiki/Q254161",
+      "https://www.gbif.org/species/2519413",
+      "https://www.inaturalist.org/taxa/438013"
+    ],
+    "zh-hans": [
+      "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/201805/W020180926382629921552.pdf"
+    ]
+  },
+  "added": "2026-12-10",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron_1.webp",
+      "author": "nbasargin",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/139032907"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron_2.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/303099737"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron_3.webp",
+      "author": "Petr Harant",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/320143436"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron_4.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/135886375"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron_5.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/135886375"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron@1600.webp",
+      "basedOn": [],
+      "existingMark": "Generated by Gemini using ingest/data/background.webp in the style of Giacomo Bresadola's Iconographia Mycologica per mushroom-plate-prompt skill, with a discreet cursive 'Gemini' signature in the bottom-right corner."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron_1.webp",
+      "author": "nbasargin",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/139032907"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron_2.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/303099737"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron_3.webp",
+      "author": "Petr Harant",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/320143436"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron_4.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/135886375"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Boletales/Boletaceae/Xerocomellus_chrysenteron/Xerocomellus_chrysenteron_5.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/135886375"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر مسامي خارجي الجذور الفطرية صغير إلى متوسط الحجم ينمو منفرداً أو في مجموعات صغيرة على التربة في الغابات عريضة الأوراق والمختلطة والصنوبرية وكذلك في المتنزهات. واسع الانتشار في أنحاء أوروبا وسُجِّل في أجزاء من أمريكا الشمالية وتايوان، كما أُدخل إلى نيوزيلندا تحت الأشجار النفضية.",
+      "cap": "بعرض 3–10 سم (وأحياناً حتى 12–13 سم)، نصف كروي في الصغر ثم محدب ويصبح مسطحاً مع التقدم في العمر. السطح الجاف المخملي مغري أو بني رمادي أو بني زيتوني أو بني متوسط إلى داكن، وغالباً ما يبهت عند النضج أو في الطقس الجاف ويتشقق إلى رقع مضلعة غير منتظمة تكشف طبقة رقيقة وردية إلى حمراء نبيذية تحت القشرة وأحياناً على الحافة.",
+      "hymenium": "الأنابيب صفراء ليمونية باهتة إلى زاهية في البداية، وتتحول مع العمر إلى أصفر مخضر ثم أصفر زيتوني باهت، ولا تنفصل بسهولة عن بعضها. المسام من اللون نفسه، كبيرة نسبياً ومضلعة، وتزرقّ ببطء إلى أزرق مخضر عند اللمس أو الإصابة.",
+      "stipe": "بارتفاع 3–10 سم (وأحياناً حتى 11–13 سم) وسماكة 0.5–2 سم، أسطواني وصلب، غالباً ما يكون مقوساً قليلاً ومستدقاً باعتدال نحو القاعدة، بلا حلقة ولا شبكة. أصفر زاهٍ عند القمة، وتغطيه نحو الأسفل ألياف دقيقة أو حبيبات حمراء مرجانية إلى نبيذية تزرقّ بالضغط وتبهت مع العمر، مع غزل فطري مبيض إلى مصفر عند القاعدة.",
+      "flesh": "طري ورقيق في القبعة، مبيض إلى أصفر شاحب، مع نطاق رقيق واضح أحمر وردي إلى نبيذي مباشرة تحت قشرة القبعة؛ أصفر شاحب إلى كريمي في أعلى الساق ويتدرج إلى بني محمر أو أحمر نبيذي في قاعدة الساق. لا يزرقّ اللحم المكشوف إلا قليلاً، أساساً فوق الأنابيب، وقد يحمر لاحقاً. الرائحة خفيفة فطرية والطعم لطيف غير مميز.",
+      "sporePrint": "بني زيتوني إلى أصفر زيتوني. الأبواغ القاعدية مغزلية ضيقة إلى شبه مغزلية، ملساء، بنية مغرية، قياسها 11–17 × 4–6.5 ميكرومتر (وغالباً 12–15 × 4–6 ميكرومتر).",
+      "habitat": "يعيش في تكافل خارجي مع كل من الصنوبريات، ولا سيما التنوب (Picea)، والأشجار عريضة الأوراق مثل الزان (Fagus)، على تربة جيدة الصرف من السهول إلى الجبال في الغابات والمتنزهات والممرات المشجرة. يثمر من يونيو (وأحياناً مايو) إلى نوفمبر، وبأكبر وفرة من أغسطس طوال الخريف.",
+      "uses": "صالح للأكل بعد الطهي الجيد، والأفضل جمع الثمار الفتية المتماسكة للأطباق المختلطة. ينهرس اللحم الطري بسهولة أثناء النقل ويفسد سريعاً وكثيراً ما يصبح مائياً أو لزجاً عند الطهي؛ والقبعات الناضجة باهتة الطعم وغالباً ما تكون مصابة بيرقات الحشرات، لذا يُنصح بإزالة طبقة المسام بعد الجمع وعادةً لا ينجح التجفيف. الثمار المصابة بعفن Hypomyces chrysospermus سامة ويجب التخلص منها.",
+      "confusion": "يمتاز Xerocomellus cisalpinus بأبواغ مخططة بدقة وازرقاق أزرق داكن أقوى في لحم أسفل الساق عند القطع أو اللمس، ويفضل الغابات عريضة الأوراق الأدفأ. يفتقر Xerocomellus porosporus إلى الدرجات المحمرة في شقوق القبعة وعلى الساق، وأبواغه مقطوعة الطرف. يمتلك Xerocomellus pruinatus قبعة أغمق نادراً ما تتشقق ولحماً أصفر أزهى يزرقّ ببطء وأبواغاً مخططة. أما Xerocomus subtomentosus فأكثر متانة بقبعة لا تتشقق أو تتشقق بلون زيتوني ومسام أوسع نادراً ما تزرقّ. ويُظهر كل من Hortiboletus rubellus وHortiboletus engelii نقاطاً برتقالية محمرة واضحة في لحم قاعدة الساق. ويُفصل Xerocomellus truncatus في أمريكا الشمالية مجهرياً بأبواغه مقطوعة الطرف. قد تشبه الثمار الفتية ذات القبعة الداكنة نوع Imleria badia الذي يملك لحماً أسمك وأصلب بلا شقوق حمراء. ولنوع Pseudoboletus parasiticus ساق صفراء بلا ألياف حمراء وينمو حصراً على Scleroderma citrinum.",
+      "notes": "بسبب التداخل الشديد في الصفات العيانية مثل تشقق القبعة ولونها بين الأنواع المتقاربة، يتطلب التحديد الموثوق غالباً فحصاً مجهرياً للأبواغ الملساء غير مقطوعة الطرف وخيوط قشرة القبعة؛ وكثير من السجلات القديمة للانتشار تعود فعلياً إلى أنواع قريبة مثل Xerocomellus cisalpinus. وكثيراً ما يستعمر العفن الطفيلي الذهبي Hypomyces chrysospermus الأجسام الثمرية فيغطي المسام بمسحوق أبيض ثم أصفر ويجعل العينات المصابة غير آمنة للأكل.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Малка до средно голяма ектомикоризна тръбеста гъба, растяща поединично или на малки групи върху почва в широколистни, смесени и иглолистни гори, както и в паркове. Широко разпространена е в Европа, установена е в части от Северна Америка и в Тайван и е пренесена и в Нова Зеландия под широколистни дървета.",
+      "cap": "Широка 3–10 cm (понякога до 12–13 cm), млада полусферична, по-късно изпъкнала и накрая плоска с възрастта. Сухата, кадифена повърхност е охрена, сиво-кафява, маслиненокафява или средно до тъмнокафява; при узряване или сухо време често избледнява и се напуква на неправилни многоъгълни плочки, разкривайки в пукнатините, а понякога и по ръба, тънък розов до виненочервен слой под кожицата.",
+      "hymenium": "Тръбичките са отначало бледо до ярко лимоненожълти, с възрастта стават зеленикавожълти до мръсно маслиненожълти и не се отделят лесно една от друга. Порите са едноцветни с тях, сравнително едри и ъгловати, като при допир или нараняване бавно посиняват в зеленикавосиньо.",
+      "stipe": "Високо 3–10 cm (понякога до 11–13 cm) и дебело 0,5–2 cm, цилиндрично, плътно, често леко извито и умерено стеснено към основата, без пръстен и мрежа. При върха е ярко жълто, а надолу е покрито с фини кораловочервени до виненочервени влакънца или зрънца, които посиняват при натиск и избледняват с възрастта; в основата има белезникав до жълтеникав мицел.",
+      "flesh": "В шапката меко и тънко, белезникаво до бледожълтеникаво, с ясна тънка розовочервена до виненочервена ивица непосредствено под кожицата; в горната част на пънчето бледожълто до кремаво, а към основата червеникавокафяво или виненочервено. При разрязване посинява само слабо, главно над тръбичките, а по-късно може да порозовее. Миризмата е слаба, гъбна; вкусът е мек и неизразителен.",
+      "sporePrint": "Маслиненокафяв до маслиненожълт. Базидиоспорите са тясно вретеновидни до почти вретеновидни, гладки, охренокафяви, с размери 11–17 × 4–6,5 µm (обикновено 12–15 × 4–6 µm).",
+      "habitat": "Ектомикоризна както с иглолистни дървета, особено смърч (Picea), така и с широколистни като бук (Fagus), върху добре дренирани почви от равнините до планините в гори, паркове и алеи. Плододава от юни (понякога май) до ноември, най-обилно от август през есента.",
+      "uses": "Ядлива след старателна термична обработка; най-подходящи за смесени ястия са младите и твърди плодни тела. Мекото месо лесно се смачква при пренасяне, разваля се бързо и при готвене често става воднисто или слузесто; старите шапки са безвкусни и често червиви, затова се препоръчва премахване на тръбестия слой след бране, а сушенето обикновено не е сполучливо. Плодните тела, нападнати от плесента Hypomyces chrysospermus, са отровни и трябва да се изхвърлят.",
+      "confusion": "Xerocomellus cisalpinus има фино набраздени спори, по-силно тъмносиньо посиняване на месото в долната част на пънчето при разрез или допир и предпочита по-топли широколистни гори. Xerocomellus porosporus няма червеникави оттенъци в пукнатините на шапката и по пънчето и има отсечени спори. Xerocomellus pruinatus има по-тъмна шапка, която рядко се напуква, по-ярко жълто бавно посиняващо месо и набраздени спори. Xerocomus subtomentosus е по-едър, с ненапукваща се или маслинено напукваща се шапка и по-широки пори, които рядко посиняват. Hortiboletus rubellus и Hortiboletus engelii показват ясни оранжевочервени точки в месото при основата на пънчето. Северноамериканският Xerocomellus truncatus се отличава микроскопски по отсечените спори. Младите тъмношапчести плодни тела могат да напомнят Imleria badia, която има по-дебело, по-твърдо месо и няма червени пукнатини по шапката. Pseudoboletus parasiticus има жълто пънче без червени влакънца и расте изключително върху Scleroderma citrinum.",
+      "notes": "Тъй като макроскопските белези като напукването и цвета на шапката силно се припокриват между близкородствени видове, надеждното определяне често изисква микроскопско изследване на гладките неотсечени спори и хифите на кожицата на шапката; много по-стари данни за разпространение всъщност се отнасят до сродни видове като Xerocomellus cisalpinus. Плодните тела често се колонизират от златистата паразитна плесен Hypomyces chrysospermus, която покрива порите с бял, а после жълт прах и прави засегнатите екземпляри опасни за консумация.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Menší až středně velká ektomykorhizní hřibovitá houba rostoucí jednotlivě nebo v menších skupinách na půdě v listnatých, smíšených i jehličnatých lesích a v parcích. Je široce rozšířena v Evropě, zaznamenána v částech Severní Ameriky a na Tchaj-wanu a zavlečena byla i na Nový Zéland pod listnaté stromy.",
+      "cap": "Široký 3–10 cm (ojediněle až 12–13 cm), v mládí polokulovitý, později vyklenutý a ve stáří plochý. Suchý, sametový povrch je okrový, šedohnědý, olivově hnědý až středně či tmavě hnědý; za zralosti nebo za sucha často bledne a políčkovitě rozpukává do nepravidelných mnohoúhelníkových políček, přičemž v prasklinách a někdy i při okraji prosvítá tenká růžová až vínově červená vrstva pod pokožkou.",
+      "hymenium": "Rourky jsou zpočátku bledě až jasně citronově žluté, stářím zelenožluté až špinavě olivově žluté a nedají se od sebe snadno oddělit. Póry jsou stejně zbarvené, poměrně velké a hranaté, po otlačení nebo poranění pomalu modrozelenají.",
+      "stipe": "Vysoký 3–10 cm (ojediněle až 11–13 cm) a 0,5–2 cm tlustý, válcovitý, plný, často mírně prohnutý a k bázi lehce zúžený, bez prstenu i bez síťky. U vrcholu je jasně žlutý, směrem dolů přechází do jemných korálově červených až vínově červených vláken či šupinek, které po otlačení modrají a stářím blednou; na bázi bývá bělavé až nažloutlé mycelium.",
+      "flesh": "V klobouku měkká a tenká, bělavá až světle nažloutlá, s výraznou tenkou růžovočervenou až vínově červenou vrstvičkou těsně pod pokožkou; v horní části třeně světle žlutá až krémová, v dolní části třeně červenohnědá až vínově červená. Na řezu modrá jen slabě, především nad rourkami, a později může červenat. Vůně je slabě houbová, chuť mírná a nevýrazná.",
+      "sporePrint": "Olivově hnědý až olivově žlutý. Bazidiospory jsou úzce vřetenovité až téměř vřetenovité, hladké, okrově hnědé, o rozměrech 11–17 × 4–6,5 µm (obvykle 12–15 × 4–6 µm).",
+      "habitat": "Ektomykorhizní s jehličnany, zejména se smrkem (Picea), i s listnáči, jako je buk (Fagus); vyskytuje se na dobře odvodněných půdách od nížin do hor v lesích, parcích a stromořadích. Plodí od června (ojediněle od května) do listopadu, nejhojněji od srpna do podzimu.",
+      "uses": "Jedlá po důkladném tepelném zpracování; nejvhodnější jsou mladé a pevné plodnice do směsí. Měkká dužnina se při přepravě snadno otlačí, rychle podléhá rozkladu a při vaření často vodnatí či slizovatí; starší klobouky jsou nevýrazné chuti a bývají silně červivé, proto se po sběru doporučuje odstranit rourky a sušení bývá neuspokojivé. Plodnice napadené plísní Hypomyces chrysospermus jsou jedovaté a nesmějí se konzumovat.",
+      "confusion": "Xerocomellus cisalpinus má jemně rýhované výtrusy, výraznější tmavomodré zabarvení dužniny v dolní části třeně na řezu či po otlačení a upřednostňuje teplejší listnaté lesy. Xerocomellus porosporus postrádá červené odstíny v prasklinách klobouku i na třeni a má uťaté výtrusy. Xerocomellus pruinatus má tmavší, jen zřídka rozpukávající klobouk, jasněji žlutou, pomalu modrající dužninu a rýhované výtrusy. Xerocomus subtomentosus je mohutnější, s nerozpukávajícím nebo olivově rozpukávajícím kloboukem a širšími póry, které modrají zřídka. Hortiboletus rubellus a Hortiboletus engelii mají v dužnině na bázi třeně zřetelné oranžovočervené tečky. Severoamerický Xerocomellus truncatus se mikroskopicky odlišuje uťatými výtrusy. Mladé tmavoklobouké plodnice mohou připomínat Imleria badia, která má silnější, pevnější dužninu a nemá červené praskliny na klobouku. Pseudoboletus parasiticus má žlutý třeň bez červených vláken a roste výhradně na Scleroderma citrinum.",
+      "notes": "Protože se makroskopické znaky, jako je rozpukávání a zbarvení klobouku, mezi blízce příbuznými druhy silně překrývají, vyžaduje spolehlivé určení často mikroskopickou kontrolu hladkých, neuťatých výtrusů a hyf pokožky klobouku; řada starších údajů o rozšíření ve skutečnosti patří příbuzným druhům, například Xerocomellus cisalpinus. Plodnice bývají často napadeny parazitickou houbou Hypomyces chrysospermus, která pokrývá póry nejprve bílým a poté žlutým povlakem a činí napadené kusy nevhodnými ke konzumaci.",
+      "names": [
+        "suchohřib žlutomasý",
+        "babka"
+      ],
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Xerocomellus-chrysenteron/",
+        "https://botany.cz/cs/xerocomellus-chrysenteron/",
+        "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+        "https://www.wikidata.org/wiki/Q254161",
+        "https://www.gbif.org/species/2519413"
+      ],
+      "label": "hřib žlutomasý"
+    },
+    "da": {
+      "description": "En lille til mellemstor ektomykorrhiza-rørhat, der vokser enkeltvis eller i små grupper på jorden i løv-, blandings- og nåleskove samt i parker. Udbredt i hele Europa og registreret i dele af Nordamerika og Taiwan, og desuden indført til New Zealand under løvtræer.",
+      "cap": "3–10 cm bred (lejlighedsvis op til 12–13 cm), halvkugleformet som ung, senere hvælvet og til sidst flad med alderen. Den tørre, fløjlsagtige overflade er okkerfarvet, gråbrun, olivenbrun eller mellem- til mørkebrun; med alderen eller i tørt vejr blegner den ofte og sprækker op i uregelmæssige mangekantede felter, så et tyndt rosa til vinrødt lag under hathuden og undertiden langs randen bliver synligt.",
+      "hymenium": "Rørene er først blegt til klart citrongule, senere grøngule til snavset olivengule og lader sig ikke let skille fra hinanden. Porerne har samme farve, er ret store og kantede og anløber langsomt grønblåt ved berøring eller beskadigelse.",
+      "stipe": "3–10 cm høj (lejlighedsvis op til 11–13 cm) og 0,5–2 cm tyk, cylindrisk, kompakt, ofte let krum og moderat tilspidset mod basis, uden ring eller netværk. Klart gul ved toppen og nedefter beklædt med fine koral- til vinrøde fibre eller korn, som anløber blåligt ved tryk og blegner med alderen; med hvidligt til gulligt mycelium ved basis.",
+      "flesh": "Blødt og tyndt i hatten, hvidligt til blegt gulligt, med en tydelig tynd rosarød til vinrød zone lige under hathuden; blegt gult til cremefarvet i den øvre stok og rødbrunt til vinrødt mod stokbasis. Kødet anløber kun svagt blåligt ved gennemskæring, især over rørene, og kan senere rødme. Lugten er svagt svampeagtig; smagen er mild og ukarakteristisk.",
+      "sporePrint": "Olivenbrunt til olivengult. Basidiosporerne er smalt tenformede til næsten tenformede, glatte, okkerbrune og måler 11–17 × 4–6,5 µm (almindeligvis 12–15 × 4–6 µm).",
+      "habitat": "Ektomykorrhiza med både nåletræer, især gran (Picea), og løvtræer som bøg (Fagus), på veldrænet jord fra lavland til bjerge i skove, parker og alléer. Frugtificerer fra juni (lejlighedsvis maj) til november, rigeligst fra august gennem efteråret.",
+      "uses": "Spiselig efter grundig tilberedning; unge og faste frugtlegemer egner sig bedst til blandede retter. Det bløde kød klemmes let under transport, fordærver hurtigt og bliver ofte vandet eller slimet ved tilberedning; ældre hatte er smagsløse og ofte stærkt angrebet af insektlarver, så det anbefales at fjerne rørlaget efter plukning, og tørring er normalt utilfredsstillende. Frugtlegemer angrebet af Hypomyces chrysospermus er giftige og skal kasseres.",
+      "confusion": "Xerocomellus cisalpinus har fint stribede sporer, stærkere mørkeblå farvning i det nedre stokkød ved snit eller tryk og foretrækker varmere løvskove. Xerocomellus porosporus mangler rødlige toner i hatsprækkerne og på stokken og har afstudsede sporer. Xerocomellus pruinatus har en mørkere hat, der sjældent sprækker, kraftigere gult kød, der blåner langsomt, og stribede sporer. Xerocomus subtomentosus er kraftigere med en ikke-sprækkende eller olivensprækkende hat og bredere porer, der sjældent blåner. Hortiboletus rubellus og Hortiboletus engelii har tydelige orangerøde prikker i kødet ved stokbasis. Nordamerikanske Xerocomellus truncatus adskilles mikroskopisk på sine afstudsede sporer. Unge mørkhattede frugtlegemer kan ligne Imleria badia, som har tykkere, fastere kød og mangler røde hatsprækker. Pseudoboletus parasiticus har gul stok uden røde fibre og vokser udelukkende på Scleroderma citrinum.",
+      "notes": "Da makroskopiske kendetegn som hatsprækker og farve overlapper kraftigt mellem nærtstående rørhatte, kræver sikker bestemmelse ofte mikroskopisk undersøgelse af de glatte, ikke-afstudsede sporer og hathudens hyfer; mange ældre udbredelsesfund vedrører faktisk nærtstående arter som Xerocomellus cisalpinus. Frugtlegemerne angribes hyppigt af den gyldne snyltesvamp Hypomyces chrysospermus, der dækker porerne med først hvidt og siden gult pulver og gør angrebne eksemplarer usikre at spise.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2519413",
+        "https://www.inaturalist.org/taxa/438013"
+      ],
+      "label": "rødsprukken rørhat"
+    },
+    "de": {
+      "description": "Ein kleiner bis mittelgroßer Ektomykorrhiza-Röhrling, der einzeln oder in kleinen Gruppen auf dem Boden in Laub-, Misch- und Nadelwäldern sowie in Parks wächst. Er ist in ganz Europa weit verbreitet, in Teilen Nordamerikas und in Taiwan nachgewiesen und wurde auch unter Laubbäumen nach Neuseeland eingeschleppt.",
+      "cap": "3–10 cm breit (gelegentlich bis 12–13 cm), jung halbkugelig, später gewölbt und im Alter verflacht. Die trockene, samtige Oberfläche ist ockerfarben, graubraun, olivbraun oder mittel- bis dunkelbraun, blasst im Alter oder bei Trockenheit oft aus und reißt in unregelmäßige vieleckige Felder auf, wodurch in den Rissen und zuweilen am Rand eine dünne rosa bis weinrote Schicht unter der Huthaut sichtbar wird.",
+      "hymenium": "Die Röhren sind zunächst blass- bis lebhaft zitronengelb, werden im Alter grünlichgelb bis schmutzig olivgelb und lassen sich kaum voneinander trennen. Die gleichfarbigen, verhältnismäßig großen und eckigen Poren verfärben sich bei Berührung oder Verletzung langsam grünlichblau.",
+      "stipe": "3–10 cm hoch (gelegentlich bis 11–13 cm) und 0,5–2 cm dick, zylindrisch, voll, oft leicht gebogen und zur Basis hin mäßig verjüngt, ohne Ring und ohne Netzzeichnung. An der Spitze leuchtend gelb, ist er abwärts mit feinen korallen- bis weinroten Fasern oder Körnchen überzogen, die auf Druck blauen und im Alter verblassen; an der Basis sitzt weißliches bis gelbliches Myzel.",
+      "flesh": "Im Hut weich und dünn, weißlich bis blassgelblich, mit einer deutlichen dünnen rosa- bis weinroten Zone unmittelbar unter der Huthaut; in der oberen Stielhälfte blassgelb bis cremefarben, zur Stielbasis hin rotbraun oder weinrot. Im Anschnitt blaut das Fleisch nur schwach, vor allem über den Röhren, und kann später röten. Der Geruch ist schwach pilzartig, der Geschmack mild und unauffällig.",
+      "sporePrint": "Olivbraun bis olivgelb. Die Basidiosporen sind schmal spindelig bis fast spindelig, glatt, ockerbraun und messen 11–17 × 4–6,5 µm (meist 12–15 × 4–6 µm).",
+      "habitat": "Ektomykorrhizapartner sowohl von Nadelbäumen, besonders Fichte (Picea), als auch von Laubbäumen wie Buche (Fagus), auf gut durchlässigen Böden vom Tiefland bis ins Gebirge in Wäldern, Parks und Alleen. Fruchtkörper erscheinen von Juni (gelegentlich Mai) bis November, am reichlichsten von August über den Herbst.",
+      "uses": "Nach gründlichem Durchgaren essbar; am besten eignen sich junge, feste Fruchtkörper für Mischgerichte. Das weiche Fleisch wird beim Transport leicht gedrückt, verdirbt rasch und wird beim Kochen oft wässrig oder schleimig; ältere Hüte sind fade und häufig stark madig, weshalb das Entfernen der Röhrenschicht nach dem Sammeln empfohlen wird und das Trocknen meist unbefriedigend bleibt. Von Hypomyces chrysospermus befallene Fruchtkörper sind giftig und müssen verworfen werden.",
+      "confusion": "Xerocomellus cisalpinus hat fein längsstreifige Sporen, ein deutlich stärkeres dunkelblaues Blauen im unteren Stielfleisch bei Schnitt oder Druck und bevorzugt wärmere Laubwälder. Xerocomellus porosporus fehlen rötliche Töne in den Hutrissen und am Stiel, zudem besitzt er abgestutzte Sporen. Xerocomellus pruinatus hat einen dunkleren, selten aufreißenden Hut, kräftiger gelbes, langsam blauendes Fleisch und streifige Sporen. Xerocomus subtomentosus ist kräftiger gebaut, mit nicht oder oliv aufreißendem Hut und weiteren, selten blauenden Poren. Hortiboletus rubellus und Hortiboletus engelii zeigen deutliche orangerote Pünktchen im Fleisch der Stielbasis. Der nordamerikanische Xerocomellus truncatus unterscheidet sich mikroskopisch durch abgestutzte Sporen. Junge, dunkel hütige Fruchtkörper können Imleria badia ähneln, die jedoch dickeres, festeres Fleisch und keine roten Hutrisse besitzt. Pseudoboletus parasiticus hat einen gelben Stiel ohne rote Fasern und wächst ausschließlich auf Scleroderma citrinum.",
+      "notes": "Da makroskopische Merkmale wie das Aufreißen und die Färbung des Hutes zwischen nahe verwandten Röhrlingen stark ineinander übergehen, erfordert eine sichere Bestimmung oft die mikroskopische Prüfung der glatten, nicht abgestutzten Sporen und der Huthauthyphen; viele ältere Verbreitungsangaben beziehen sich tatsächlich auf verwandte Arten wie Xerocomellus cisalpinus. Die Fruchtkörper werden häufig vom parasitischen Goldschimmel Hypomyces chrysospermus befallen, der die Poren zunächst weiß und dann gelb überzieht und befallene Exemplare ungenießbar und gefährlich macht.",
+      "names": [
+        "Rotfußröhrling",
+        "Echter Rotfußröhrling"
+      ],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Gemeiner_Rotfu%C3%9Fr%C3%B6hrling",
+        "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+        "https://www.gbif.org/species/2519413",
+        "https://www.wikidata.org/wiki/Q254161"
+      ],
+      "label": "Gemeiner Rotfußröhrling"
+    },
+    "en": {
+      "description": "A small to medium-sized ectomycorrhizal bolete growing singly or in small groups on soil in broadleaf, mixed, and coniferous woodlands, as well as parks. Widespread across Europe and recorded in parts of North America and Taiwan, it has also been introduced to New Zealand under deciduous trees.",
+      "cap": "3–10 cm wide (occasionally to 12–13 cm), hemispherical when young, becoming convex and finally flattened in age. The dry, velvety surface is ochraceous, grey-brown, olive-brown, or medium to dark brown, often paling and cracking into irregular polygonal patches in mature or dry weather, revealing a thin pinkish to wine-red layer beneath the skin and sometimes along the margin.",
+      "hymenium": "Tubes are pale to bright lemon-yellow at first, becoming greenish-yellow to dirty olive-yellow with age, not easily separable from one another. Pores are concolorous, relatively large and angular, bruising slowly greenish-blue when handled or injured.",
+      "stipe": "3–10 cm tall (occasionally to 11–13 cm) and 0.5–2 cm thick, cylindrical, solid, often slightly curved and tapering modestly toward the base, without a ring or netting. Bright yellow at the apex, it becomes flushed downward with fine coral-red to wine-red fibrils or granules that bruise bluish and discolour with age, with whitish to yellowish mycelium at the base.",
+      "flesh": "Soft and thin in the cap, whitish to pale yellowish, with a distinct thin pinkish-red to wine-red zone immediately beneath the cap skin; pale yellow to cream in the upper stipe, grading to reddish-brown or vinaceous-red in the lower stipe base. Exposed flesh bruises only slightly bluish, mainly above the tubes, and may later turn reddish. Odour is faint and mushroomy; taste is mild and undistinctive.",
+      "sporePrint": "Olive-brown to olive-yellow. Basidiospores are narrowly fusiform to subfusiform, smooth, ochraceous-brown, measuring 11–17 × 4–6.5 µm (commonly 12–15 × 4–6 µm).",
+      "habitat": "Ectomycorrhizal with both conifers, especially spruce (Picea), and broadleaf trees such as beech (Fagus), occurring on well-drained soils from lowlands to mountains in forests, parks, and tree-lined avenues. Fruits from June (occasionally May) to November, most abundantly from August through autumn.",
+      "uses": "Edible when thoroughly cooked, best collected young and firm for mixed dishes. The soft flesh bruises easily in transit, decays rapidly, and often becomes waterlogged or slimy on cooking; mature caps are bland and frequently riddled with insect larvae, so removing the pore layer after picking is recommended and drying is generally unsatisfactory. Fruit bodies parasitized by Hypomyces chrysospermus are toxic and must be discarded.",
+      "confusion": "Xerocomellus cisalpinus has finely striate spores, stronger dark-blue bruising in the lower stipe flesh when cut or handled, and prefers warmer broadleaf woods. Xerocomellus porosporus lacks reddish tones in the cap cracks and on the stipe, and has truncate spores. Xerocomellus pruinatus has a darker, rarely cracking cap, brighter yellow flesh that blues slowly, and striate spores. Xerocomus subtomentosus is sturdier with a non-cracking or olive-cracking cap and wider pores that seldom blue. Hortiboletus rubellus and Hortiboletus engelii show distinct orange-red dots in the flesh of the stipe base. Xerocomellus truncatus in North America is separated microscopically by its truncate spores. Young dark-capped fruit bodies may resemble Imleria badia, which has thicker, firmer flesh and lacks red cap cracks. Pseudoboletus parasiticus has a yellow stipe without red fibrils and grows exclusively on Scleroderma citrinum.",
+      "notes": "Because macroscopic traits such as cap cracking and colour intergrade heavily among closely related boletes, reliable identification often requires microscopic examination of the smooth, non-truncate spores and pileipellis hyphae; many older distribution records actually refer to related species such as Xerocomellus cisalpinus. Fruit bodies are frequently colonized by the golden parasitic mould Hypomyces chrysospermus, which coats the pores in white then yellow powder and renders affected specimens unsafe to eat.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=511893",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=511893",
+        "https://www.gbif.org/species/2519413",
+        "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+        "https://www.wikidata.org/wiki/Q254161",
+        "https://en.wikipedia.org/wiki/Xerocomellus_chrysenteron",
+        "https://www.first-nature.com/fungi/xerocomellus-chrysenteron.php",
+        "https://boletales.com/genera/xerocomus/x-chrysenteron/",
+        "https://www.myko.cz/myko-atlas/Xerocomellus-chrysenteron/",
+        "https://botany.cz/cs/xerocomellus-chrysenteron/",
+        "https://sk.wikipedia.org/wiki/Suchohr%C3%ADb_%C5%BEltom%C3%A4sov%C3%BD",
+        "https://www.inaturalist.org/taxa/438013"
+      ],
+      "label": "red cracking bolete"
+    },
+    "es": {
+      "description": "Un boleto ectomicorrícico de tamaño pequeño a mediano que crece solitario o en pequeños grupos sobre el suelo de bosques de frondosas, mixtos y de coníferas, así como en parques. Ampliamente distribuido por Europa y registrado en partes de Norteamérica y Taiwán, también ha sido introducido en Nueva Zelanda bajo árboles caducifolios.",
+      "cap": "De 3–10 cm de diámetro (ocasionalmente hasta 12–13 cm), hemisférico de joven, luego convexo y finalmente aplanado con la edad. La superficie seca y aterciopelada es ocrácea, pardo grisácea, pardo olivácea o pardo media a oscura; al madurar o con tiempo seco suele palidecer y agrietarse en placas poligonales irregulares, dejando ver una fina capa rosada a rojo vino bajo la cutícula y a veces en el margen.",
+      "hymenium": "Los tubos son al principio amarillo limón pálido a vivo, tornándose amarillo verdoso a amarillo oliva sucio con la edad, difícilmente separables entre sí. Los poros son concoloros, relativamente grandes y angulosos, y azulean lentamente hacia un verde azulado al tacto o al dañarse.",
+      "stipe": "De 3–10 cm de altura (ocasionalmente hasta 11–13 cm) y 0,5–2 cm de grosor, cilíndrico, macizo, a menudo ligeramente curvado y moderadamente atenuado hacia la base, sin anillo ni retículo. Amarillo vivo en el ápice, se cubre hacia abajo de finas fibrillas o gránulos rojo coral a rojo vino que azulean al roce y se decoloran con la edad, con micelio blanquecino a amarillento en la base.",
+      "flesh": "Blanda y delgada en el sombrero, blanquecina a amarillo pálido, con una clara zona fina rojo rosado a rojo vino justo debajo de la cutícula; amarillo pálido a crema en la parte superior del pie, pasando a pardo rojizo o rojo vino en la base. Al corte azulea solo ligeramente, sobre todo encima de los tubos, y puede enrojecer después. El olor es débil y fúngico; el sabor es suave y poco distintivo.",
+      "sporePrint": "Pardo oliváceo a amarillo oliváceo. Las basidiosporas son estrechamente fusiformes a subfusiformes, lisas, pardo ocráceas, de 11–17 × 4–6,5 µm (comúnmente 12–15 × 4–6 µm).",
+      "habitat": "Ectomicorrícico tanto con coníferas, en especial pícea (Picea), como con frondosas como el haya (Fagus), sobre suelos bien drenados desde tierras bajas hasta montañas en bosques, parques y arboledas. Fructifica de junio (ocasionalmente mayo) a noviembre, con mayor abundancia desde agosto durante el otoño.",
+      "uses": "Comestible bien cocinado; conviene recolectar ejemplares jóvenes y firmes para platos mixtos. La carne blanda se magulla con facilidad en el transporte, se deteriora rápido y a menudo queda acuosa o viscosa al cocinarse; los sombreros maduros son insípidos y suelen estar agusanados, por lo que se recomienda retirar los tubos tras la recolección y el secado suele dar mal resultado. Los ejemplares parasitados por Hypomyces chrysospermus son tóxicos y deben desecharse.",
+      "confusion": "Xerocomellus cisalpinus tiene esporas finamente estriadas, un azuleamiento azul oscuro más intenso en la carne inferior del pie al corte o al roce y prefiere bosques de frondosas más cálidos. Xerocomellus porosporus carece de tonos rojizos en las grietas del sombrero y en el pie, y tiene esporas truncadas. Xerocomellus pruinatus presenta un sombrero más oscuro que rara vez se agrieta, carne amarilla más viva que azulea lentamente y esporas estriadas. Xerocomus subtomentosus es más robusto, con sombrero que no se agrieta o lo hace en tono oliva y poros más anchos que rara vez azulean. Hortiboletus rubellus y Hortiboletus engelii muestran puntos rojo anaranjados definidos en la carne de la base del pie. En Norteamérica, Xerocomellus truncatus se separa microscópicamente por sus esporas truncadas. Los ejemplares jóvenes de sombrero oscuro pueden recordar a Imleria badia, que tiene carne más gruesa y firme y carece de grietas rojas. Pseudoboletus parasiticus tiene pie amarillo sin fibrillas rojas y crece exclusivamente sobre Scleroderma citrinum.",
+      "notes": "Dado que los rasgos macroscópicos como el agrietamiento y el color del sombrero se solapan mucho entre boletos afines, una identificación fiable requiere a menudo el examen microscópico de las esporas lisas no truncadas y las hifas de la pileipelis; muchos registros antiguos de distribución corresponden en realidad a especies cercanas como Xerocomellus cisalpinus. Los cuerpos fructíferos son colonizados con frecuencia por el moho parásito dorado Hypomyces chrysospermus, que cubre los poros con un polvo blanco y luego amarillo y vuelve peligrosos los ejemplares afectados.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2519413",
+        "https://www.inaturalist.org/taxa/438013"
+      ],
+      "label": "boleto de carne amarilla"
+    },
+    "et": {
+      "description": "Väike kuni keskmise suurusega ektomükoriisne puravikuline, mis kasvab üksikult või väikeste rühmadena maapinnal leht-, sega- ja okasmetsades ning parkides. Laialt levinud Euroopas ning registreeritud Põhja-Ameerika osades ja Taiwanis; samuti on see sisse toodud Uus-Meremaale lehtpuude alla.",
+      "cap": "3–10 cm lai (mõnikord kuni 12–13 cm), noorelt poolkerajas, hiljem kumer ja vanemana lame. Kuiv sametine pind on ookerjas, hallikaspruun, oliivpruun või kesk- kuni tumepruun; küpsena või kuiva ilmaga pleegib see sageli ja lõheneb ebakorrapärasteks hulknurkseteks laikudeks, paljastades pragudes ja vahel ka servas õhukese roosaka kuni veinpunase kihi kübaranaha all.",
+      "hymenium": "Torukesed on algul kahvatu- kuni ere-sidrunkollased, vananedes rohekaskollased kuni määrdunud oliivkollased ega eraldu üksteisest kergesti. Poorid on sama värvi, suhteliselt suured ja nurgelised ning värvuvad puudutamisel või vigastamisel aeglaselt rohekassiniseks.",
+      "stipe": "3–10 cm kõrge (mõnikord kuni 11–13 cm) ja 0,5–2 cm jäme, silindriline, täis, sageli kergelt kõver ja aluse suunas mõõdukalt ahenev, ilma rõnga ja võrkmustrita. Ülaosas erekollane, allapoole kaetud peente korall- kuni veinpunaste kiudude või terakestega, mis muljumisel sinetuvad ja vanusega tuhmuvad; alusel valkjas kuni kollakas mütseel.",
+      "flesh": "Kübaras pehme ja õhuke, valkjas kuni kahvatukollakas, selge õhukese roosakaspunase kuni veinpunase kihiga vahetult kübaranaha all; jala ülaosas kahvatukollane kuni kreemikas, aluses punakaspruun või veinpunane. Lõikepinnal sinetub viljaliha vaid kergelt, peamiselt torukeste kohal, ning võib hiljem punetada. Lõhn on nõrk ja seenene; maitse on mahe ja tagasihoidlik.",
+      "sporePrint": "Oliivpruun kuni oliivkollane. Kandeosed on kitsalt käävjad kuni peaaegu käävjad, siledad, ookerpruunid, mõõtmetega 11–17 × 4–6,5 µm (tavaliselt 12–15 × 4–6 µm).",
+      "habitat": "Ektomükoriisne nii okaspuude, eriti kuuse (Picea), kui ka lehtpuude, näiteks pöögi (Fagus), all; kasvab hästi vett läbilaskval pinnasel madalikult mägedeni metsades, parkides ja alleedel. Viljub juunist (mõnikord maist) novembrini, kõige rikkalikumalt augustist läbi sügise.",
+      "uses": "Põhjalikult kuumtöödeldult söödav; segaroogadeks sobivad kõige paremini noored ja tugevad viljakehad. Pehme viljaliha muljub transportimisel kergesti, rikneb kiiresti ja muutub küpsetamisel sageli vesiseks või limaseks; vanemad kübarad on maitsetud ja sageli ussitanud, mistõttu soovitatakse torukestekiht pärast korjamist eemaldada ning kuivatamine ei anna üldiselt head tulemust. Hallitusseenega Hypomyces chrysospermus nakatunud viljakehad on mürgised ja tuleb ära visata.",
+      "confusion": "Xerocomellus cisalpinus eristub peenelt triibuliste eoste, jala alaosas lõikamisel või muljumisel tugevamalt tumesiniseks värvuva viljaliha ja soojemate lehtmetsade eelistuse poolest. Xerocomellus porosporus ei oma punakaid toone kübarapragudes ega jalal ning selle eosed on tömbi tipuga. Xerocomellus pruinatus omab tumedamat, harva lõhenevat kübarat, eredamalt kollast aeglaselt sinetuvat viljaliha ja triibulisi eoseid. Xerocomus subtomentosus on tugevam, mittelõheneva või oliivjalt lõheneva kübara ning laiemate pooridega, mis harva sinetuvad. Hortiboletus rubellus ja Hortiboletus engelii näitavad jala aluse viljalihas selgeid oranžikaspunaseid täppe. Põhja-Ameerika Xerocomellus truncatus eristub mikroskoopiliselt tömpide eoste poolest. Noored tumeda kübaraga viljakehad võivad meenutada liiki Imleria badia, millel on paksem, tihkem viljaliha ja puuduvad punased kübarapraod. Pseudoboletus parasiticus omab kollast jalga ilma punaste kiududeta ja kasvab eranditult liigil Scleroderma citrinum.",
+      "notes": "Kuna makroskoopilised tunnused, nagu kübara lõhenemine ja värvus, kattuvad lähedaste puravikuliste vahel tugevalt, nõuab usaldusväärne määramine sageli siledate, tömpumata eoste ja kübaranaha hüüfide mikroskoopilist uurimist; paljud varasemad levikuandmed käivad tegelikult lähiliikide, näiteks Xerocomellus cisalpinus kohta. Viljakehi nakatab sageli kuldkollane parasiithallitus Hypomyces chrysospermus, mis katab poorid esmalt valge ja seejärel kollase pulbriga ning muudab nakatunud seened söömiseks ohtlikuks.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Punajalg-sametpuravik",
+        "https://www.gbif.org/species/2519413",
+        "https://www.inaturalist.org/taxa/438013"
+      ],
+      "label": "punajalg-sametpuravik"
+    },
+    "fa": {
+      "description": "قارچ لوله‌دار برون‌ریشه‌ای کوچک تا متوسط که به صورت منفرد یا در گروه‌های کوچک روی خاک در جنگل‌های پهن‌برگ، مختلط و سوزنی‌برگ و نیز پارک‌ها می‌روید. در سراسر اروپا گسترده است، در بخش‌هایی از آمریکای شمالی و تایوان ثبت شده و به نیوزیلند نیز در زیر درختان برگ‌ریز وارد شده است.",
+      "cap": "به عرض 3–10 سانتی‌متر (گاه تا 12–13 سانتی‌متر)، در جوانی نیم‌کروی، سپس محدب و در پیری مسطح. سطح خشک و مخملی آن اخرایی، خاکستری-قهوه‌ای، زیتونی-قهوه‌ای یا قهوه‌ای متوسط تا تیره است و در بلوغ یا هوای خشک اغلب رنگ‌پریده می‌شود و به قطعات چندضلعی نامنظم ترک می‌خورد و لایه‌ای نازک به رنگ صورتی تا قرمز شرابی زیر پوسته و گاه در حاشیه را نمایان می‌کند.",
+      "hymenium": "لوله‌ها در ابتدا زرد لیمویی کمرنگ تا درخشان‌اند و با افزایش سن به زرد مایل به سبز تا زرد زیتونی کدر تبدیل می‌شوند و به‌سختی از هم جدا می‌گردند. منفذها هم‌رنگ لوله‌ها، نسبتاً درشت و زاویه‌دار هستند و در اثر لمس یا آسیب به‌آرامی به آبی مایل به سبز تغییر رنگ می‌دهند.",
+      "stipe": "به ارتفاع 3–10 سانتی‌متر (گاه تا 11–13 سانتی‌متر) و ضخامت 0.5–2 سانتی‌متر، استوانه‌ای، توپر، اغلب اندکی خمیده و به‌ملایمت به سوی پایه باریک‌شونده، بدون حلقه و شبکه. در بالا زرد روشن است و به سمت پایین پوشیده از رشته‌ها یا دانه‌های ظریف قرمز مرجانی تا قرمز شرابی است که با فشار کبود می‌شوند و با سن کم‌رنگ می‌گردند؛ در پایه میسلیوم سفیدفام تا زردفام دارد.",
+      "flesh": "در کلاهک نرم و نازک، سفیدفام تا زرد کمرنگ، با یک نوار نازک و مشخص قرمز صورتی تا قرمز شرابی درست زیر پوسته کلاهک؛ در بخش بالایی ساقه زرد کمرنگ تا کرمی و در پایه ساقه قهوه‌ای مایل به قرمز یا قرمز شرابی است. گوشت در برش تنها اندکی، عمدتاً بالای لوله‌ها، آبی می‌شود و ممکن است بعداً مایل به قرمز گردد. بو ضعیف و قارچی و طعم ملایم و غیرشاخص است.",
+      "sporePrint": "قهوه‌ای زیتونی تا زرد زیتونی. بازیدیوسپورها باریک‌دوکی تا نیمه‌دوکی، صاف، قهوه‌ای اخرایی و به ابعاد 11–17 × 4–6.5 میکرومتر (معمولاً 12–15 × 4–6 میکرومتر) هستند.",
+      "habitat": "با هر دو گروه سوزنی‌برگان، به‌ویژه نوئل (Picea)، و پهن‌برگان مانند راش (Fagus) همزیستی برون‌ریشه‌ای دارد و روی خاک‌های با زهکشی خوب از دشت‌ها تا کوهستان‌ها در جنگل‌ها، پارک‌ها و خیابان‌های درخت‌کاری‌شده می‌روید. از ژوئن (گاه مه) تا نوامبر و بیش از همه از اوت تا پاییز میوه می‌دهد.",
+      "uses": "پس از پخت کامل خوراکی است؛ نمونه‌های جوان و سفت برای غذاهای مخلوط بهترین‌اند. گوشت نرم هنگام جابه‌جایی به‌آسانی له می‌شود، سریع فاسد می‌گردد و در پخت اغلب آبکی یا لزج می‌شود؛ کلاهک‌های بالغ بی‌مزه و غالباً کرم‌خورده‌اند، ازاین‌رو جدا کردن لایه منفذها پس از چیدن توصیه می‌شود و خشک کردن معمولاً نتیجه مطلوبی ندارد. اندام‌های بارده آلوده به کپک Hypomyces chrysospermus سمی‌اند و باید دور ریخته شوند.",
+      "confusion": "گونه Xerocomellus cisalpinus دارای هاگ‌های با شیارهای ظریف، آبی‌شدن تیره و شدیدتر در گوشت پایین ساقه هنگام برش یا لمس است و جنگل‌های پهن‌برگ گرم‌تر را ترجیح می‌دهد. Xerocomellus porosporus فاقد ته‌رنگ‌های قرمز در ترک‌های کلاهک و روی ساقه است و هاگ‌های سرصاف دارد. Xerocomellus pruinatus کلاهکی تیره‌تر دارد که به‌ندرت ترک می‌خورد، گوشت زرد روشن‌تر با آبی‌شدن کند و هاگ‌های شیاردار دارد. Xerocomus subtomentosus تنومندتر است و کلاهک بدون ترک یا با ترک‌های زیتونی و منفذهای گشادتر دارد که به‌ندرت آبی می‌شوند. Hortiboletus rubellus و Hortiboletus engelii نقطه‌های نارنجی-قرمز مشخصی در گوشت پایه ساقه دارند. Xerocomellus truncatus در آمریکای شمالی به‌طور میکروسکوپی با هاگ‌های سرصاف متمایز می‌شود. نمونه‌های جوان با کلاهک تیره ممکن است شبیه Imleria badia باشند که گوشت ضخیم‌تر و سفت‌تر دارد و فاقد ترک‌های قرمز است. Pseudoboletus parasiticus ساقه زرد بدون رشته‌های قرمز دارد و منحصراً روی Scleroderma citrinum می‌روید.",
+      "notes": "از آنجا که ویژگی‌های ظاهری مانند ترک‌خوردگی و رنگ کلاهک میان گونه‌های نزدیک به‌شدت هم‌پوشانی دارند، شناسایی مطمئن اغلب نیازمند بررسی میکروسکوپی هاگ‌های صافِ غیرسرصاف و ریسههای پوسته کلاهک است؛ بسیاری از گزارش‌های قدیمی پراکنش در واقع مربوط به گونه‌های خویشاوند مانند Xerocomellus cisalpinus هستند. اندام‌های بارده غالباً به کپک انگلی طلایی Hypomyces chrysospermus آلوده می‌شوند که منفذها را ابتدا با پودر سفید و سپس زرد می‌پوشاند و نمونه‌های مبتلا را برای خوردن ناامن می‌سازد.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Pieni tai keskikokoinen ektomykorritsatatti, joka kasvaa yksittäin tai pieninä ryhminä maassa lehti-, seka- ja havumetsissä sekä puistoissa. Se on laajalle levinnyt Euroopassa, tunnettu osista Pohjois-Amerikkaa ja Taiwanista sekä kulkeutunut Uuteen-Seelantiin lehtipuiden alle.",
+      "cap": "3–10 cm leveä (joskus 12–13 cm), nuorena puolipallomainen, myöhemmin kupera ja vanhana laakea. Kuiva, samettimainen pinta on okranvärinen, harmaanruskea, oliivinruskea tai keski- tai tummanruskea; vanhemmiten tai kuivalla säällä se vaalenee ja halkeilee usein epäsäännöllisiksi monikulmaisiksi ruuduiksi, jolloin halkeamissa ja joskus reunoilla näkyy ohut vaaleanpunainen tai viininpunainen kerros pintakelmun alla.",
+      "hymenium": "Pillit ovat aluksi vaalean- tai kirkkaan sitruunankeltaisia, vanhetessaan vihertävänkeltaisia tai likaisen oliivinkeltaisia eivätkä irtoa helposti toisistaan. Pillien suut ovat samanvärisiä, melko suuria ja kulmikkaita, ja ne sinertyvät hitaasti vihertävänsinisiksi kosketettaessa tai vahingoittuessaan.",
+      "stipe": "3–10 cm pitkä (joskus 11–13 cm) ja 0,5–2 cm paksu, tasapaksu, täyteinen, usein hieman käyrä ja tyveä kohti lievästi suippeneva, renkaaton ja verkkokuvioton. Latva on kirkkaankeltainen, alaspäin jalka peittyy hienoon korallin- tai viininpunaiseen säikeisyyteen tai jyväisyyteen, joka sinertyy kosketuksesta ja haalistuu iän myötä; tyvessä on valkeahkoa tai kellertävää rihmastoa.",
+      "flesh": "Lakissa pehmeää ja ohutta, valkeahkoa tai vaaleankellertävää, ja lakkinahan alla on selvä ohut punertava tai viininpunainen vyöhyke; jalan yläosassa vaaleankeltaista tai kermanväristä, tyveä kohti punaruskeaa tai viininpunaista. Leikkauspinta sinertyy vain heikosti, lähinnä pillistön yläpuolelta, ja saattaa myöhemmin punertua. Haju on heikon sienimäinen; maku on mieto ja huomaamaton.",
+      "sporePrint": "Oliivinruskea tai oliivinkeltainen. Kantaitiöt ovat kapean sukkulamaisia tai lähes sukkulamaisia, sileitä, okranruskeita ja kooltaan 11–17 × 4–6,5 µm (tavallisesti 12–15 × 4–6 µm).",
+      "habitat": "Ektomykorritsasieni sekä havupuiden, erityisesti kuusen (Picea), että lehtipuiden, kuten pyökin (Fagus), kanssa; esiintyy hyvin vettä läpäisevillä mailla alangoilta vuoristoihin metsissä, puistoissa ja puistokujilla. Itiöemiä kasvaa kesäkuusta (joskus toukokuusta) marraskuuhun, runsaimmin elokuusta läpi syksyn.",
+      "uses": "Syötävä perusteellisesti kypsennettynä; nuoret ja kiinteät itiöemät sopivat parhaiten sekasieniruokiin. Pehmeä malto ruhjoutuu helposti kuljetuksessa, pilaantuu nopeasti ja muuttuu kypsennettäessä usein vetiseksi tai limaiseksi; vanhat lakit ovat mauttomia ja usein toukkaisia, joten pillistön poistamista keruun jälkeen suositellaan eikä kuivaaminen yleensä onnistu hyvin. Hypomyces chrysospermus -loishomeen vaivaamat itiöemät ovat myrkyllisiä ja ne on hävitettävä.",
+      "confusion": "Xerocomellus cisalpinus -lajilla on hienouurteiset itiöt, voimakkaammin tummansiniseksi värjäytyvä jalan alaosan malto ja se suosii lämpimämpiä lehtimetsiä. Xerocomellus porosporus -lajilta puuttuvat punertavat sävyt lakin halkeamista ja jalasta, ja sen itiöt ovat typäkkäkärkisiä. Xerocomellus pruinatus -lajilla on tummempi, harvoin halkeileva lakki, kirkkaammin keltainen hitaasti sinertyvä malto ja uurteiset itiöt. Xerocomus subtomentosus on tanakampi, sen lakki ei halkeile tai halkeilee oliivinvärisesti ja sen suuremmat pillit sinertyvät harvoin. Hortiboletus rubellus ja Hortiboletus engelii näyttävät selvät oranssinpunaiset pisteet jalan tyven maltokerroksessa. Pohjoisamerikkalainen Xerocomellus truncatus erottuu mikroskooppisesti typäkkäkärkisistä itiöistään. Nuoret tummalakkiset itiöemät voivat muistuttaa Imleria badia -lajia, jolla on paksumpi, kiinteämpi malto eikä punaisia halkeamia lakissa. Pseudoboletus parasiticus -lajilla on keltainen jalka ilman punaisia säikeitä ja se kasvaa yksinomaan Scleroderma citrinum -lajilla.",
+      "notes": "Koska makroskooppiset tuntomerkit, kuten lakin halkeilu ja väri, menevät voimakkaasti päällekkäin lähisukuisten tattien kesken, varma määritys vaatii usein sileiden, typistymättömien itiöiden ja pintakelmun rihmojen mikroskooppista tutkimista; monet vanhemmat levinneisyystiedot koskevat todellisuudessa lähilajeja, kuten Xerocomellus cisalpinus -lajia. Itiöemiin iskee usein kullankeltainen loishome Hypomyces chrysospermus, joka peittää pillit ensin valkoisella ja sitten keltaisella jauheella tehden saastuneet sienet syömäkelvottomiksi ja vaarallisiksi.",
+      "names": [
+        "ruututatti"
+      ],
+      "sourceUrls": [
+        "https://fi.wikipedia.org/wiki/Rusoruututatti",
+        "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+        "https://www.gbif.org/species/2519413"
+      ],
+      "label": "rusoruututatti"
+    },
+    "fr": {
+      "description": "Un bolet ectomycorhizien de petite à moyenne taille, poussant isolément ou en petits groupes sur le sol des forêts de feuillus, mixtes et de conifères, ainsi que dans les parcs. Largement répandu en Europe et signalé dans certaines régions d'Amérique du Nord et à Taïwan, il a également été introduit en Nouvelle-Zélande sous des feuillus.",
+      "cap": "Large de 3–10 cm (parfois jusqu'à 12–13 cm), hémisphérique dans la jeunesse, puis convexe et enfin étalé avec l'âge. La surface sèche et veloutée est ocre, gris-brun, brun olive ou brun moyen à sombre ; à maturité ou par temps sec, elle pâlit souvent et se craquelle en plaques polygonales irrégulières, laissant apparaître dans les fissures et parfois à la marge une mince couche rosée à rouge vineux sous la cuticule.",
+      "hymenium": "Les tubes sont d'abord jaune citron pâle à vif, devenant jaune verdâtre à jaune olive terne avec l'âge, peu séparables les uns des autres. Les pores sont concolores, assez grands et anguleux, bleuissant lentement en bleu-vert au toucher ou à la blessure.",
+      "stipe": "Haut de 3–10 cm (parfois jusqu'à 11–13 cm) et épais de 0,5–2 cm, cylindrique, plein, souvent légèrement courbé et modérément atténué vers la base, dépourvu d'anneau et de réseau. Jaune vif au sommet, il se couvre vers le bas de fines fibrilles ou granulations rouge corail à rouge vineux qui bleuissent à la pression et se décolorent avec l'âge, avec un mycélium blanchâtre à jaunâtre à la base.",
+      "flesh": "Molle et mince dans le chapeau, blanchâtre à jaune pâle, avec une nette zone mince rouge rosé à rouge vineux immédiatement sous la cuticule ; jaune pâle à crème dans le haut du pied, passant au brun rougeâtre ou rouge vineux dans la base. À la coupe, la chair ne bleuit que faiblement, surtout au-dessus des tubes, et peut ensuite rougir. L'odeur est faiblement fongique ; la saveur est douce et peu marquée.",
+      "sporePrint": "Brun olive à jaune olive. Les basidiospores sont étroitement fusiformes à subfusiformes, lisses, brun ochracé, mesurant 11–17 × 4–6,5 µm (communément 12–15 × 4–6 µm).",
+      "habitat": "Ectomycorhizien avec des conifères, notamment l'épicéa (Picea), ainsi qu'avec des feuillus tels que le hêtre (Fagus), sur sols bien drainés, de la plaine à la montagne, dans les forêts, les parcs et les allées arborées. Fructifie de juin (parfois mai) à novembre, le plus abondamment d'août jusqu'en automne.",
+      "uses": "Comestible après cuisson complète ; il vaut mieux récolter de jeunes sujets fermes pour des plats mélangés. La chair molle se meurtrit facilement au transport, se dégrade vite et devient souvent aqueuse ou visqueuse à la cuisson ; les vieux chapeaux sont fades et fréquemment véreux, si bien qu'il est conseillé de retirer les tubes après la cueillette et que le séchage donne généralement de mauvais résultats. Les carpophores parasités par Hypomyces chrysospermus sont toxiques et doivent être rejetés.",
+      "confusion": "Xerocomellus cisalpinus possède des spores finement striées, un bleuissement bleu foncé plus marqué dans la chair du bas du pied à la coupe ou au toucher, et préfère les forêts de feuillus plus chaudes. Xerocomellus porosporus est dépourvu de teintes rougeâtres dans les craquelures du chapeau et sur le pied, et possède des spores tronquées. Xerocomellus pruinatus présente un chapeau plus sombre, rarement craquelé, une chair plus vivement jaune bleuissant lentement et des spores striées. Xerocomus subtomentosus est plus robuste, avec un chapeau non craquelé ou craquelé d'olive et des pores plus larges bleuissant rarement. Hortiboletus rubellus et Hortiboletus engelii montrent de nets points rouge orangé dans la chair de la base du pied. En Amérique du Nord, Xerocomellus truncatus se distingue microscopiquement par ses spores tronquées. Les jeunes sujets à chapeau sombre peuvent rappeler Imleria badia, qui a une chair plus épaisse et plus ferme et n'a pas de craquelures rouges. Pseudoboletus parasiticus possède un pied jaune sans fibrilles rouges et pousse exclusivement sur Scleroderma citrinum.",
+      "notes": "Comme les caractères macroscopiques tels que les craquelures et la couleur du chapeau se chevauchent fortement entre bolets voisins, une identification fiable exige souvent l'examen microscopique des spores lisses non tronquées et des hyphes de la cuticule ; de nombreuses mentions anciennes se rapportent en fait à des espèces proches comme Xerocomellus cisalpinus. Les carpophores sont fréquemment colonisés par la moisissure parasite dorée Hypomyces chrysospermus, qui recouvre les pores d'une poudre blanche puis jaune et rend les spécimens atteints dangereux à consommer.",
+      "names": [],
+      "sourceUrls": [
+        "https://fr.wikipedia.org/wiki/Bolet_%C3%A0_chair_jaune",
+        "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+        "https://www.gbif.org/species/2519413"
+      ],
+      "label": "bolet à chair jaune"
+    },
+    "he": {
+      "description": "פטריית נקבוביות אקטומיקוריזלית קטנה עד בינונית הגדלה בבודדות או בקבוצות קטנות על הקרקע ביערות רחבי-עלים, מעורבים ומחטניים וכן בפארקים. נפוצה ברחבי אירופה, מתועדת בחלקים של אמריקה הצפונית ובטאיוואן, והוחדרה גם לניו זילנד תחת עצים נשירים.",
+      "cap": "ברוחב 3–10 ס\"מ (לעיתים עד 12–13 ס\"מ), חצי-כדורי בצעירותו, הופך קמור ולבסוף שטוח בבגרותו. פני השטח היבשים והקטיפתיים הם בגוון אוכרה, אפור-חום, חום-זית או חום בינוני עד כהה; בבגרות או במזג אוויר יבש הם דוהים לעיתים קרובות ונסדקים ללוחיות מצולעות בלתי סדירות, החושפות שכבה דקה ורודה עד אדום-יין מתחת לקליפה ולעיתים גם לאורך השוליים.",
+      "hymenium": "הצינוריות תחילה צהובות-לימוניות חיוורות עד עזות, הופכות עם הגיל לצהובות-ירקרקות עד צהובות-זית עמומות ואינן נפרדות זו מזו בקלות. הנקבוביות באותו צבע, גדולות יחסית וזוויתיות, ומכחילות באיטיות לכחול-ירקרק בעת מגע או פגיעה.",
+      "stipe": "בגובה 3–10 ס\"מ (לעיתים עד 11–13 ס\"מ) ובעובי 0.5–2 ס\"מ, גלילי, מוצק, לעיתים מעט כפוף וצר במתינות כלפי הבסיס, ללא טבעת וללא רשתית. צהוב בהיר בקצהו העליון ומכוסה כלפי מטה בסיבים עדינים או בגרגירים בגוון אדום-אלמוג עד אדום-יין המכחילים בלחיצה ודוהים עם הגיל, עם תפטיר לבנבן עד צהבהב בבסיס.",
+      "flesh": "רך ודק בכובע, לבנבן עד צהבהב חיוור, עם רצועה דקה וברורה בגוון אדום-ורדרד עד אדום-יין מיד מתחת לקליפת הכובע; צהוב חיוור עד שמנת בחלק העליון של הרגל, ההופך לחום-אדמדם או אדום-יין בבסיס הרגל. בחיתוך הבשר מכחיל רק במעט, בעיקר מעל הצינוריות, ועשוי להאדים בהמשך. הריח חלש ופטרייתי; הטעם עדין ולא מובחן.",
+      "sporePrint": "חום-זית עד צהוב-זית. הבזידיוספורים צרים כישוריים עד כמעט כישוריים, חלקים, חומים-אוכרתיים, בגודל 11–17 × 4–6.5 מיקרומטר (לרוב 12–15 × 4–6 מיקרומטר).",
+      "habitat": "יוצרת אקטומיקוריזה הן עם מחטניים, במיוחד אשוחית (Picea), והן עם עצים רחבי-עלים כגון אשור (Fagus), בקרקעות מנוקזות היטב משפלות ועד הרים ביערות, בפארקים ובשדרות עצים. מניבה מיוני (לעיתים ממאי) עד נובמבר, בשיאה מאוגוסט ועד הסתיו.",
+      "uses": "אכילה לאחר בישול יסודי; עדיף לאסוף פרטים צעירים ומוצקים לתבשילים מעורבים. הבשר הרך נמעך בקלות בהובלה, מתקלקל במהירות ולעיתים נעשה מימי או רירי בבישול; כובעים בוגרים תפלים ונגועים תכופות בזחלי חרקים, לכן מומלץ להסיר את שכבת הנקבוביות לאחר הקטיף, והייבוש לרוב אינו משביע רצון. גופי פרי הנגועים בעובש Hypomyces chrysospermus רעילים ויש להשליכם.",
+      "confusion": "ל-Xerocomellus cisalpinus יש נבגים מפוספסים בעדינות, הכחלה כחולה-כהה חזקה יותר בבשר הרגל התחתונה בחיתוך או במגע, והוא מעדיף יערות רחבי-עלים חמימים יותר. ל-Xerocomellus porosporus חסרים גוונים אדמדמים בסדקי הכובע וברגל, ונבגיו קטומים. ל-Xerocomellus pruinatus כובע כהה יותר שנסדק לעיתים רחוקות, בשר צהוב בהיר יותר שמכחיל לאט ונבגים מפוספסים. Xerocomus subtomentosus חסון יותר, עם כובע שאינו נסדק או נסדק בגוון זית ונקבוביות רחבות יותר המכחילות לעיתים רחוקות. אצל Hortiboletus rubellus ו-Hortiboletus engelii ניכרים נקודות אדומות-כתומות ברורות בבשר בסיס הרגל. באמריקה הצפונית Xerocomellus truncatus מובחן מיקרוסקופית לפי נבגיו הקטומים. פרטים צעירים בעלי כובע כהה עשויים להזכיר את Imleria badia, שבשרה עבה ומוצק יותר וחסרים לה סדקים אדומים בכובע. ל-Pseudoboletus parasiticus רגל צהובה ללא סיבים אדומים והוא גדל בלעדית על Scleroderma citrinum.",
+      "notes": "מכיוון שתכונות מאקרוסקופיות כמו סדיקת הכובע וצבעו חופפות במידה רבה בין מינים קרובים, זיהוי מהימן דורש לעיתים קרובות בדיקה מיקרוסקופית של הנבגים החלקים הלא-קטומים ושל קורי הקליפה; רשומות תפוצה ישנות רבות מתייחסות למעשה למינים קרובים כגון Xerocomellus cisalpinus. גופי הפרי נתקפים תכופות בידי העובש הטפילי הזהוב Hypomyces chrysospermus, המצפה את הנקבוביות באבקה לבנה ואחר כך צהובה והופך פרטים נגועים ללא בטוחים למאכל.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2519413",
+        "https://www.inaturalist.org/taxa/438013"
+      ],
+      "label": "לבדית זהובת בשר"
+    },
+    "hi": {
+      "description": "एक छोटा से मध्यम आकार का एक्टोमाइकोराइजल छिद्रयुक्त कवक जो चौड़ी पत्ती वाले, मिश्रित और शंकुधारी वनों तथा उद्यानों में मिट्टी पर अकेले या छोटे समूहों में उगता है। यह पूरे यूरोप में व्यापक रूप से पाया जाता है, उत्तरी अमेरिका के कुछ हिस्सों और ताइवान में दर्ज किया गया है, तथा पर्णपाती पेड़ों के नीचे न्यूज़ीलैंड में भी पहुँचाया गया है।",
+      "cap": "3–10 सेमी चौड़ी (कभी-कभी 12–13 सेमी तक), युवा अवस्था में अर्धगोलाकार, बाद में उत्तल और अंत में उम्र के साथ चपटी हो जाती है। सूखी, मखमली सतह गेरुआ, धूसर-भूरी, जैतूनी-भूरी या मध्यम से गहरे भूरे रंग की होती है; परिपक्वता या शुष्क मौसम में यह अक्सर फीकी पड़कर अनियमित बहुभुज टुकड़ों में चटक जाती है, जिससे छिलके के ठीक नीचे और कभी-कभी किनारे पर पतली गुलाबी से वाइन-लाल परत दिखाई देती है।",
+      "hymenium": "नलिकाएँ पहले हल्के से चमकीले नींबू-पीले रंग की होती हैं और उम्र के साथ हरे-पीले से मटमैले जैतूनी-पीले रंग की हो जाती हैं; वे एक-दूसरे से आसानी से अलग नहीं होतीं। छिद्र समान रंग के, अपेक्षाकृत बड़े और कोणीय होते हैं तथा छूने या चोट लगने पर धीरे-धीरे हरे-नीले हो जाते हैं।",
+      "stipe": "3–10 सेमी लंबा (कभी-कभी 11–13 सेमी तक) और 0.5–2 सेमी मोटा, बेलनाकार, ठोस, अक्सर हल्का मुड़ा हुआ और आधार की ओर थोड़ा पतला होता हुआ, बिना वलय और जाली के। शीर्ष पर चमकीला पीला, नीचे की ओर बारीक मूंगा-लाल से वाइन-लाल रेशों या कणिकाओं से ढका होता है जो दबने पर नीले पड़ते हैं और उम्र के साथ फीके पड़ जाते हैं; आधार पर सफेद से पीलापन लिए कवकजाल होता है।",
+      "flesh": "टोपी में नरम और पतला, सफेदी लिए से हल्का पीला, टोपी के छिलके के ठीक नीचे एक स्पष्ट पतली गुलाबी-लाल से वाइन-लाल पट्टी के साथ; तने के ऊपरी भाग में हल्का पीला से क्रीम रंग का, जो निचले आधार में लाल-भूरे या वाइन-लाल रंग में बदल जाता है। कटने पर गूदा केवल हल्का नीला पड़ता है, मुख्यतः नलिकाओं के ऊपर, और बाद में लाल हो सकता है। गंध हल्की मशरूम जैसी और स्वाद सौम्य व सामान्य होता है।",
+      "sporePrint": "जैतूनी-भूरा से जैतूनी-पीला। बेसिडियोस्पोर संकीर्ण तर्कु-आकार से उप-तर्कु-आकार, चिकने, गेरुआ-भूरे होते हैं और 11–17 × 4–6.5 µm (आमतौर पर 12–15 × 4–6 µm) माप के होते हैं।",
+      "habitat": "यह स्प्रूस (Picea) जैसे शंकुधारी और बीच (Fagus) जैसे चौड़ी पत्ती वाले दोनों प्रकार के पेड़ों के साथ एक्टोमाइकोराइजल संबंध बनाता है, और मैदानों से पहाड़ों तक वनों, उद्यानों व वृक्षारोपित मार्गों की अच्छी जल-निकासी वाली मिट्टी में उगता है। यह जून (कभी-कभी मई) से नवंबर तक, सबसे अधिक अगस्त से पतझड़ भर फलता है।",
+      "uses": "अच्छी तरह पकाकर खाने योग्य; मिश्रित व्यंजनों के लिए युवा और सख्त फलनकाय सबसे बेहतर होते हैं। नरम गूदा ले जाने में आसानी से दब जाता है, जल्दी खराब होता है और पकाने पर अक्सर पानीदार या चिपचिपा हो जाता है; परिपक्व टोपियाँ बेस्वाद और अक्सर कीड़ों के लार्वा से भरी होती हैं, इसलिए तोड़ने के बाद छिद्र परत हटा देना उचित है और सुखाना सामान्यतः संतोषजनक नहीं रहता। Hypomyces chrysospermus फफूँद से संक्रमित फलनकाय विषैले होते हैं और उन्हें फेंक देना चाहिए।",
+      "confusion": "Xerocomellus cisalpinus में बारीक धारीदार बीजाणु होते हैं, कटने या छूने पर निचले तने के गूदे में गहरा नीलापन अधिक तीव्र होता है और यह अधिक गर्म चौड़ी पत्ती वाले वनों को पसंद करता है। Xerocomellus porosporus में टोपी की दरारों और तने पर लालिमा नहीं होती तथा इसके बीजाणु कटे हुए सिरे वाले होते हैं। Xerocomellus pruinatus की टोपी गहरी और कम ही चटकती है, इसका गूदा अधिक चमकीला पीला होकर धीरे नीला पड़ता है और बीजाणु धारीदार होते हैं। Xerocomus subtomentosus अधिक मजबूत होता है, इसकी टोपी नहीं चटकती या जैतूनी रंग में चटकती है और इसके चौड़े छिद्र कम ही नीले पड़ते हैं। Hortiboletus rubellus और Hortiboletus engelii के तने के आधार के गूदे में स्पष्ट नारंगी-लाल बिंदु दिखाई देते हैं। उत्तरी अमेरिका का Xerocomellus truncatus सूक्ष्मदर्शी से कटे हुए बीजाणुओं द्वारा अलग पहचाना जाता है। गहरी टोपी वाले युवा फलनकाय Imleria badia जैसे लग सकते हैं, जिसका गूदा मोटा और सख्त होता है तथा टोपी में लाल दरारें नहीं होतीं। Pseudoboletus parasiticus का तना बिना लाल रेशों के पीला होता है और यह केवल Scleroderma citrinum पर उगता है।",
+      "notes": "क्योंकि टोपी का चटकना और रंग जैसे स्थूल लक्षण निकट संबंधी प्रजातियों में बहुत अधिक मेल खाते हैं, विश्वसनीय पहचान के लिए अक्सर चिकने, बिना कटे सिरे वाले बीजाणुओं और टोपी की ऊपरी परत के कवकतंतुओं की सूक्ष्मदर्शी जाँच आवश्यक होती है; कई पुराने वितरण अभिलेख वास्तव में Xerocomellus cisalpinus जैसी निकट प्रजातियों के हैं। फलनकाय अक्सर सुनहरी परजीवी फफूँद Hypomyces chrysospermus से संक्रमित हो जाते हैं, जो छिद्रों को पहले सफेद और फिर पीले चूर्ण से ढक देती है और प्रभावित नमूनों को खाने के लिए असुरक्षित बना देती है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Manja do srednje velika ektomikorizna gljiva s cjevčicama koja raste pojedinačno ili u manjim skupinama na tlu u bjelogoričnim, mješovitim i crnogoričnim šumama te parkovima. Široko je rasprostranjena diljem Europe, zabilježena u dijelovima Sjeverne Amerike i na Tajvanu, a unesena je i na Novi Zeland pod listopadno drveće.",
+      "cap": "Širok 3–10 cm (iznimno do 12–13 cm), u mladosti polukuglast, zatim ispupčen i u starosti ravan. Suha, baršunasta površina je oker, sivosmeđa, maslinastosmeđa ili srednje do tamnosmeđa; u zrelosti ili po suhom vremenu često blijedi i puca u nepravilna mnogokutna polja, otkrivajući u pukotinama, a katkad i uz rub, tanki ružičasti do vinsko crveni sloj ispod kožice.",
+      "hymenium": "Cjevčice su isprva blijedo do jarko limunastožute, sa starošću zelenkastožute do prljavo maslinastožute i ne odvajaju se lako jedna od druge. Pore su iste boje, razmjerno velike i uglate te na dodir ili ozljedu polako poplave u zelenkastoplavu nijansu.",
+      "stipe": "Visok 3–10 cm (iznimno do 11–13 cm) i debeo 0,5–2 cm, valjkast, pun, često blago zakrivljen i umjereno sužen prema bazi, bez vjenčića i mrežice. Pri vrhu je jarko žut, a prema dolje prekriven sitnim koraljnocrvenim do vinsko crvenim vlakancima ili zrncima koja na pritisak poplave i sa starošću blijede; na bazi ima bjelkast do žućkast micelij.",
+      "flesh": "U klobuku mekano i tanko, bjelkasto do blijedožućkasto, s jasnim tankim ružičastocrvenim do vinsko crvenim slojem neposredno ispod kožice; u gornjem dijelu stručka blijedožuto do kremasto, a u donjem dijelu crvenkastosmeđe ili vinsko crveno. Na prerezu tek slabo poplavi, uglavnom iznad cjevčica, a poslije može pocrvenjeti. Miris je slab i gljivast, a okus blag i neizrazit.",
+      "sporePrint": "Maslinastosmeđ do maslinastožut. Bazidiospore su usko vretenaste do gotovo vretenaste, glatke, okersmeđe, veličine 11–17 × 4–6,5 µm (uobičajeno 12–15 × 4–6 µm).",
+      "habitat": "Ektomikorizna s četinjačama, osobito smrekom (Picea), i bjelogoričnim drvećem poput bukve (Fagus); raste na dobro dreniranim tlima od nizina do planina u šumama, parkovima i drvoredima. Plodonosi od lipnja (iznimno od svibnja) do studenoga, najobilnije od kolovoza tijekom jeseni.",
+      "uses": "Jestiva nakon temeljite termičke obrade; najbolje je brati mlade i čvrste primjerke za miješana jela. Mekano meso lako se nagnječi pri prijenosu, brzo propada i pri kuhanju često postaje vodenasto ili sluzavo; stariji klobuci su bezizražajna okusa i često puni ličinki kukaca, pa se nakon branja preporučuje ukloniti sloj cjevčica, a sušenje obično nije uspješno. Plodišta zaražena plijesni Hypomyces chrysospermus su otrovna i moraju se odbaciti.",
+      "confusion": "Xerocomellus cisalpinus ima fino prugaste spore, jače tamnoplavo obojenje mesa u donjem dijelu stručka na prerezu ili dodir te preferira toplije bjelogorične šume. Xerocomellus porosporus nema crvenkastih tonova u pukotinama klobuka ni na stručku i ima odsječene spore. Xerocomellus pruinatus ima tamniji klobuk koji rijetko puca, jarkije žuto meso koje polako plavi i prugaste spore. Xerocomus subtomentosus je krupniji, s klobukom koji ne puca ili puca maslinasto i širim porama koje rijetko plave. Hortiboletus rubellus i Hortiboletus engelii imaju u mesu baze stručka jasne narančastocrvene točkice. Sjevernoamerički Xerocomellus truncatus mikroskopski se razlikuje po odsječenim sporama. Mladi primjerci tamna klobuka mogu podsjećati na Imleria badia, koji ima deblje, čvršće meso i nema crvene pukotine na klobuku. Pseudoboletus parasiticus ima žut stručak bez crvenih vlakana i raste isključivo na Scleroderma citrinum.",
+      "notes": "Budući da se makroskopska obilježja poput pucanja i boje klobuka snažno preklapaju među blisko srodnim vrstama, pouzdana determinacija često zahtijeva mikroskopski pregled glatkih, neodsječenih spora i hifa kožice klobuka; mnogi stariji podaci o rasprostranjenosti zapravo se odnose na srodne vrste poput Xerocomellus cisalpinus. Plodišta često napada zlatna parazitska plijesan Hypomyces chrysospermus, koja prekriva pore bijelim, a zatim žutim prahom te čini zaražene primjerke nesigurnima za jelo.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Kis vagy közepes termetű ektomikorrhizás csöves gomba, amely egyesével vagy kisebb csoportokban terem talajon lomb-, vegyes és fenyőerdőkben, valamint parkokban. Európa-szerte elterjedt, Észak-Amerika egyes részein és Tajvanon is kimutatták, és Új-Zélandra is behurcolták lombos fák alá.",
+      "cap": "3–10 cm széles (alkalmanként 12–13 cm), fiatalon félgömb alakú, később domború, idősen ellaposodó. A száraz, bársonyos felszín okkeres, szürkésbarna, olívbarna vagy közép- és sötétbarna; éretten vagy száraz időben gyakran kifakul és szabálytalan sokszögletű mezőkre repedezik fel, a repedésekben és néha a peremen vékony rózsaszínes vagy borvörös réteget mutatva a kalapbőr alatt.",
+      "hymenium": "A csövek kezdetben halvány- vagy élénk citromsárgák, idővel zöldessárgák, majd piszkos olívsárgák, egymástól nem könnyen választhatók el. A pórusok azonos színűek, viszonylag tágak és szögletesek, érintésre vagy sérülésre lassan zöldeskékre színeződnek.",
+      "stipe": "3–10 cm magas (alkalmanként 11–13 cm) és 0,5–2 cm vastag, hengeres, tömör, gyakran enyhén görbült és a töve felé mérsékelten vékonyodó, gallér és hálózat nélküli. Csúcsán élénksárga, lefelé finom korall- vagy borvörös szálakkal, szemcsékkel futtatott, amelyek nyomásra kékülnek és idővel kifakulnak; tövén fehéres vagy sárgás micélium található.",
+      "flesh": "A kalapban puha és vékony, fehéres vagy halványsárgás, közvetlenül a kalapbőr alatt jól látható vékony rózsásvörös–borvörös sávval; a tönk felső részében halványsárga vagy krémszínű, a tönk tövében vörösesbarna vagy borvörös. Vágásra csak gyengén kékül, főként a csövek felett, később pedig vörösödhet. Szaga gyengén gombaszerű, íze enyhe és nem jellegzetes.",
+      "sporePrint": "Olívbarna vagy olívsárga. A bazídiospórák keskeny orsó alakúak vagy közel orsó alakúak, simák, okkerbarnák, 11–17 × 4–6,5 µm méretűek (többnyire 12–15 × 4–6 µm).",
+      "habitat": "Ektomikorrhizás mind tűlevelűekkel, különösen lucfenyővel (Picea), mind lombos fákkal, például bükkel (Fagus); jó vízelvezetésű talajokon fordul elő az alföldektől a hegyvidékekig erdőkben, parkokban és fasorokban. Júniustól (alkalmanként májustól) novemberig terem, legbőségesebben augusztustól ősszel.",
+      "uses": "Alapos hőkezelés után ehető; vegyes ételekhez a fiatal, kemény termőtestek a legjobbak. A puha hús szállítás közben könnyen nyomódik, gyorsan romlik, és főzéskor gyakran vizenyőssé vagy nyálkássá válik; az idős kalapok ízetlenek és gyakran erősen kukacosak, ezért szedés után célszerű eltávolítani a csöves réteget, a szárítás pedig általában kevéssé sikeres. A Hypomyces chrysospermus penészgomba által fertőzött termőtestek mérgezők és el kell dobni őket.",
+      "confusion": "A Xerocomellus cisalpinus spórái finoman csíkoltak, a tönk alsó részének húsa vágásra vagy nyomásra erősebben sötétkékre színeződik, és melegebb lomberdőket kedvel. A Xerocomellus porosporus kalaprepedéseiből és tönkjéről hiányoznak a vöröses árnyalatok, spórái pedig csonkítottak. A Xerocomellus pruinatus kalapja sötétebb és ritkán repedezik, élénkebb sárga húsa lassan kékül, spórái csíkoltak. A Xerocomus subtomentosus zömökebb, nem vagy olívzölden repedező kalapú, tágabb pórusai ritkán kékülnek. A Hortiboletus rubellus és a Hortiboletus engelii tönktövének húsában jellegzetes narancsvörös pontok láthatók. Az észak-amerikai Xerocomellus truncatus mikroszkóposan csonkított spóráiról különíthető el. A fiatal, sötét kalapú példányok hasonlíthatnak a Imleria badia fajra, amelynek vastagabb, keményebb húsa van és nincsenek vörös kalaprepedései. A Pseudoboletus parasiticus tönkje sárga, vörös szálak nélküli, és kizárólag Scleroderma citrinum termőtesteken nő.",
+      "notes": "Mivel a makroszkópos bélyegek, például a kalap repedezettsége és színe erősen átfednek a közeli rokon tinóruk között, a biztos határozáshoz gyakran szükséges a sima, nem csonkított spórák és a kalapbőr hifáinak mikroszkópos vizsgálata; sok régebbi elterjedési adat valójában közeli fajokra, például a Xerocomellus cisalpinus fajra vonatkozik. A termőtesteket gyakran támadja meg az aranysárga élősködő penész, a Hypomyces chrysospermus, amely a pórusokat előbb fehér, majd sárga porral vonja be, és fogyasztásra veszélyessé teszi a fertőzött példányokat.",
+      "names": [
+        "arany tinóru"
+      ],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Arany_tin%C3%B3ru",
+        "https://www.gbif.org/species/2519413",
+        "https://www.wikidata.org/wiki/Q254161"
+      ],
+      "label": "aranytinóru"
+    },
+    "id": {
+      "description": "Jamur boletus ektomikoriza berukuran kecil hingga sedang yang tumbuh tunggal atau dalam kelompok kecil di tanah hutan berdaun lebar, campuran, dan konifer, serta di taman. Tersebar luas di seluruh Eropa dan tercatat di sebagian Amerika Utara serta Taiwan, spesies ini juga telah diperkenalkan ke Selandia Baru di bawah pepohonan gugur.",
+      "cap": "Lebar 3–10 cm (terkadang hingga 12–13 cm), berbentuk setengah bola saat muda, menjadi cembung lalu mendatar saat tua. Permukaan yang kering dan beludru berwarna oker, cokelat keabu-abuan, cokelat zaitun, atau cokelat sedang hingga tua; saat dewasa atau cuaca kering sering memucat dan retak-retak menjadi petak poligonal tak beraturan, menyingkap lapisan tipis merah muda hingga merah anggur di bawah kulit tudung dan kadang di tepinya.",
+      "hymenium": "Tabung awalnya kuning lemon pucat hingga cerah, berubah menjadi kuning kehijauan hingga kuning zaitun kotor seiring usia, tidak mudah dipisahkan satu sama lain. Pori-pori sewarna, relatif besar dan bersudut, memar perlahan menjadi biru kehijauan saat disentuh atau terluka.",
+      "stipe": "Tinggi 3–10 cm (terkadang hingga 11–13 cm) dan tebal 0,5–2 cm, silindris, padat, sering agak melengkung dan sedikit menyempit ke pangkal, tanpa cincin maupun pola jala. Kuning cerah di bagian atas, lalu bersemu ke bawah dengan serat halus atau butiran merah koral hingga merah anggur yang memar kebiruan dan memudar seiring usia, dengan miselium keputihan hingga kekuningan di pangkal.",
+      "flesh": "Lunak dan tipis di tudung, keputihan hingga kuning pucat, dengan zona tipis merah muda-merah hingga merah anggur yang jelas tepat di bawah kulit tudung; kuning pucat hingga krem di bagian atas tangkai, berangsur cokelat kemerahan atau merah anggur di pangkal tangkai. Daging yang terpapar hanya memar kebiruan tipis, terutama di atas tabung, dan kemudian dapat memerah. Bau lemah seperti jamur; rasa lembut dan tidak mencolok.",
+      "sporePrint": "Cokelat zaitun hingga kuning zaitun. Basidiospora berbentuk gelendong sempit hingga agak gelendong, halus, cokelat oker, berukuran 11–17 × 4–6,5 µm (umumnya 12–15 × 4–6 µm).",
+      "habitat": "Ektomikoriza dengan konifer, terutama cemara sprus (Picea), maupun pohon berdaun lebar seperti beech (Fagus), pada tanah berdrainase baik dari dataran rendah hingga pegunungan di hutan, taman, dan jalan berpohon. Berbuah dari Juni (terkadang Mei) hingga November, paling melimpah dari Agustus sepanjang musim gugur.",
+      "uses": "Dapat dimakan bila dimasak matang; paling baik dipetik saat muda dan kenyal untuk hidangan campuran. Daging yang lunak mudah memar saat dibawa, cepat membusuk, dan sering menjadi berair atau berlendir saat dimasak; tudung tua terasa hambar dan kerap penuh larva serangga, sehingga lapisan pori disarankan dibuang setelah dipetik dan pengeringan umumnya kurang memuaskan. Tubuh buah yang terinfeksi kapang parasit Hypomyces chrysospermus beracun dan harus dibuang.",
+      "confusion": "Xerocomellus cisalpinus memiliki spora bergaris halus, memar biru tua yang lebih kuat pada daging tangkai bawah saat dipotong atau disentuh, dan lebih menyukai hutan berdaun lebar yang lebih hangat. Xerocomellus porosporus tidak memiliki rona kemerahan pada retakan tudung maupun tangkai, dan memiliki spora berujung terpancung. Xerocomellus pruinatus bertudung lebih gelap yang jarang retak, berdaging kuning lebih cerah yang memar biru perlahan, dan berspora bergaris. Xerocomus subtomentosus lebih kekar dengan tudung tak retak atau retak zaitun serta pori lebih lebar yang jarang membiru. Hortiboletus rubellus dan Hortiboletus engelii menampilkan bintik merah-jingga jelas pada daging pangkal tangkai. Xerocomellus truncatus di Amerika Utara dibedakan secara mikroskopis melalui sporanya yang terpancung. Tubuh buah muda bertudung gelap dapat menyerupai Imleria badia, yang dagingnya lebih tebal dan padat serta tidak memiliki retakan tudung merah. Pseudoboletus parasiticus bertangkai kuning tanpa serat merah dan tumbuh khusus pada Scleroderma citrinum.",
+      "notes": "Karena ciri makroskopis seperti retakan dan warna tudung sangat tumpang tindih di antara spesies boletus yang berkerabat dekat, identifikasi yang andal sering memerlukan pemeriksaan mikroskopis terhadap spora halus yang tidak terpancung serta hifa kulit tudung; banyak catatan sebaran lama sebenarnya merujuk pada spesies kerabat seperti Xerocomellus cisalpinus. Tubuh buah sering dikolonisasi oleh kapang parasit keemasan Hypomyces chrysospermus yang melapisi pori dengan serbuk putih lalu kuning dan membuat spesimen terdampak tidak aman dimakan.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un boleto ectomicorrizico di taglia piccola o media che cresce isolato o in piccoli gruppi sul terreno nei boschi di latifoglie, misti e di conifere, oltre che nei parchi. Ampiamente diffuso in Europa e segnalato in parte del Nord America e a Taiwan, è stato introdotto anche in Nuova Zelanda sotto latifoglie.",
+      "cap": "Largo 3–10 cm (talvolta fino a 12–13 cm), emisferico da giovane, poi convesso e infine appianato con l'età. La superficie asciutta e vellutata è ocracea, grigio-bruna, bruno-olivastra o da bruno media a scura; a maturità o con tempo secco spesso impallidisce e si screpola in areole poligonali irregolari, rivelando nelle fessure e talora al margine un sottile strato rosato o rosso vinoso sotto la cuticola.",
+      "hymenium": "I tubuli sono dapprima giallo limone pallido o vivo, poi giallo-verdastri fino a giallo oliva sporco con l'età, non facilmente separabili fra loro. I pori sono concolori, piuttosto ampi e angolosi, e virano lentamente al verde-bluastro al tocco o alla lesione.",
+      "stipe": "Alto 3–10 cm (talvolta fino a 11–13 cm) e spesso 0,5–2 cm, cilindrico, pieno, spesso leggermente ricurvo e moderatamente attenuato verso la base, privo di anello e di reticolo. Giallo vivo all'apice, è percorso verso il basso da fini fibrille o granulazioni rosso corallo fino a rosso vinoso che si macchiano di bluastro al tatto e sbiadiscono con l'età, con micelio biancastro o giallastro alla base.",
+      "flesh": "Morbida e sottile nel cappello, biancastra o giallognola chiara, con una netta fascia sottile rosso-rosata o rosso vinosa subito sotto la cuticola; giallo pallido o crema nella parte alta del gambo, sfumata di bruno-rossastro o rosso vinoso alla base. Al taglio vira solo debolmente al bluastro, soprattutto sopra i tubuli, e può poi arrossare. L'odore è debole e fungino; il sapore è mite e poco marcato.",
+      "sporePrint": "Bruno-olivastro fino a giallo-olivastro. Le basidiospore sono strettamente fusiformi o subfusiformi, lisce, bruno-ocracee, di 11–17 × 4–6,5 µm (comunemente 12–15 × 4–6 µm).",
+      "habitat": "Ectomicorrizico sia con conifere, specialmente abete rosso (Picea), sia con latifoglie come il faggio (Fagus), su suoli ben drenati dalla pianura alla montagna in boschi, parchi e viali alberati. Fruttifica da giugno (occasionalmente maggio) a novembre, con massima abbondanza da agosto per tutto l'autunno.",
+      "uses": "Commestibile dopo accurata cottura; conviene raccogliere esemplari giovani e sodi per piatti misti. La carne tenera si ammacca facilmente nel trasporto, deperisce in fretta e in cottura diventa spesso acquosa o viscida; i cappelli maturi sono insipidi e spesso invasi da larve di insetti, per cui si consiglia di rimuovere i tubuli dopo la raccolta e l'essiccazione è in genere poco soddisfacente. I carpofori parassitati da Hypomyces chrysospermus sono tossici e vanno scartati.",
+      "confusion": "Xerocomellus cisalpinus ha spore finemente striate, un viraggio blu scuro più intenso nella carne della parte inferiore del gambo al taglio o al tocco e predilige boschi di latifoglie più caldi. Xerocomellus porosporus è privo di toni rossastri nelle screpolature del cappello e sul gambo e possiede spore troncate. Xerocomellus pruinatus ha cappello più scuro che raramente si screpola, carne gialla più vivace che vira lentamente al blu e spore striate. Xerocomus subtomentosus è più robusto, con cappello non screpolato o screpolato di oliva e pori più larghi che virano raramente al blu. Hortiboletus rubellus e Hortiboletus engelii mostrano evidenti puntini rosso-arancio nella carne della base del gambo. In Nord America, Xerocomellus truncatus si distingue microscopicamente per le spore troncate. Gli esemplari giovani a cappello scuro possono ricordare Imleria badia, che ha carne più spessa e soda e manca di screpolature rosse. Pseudoboletus parasiticus ha gambo giallo senza fibrille rosse e cresce esclusivamente su Scleroderma citrinum.",
+      "notes": "Poiché caratteri macroscopici come la screpolatura e il colore del cappello si sovrappongono ampiamente tra boleti affini, un'identificazione affidabile richiede spesso l'esame microscopico delle spore lisce non troncate e delle ife della pileipellis; molte segnalazioni storiche riguardano in realtà specie vicine come Xerocomellus cisalpinus. I carpofori sono frequentemente colonizzati dalla muffa parassita dorata Hypomyces chrysospermus, che ricopre i pori di polvere bianca e poi gialla rendendo gli esemplari colpiti pericolosi per il consumo.",
+      "names": [
+        "boleto dorato"
+      ],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2519413",
+        "https://www.inaturalist.org/taxa/438013"
+      ],
+      "label": "porcino dorato"
+    },
+    "ja": {
+      "description": "広葉樹林、混交林、針葉樹林や公園の土壌上に単生または小群生する小型から中型の外生菌根性イグチ類。ヨーロッパ全域に広く分布し、北アメリカの一部や台湾でも記録されており、ニュージーランドにも落葉広葉樹下に導入されている。",
+      "cap": "径3–10 cm（まれに12–13 cm）、幼時は半球形、のちまんじゅう形となり、老成すると平らに開く。乾性でビロード状の表面は黄土色、灰褐色、オリーブ褐色、または中〜暗褐色で、成熟時や乾燥時にはしばしば退色して不規則な多角形状にひび割れ、割れ目やときに縁に沿って表皮直下の薄い桃色〜ワインレッド色の層をのぞかせる。",
+      "hymenium": "管孔は初め淡〜鮮レモン黄色、のち緑黄色から汚オリーブ黄色になり、互いに分離しにくい。孔口は同色で比較的大きく角張り、触れたり傷ついたりするとゆっくり青緑色に変色する。",
+      "stipe": "高さ3–10 cm（まれに11–13 cm）、太さ0.5–2 cm、円柱形で充実し、しばしばわずかに湾曲して基部へ向かいやや細まり、つばや網目模様はない。上部は鮮黄色で、下方に向かって細かいサンゴ赤色〜ワインレッド色の繊維や粒点に覆われ、押すと青変して老成すると退色する。基部には白色〜帯黄色の菌糸がある。",
+      "flesh": "傘では柔らかく薄く、白色〜淡黄色で、表皮直下に明瞭な薄い桃赤色〜ワインレッド色の帯がある。柄の上部は淡黄色〜クリーム色で、基部へ向かって赤褐色〜ワインレッド色になる。空気に触れると主に管孔上部でわずかに青変し、のちに赤みを帯びることがある。においは弱いキノコ臭、味は温和で特徴がない。",
+      "sporePrint": "オリーブ褐色〜オリーブ黄色。担子胞子は狭紡錘形〜亜紡錘形、平滑、黄土褐色で、大きさは11–17 × 4–6.5 µm（通常12–15 × 4–6 µm）。",
+      "habitat": "トウヒ属（Picea）を中心とした針葉樹およびブナ属（Fagus）などの広葉樹と外生菌根を形成し、低地から山地までの森林、公園、並木道の水はけの良い土壌に発生する。6月（ときに5月）から11月に発生し、8月から秋にかけて最も多い。",
+      "uses": "十分に加熱すれば食用になり、混ぜ料理には若く締まった子実体が適する。柔らかい肉は運搬時に傷みやすく劣化が早く、調理すると水っぽくぬめりやすい。老菌の傘は味が乏しく虫食いも多いため、採取後に管孔層を除くことが勧められ、乾燥保存にも一般に不向きである。Hypomyces chrysospermus に寄生された子実体は有毒であり、廃棄しなければならない。",
+      "confusion": "Xerocomellus cisalpinus は微細な条線のある胞子を持ち、切断や接触で柄下部の肉がより強く暗青変し、より温暖な広葉樹林を好む。Xerocomellus porosporus は傘のひび割れや柄に赤みを欠き、先端が切形の胞子を持つ。Xerocomellus pruinatus はより暗色でひび割れにくい傘、ゆっくり青変するより鮮やかな黄色の肉、条線のある胞子を持つ。Xerocomus subtomentosus はより頑丈で、ひび割れないかオリーブ色にひび割れる傘と、ほとんど青変しないより広い孔口を持つ。Hortiboletus rubellus および Hortiboletus engelii は柄基部の肉に明瞭な橙赤色の斑点を示す。北米産の Xerocomellus truncatus は切形の胞子により顕微鏡的に区別される。幼い暗色の傘を持つ個体は Imleria badia に似ることがあるが、後者は肉が厚く締まり、傘の赤いひび割れがない。Pseudoboletus parasiticus は赤い繊維のない黄色の柄を持ち、Scleroderma citrinum 上にのみ発生する。",
+      "notes": "傘のひび割れや色調などの肉眼的特徴は近縁のイグチ類間で大きく重なり合うため、確実な同定には平滑で切形でない胞子や傘表皮菌糸の顕微鏡観察を要することが多く、過去の分布記録の多くは実際には Xerocomellus cisalpinus などの近縁種を指している。子実体はしばしば金色の寄生カビ Hypomyces chrysospermus に侵され、孔口が初め白色、のち黄色の粉に覆われて食用に適さず危険になる。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2519413",
+        "https://www.inaturalist.org/taxa/438013"
+      ],
+      "label": "キッコウアワタケ"
+    },
+    "ko": {
+      "description": "활엽수림, 혼효림, 침엽수림 및 공원의 토양에서 홀로 또는 작은 무리를 이루어 자라는 소형에서 중형의 외생균근성 그물버섯류이다. 유럽 전역에 널리 분포하며 북아메리카 일부 지역과 타이완에서도 기록되었고, 뉴질랜드에도 낙엽 활엽수 아래로 도입되었다.",
+      "cap": "지름 3–10 cm(드물게 12–13 cm)이며 어릴 때 반구형에서 점차 볼록형으로, 노숙하면 편평해진다. 건조하고 벨벳 같은 표면은 황토색, 회갈색, 올리브갈색 또는 중간~짙은 갈색을 띠며, 성숙하거나 건조한 날씨에는 종종 색이 바래고 불규칙한 다각형 조각으로 갈라져 틈새와 때로 가장자리에서 표피 바로 아래의 얇은 분홍빛~포도주빛 붉은 층을 드러낸다.",
+      "hymenium": "관공은 처음에 옅거나 선명한 레몬황색이었다가 나이가 들며 녹황색에서 탁한 올리브황색으로 변하고 서로 쉽게 분리되지 않는다. 구멍은 같은 색으로 비교적 크고 각지며, 만지거나 상처를 입으면 서서히 청록색으로 변색된다.",
+      "stipe": "높이 3–10 cm(드물게 11–13 cm), 굵기 0.5–2 cm로 원통형이며 속이 차 있고 종종 약간 휘며 밑동 쪽으로 완만하게 가늘어지고 턱받이나 그물눈이 없다. 꼭대기는 선명한 노란색이고 아래쪽으로 갈수록 누르면 푸르게 변하고 늙으면 바래는 가는 산호적색~포도주적색 섬유나 알갱이로 덮이며, 밑동에는 희끄무레하거나 누르스름한 균사체가 있다.",
+      "flesh": "갓의 살은 부드럽고 얇으며 희끄무레하거나 옅은 황색이고 갓 표피 바로 아래에 뚜렷한 얇은 분홍적색~포도주적색 띠가 있다. 대 위쪽은 옅은 황색~크림색이며 대 밑동으로 갈수록 적갈색이나 포도주적색으로 변한다. 공기에 노출되면 주로 관공 위쪽에서 아주 약하게만 푸르게 변하고 나중에 붉어질 수 있다. 냄새는 약한 버섯 냄새이며 맛은 순하고 특징이 없다.",
+      "sporePrint": "올리브갈색~올리브황색. 담자포자는 좁은 방추형~아방추형이고 매끈하며 황토갈색으로 크기는 11–17 × 4–6.5 µm(보통 12–15 × 4–6 µm)이다.",
+      "habitat": "가문비나무속(Picea)을 비롯한 침엽수와 너도밤나무속(Fagus) 같은 활엽수 모두와 외생균근을 형성하며, 저지대부터 산지까지 숲, 공원, 가로수길의 배수가 잘되는 토양에서 자란다. 6월(드물게 5월)부터 11월까지 발생하며 8월부터 가을 내내 가장 풍부하다.",
+      "uses": "충분히 익혀 먹으면 식용 가능하며 혼합 요리에는 어리고 단단한 자실체가 가장 좋다. 부드러운 살은 운반 중 쉽게 무르고 빨리 상하며 조리하면 흔히 물컹하거나 미끈거린다. 성숙한 갓은 맛이 밋밋하고 벌레가 많이 먹어 채취 후 관공층을 제거하는 것이 권장되며 건조 보관에는 대체로 적합하지 않다. Hypomyces chrysospermus 곰팡이에 기생당한 자실체는 독성이 있으므로 반드시 폐기해야 한다.",
+      "confusion": "Xerocomellus cisalpinus는 미세한 줄무늬가 있는 포자를 지니며 자르거나 만졌을 때 대 아래쪽 살이 더 강하게 짙은 청색으로 변하고 더 따뜻한 활엽수림을 선호한다. Xerocomellus porosporus는 갓의 갈라진 틈과 대에 붉은 기운이 없으며 끝이 잘린 포자를 가진다. Xerocomellus pruinatus는 더 어둡고 거의 갈라지지 않는 갓, 천천히 푸르게 변하는 더 선명한 노란 살, 줄무늬 포자를 지닌다. Xerocomus subtomentosus는 더 튼실하며 갈라지지 않거나 올리브색으로 갈라지는 갓과 좀처럼 푸르게 변하지 않는 더 넓은 구멍을 가진다. Hortiboletus rubellus와 Hortiboletus engelii는 대 밑동 살에 뚜렷한 주황적색 반점이 나타난다. 북아메리카의 Xerocomellus truncatus는 끝이 잘린 포자로 현미경적으로 구별된다. 어두운 갓을 가진 어린 개체는 Imleria badia와 닮을 수 있으나 후자는 살이 더 두껍고 단단하며 붉은 갓 균열이 없다. Pseudoboletus parasiticus는 붉은 섬유가 없는 노란 대를 가지며 오직 Scleroderma citrinum 위에서만 자란다.",
+      "notes": "갓의 갈라짐과 색깔 같은 육안 형질이 근연 그물버섯류 사이에서 크게 겹치므로 확실한 동정에는 매끈하고 끝이 잘리지 않은 포자와 갓 표피 균사의 현미경 관찰이 필요한 경우가 많으며, 오래된 분포 기록 상당수는 실제로 Xerocomellus cisalpinus 같은 근연종에 해당한다. 자실체는 황금빛 기생 곰팡이인 Hypomyces chrysospermus에 자주 감염되어 구멍이 처음에는 흰 가루, 이어 노란 가루로 덮이며 감염된 개체는 식용하기에 안전하지 않다.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2519413",
+        "https://www.inaturalist.org/taxa/438013"
+      ],
+      "label": "해그물버섯"
+    },
+    "lt": {
+      "description": "Nedidelis arba vidutinio dydžio ektomikorizinis baravykinis grybas, augantis pavieniui arba nedidelėmis grupėmis ant dirvožemio lapuočių, mišriuose ir spygliuočių miškuose bei parkuose. Plačiai paplitęs Europoje, aptiktas Šiaurės Amerikos dalyse ir Taivane, taip pat įvežtas į Naująją Zelandiją po lapuočiais medžiais.",
+      "cap": "3–10 cm skersmens (kartais iki 12–13 cm), jaunas pusrutuliškas, vėliau iškilas, o senas paplokščias. Sausas, aksomiškas paviršius yra ochrinis, pilkšvai rudas, alyvuogiškai rudas arba vidutiniškai ar tamsiai rudas; subrendęs arba sausu oru dažnai išblunka ir suskilinėja į netaisyklingus daugiakampius lopinėlius, įtrūkimuose ir kartais pakraštyje atidengdamas ploną rausvą ar vyno raudonumo sluoksnį po luobele.",
+      "hymenium": "Vamzdeliai iš pradžių blyškiai arba ryškiai citriniškai geltoni, senstant žalsvai geltoni ar purvinai alyvuogiškai geltoni, sunkiai atskiriami vienas nuo kito. Poros tos pačios spalvos, gana stambios ir kampuotos, palietus ar pažeidus lėtai žalsvai pamėlynuoja.",
+      "stipe": "3–10 cm aukščio (kartais iki 11–13 cm) ir 0,5–2 cm storio, cilindriškas, pilnaviduris, dažnai lengvai lenktas ir saikingai smailėjantis link pagrindo, be rinkio ir tinklelio. Viršūnėje ryškiai geltonas, žemyn padengtas smulkiais koralų ar vyno raudonumo plaušeliais arba grūdeliais, kurie paspaudus pamėlynuoja ir senstant išblunka; ties pagrindu su balsva ar gelsva grybiena.",
+      "flesh": "Kepurėlėje minkšta ir plona, balsva ar šviesiai gelsva, su ryškia plona rausvai raudona ar vyno raudonumo juosta iškart po luobele; viršutinėje koto dalyje šviesiai geltona ar kreminė, ties koto pagrindu pereinanti į rausvai rudą ar vyno raudoną. Perpjauta trama mėlynuoja tik silpnai, daugiausia virš vamzdelių, o vėliau gali parausti. Kvapas silpnas, grybiškas; skonis švelnus, neišraiškingas.",
+      "sporePrint": "Alyvuogiškai rudas arba alyvuogiškai geltonas. Bazidiosporos siaurai verpstiškos arba beveik verpstiškos, lygios, ochriškai rudos, 11–17 × 4–6,5 µm dydžio (dažniausiai 12–15 × 4–6 µm).",
+      "habitat": "Ektomikorizinis tiek su spygliuočiais, ypač egle (Picea), tiek su lapuočiais, pavyzdžiui, buku (Fagus); auga laidžiuose dirvožemiuose nuo žemumų iki kalnų miškuose, parkuose ir alėjose. Vaisiakūnius formuoja nuo birželio (kartais gegužės) iki lapkričio, gausiausiai nuo rugpjūčio per visą rudenį.",
+      "uses": "Valgomas gerai termiškai apdorotas; mišriems patiekalams geriausiai tinka jauni, tvirti vaisiakūniai. Minkšta trama gabenant lengvai susimaigo, greitai genda, o verdant dažnai tampa vandeninga ar gleivėta; senesnės kepurėlės būna prėskos ir dažnai sukirmijusios, todėl surinkus patariama pašalinti vamzdelių sluoksnį, o džiovinimas paprastai būna nepatenkinamas. Pelėsio Hypomyces chrysospermus pažeisti vaisiakūniai yra nuodingi ir turi būti išmesti.",
+      "confusion": "Xerocomellus cisalpinus turi smulkiai dryžuotas sporas, stipriau tamsiai mėlynai mėlynuojančią apatinės koto dalies tramą ir mėgsta šiltesnius lapuočių miškus. Xerocomellus porosporus neturi rausvų atspalvių kepurėlės įtrūkimuose ir ant koto bei pasižymi nukirstomis sporomis. Xerocomellus pruinatus turi tamsesnę, retai skilinėjančią kepurėlę, ryškiau geltoną lėtai mėlynuojančią tramą ir dryžuotas sporas. Xerocomus subtomentosus yra stambesnis, su neskilinėjančia arba alyvuogiškai skilinėjančia kepurėle ir platesnėmis poromis, kurios retai mėlynuoja. Hortiboletus rubellus ir Hortiboletus engelii koto pagrindo tramoje turi ryškius oranžiškai raudonus taškelius. Šiaurės Amerikoje augantis Xerocomellus truncatus mikroskopiškai atskiriamas pagal nukirstas sporas. Jauni tamsiakepuriai vaisiakūniai gali priminti Imleria badia, kurio trama storesnė, tvirtesnė ir neturi raudonų kepurėlės įtrūkimų. Pseudoboletus parasiticus turi geltoną kotą be raudonų plaušelių ir auga tik ant Scleroderma citrinum.",
+      "notes": "Kadangi makroskopiniai požymiai, tokie kaip kepurėlės skilinėjimas ir spalva, labai persidengia tarp artimų baravykinių rūšių, patikimam apibūdinimui dažnai reikia mikroskopiškai ištirti lygias nenukirstas sporas ir kepurėlės luobelės hifus; daugelis senesnių paplitimo įrašų iš tikrųjų priklauso giminingoms rūšims, tokioms kaip Xerocomellus cisalpinus. Vaisiakūnius dažnai pažeidžia auksinis parazitinis pelėsis Hypomyces chrysospermus, kuris padengia poras iš pradžių baltais, vėliau geltonais milteliais ir padaro pažeistus egzempliorius pavojingus valgyti.",
+      "names": [
+        "auksakotis švelniabaravykis"
+      ],
+      "sourceUrls": [
+        "https://lt.wikipedia.org/wiki/Auksakotis_aksombaravykis",
+        "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+        "https://www.gbif.org/species/2519413",
+        "https://www.inaturalist.org/taxa/438013"
+      ],
+      "label": "auksakotis aksombaravykis"
+    },
+    "lv": {
+      "description": "Neliela līdz vidēja lieluma ektomikorizas stobriņsēne, kas aug pa vienai vai nelielās grupās uz augsnes lapu koku, jauktos un skuju koku mežos, kā arī parkos. Plaši izplatīta Eiropā, konstatēta Ziemeļamerikas daļās un Taivānā, kā arī ievazāta Jaunzēlandē zem lapu kokiem.",
+      "cap": "3–10 cm plata (dažkārt līdz 12–13 cm), jaunībā puslodveida, vēlāk izliekta un vecumā plakana. Sausā, samtainā virsma ir okera, pelēkbrūna, olīvbrūna vai vidēji līdz tumši brūna; briedumā vai sausā laikā bieži izbalē un saplaisā neregulāros daudzstūrainos laukumos, plaisās un reizēm pie malas atklājot plānu sārtu līdz vīnsarkanu slāni zem virsmiziņas.",
+      "hymenium": "Stobriņi sākumā bāli līdz koši citrondzelteni, ar vecumu zaļgandzelteni līdz netīri olīvdzelteni, grūti atdalāmi cits no cita. Poras tādā pašā krāsā, samērā lielas un stūrainas, pieskaroties vai traumējot lēni iekrāsojas zaļganzilas.",
+      "stipe": "3–10 cm garš (dažkārt līdz 11–13 cm) un 0,5–2 cm resns, cilindrisks, blīvs, bieži viegli izliekts un mēreni sašaurināts pret pamatni, bez gredzena un tīklojuma. Augšgalā koši dzeltens, uz leju klāts ar smalkām koraļļsarkanām līdz vīnsarkanām šķiedrām vai graudiņiem, kas piespiežot zilē un ar vecumu izbalē; pie pamatnes bālgans līdz dzeltenīgs micēlijs.",
+      "flesh": "Cepurītē mīksts un plāns, bālgans līdz bāli dzeltenīgs, ar izteiktu plānu sārtsarkanu līdz vīnsarkanu joslu tieši zem virsmiziņas; kātiņa augšdaļā bāli dzeltens līdz krēmkrāsas, lejasdaļā sarkanbrūns vai vīnsarkans. Griezumā zilē tikai vāji, galvenokārt virs stobriņiem, un vēlāk var iesārtoties. Smarža vāja, sēņu; garša maiga, neizteiksmīga.",
+      "sporePrint": "Olīvbrūns līdz olīvdzeltenīgs. Bazīdijsporas šauri vārpstveida līdz gandrīz vārpstveida, gludas, okerbrūnas, 11–17 × 4–6,5 µm lielas (parasti 12–15 × 4–6 µm).",
+      "habitat": "Veido ektomikorizu gan ar skuju kokiem, īpaši egli (Picea), gan ar lapu kokiem, piemēram, dižskābardi (Fagus); sastopama labi drenētās augsnēs no zemienēm līdz kalniem mežos, parkos un alejās. Augļķermeņi parādās no jūnija (dažkārt maija) līdz novembrim, visbagātīgāk no augusta cauri rudenim.",
+      "uses": "Ēdama pēc rūpīgas termiskas apstrādes; jauktiem ēdieniem vislabāk der jauni, stingri augļķermeņi. Mīkstais mīkstums pārvadājot viegli saspiežas, ātri bojājas un vārot bieži kļūst ūdeņains vai gļotains; vecākas cepurītes ir pliekanas un bieži tārpainas, tāpēc pēc lasīšanas ieteicams noņemt stobriņu slāni, un žāvēšana parasti nedod labu rezultātu. Ar pelējumu Hypomyces chrysospermus inficēti augļķermeņi ir indīgi un jāizmet.",
+      "confusion": "Xerocomellus cisalpinus ir smalki svītrotas sporas, spēcīgāka tumšzila mīkstuma krāsošanās kātiņa lejasdaļā griezumā vai piespiežot un tieksme augt siltākos lapu koku mežos. Xerocomellus porosporus trūkst sarkanīgo toņu cepurītes plaisās un uz kātiņa, un tam ir nošķeltas sporas. Xerocomellus pruinatus ir tumšāka, reti plaisājoša cepurīte, košāk dzeltens lēni zilējošs mīkstums un svītrotas sporas. Xerocomus subtomentosus ir masīvāks, ar neplaisājošu vai olīvkrāsā plaisājošu cepurīti un platākām porām, kas reti zilē. Hortiboletus rubellus un Hortiboletus engelii kātiņa pamatnes mīkstumā redzami skaidri oranžsarkani punktiņi. Ziemeļamerikas Xerocomellus truncatus mikroskopiski atšķiras ar nošķeltām sporām. Jauni tumšcepuraini augļķermeņi var atgādināt Imleria badia, kurai ir biezāks, stingrāks mīkstums un nav sarkanu plaisu cepurītē. Pseudoboletus parasiticus ir dzeltens kātiņš bez sarkanām šķiedrām, un tas aug tikai uz Scleroderma citrinum.",
+      "notes": "Tā kā makroskopiskās pazīmes, piemēram, cepurītes plaisāšana un krāsa, tuvu radniecīgām stobriņsēnēm spēcīgi pārklājas, drošai noteikšanai bieži nepieciešama gludo, nenošķelto sporu un virsmiziņas hifu mikroskopiska pārbaude; daudzi senāki izplatības dati patiesībā attiecas uz radniecīgām sugām, piemēram, Xerocomellus cisalpinus. Augļķermeņus bieži apsēž zeltainais parazītiskais pelējums Hypomyces chrysospermus, kas pārklāj poras ar baltu un pēc tam dzeltenu pulveri un padara skartos eksemplārus bīstamus uzturā.",
+      "names": [],
+      "sourceUrls": [
+        "https://lv.wikipedia.org/wiki/Raib%C4%81_samtbeka",
+        "https://www.gbif.org/species/2519413",
+        "https://www.inaturalist.org/taxa/438013"
+      ],
+      "label": "raibā samtbeka"
+    },
+    "nl": {
+      "description": "Een kleine tot middelgrote ectomycorrhiza-boleet die alleen of in kleine groepen op de grond groeit in loof-, gemengde en naaldbossen en in parken. Wijdverspreid in Europa en waargenomen in delen van Noord-Amerika en Taiwan, en tevens geïntroduceerd in Nieuw-Zeeland onder loofbomen.",
+      "cap": "3–10 cm breed (soms tot 12–13 cm), jong halfbolvormig, later gewelfd en op oudere leeftijd vlak. Het droge, fluweelachtige oppervlak is okerkleurig, grijsbruin, olijfbruin of midden- tot donkerbruin, verbleekt vaak en barst bij rijpheid of droog weer open in onregelmatige veelhoekige veldjes, waarbij in de barsten en soms langs de rand een dunne roze tot wijnrode laag onder de hoedhuid zichtbaar wordt.",
+      "hymenium": "De buisjes zijn aanvankelijk bleek- tot helder citroengeel, later groengeel tot vuil olijfgeel, en laten zich niet gemakkelijk van elkaar scheiden. De poriën hebben dezelfde kleur, zijn vrij groot en hoekig, en verkleuren bij aanraking of beschadiging langzaam groenblauw.",
+      "stipe": "3–10 cm hoog (soms tot 11–13 cm) en 0,5–2 cm dik, cilindrisch, gevuld, vaak licht gebogen en naar de basis toe matig versmald, zonder ring of netwerk. Aan de top heldergeel en naar beneden toe bedekt met fijne koraal- tot wijnrode vezeltjes of korreltjes die bij druk blauw verkleuren en met de leeftijd verbleken; aan de basis met witachtig tot geelachtig mycelium.",
+      "flesh": "In de hoed zacht en dun, witachtig tot bleekgeel, met een duidelijke dunne rozerode tot wijnrode zone direct onder de hoedhuid; in het bovenste deel van de steel bleekgeel tot crèmekleurig, naar de steelbasis toe roodbruin of wijnrood. Bij doorsnijden verkleurt het vlees slechts licht blauwachtig, vooral boven de buisjes, en kan later roodachtig worden. De geur is zwak paddenstoelachtig; de smaak is mild en onopvallend.",
+      "sporePrint": "Olijfbruin tot olijfgeel. De basidiosporen zijn smal spoelvormig tot bijna spoelvormig, glad, okerbruin en meten 11–17 × 4–6,5 µm (gewoonlijk 12–15 × 4–6 µm).",
+      "habitat": "Ectomycorrhiza-vormend met zowel naaldbomen, vooral spar (Picea), als loofbomen zoals beuk (Fagus), op goed doorlatende bodems van laagland tot gebergte in bossen, parken en lanen. Vruchtvorming van juni (soms mei) tot november, het rijkst van augustus tot in de herfst.",
+      "uses": "Eetbaar na grondig verhitten; jonge, stevige exemplaren zijn het best geschikt voor gemengde gerechten. Het zachte vlees kneust gemakkelijk tijdens vervoer, bederft snel en wordt bij het koken vaak waterig of slijmerig; oudere hoeden zijn flauw van smaak en vaak sterk aangetast door insectenlarven, zodat het verwijderen van de buisjeslaag na het plukken wordt aangeraden en drogen doorgaans weinig succesvol is. Vruchtlichamen aangetast door Hypomyces chrysospermus zijn giftig en moeten worden weggegooid.",
+      "confusion": "Xerocomellus cisalpinus heeft fijn gestreepte sporen, kleurt sterker donkerblauw in het onderste steelvlees bij snijden of aanraking en verkiest warmere loofbossen. Xerocomellus porosporus mist rode tinten in de hoedbarsten en op de steel en heeft afgeknotte sporen. Xerocomellus pruinatus heeft een donkerdere, zelden barstende hoed, helderder geel vlees dat langzaam blauw kleurt en gestreepte sporen. Xerocomus subtomentosus is steviger, met een niet-barstende of olijfkleurig barstende hoed en wijdere poriën die zelden blauw worden. Hortiboletus rubellus en Hortiboletus engelii tonen duidelijke oranjerode stipjes in het vlees van de steelbasis. De Noord-Amerikaanse Xerocomellus truncatus onderscheidt zich microscopisch door afgeknotte sporen. Jonge exemplaren met een donkere hoed kunnen lijken op Imleria badia, die dikker, steviger vlees heeft en geen rode hoedbarsten vertoont. Pseudoboletus parasiticus heeft een gele steel zonder rode vezels en groeit uitsluitend op Scleroderma citrinum.",
+      "notes": "Doordat macroscopische kenmerken zoals het barsten en de kleur van de hoed sterk overlappen tussen nauw verwante boleten, vereist een betrouwbare determinatie vaak microscopisch onderzoek van de gladde, niet-afgeknotte sporen en hoedhuidhyfen; veel oudere verspreidingsgegevens betreffen in werkelijkheid verwante soorten zoals Xerocomellus cisalpinus. Vruchtlichamen worden vaak aangetast door de goudgele parasitaire schimmel Hypomyces chrysospermus, die de poriën eerst wit en daarna geel bepoedert en aangetaste exemplaren ongeschikt en gevaarlijk voor consumptie maakt.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Roodsteelfluweelboleet",
+        "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+        "https://www.gbif.org/species/2519413"
+      ],
+      "label": "roodsteelfluweelboleet"
+    },
+    "no": {
+      "description": "En liten til middels stor ektomykorrhizasopp som vokser enkeltvis eller i små grupper på bakken i løv-, blanding- og barskoger samt i parker. Utbredt over hele Europa, registrert i deler av Nord-Amerika og på Taiwan, og også innført til New Zealand under løvtrær.",
+      "cap": "3–10 cm bred (av og til opptil 12–13 cm), halvkuleformet som ung, senere hvelvet og til slutt flat med alderen. Den tørre, fløyelsaktige overflaten er okerfarget, gråbrun, olivenbrun eller middels til mørkebrun; hos modne fruktlegemer eller i tørt vær blekner den ofte og sprekker opp i uregelmessige mangekantede ruter, slik at et tynt rosa til vinrødt lag under hatthuden og iblant langs kanten kommer til syne.",
+      "hymenium": "Rørene er først blekt til klart sitrongule, blir med alderen grønngule til skittent olivengule og lar seg ikke lett skille fra hverandre. Porene har samme farge, er forholdsvis store og kantete og blåner langsomt grønnblått ved berøring eller skade.",
+      "stipe": "3–10 cm høy (av og til opptil 11–13 cm) og 0,5–2 cm tykk, sylindrisk, kompakt, ofte lett bøyd og moderat avsmalnende mot basis, uten ring eller nettverk. Klart gul øverst og nedover kledd med fine korall- til vinrøde fibrer eller korn som blåner ved trykk og falmer med alderen; med hvitlig til gulaktig mycel ved basis.",
+      "flesh": "Mykt og tynt i hatten, hvitlig til blekt gulaktig, med en tydelig tynn rosarød til vinrød sone rett under hatthuden; blekt gult til kremfarget øverst i stilken og overgående til rødbrunt eller vinrødt ved stilkbasis. Kjøttet blåner bare svakt ved snitt, særlig over rørene, og kan senere bli rødlig. Lukten er svakt soppaktig; smaken er mild og lite fremtredende.",
+      "sporePrint": "Olivenbrunt til olivengult. Basidiesporene er smalt spoleformede til nesten spoleformede, glatte, okerbrune og måler 11–17 × 4–6,5 µm (vanligvis 12–15 × 4–6 µm).",
+      "habitat": "Ektomykorrhiza med både bartrær, særlig gran (Picea), og løvtrær som bøk (Fagus), på veldrenert jord fra lavland til fjell i skoger, parker og alléer. Fruktifiserer fra juni (av og til mai) til november, rikeligst fra august gjennom høsten.",
+      "uses": "Spiselig etter grundig varmebehandling; unge og faste fruktlegemer egner seg best til blandede retter. Det myke kjøttet blir lett klemt under transport, råtner raskt og blir ofte vannaktig eller slimete ved tilberedning; eldre hatter er smakløse og ofte fulle av insektlarver, så det anbefales å fjerne rørlaget etter plukking, og tørking gir vanligvis dårlig resultat. Fruktlegemer angrepet av Hypomyces chrysospermus er giftige og må kastes.",
+      "confusion": "Xerocomellus cisalpinus har fint stripete sporer, sterkere mørkeblå blåning i nedre del av stilkkjøttet ved snitt eller håndtering og foretrekker varmere løvskoger. Xerocomellus porosporus mangler rødlige toner i hattsprekkene og på stilken og har tvert avskårne sporer. Xerocomellus pruinatus har mørkere hatt som sjelden sprekker, klarere gult kjøtt som blåner langsomt og stripete sporer. Xerocomus subtomentosus er kraftigere med hatt som ikke sprekker eller sprekker olivenfarget, og videre porer som sjelden blåner. Hortiboletus rubellus og Hortiboletus engelii har tydelige oransjerøde prikker i kjøttet ved stilkbasis. Nordamerikanske Xerocomellus truncatus skilles mikroskopisk ved tvert avskårne sporer. Unge mørkhattede eksemplarer kan ligne Imleria badia, som har tykkere, fastere kjøtt og mangler røde hattsprekker. Pseudoboletus parasiticus har gul stilk uten røde fibrer og vokser utelukkende på Scleroderma citrinum.",
+      "notes": "Fordi makroskopiske kjennetegn som hattsprekker og farge overlapper sterkt mellom nærstående rørsopper, krever sikker bestemmelse ofte mikroskopisk undersøkelse av de glatte, ikke-avskårne sporene og hatthudhyfene; mange eldre utbredelsesfunn gjelder egentlig nærstående arter som Xerocomellus cisalpinus. Fruktlegemene angripes ofte av den gylne snyltesoppen Hypomyces chrysospermus, som dekker porene med først hvitt og deretter gult pulver og gjør angrepne eksemplarer utrygge å spise.",
+      "names": [],
+      "sourceUrls": [
+        "https://no.wikipedia.org/wiki/Ruter%C3%B8rsopp",
+        "https://www.gbif.org/species/2519413",
+        "https://www.wikidata.org/wiki/Q254161"
+      ],
+      "label": "ruterørsopp"
+    },
+    "pl": {
+      "description": "Mały do średniej wielkości ektomikoryzowy grzyb rurkowy rosnący pojedynczo lub w małych grupach na glebie w lasach liściastych, mieszanych i iglastych oraz w parkach. Szeroko rozpowszechniony w Europie i odnotowany w części Ameryki Północnej oraz na Tajwanie, został także zawleczony na Nową Zelandię pod drzewa liściaste.",
+      "cap": "Szerokości 3–10 cm (wyjątkowo do 12–13 cm), za młodu półkulisty, później wypukły, a na starość płaski. Sucha, aksamitna powierzchnia jest ochrowa, szarobrązowa, oliwkowobrązowa lub średnio- do ciemnobrązowej; z wiekiem lub podczas suszy często blednie i pęka na nieregularne wieloboczne poletka, odsłaniając w szczelinach, a czasem i przy brzegu cienką różowawą do winnowoczerwonej warstwę pod skórką.",
+      "hymenium": "Rurki początkowo blado- do jasno-cytrynowożółtych, z wiekiem zielonożółte do brudnooliwkowożółtych, trudne do rozdzielenia. Pory tej samej barwy, dość duże i kanciaste, po dotknięciu lub uszkodzeniu powoli przebarwiają się na zielononiebiesko.",
+      "stipe": "Wysokości 3–10 cm (wyjątkowo do 11–13 cm) i grubości 0,5–2 cm, walcowaty, pełny, często lekko wygięty i nieznacznie zwężony ku podstawie, bez pierścienia i siateczki. U szczytu jasnożółty, ku dołowi pokryty drobnymi koralowoczerwonymi do winnowoczerwonych włókienkami lub ziarenkami, które po uciśnięciu sinieją i z wiekiem bledną; u podstawy z białawą lub żółtawą grzybnią.",
+      "flesh": "W kapeluszu miękki i cienki, białawy do jasnożółtawego, z wyraźną cienką różowoczerwoną do winnowoczerwonej warstewką tuż pod skórką; w górnej części trzonu jasnożółty do kremowego, u podstawy przechodzący w czerwonobrązowy lub winnowoczerwony. Po przekrojeniu sinieje tylko nieznacznie, głównie nad rurkami, a później może lekko czerwienieć. Zapach słaby, grzybowy; smak łagodny, niewyraźny.",
+      "sporePrint": "Oliwkowobrązowy do oliwkowożółtego. Bazydiospory wąskowrzecionowate do niemal wrzecionowatych, gładkie, ochrowobrązowe, o wymiarach 11–17 × 4–6,5 µm (zwykle 12–15 × 4–6 µm).",
+      "habitat": "Ektomikoryzowy z drzewami iglastymi, zwłaszcza świerkiem (Picea), oraz liściastymi, takimi jak buk (Fagus); rośnie na przepuszczalnych glebach od nizin po góry w lasach, parkach i alejach. Owocnikuje od czerwca (wyjątkowo od maja) do listopada, najobficiej od sierpnia przez całą jesień.",
+      "uses": "Jadalny po dokładnej obróbce termicznej; najlepiej zbierać młode, jędrne owocniki do potraw mieszanych. Miękki miąższ łatwo ulega zgnieceniu w transporcie, szybko się psuje, a podczas gotowania często staje się wodnisty lub śluzowaty; starsze kapelusze są mdłe i często silnie zaczerwione, dlatego po zbiorze zaleca się usuwanie warstwy rurek, a suszenie zwykle nie daje dobrych rezultatów. Owocniki porażone przez Hypomyces chrysospermus są trujące i należy je wyrzucać.",
+      "confusion": "Xerocomellus cisalpinus ma delikatnie prążkowane zarodniki, silniej ciemnoniebiesko siniejący miąższ w dolnej części trzonu po przekrojeniu lub uciśnięciu i preferuje cieplejsze lasy liściaste. Xerocomellus porosporus nie ma czerwonych odcieni w pęknięciach kapelusza ani na trzonie i ma ścięte zarodniki. Xerocomellus pruinatus ma ciemniejszy, rzadko pękający kapelusz, jaśniej żółty, wolno siniejący miąższ oraz prążkowane zarodniki. Xerocomus subtomentosus jest masywniejszy, ma niepękający lub oliwkowo pękający kapelusz i szersze pory, które rzadko sinieją. Hortiboletus rubellus i Hortiboletus engelii mają w miąższu podstawy trzonu wyraźne pomarańczowoczerwone kropki. Północnoamerykański Xerocomellus truncatus różni się mikroskopowo ściętymi zarodnikami. Młode owocniki o ciemnym kapeluszu mogą przypominać Imleria badia, który ma grubszy, jędrniejszy miąższ i nie ma czerwonych pęknięć na kapeluszu. Pseudoboletus parasiticus ma żółty trzon bez czerwonych włókienek i rośnie wyłącznie na Scleroderma citrinum.",
+      "notes": "Ponieważ cechy makroskopowe, takie jak pękanie i barwa kapelusza, silnie nakładają się u blisko spokrewnionych gatunków, pewne oznaczenie często wymaga mikroskopowego zbadania gładkich, nieściętych zarodników oraz strzępek skórki kapelusza; wiele starszych danych o występowaniu odnosi się w rzeczywistości do pokrewnych gatunków, takich jak Xerocomellus cisalpinus. Owocniki bywają często porażane przez złocistą pasożytniczą pleśń Hypomyces chrysospermus, która pokrywa pory białym, a następnie żółtym nalotem i sprawia, że zaatakowane okazy są niebezpieczne do spożycia.",
+      "names": [
+        "podgrzybek złotopory",
+        "borowik złotawy"
+      ],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Suchogrzybek_z%C5%82otopory",
+        "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+        "https://www.gbif.org/species/2519413",
+        "https://www.wikidata.org/wiki/Q254161"
+      ],
+      "label": "suchogrzybek złotopory"
+    },
+    "pt": {
+      "description": "Um boleto ectomicorrízico de tamanho pequeno a médio que cresce isolado ou em pequenos grupos no solo de bosques de folhosas, mistos e de coníferas, bem como em parques. Amplamente distribuído pela Europa e registado em partes da América do Norte e de Taiwan, foi também introduzido na Nova Zelândia sob árvores de folha caduca.",
+      "cap": "Com 3–10 cm de largura (ocasionalmente até 12–13 cm), hemisférico quando jovem, tornando-se convexo e por fim plano com a idade. A superfície seca e aveludada é ocrácea, castanho-acinzentada, castanho-olivácea ou castanha média a escura; na maturidade ou em tempo seco, empalidece frequentemente e fende-se em placas poligonais irregulares, revelando uma fina camada rosada a vermelho-vinho sob a cutícula e por vezes na margem.",
+      "hymenium": "Os tubos são inicialmente amarelo-limão pálido a vivo, tornando-se amarelo-esverdeados a amarelo-oliva sujo com a idade, difíceis de separar entre si. Os poros têm a mesma cor, são relativamente grandes e angulosos e azulam lentamente para verde-azulado ao toque ou ferimento.",
+      "stipe": "Com 3–10 cm de altura (ocasionalmente até 11–13 cm) e 0,5–2 cm de espessura, cilíndrico, maciço, muitas vezes ligeiramente curvado e moderadamente atenuado para a base, sem anel nem retículo. Amarelo vivo no ápice, cobre-se para baixo de finas fibrilas ou grânulos vermelho-coral a vermelho-vinho que azulam à pressão e descoram com a idade, com micélio esbranquiçado a amarelado na base.",
+      "flesh": "Mole e fina no chapéu, esbranquiçada a amarelo-pálida, com uma nítida faixa fina vermelho-rosada a vermelho-vinho logo abaixo da cutícula; amarelo-pálida a creme na parte superior do estipe, passando a castanho-avermelhada ou vermelho-vinho na base. Ao corte, azula apenas ligeiramente, sobretudo acima dos tubos, podendo depois avermelhar. O odor é fraco e fúngico; o sabor é suave e pouco distintivo.",
+      "sporePrint": "Castanho-oliváceo a amarelo-oliváceo. Os basidiósporos são estreitamente fusiformes a subfusiformes, lisos, castanho-ocráceos, medindo 11–17 × 4–6,5 µm (comumente 12–15 × 4–6 µm).",
+      "habitat": "Ectomicorrízico tanto com coníferas, especialmente espruce (Picea), como com folhosas como a faia (Fagus), em solos bem drenados das terras baixas às montanhas, em florestas, parques e alamedas. Frutifica de junho (ocasionalmente maio) a novembro, mais abundantemente de agosto até ao outono.",
+      "uses": "Comestível quando bem cozinhado; convém colher exemplares jovens e firmes para pratos mistos. A carne mole pisa-se facilmente no transporte, deteriora-se depressa e torna-se muitas vezes aquosa ou viscosa ao cozinhar; os chapéus maduros são insípidos e frequentemente atacados por larvas de insetos, recomendando-se remover a camada de poros após a colheita, sendo a secagem geralmente insatisfatória. Os carpóforos parasitados por Hypomyces chrysospermus são tóxicos e devem ser descartados.",
+      "confusion": "Xerocomellus cisalpinus possui esporos finamente estriados, azulamento azul-escuro mais forte na carne inferior do estipe ao corte ou toque e prefere bosques de folhosas mais quentes. Xerocomellus porosporus não tem tons avermelhados nas fendas do chapéu nem no estipe e possui esporos truncados. Xerocomellus pruinatus tem chapéu mais escuro que raramente fende, carne amarela mais viva que azula lentamente e esporos estriados. Xerocomus subtomentosus é mais robusto, com chapéu não fendilhado ou fendilhado a oliva e poros mais largos que raramente azulam. Hortiboletus rubellus e Hortiboletus engelii exibem pontos vermelho-alaranjados distintos na carne da base do estipe. Na América do Norte, Xerocomellus truncatus distingue-se microscopicamente pelos esporos truncados. Exemplares jovens de chapéu escuro podem assemelhar-se a Imleria badia, que tem carne mais espessa e firme e não apresenta fendas vermelhas no chapéu. Pseudoboletus parasiticus tem estipe amarelo sem fibrilas vermelhas e cresce exclusivamente sobre Scleroderma citrinum.",
+      "notes": "Como os caracteres macroscópicos, tais como o fendilhamento e a cor do chapéu, se sobrepõem fortemente entre boletos próximos, uma identificação fiável exige frequentemente o exame microscópico dos esporos lisos não truncados e das hifas da pileipelis; muitos registos antigos de distribuição referem-se na verdade a espécies próximas como Xerocomellus cisalpinus. Os carpóforos são frequentemente colonizados pelo bolor parasita dourado Hypomyces chrysospermus, que reveste os poros de pó branco e depois amarelo e torna os exemplares afetados impróprios e perigosos para consumo.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Un hrib ectomicorizian de talie mică spre medie, care crește solitar sau în grupuri mici pe sol în păduri de foioase, de amestec și de conifere, precum și în parcuri. Larg răspândit în Europa și semnalat în părți din America de Nord și în Taiwan, a fost introdus și în Noua Zeelandă sub arbori de foioase.",
+      "cap": "Lat de 3–10 cm (ocazional până la 12–13 cm), emisferic în tinerețe, apoi convex și în cele din urmă aplatizat la bătrânețe. Suprafața uscată și catifelată este ocru, cenușiu-brună, brun-măslinie sau brun-medie până la închisă; la maturitate sau pe vreme uscată se decolorează adesea și crapă în plăci poligonale neregulate, dezvăluind în fisuri și uneori pe margine un strat subțire rozaliu până la roșu-vinos sub cuticulă.",
+      "hymenium": "Tuburile sunt la început galben-lămâi pal până la viu, devenind galben-verzui până la galben-măsliniu murdar cu vârsta, greu separabile între ele. Porii au aceeași culoare, sunt relativ mari și unghiulari, albăstrindu-se lent în verde-albăstrui la atingere sau rănire.",
+      "stipe": "Înalt de 3–10 cm (ocazional până la 11–13 cm) și gros de 0,5–2 cm, cilindric, plin, adesea ușor curbat și moderat subțiat spre bază, fără inel și fără rețea. Galben viu la vârf, este acoperit în jos cu fibrile sau granulații fine roșu-coral până la roșu-vinos care se albăstresc la apăsare și se decolorează cu vârsta, cu miceliu albicios până la gălbui la bază.",
+      "flesh": "Moale și subțire în pălărie, albicioasă până la galben-pal, cu o zonă subțire distinctă roșu-rozalie până la roșu-vinoasă chiar sub cuticulă; galben-pal până la crem în partea superioară a piciorului, trecând în brun-roșcat sau roșu-vinos spre bază. La tăiere se albăstrește doar ușor, mai ales deasupra tuburilor, putând ulterior să se înroșească. Mirosul este slab, de ciupercă; gustul este blând și necaracteristic.",
+      "sporePrint": "Brun-măsliniu până la galben-măsliniu. Bazidiosporii sunt îngust fusiformi până la subfusiformi, netezi, ocru-bruni, măsurând 11–17 × 4–6,5 µm (de obicei 12–15 × 4–6 µm).",
+      "habitat": "Ectomicorizian atât cu conifere, în special molid (Picea), cât și cu foioase precum fagul (Fagus), pe soluri bine drenate de la câmpie până la munte, în păduri, parcuri și alei cu arbori. Fructifică din iunie (ocazional mai) până în noiembrie, cel mai abundent din august pe parcursul toamnei.",
+      "uses": "Comestibil după preparare termică temeinică; cel mai bine se culeg exemplarele tinere și ferme pentru mâncăruri asortate. Carnea moale se zdrobește ușor la transport, se alterează rapid și devine adesea apoasă sau mucilaginoasă la gătit; pălăriile mature sunt fade și frecvent atacate de larve de insecte, de aceea se recomandă îndepărtarea stratului de tuburi după cules, iar uscarea este în general nesatisfăcătoare. Corpurile fructifere parazitate de Hypomyces chrysospermus sunt toxice și trebuie aruncate.",
+      "confusion": "Xerocomellus cisalpinus are spori fin striați, o albăstrire albastru-închis mai puternică a cărnii din partea inferioară a piciorului la tăiere sau atingere și preferă pădurile mai calde de foioase. Xerocomellus porosporus nu are nuanțe roșiatice în crăpăturile pălăriei și pe picior și are spori trunchiați. Xerocomellus pruinatus are pălărie mai închisă care crapă rar, carne galbenă mai vie care se albăstrește lent și spori striați. Xerocomus subtomentosus este mai robust, cu pălărie care nu crapă sau crapă măsliniu și pori mai largi care rar se albăstresc. Hortiboletus rubellus și Hortiboletus engelii prezintă puncte portocaliu-roșiatice clare în carnea bazei piciorului. În America de Nord, Xerocomellus truncatus se separă microscopic prin sporii trunchiați. Exemplarele tinere cu pălărie închisă pot semăna cu Imleria badia, care are carne mai groasă și mai fermă și nu are crăpături roșii. Pseudoboletus parasiticus are picior galben fără fibrile roșii și crește exclusiv pe Scleroderma citrinum.",
+      "notes": "Deoarece trăsăturile macroscopice precum crăparea și culoarea pălăriei se suprapun puternic între speciile înrudite, identificarea sigură necesită adesea examinarea microscopică a sporilor netezi netrunchiați și a hifelor cuticulei; multe semnalări mai vechi de distribuție aparțin de fapt unor specii apropiate precum Xerocomellus cisalpinus. Corpurile fructifere sunt colonizate frecvent de mucegaiul parazit auriu Hypomyces chrysospermus, care acoperă porii cu o pulbere albă și apoi galbenă și face exemplarele afectate nesigure pentru consum.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q254161"
+      ],
+      "label": "hrib de mușchi"
+    },
+    "ru": {
+      "description": "Небольшой или среднего размера эктомикоризный трубчатый гриб, растущий одиночно или небольшими группами на почве в лиственных, смешанных и хвойных лесах, а также в парках. Широко распространён по всей Европе, отмечен в отдельных районах Северной Америки и на Тайване, а также завезён в Новую Зеландию под лиственные деревья.",
+      "cap": "Диаметром 3–10 см (изредка до 12–13 см), в молодости полушаровидная, позже выпуклая и в зрелости распростёртая. Сухая, бархатистая поверхность охристая, серо-коричневая, оливково-коричневая или от средне- до тёмно-коричневой; с возрастом или в сухую погоду часто выцветает и растрескивается на неправильные многоугольные участки, обнажая в трещинах, а иногда и по краю тонкий розоватый или винно-красный слой под кожицей.",
+      "hymenium": "Трубочки сначала бледно- или ярко-лимонно-жёлтые, с возрастом зеленовато-жёлтые до грязно-оливково-жёлтых, трудно отделяются друг от друга. Поры того же цвета, довольно крупные и угловатые, при прикосновении или повреждении медленно синеют с зеленоватым оттенком.",
+      "stipe": "Высотой 3–10 см (изредка до 11–13 см) и толщиной 0,5–2 см, цилиндрическая, сплошная, часто слегка изогнутая и умеренно суженная к основанию, без кольца и сетчатого рисунка. У вершины ярко-жёлтая, книзу покрыта тонкими кораллово-красными или винно-красными волоконцами или зернышками, которые синеют при надавливании и выцветают с возрастом; у основания беловатый или желтоватый мицелий.",
+      "flesh": "В шляпке мягкая и тонкая, беловатая или бледно-желтоватая, с чёткой тонкой розовато-красной или винно-красной прослойкой непосредственно под кожицей; в верхней части ножки бледно-жёлтая или кремовая, к основанию красновато-коричневая или винно-красная. На срезе синеет лишь слегка, главным образом над трубочками, а позже может краснеть. Запах слабый, грибной; вкус мягкий, невыразительный.",
+      "sporePrint": "Оливково-коричневый до оливково-жёлтого. Базидиоспоры узковеретеновидные до почти веретеновидных, гладкие, охристо-коричневые, размером 11–17 × 4–6,5 мкм (обычно 12–15 × 4–6 мкм).",
+      "habitat": "Образует эктомикоризу как с хвойными деревьями, особенно с елью (Picea), так и с лиственными, такими как бук (Fagus); встречается на хорошо дренированных почвах от равнин до гор в лесах, парках и аллеях. Плодоносит с июня (изредка с мая) по ноябрь, наиболее обильно с августа на протяжении осени.",
+      "uses": "Съедобен после тщательной термической обработки; для смешанных блюд лучше собирать молодые и плотные плодовые тела. Мягкая мякоть легко мнётся при перевозке, быстро портится и при готовке нередко становится водянистой или склизкой; старые шляпки безвкусны и часто поражены личинками насекомых, поэтому после сбора рекомендуется удалять трубчатый слой, а сушка обычно даёт неудовлетворительный результат. Плодовые тела, поражённые плесенью Hypomyces chrysospermus, ядовиты и должны быть выброшены.",
+      "confusion": "Xerocomellus cisalpinus имеет тонкоребристые споры, сильнее темнеющую до тёмно-синего мякоть в нижней части ножки на срезе или при нажатии и предпочитает более тёплые лиственные леса. У Xerocomellus porosporus отсутствуют красноватые тона в трещинах шляпки и на ножке, а споры усечённые. Xerocomellus pruinatus отличается более тёмной, редко растрескивающейся шляпкой, более ярко-жёлтой, медленно синеющей мякотью и ребристыми спорами. Xerocomus subtomentosus более плотный, со шляпкой без трещин или с оливковыми трещинами и более широкими порами, которые редко синеют. У Hortiboletus rubellus и Hortiboletus engelii в мякоти основания ножки заметны чёткие оранжево-красные точки. Североамериканский Xerocomellus truncatus отличается микроскопически усечёнными спорами. Молодые плодовые тела с тёмной шляпкой могут напоминать Imleria badia, у которой более толстая и плотная мякоть и нет красных трещин на шляпке. Pseudoboletus parasiticus имеет жёлтую ножку без красных волоконец и растёт исключительно на Scleroderma citrinum.",
+      "notes": "Поскольку макроскопические признаки, такие как растрескивание и окраска шляпки, сильно перекрываются у близкородственных видов, надёжное определение часто требует микроскопического исследования гладких неусечённых спор и гиф кожицы шляпки; многие старые указания о распространении на деле относятся к близким видам, например Xerocomellus cisalpinus. Плодовые тела часто поражаются золотистой паразитической плесенью Hypomyces chrysospermus, покрывающей поры белым, а затем жёлтым налётом и делающей поражённые грибы опасными для употребления в пищу.",
+      "names": [
+        "моховик желтомясый"
+      ],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%85%D0%BE%D0%B2%D0%B8%D0%BA_%D1%82%D1%80%D0%B5%D1%89%D0%B8%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D1%8B%D0%B9",
+        "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+        "https://www.gbif.org/species/2519413"
+      ],
+      "label": "моховик трещиноватый"
+    },
+    "sk": {
+      "description": "Menšia až stredne veľká ektomykorízna hríbovitá huba rastúca jednotlivo alebo v menších skupinách na pôde v listnatých, zmiešaných aj ihličnatých lesoch a v parkoch. Je široko rozšírená v Európe, zaznamenaná v častiach Severnej Ameriky a na Taiwane a zavlečená bola aj na Nový Zéland pod listnaté stromy.",
+      "cap": "Široký 3–10 cm (ojedinele až 12–13 cm), v mladosti pologuľovitý, neskôr klenutý a v starobe plochý. Suchý, zamatový povrch je okrový, sivohnedý, olivovohnedý až stredne či tmavohnedý; v dospelosti alebo za sucha často bledne a políčkovito puká na nepravidelné mnohouholníkové políčka, pričom v prasklinách a niekedy aj pri okraji presvitá tenká ružová až vínovočervená vrstva pod pokožkou.",
+      "hymenium": "Rúrky sú spočiatku bledo až jasno citrónovožlté, vekom zelenožlté až špinavo olivovožlté a nedajú sa od seba ľahko oddeliť. Póry sú rovnako sfarbené, pomerne veľké a hranaté, po otlačení alebo poranení pomaly modrozelenajú.",
+      "stipe": "Vysoký 3–10 cm (ojedinele až 11–13 cm) a 0,5–2 cm hrubý, valcovitý, plný, často mierne prehnutý a k báze mierne zúžený, bez prsteňa aj bez sieťky. Pri vrchole je jasnožltý, smerom nadol prechádza do jemných koralovočervených až vínovočervených vlákien alebo zrniek, ktoré po otlačení modrejú a vekom blednú; na báze býva belavé až žltkasté mycélium.",
+      "flesh": "V klobúku mäkká a tenká, belavá až svetlo žltkastá, s výraznou tenkou ružovočervenou až vínovočervenou vrstvičkou priamo pod pokožkou; v hornej časti hlúbika svetložltá až krémová, v dolnej časti hlúbika červenohnedá až vínovočervená. Na reze modrie len slabo, najmä nad rúrkami, a neskôr sa môže sfarbovať dočervena. Vôňa je slabo hubová, chuť mierna a nevýrazná.",
+      "sporePrint": "Olivovohnedý až olivovožltý. Bazídiospóry sú úzko vretenovité až takmer vretenovité, hladké, okrovohnedé, s rozmermi 11–17 × 4–6,5 µm (zvyčajne 12–15 × 4–6 µm).",
+      "habitat": "Ektomykorízna s ihličnanmi, najmä so smrekom (Picea), aj s listnáčmi, ako je buk (Fagus); vyskytuje sa na dobre priepustných pôdach od nížin až do hôr v lesoch, parkoch a stromoradiach. Plodí od júna (ojedinele od mája) do novembra, najhojnejšie od augusta do jesene.",
+      "uses": "Jedlá po dôkladnej tepelnej úprave; najlepšie sú mladé a pevné plodnice do zmesí. Mäkká dužina sa pri preprave ľahko otláča, rýchlo sa kazí a pri varení často vodnatie alebo slizovatie; staršie klobúky sú nevýraznej chuti a často silno červivé, preto sa po zbere odporúča odstrániť vrstvu rúrok a sušenie býva neuspokojivé. Plodnice napadnuté plesňou Hypomyces chrysospermus sú jedovaté a nesmú sa konzumovať.",
+      "confusion": "Xerocomellus cisalpinus má jemne ryhované výtrusy, výraznejšie tmavomodré sfarbenie dužiny v dolnej časti hlúbika na reze alebo po otlačení a uprednostňuje teplejšie listnaté lesy. Xerocomellus porosporus nemá červené odtiene v prasklinách klobúka ani na hlúbiku a má uťaté výtrusy. Xerocomellus pruinatus má tmavší, len zriedka pukajúci klobúk, jasnejšie žltú, pomaly modrejúcu dužinu a ryhované výtrusy. Xerocomus subtomentosus je statnejší, s nepukajúcim alebo olivovo pukajúcim klobúkom a širšími pórmi, ktoré zriedka modrejú. Hortiboletus rubellus a Hortiboletus engelii majú v dužine bázy hlúbika zreteľné oranžovočervené bodky. Severoamerický Xerocomellus truncatus sa mikroskopicky odlišuje uťatými výtrusmi. Mladé tmavoklobúkové plodnice môžu pripomínať Imleria badia, ktorá má hrubšiu, pevnejšiu dužinu a nemá červené praskliny na klobúku. Pseudoboletus parasiticus má žltý hlúbik bez červených vlákien a rastie výlučne na Scleroderma citrinum.",
+      "notes": "Keďže sa makroskopické znaky, ako je pukanie a sfarbenie klobúka, medzi blízko príbuznými druhmi silno prekrývajú, spoľahlivé určenie si často vyžaduje mikroskopickú kontrolu hladkých, neuťatých výtrusov a hýf pokožky klobúka; mnohé staršie údaje o rozšírení sa v skutočnosti vzťahujú na príbuzné druhy, napríklad Xerocomellus cisalpinus. Plodnice bývajú často napadnuté zlatistou parazitickou plesňou Hypomyces chrysospermus, ktorá pokrýva póry najprv bielym a potom žltým povlakom a robí zasiahnuté plodnice nebezpečnými na konzumáciu.",
+      "names": [],
+      "sourceUrls": [
+        "https://sk.wikipedia.org/wiki/Suchohr%C3%ADb_%C5%BEltom%C3%A4sov%C3%BD",
+        "https://botany.cz/cs/xerocomellus-chrysenteron/",
+        "https://www.gbif.org/species/2519413",
+        "https://www.inaturalist.org/taxa/438013"
+      ],
+      "label": "suchohríb žltomäsový"
+    },
+    "sl": {
+      "description": "Manjša do srednje velika ektomikorizna cevarka, ki raste posamično ali v manjših skupinah na tleh v listnatih, mešanih in iglastih gozdovih ter v parkih. Razširjena je po vsej Evropi in zabeležena v delih Severne Amerike ter na Tajvanu, zanesena pa je bila tudi na Novo Zelandijo pod listavce.",
+      "cap": "Širok 3–10 cm (izjemoma do 12–13 cm), sprva polkroglast, pozneje izbočen in v starosti zravnan. Suha, žametasta površina je okrasta, sivorjava, olivno rjava ali srednje do temno rjava; v zrelosti ali suhem vremenu pogosto zbledi in razpoka v nepravilne mnogokotne krpice, v razpokah in včasih ob robu pa se pokaže tanka rožnata do vinsko rdeča plast pod kožico.",
+      "hymenium": "Cevke so sprva bledo do živo limonasto rumene, s starostjo zelenkasto rumene do umazano olivno rumene in se med seboj ne ločijo zlahka. Pore so enake barve, razmeroma velike in oglate ter na dotik ali ob poškodbi počasi zelenkasto pomodrijo.",
+      "stipe": "Visok 3–10 cm (izjemoma do 11–13 cm) in debel 0,5–2 cm, valjast, poln, pogosto rahlo ukrivljen in proti dnišču zmerno zožen, brez obročka in mrežice. V zgornjem delu je živo rumen, navzdol pa prekrit z drobnimi koralno rdečimi do vinsko rdečimi vlakenci ali zrnci, ki na dotik pomodrijo in s starostjo zbledijo; v dnišču ima belkasto do rumenkasto micelije.",
+      "flesh": "V klobuku mehko in tanko, belkasto do bledo rumenkasto, z izrazito tanko rožnato rdečo do vinsko rdečo plastjo neposredno pod kožico; v zgornjem delu beta bledo rumeno do smetanasto, proti dnišču rdečkasto rjavo ali vinsko rdeče. Na prerezu le rahlo pomodri, zlasti nad cevkami, pozneje pa lahko pordi. Vonj je šibak, gobji; okus je blag in neizrazit.",
+      "sporePrint": "Olivno rjav do olivno rumen. Bazidiospore so ozko vretenaste do skoraj vretenaste, gladke, okrasto rjave in merijo 11–17 × 4–6,5 µm (običajno 12–15 × 4–6 µm).",
+      "habitat": "Ektomikorizna z iglavci, zlasti s smreko (Picea), ter listavci, kot je bukev (Fagus); uspeva na dobro odcednih tleh od nižin do gora v gozdovih, parkih in drevoredih. Raste od junija (izjemoma od maja) do novembra, najobilneje od avgusta skozi jesen.",
+      "uses": "Užitna po temeljiti toplotni obdelavi; najboljši so mladi in čvrsti primerki za mešane jedi. Mehko meso se med prevozom hitro zmečka, hitro propada in pri kuhanju pogosto postane vodeno ali sluzasto; starejši klobuki so pusti in pogosto črvivi, zato je po nabiranju priporočljivo odstraniti plast cevk, sušenje pa navadno ni uspešno. Trosnjaki, ki jih napade plesen Hypomyces chrysospermus, so strupeni in jih je treba zavreči.",
+      "confusion": "Xerocomellus cisalpinus ima fino črtaste trose, močnejše temnomodro obarvanje mesa v spodnjem delu beta na prerezu ali ob dotiku ter ima raje toplejše listnate gozdove. Xerocomellus porosporus nima rdečkastih odtenkov v razpokah klobuka in na betu ter ima prirezane trose. Xerocomellus pruinatus ima temnejši klobuk, ki redko razpoka, bolj živo rumeno meso, ki počasi modri, in črtaste trose. Xerocomus subtomentosus je čvrstejši, ima nerazpokan ali olivno razpokan klobuk in širše pore, ki le redko pomodrijo. Hortiboletus rubellus in Hortiboletus engelii imata v mesu dnišča beta izrazite oranžnordeče pike. Severnoameriški Xerocomellus truncatus se mikroskopsko loči po prirezanih trosih. Mladi temnoklobuki primerki lahko spominjajo na Imleria badia, ki ima debelejše, čvrstejše meso in nima rdečih razpok na klobuku. Pseudoboletus parasiticus ima rumen bet brez rdečih vlaken in raste izključno na Scleroderma citrinum.",
+      "notes": "Ker se makroskopski znaki, kot sta razpokanost in barva klobuka, med sorodnimi vrstami močno prekrivajo, je za zanesljivo določitev pogosto potreben mikroskopski pregled gladkih, neprirezanih trosov in hif kožice klobuka; številni starejši podatki o razširjenosti se dejansko nanašajo na sorodne vrste, kot je Xerocomellus cisalpinus. Trosnjake pogosto napade zlata parazitska plesen Hypomyces chrysospermus, ki pore prevleče z belim in nato rumenim prahom ter naredi okužene primerke nevarne za uživanje.",
+      "names": [],
+      "sourceUrls": [
+        "https://sl.wikipedia.org/wiki/Rde%C4%8Debetni_polstenec",
+        "https://www.gbif.org/species/2519413",
+        "https://www.inaturalist.org/taxa/438013"
+      ],
+      "label": "rdečebetni polstenec"
+    },
+    "sr": {
+      "description": "Мања до средње велика ектомикоризна гљива са цевчицама која расте појединачно или у мањим групама на тлу у листопадним, мешовитим и четинарским шумама, као и у парковима. Широко је распрострањена широм Европе, забележена у деловима Северне Америке и на Тајвану, а унета је и на Нови Зеланд под листопадно дрвеће.",
+      "cap": "Широк 3–10 cm (повремено до 12–13 cm), у младости полулоптаст, касније испупчен и у старости раван. Сува, баршунаста површина је окер, сивосмеђа, маслинастосмеђа или средње до тамносмеђа; у зрелости или по сувом времену често бледи и пуца у неправилна многоугаона поља, откривајући у пукотинама, а понекад и дуж ивице, танак ружичасти до винско црвени слој испод кожице.",
+      "hymenium": "Цевчице су у почетку бледо до јарко лимунжуте, временом зеленкастожуте до прљаво маслинастожуте и не одвајају се лако једна од друге. Поре су исте боје, сразмерно велике и угласте, и на додир или повреду споро поплаве у зеленкастоплаву нијансу.",
+      "stipe": "Висок 3–10 cm (повремено до 11–13 cm) и дебео 0,5–2 cm, ваљкаст, пун, често благо савијен и умерено сужен према основи, без прстена и мрежице. При врху је јарко жут, а надоле прекривен финим коралноцрвеним до винско црвеним влакнима или зрнцима која на притисак поплаве и са старошћу бледе; у основи има беличаст до жућкаст мицелијум.",
+      "flesh": "У шеширу мекано и танко, беличасто до бледожућкасто, са јасном танком ружичастоцрвеном до винско црвеном зоном непосредно испод кожице; у горњем делу дршке бледожуто до кремасто, а у доњем делу црвенкастосмеђе или винско црвено. На пресеку само благо поплави, углавном изнад цевчица, а касније може поцрвенети. Мирис је слаб и гљиваст, а укус благ и неизразит.",
+      "sporePrint": "Маслинастосмеђ до маслинастожут. Базидиоспоре су уско вретенасте до готово вретенасте, глатке, окерсмеђе, димензија 11–17 × 4–6,5 µm (најчешће 12–15 × 4–6 µm).",
+      "habitat": "Ектомикоризна са четинарима, посебно са смрчом (Picea), и са листопадним дрвећем попут букве (Fagus); јавља се на добро дренираним земљиштима од низија до планина у шумама, парковима и дрворедима. Плодоноси од јуна (повремено од маја) до новембра, најобилније од августа током јесени.",
+      "uses": "Јестива након темељне термичке обраде; најбоље је сакупљати младе и чврсте примерке за мешана јела. Мекано месо се лако нагњечи при преносу, брзо пропада и при кувању често постаје воденасто или слузаво; старији шешири су бљутави и често пуни ларви инсеката, па се након брања препоручује уклањање слоја цевчица, док сушење обично није задовољавајуће. Плодна тела заражена плесни Hypomyces chrysospermus су отровна и морају се одбацити.",
+      "confusion": "Xerocomellus cisalpinus има фино пругасте споре, јаче тамноплаво обојење меса у доњем делу дршке на пресеку или додир и више воли топлије листопадне шуме. Xerocomellus porosporus нема црвенкастих тонова у пукотинама шешира ни на дршци и има одсечене споре. Xerocomellus pruinatus има тамнији шешир који ретко пуца, јаркије жуто месо које споро плави и пругасте споре. Xerocomus subtomentosus је крупнији, са шеширом који не пуца или пуца маслинасто и ширим порама које ретко плаве. Hortiboletus rubellus и Hortiboletus engelii имају у месу основе дршке јасне наранџастоцрвене тачкице. Северноамерички Xerocomellus truncatus микроскопски се разликује по одсеченим спорама. Млади примерци тамног шешира могу подсећати на Imleria badia, која има дебље, чвршће месо и нема црвене пукотине на шеширу. Pseudoboletus parasiticus има жуту дршку без црвених влакана и расте искључиво на Scleroderma citrinum.",
+      "notes": "Пошто се макроскопске особине попут пуцања и боје шешира снажно преклапају међу блиско сродним врстама, поуздана идентификација често захтева микроскопски преглед глатких, неодсечених спора и хифа кожице шешира; многи старији подаци о распрострањењу заправо се односе на сродне врсте као што је Xerocomellus cisalpinus. Плодна тела често напада златна паразитска плесан Hypomyces chrysospermus, која прекрива поре белим, а затим жутим прахом и чини захваћене примерке небезбедним за јело.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten till medelstor ektomykorrhizasopp som växer enstaka eller i små grupper på marken i löv-, bland- och barrskogar samt i parker. Den är vida spridd i Europa, dokumenterad i delar av Nordamerika och på Taiwan samt införd till Nya Zeeland under lövträd.",
+      "cap": "3–10 cm bred (ibland upp till 12–13 cm), halvklotformig som ung, senare välvd och slutligen utbredd med åldern. Den torra, sammetslena ytan är ockrafärgad, gråbrun, olivbrun eller mellan- till mörkbrun; hos mogna fruktkroppar eller i torrt väder bleknar den ofta och spricker upp i oregelbundna mångkantiga fält, varvid ett tunt rosa till vinrött skikt syns under hatthuden och ibland längs kanten.",
+      "hymenium": "Rören är först blekt till klart citrongula, blir med åldern gröngula till smutsigt olivgula och går inte lätt att skilja från varandra. Porerna har samma färg, är förhållandevis stora och kantiga och blånar långsamt grönblått vid beröring eller skada.",
+      "stipe": "3–10 cm hög (ibland upp till 11–13 cm) och 0,5–2 cm tjock, cylindrisk, kompakt, ofta lätt böjd och måttligt avsmalnande mot basen, utan ring eller ådernät. Klart gul upptill och nedåt täckt av fina korall- till vinröda fibrer eller korn som blånar vid tryck och bleknar med åldern; med vitaktigt till gulaktigt mycel vid basen.",
+      "flesh": "Mjukt och tunt i hatten, vitaktigt till blekt gulaktigt, med en tydlig tunn rosaröd till vinröd zon direkt under hatthuden; blekt gult till gräddvitt i övre delen av foten och övergående i rödbrunt eller vinrött i fotbasen. Köttet blånar endast svagt vid snitt, främst ovanför rören, och kan senare bli rödaktigt. Doften är svagt svampartad; smaken är mild och föga utmärkande.",
+      "sporePrint": "Olivbrunt till olivgult. Basidiesporerna är smalt spolformiga till nästan spolformiga, släta, ockrabruna och mäter 11–17 × 4–6,5 µm (vanligen 12–15 × 4–6 µm).",
+      "habitat": "Ektomykorrhiza med både barrträd, särskilt gran (Picea), och lövträd såsom bok (Fagus), på väldränerad mark från lågland till fjällnära skogar, parker och alléer. Fruktbildar från juni (ibland maj) till november, rikligast från augusti genom hösten.",
+      "uses": "Ätlig efter noggrann tillagning; unga och fasta fruktkroppar lämpar sig bäst i blandrätter. Det mjuka köttet blir lätt kantstött vid transport, ruttnar snabbt och blir ofta vattnigt eller slemmigt vid tillagning; äldre hattar är smaklösa och ofta angripna av insektslarver, varför det rekommenderas att ta bort rörlagret efter plockning och torkning vanligen ger dåligt resultat. Fruktkroppar angripna av Hypomyces chrysospermus är giftiga och måste kasseras.",
+      "confusion": "Xerocomellus cisalpinus har fint strimmiga sporer, starkare mörkblå blånad i nedre delen av fotköttet vid snitt eller hantering och föredrar varmare lövskogar. Xerocomellus porosporus saknar röda toner i hattsprickorna och på foten samt har tvärt avhuggna sporer. Xerocomellus pruinatus har mörkare, sällan uppsprickande hatt, klarare gult kött som blånar långsamt och strimmiga sporer. Xerocomus subtomentosus är kraftigare med icke-sprickande eller olivsprickande hatt och vidare porer som sällan blånar. Hortiboletus rubellus och Hortiboletus engelii har tydliga orangeröda prickar i köttet vid fotbasen. Nordamerikanska Xerocomellus truncatus skiljs mikroskopiskt på sina tvärt avhuggna sporer. Unga mörkhattade exemplar kan likna Imleria badia, som har tjockare, fastare kött och saknar röda hattsprickor. Pseudoboletus parasiticus har gul fot utan röda fibrer och växer uteslutande på Scleroderma citrinum.",
+      "notes": "Eftersom makroskopiska karaktärer som hattsprickor och färg överlappar kraftigt mellan närstående soppar kräver säker bestämning ofta mikroskopisk kontroll av de släta, icke-avhuggna sporerna och hatthudens hyfer; många äldre utbredningsuppgifter avser i själva verket närbesläktade arter som Xerocomellus cisalpinus. Fruktkropparna angrips ofta av det guldgula parasitmöglet Hypomyces chrysospermus, som täcker porerna med först vitt och sedan gult puder och gör angripna exemplar olämpliga och farliga att äta.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Rutsopp",
+        "https://www.gbif.org/species/2519413",
+        "https://www.inaturalist.org/taxa/438013"
+      ],
+      "label": "rutsopp"
+    },
+    "tr": {
+      "description": "Yaprak döken, karışık ve iğne yapraklı ormanlar ile parklarda toprakta tek tek veya küçük gruplar halinde yetişen küçük ila orta boylu bir ektomikorizal mantar türüdür. Avrupa genelinde yaygındır, Kuzey Amerika'nın bazı bölgelerinde ve Tayvan'da kaydedilmiştir; ayrıca yaprak döken ağaçlar altında Yeni Zelanda'ya da taşınmıştır.",
+      "cap": "3–10 cm çapında (nadiren 12–13 cm'ye kadar), gençken yarım küre biçiminde, zamanla dışbükey ve yaşlandıkça düzleşir. Kuru, kadifemsi yüzeyi aşı boyası, gri-kahverengi, zeytin-kahverengi veya orta ila koyu kahverengidir; olgunlaştıkça veya kuru havalarda sıkça solarak düzensiz çokgen parçalar halinde çatlar ve çatlaklarda, bazen de kenar boyunca kabuğun altındaki ince pembe ila şarap kırmızısı tabakayı gösterir.",
+      "hymenium": "Borucuklar başlangıçta soluk ila parlak limon sarısıdır, yaşlandıkça yeşilimsi sarıdan kirli zeytin sarısına döner ve birbirinden kolayca ayrılmaz. Gözenekler aynı renktedir, görece iri ve köşelidir; dokunulduğunda veya zedelendiğinde yavaşça yeşilimsi maviye lekelenir.",
+      "stipe": "3–10 cm boyunda (nadiren 11–13 cm'ye kadar) ve 0,5–2 cm kalınlığında, silindirik, dolgun, çoğu kez hafifçe kıvrık ve tabana doğru hafifçe incelen, yüzüksüz ve ağ desensizdir. Üst kısmı parlak sarıdır, aşağıya doğru basıldığında mavileşen ve yaşla solan ince mercan kırmızısı ila şarap kırmızısı lifçikler veya taneciklerle kaplanır; tabanında beyazımsı ila sarımsı miselyum bulunur.",
+      "flesh": "Şapkada yumuşak ve ince, beyazımsı ila soluk sarımsıdır ve şapka kabuğunun hemen altında belirgin ince pembemsi kırmızı ila şarap kırmızısı bir kuşak taşır; sapın üst kısmında soluk sarı ila krem rengindedir, sap tabanına doğru kırmızımsı kahverengiye veya şarap kırmızısına döner. Kesildiğinde yalnızca hafifçe, başlıca borucukların üzerinde mavileşir ve sonradan kızarabilir. Kokusu hafif mantarsı, tadı yumuşak ve belirgin değildir.",
+      "sporePrint": "Zeytin kahverengisi ila zeytin sarısı. Bazidiosporlar dar iğsi ila yarı iğsi, düz, aşı boyası kahverengi ve 11–17 × 4–6,5 µm (genellikle 12–15 × 4–6 µm) boyutlarındadır.",
+      "habitat": "Hem özellikle ladin (Picea) gibi iğne yapraklılarla hem de kayın (Fagus) gibi yaprak döken ağaçlarla ektomikorizaldir; ovalardan dağlara kadar ormanlarda, parklarda ve ağaçlı yollarda iyi drene olan topraklarda görülür. Hazirandan (nadiren mayıstan) kasıma kadar, en bol olarak ağustostan sonbahar boyunca meyve verir.",
+      "uses": "İyice pişirildiğinde yenilebilir; karışık yemekler için genç ve sıkı örneklerin toplanması en iyisidir. Yumuşak eti taşınırken kolayca ezilir, hızla bozulur ve pişirildiğinde çoğu kez sulu veya sümüksü hale gelir; olgun şapkalar yavan olur ve sıklıkla böcek larvalarıyla dolar, bu nedenle toplandıktan sonra gözenek tabakasının çıkarılması önerilir ve kurutma genellikle iyi sonuç vermez. Hypomyces chrysospermus küfüyle parazitlenmiş örnekler zehirlidir ve atılmalıdır.",
+      "confusion": "Xerocomellus cisalpinus ince çizgili sporlara, kesildiğinde veya dokunulduğunda alt sap etinde daha güçlü koyu mavi lekelenmeye sahiptir ve daha ılık yaprak döken ormanları tercih eder. Xerocomellus porosporus şapka çatlaklarında ve sapta kırmızımsı tonlardan yoksundur ve kesik uçlu sporlar taşır. Xerocomellus pruinatus daha koyu ve nadiren çatlayan bir şapkaya, yavaş mavileşen daha parlak sarı ete ve çizgili sporlara sahiptir. Xerocomus subtomentosus daha iri yapılıdır, çatlamayan veya zeytin rengi çatlayan şapkası ve nadiren mavileşen daha geniş gözenekleri vardır. Hortiboletus rubellus ve Hortiboletus engelii sap tabanı etinde belirgin turuncu-kırmızı noktalar gösterir. Kuzey Amerika'daki Xerocomellus truncatus mikroskobik olarak kesik uçlu sporlarıyla ayrılır. Genç koyu şapkalı örnekler daha kalın, sıkı etli ve kırmızı şapka çatlakları olmayan Imleria badia'ya benzeyebilir. Pseudoboletus parasiticus kırmızı lifçiksiz sarı bir sapa sahiptir ve yalnızca Scleroderma citrinum üzerinde büyür.",
+      "notes": "Şapka çatlaması ve rengi gibi makroskobik özellikler yakın akraba türler arasında yoğun biçimde örtüştüğünden, güvenilir teşhis çoğu kez düz ve kesik olmayan sporlar ile şapka üst deri hiflerinin mikroskobik incelemesini gerektirir; pek çok eski yayılış kaydı aslında Xerocomellus cisalpinus gibi yakın türlere aittir. Meyve gövdeleri sıklıkla gözenekleri önce beyaz sonra sarı tozla kaplayan ve etkilenen örnekleri yenmeye uygunsuz ve tehlikeli kılan altın parazit küf Hypomyces chrysospermus tarafından istila edilir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Невеликий або середнього розміру ектомікоризний трубчастий гриб, що росте поодиноко або невеликими групами на ґрунті в листяних, мішаних і хвойних лісах, а також у парках. Широко розповсюджений у Європі, зафіксований у частинах Північної Америки та на Тайвані, а також завезений до Нової Зеландії під листяні дерева.",
+      "cap": "Діаметром 3–10 см (зрідка до 12–13 см), у молодості напівкуляста, згодом опукла і в зрілості розпростерта. Суха, оксамитова поверхня вохриста, сіро-коричнева, оливково-коричнева або від середньо- до темно-коричневої; з віком або в суху погоду часто вицвітає й розтріскується на неправильні багатокутні ділянки, відкриваючи в тріщинах, а інколи й уздовж краю тонкий рожевуватий або винно-червоний шар під шкіркою.",
+      "hymenium": "Трубочки спочатку блідо- або яскраво-лимонно-жовті, з віком зеленувато-жовті до брудно-оливково-жовтих, важко відокремлюються одна від одної. Пори того самого кольору, досить великі й кутасті, при дотику або пошкодженні повільно синіють із зеленуватим відтінком.",
+      "stipe": "Заввишки 3–10 см (зрідка до 11–13 см) і завтовшки 0,5–2 см, циліндрична, суцільна, часто злегка вигнута й помірно звужена до основи, без кільця та сіточки. Біля верхівки яскраво-жовта, донизу вкрита тонкими коралово-червоними або винно-червоними волокнами чи зернятками, які синіють при натисканні й тьмяніють із віком; біля основи білуватий або жовтуватий міцелій.",
+      "flesh": "У шапинці м'яка й тонка, білувата або блідо-жовтувата, з виразним тонким рожево-червоним або винно-червоним прошарком безпосередньо під шкіркою; у верхній частині ніжки блідо-жовта або кремова, до основи червонувато-коричнева або винно-червона. На зрізі синіє лише злегка, переважно над трубочками, а згодом може червоніти. Запах слабкий, грибний; смак м'який, невиразний.",
+      "sporePrint": "Оливково-коричневий до оливково-жовтого. Базидіоспори вузьковеретеноподібні до майже веретеноподібних, гладкі, вохристо-коричневі, розміром 11–17 × 4–6,5 мкм (зазвичай 12–15 × 4–6 мкм).",
+      "habitat": "Утворює ектомікоризу як із хвойними деревами, особливо зі смерекою (Picea), так і з листяними, такими як бук (Fagus); трапляється на добре дренованих ґрунтах від рівнин до гір у лісах, парках і алеях. Плодоносить із червня (зрідка з травня) до листопада, найрясніше із серпня протягом осені.",
+      "uses": "Їстівний після ретельної термічної обробки; для мішаних страв найкраще збирати молоді й пружні плодові тіла. М'яка м'якоть легко мнеться під час перевезення, швидко псується і при готуванні часто стає водянистою чи слизькою; старі шапинки позбавлені смаку й часто уражені личинками комах, тому після збору радять видаляти трубчастий шар, а сушіння зазвичай дає незадовільний результат. Плодові тіла, уражені пліснявою Hypomyces chrysospermus, отруйні й мають бути викинуті.",
+      "confusion": "Xerocomellus cisalpinus має тонкоребристі спори, інтенсивніше темно-синє посиніння м'якоті в нижній частині ніжки на зрізі або при натисканні та віддає перевагу теплішим листяним лісам. У Xerocomellus porosporus немає червонуватих відтінків у тріщинах шапинки та на ніжці, а спори зрізані. Xerocomellus pruinatus має темнішу шапинку, що рідко розтріскується, яскравіше жовту м'якоть, яка повільно синіє, і ребристі спори. Xerocomus subtomentosus міцніший, із шапинкою без тріщин або з оливковими тріщинами та ширшими порами, що рідко синіють. У Hortiboletus rubellus та Hortiboletus engelii в м'якоті основи ніжки помітні чіткі оранжево-червоні цятки. Північноамериканський Xerocomellus truncatus мікроскопічно відрізняється зрізаними спорами. Молоді темношапинкові плодові тіла можуть нагадувати Imleria badia, що має товстішу, щільнішу м'якоть і не має червоних тріщин на шапинці. Pseudoboletus parasiticus має жовту ніжку без червоних волокон і росте виключно на Scleroderma citrinum.",
+      "notes": "Оскільки макроскопічні ознаки, такі як розтріскування та забарвлення шапинки, значно перекриваються між близькоспорідненими видами, надійне визначення часто потребує мікроскопічного дослідження гладких незрізаних спор і гіф шкірки шапинки; багато давніших відомостей про поширення насправді стосуються споріднених видів, зокрема Xerocomellus cisalpinus. Плодові тіла часто уражаються золотистою паразитичною пліснявою Hypomyces chrysospermus, яка вкриває пори спочатку білим, а згодом жовтим нальотом і робить уражені екземпляри небезпечними для споживання.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%9C%D0%BE%D1%85%D0%BE%D0%B2%D0%B8%D0%BA_%D1%82%D1%80%D1%96%D1%89%D0%B8%D0%BD%D1%83%D0%B2%D0%B0%D1%82%D0%B8%D0%B9",
+        "https://species.wikimedia.org/wiki/Xerocomellus_chrysenteron",
+        "https://www.gbif.org/species/2519413"
+      ],
+      "label": "моховик тріщинуватий"
+    },
+    "zh": {
+      "description": "一種小型至中型的外生菌根牛肝菌，單生或成小群生長於闊葉林、混交林、針葉林及公園的土壤上。廣泛分布於歐洲各地，並在北美洲部分地區與臺灣有所記錄，亦被引進紐西蘭的落葉樹林下。",
+      "cap": "直徑 3–10 公分（偶可達 12–13 公分），幼時呈半球形，後轉為凸鏡形，成熟老化時攤平。乾燥而具天鵝絨質感的菌蓋表面呈赭黃色、灰褐色、橄欖褐色或中至深褐色；成熟或乾燥天氣下常褪色並龜裂成不規則的多角形塊片，裂縫中及有時邊緣處露出菌蓋表皮下方薄薄的粉紅色至酒紅色層。",
+      "hymenium": "菌管初為淡至鮮檸檬黃色，隨年齡轉為綠黃色至暗濁橄欖黃色，彼此不易分離。管孔與菌管同色，相對較大且呈角形，觸碰或受損時緩慢轉為藍綠色。",
+      "stipe": "高 3–10 公分（偶可達 11–13 公分），粗 0.5–2 公分，圓柱形、實心，常略為彎曲並向基部略微變細，無菌環亦無網紋。頂部鮮黃色，向下漸布滿細小的珊瑚紅至酒紅色纖絲或顆粒，受壓時變藍並隨老化褪色；基部具白色至微黃色菌絲體。",
+      "flesh": "菌蓋菌肉柔軟且薄，白色至淡黃色，緊貼菌蓋表皮下方有一道明顯的薄粉紅至酒紅色帶；菌柄上部淡黃色至奶油色，向基部漸轉為紅褐色或酒紅色。菌肉切開後僅輕微變藍，主要見於菌管上方，隨後可能略微變紅。氣味淡而具菇香，味道溫和不明顯。",
+      "sporePrint": "橄欖褐色至橄欖黃色。擔孢子狹紡錘形至近紡錘形，平滑，赭褐色，大小為 11–17 × 4–6.5 微米（常見 12–15 × 4–6 微米）。",
+      "habitat": "與針葉樹（尤以雲杉屬 Picea 為主）及闊葉樹（如水青岡屬 Fagus）均形成外生菌根，生長於從低地到山區的森林、公園與林蔭道排水良好的土壤上。子實體見於六月（偶爾五月）至十一月，以八月至整個秋季最為豐富。",
+      "uses": "徹底烹煮後可食，適合採集幼嫩結實的子實體用於綜合料理。柔軟的菌肉在搬運時容易壓傷、腐壞迅速，烹調時常變得水軟或黏滑；成熟菌蓋味淡且常遭昆蟲幼蟲蛀食，因此採摘後建議去除管孔層，且乾燥保存效果通常不佳。遭寄生黴菌 Hypomyces chrysospermus 感染的子實體有毒，必須丟棄。",
+      "confusion": "Xerocomellus cisalpinus 具有細縱紋孢子，切開或碰觸時菌柄下部菌肉呈更強烈的深藍色，且偏好較溫暖的闊葉林。Xerocomellus porosporus 在菌蓋裂縫與菌柄上皆缺乏紅色調，且孢子具截形頂端。Xerocomellus pruinatus 菌蓋較深且極少龜裂，菌肉呈較鮮亮的黃色並緩慢變藍，孢子具縱紋。Xerocomus subtomentosus 體型較結實，菌蓋不裂或呈橄欖色裂紋，管孔較寬且極少變藍。Hortiboletus rubellus 與 Hortiboletus engelii 在菌柄基部菌肉中可見明顯的橙紅色小點。北美洲的 Xerocomellus truncatus 可藉顯微鏡下截形孢子區分。幼齡深色菌蓋個體可能類似 Imleria badia，但後者菌肉較厚實堅挺且無紅色菌蓋裂縫。Pseudoboletus parasiticus 具無紅色纖絲的黃色菌柄，且專一寄生於 Scleroderma citrinum。",
+      "notes": "由於菌蓋龜裂與色澤等巨觀特徵在近緣牛肝菌間高度重疊，可靠鑑定常須於顯微鏡下檢視平滑、非截形的孢子及菌蓋表皮菌絲；許多早期分布記錄實際上屬於近緣物種，例如 Xerocomellus cisalpinus。子實體常受金色寄生黴菌 Hypomyces chrysospermus 侵染，使管孔先覆上白色、繼而轉為黃色的粉末，令受感染個體不宜且危險食用。",
+      "names": [
+        "紅絨蓋牛肝菌"
+      ],
+      "sourceUrls": [
+        "https://zh.wikipedia.org/wiki/%E7%BA%A2%E7%BB%92%E7%9B%96%E7%89%9B%E8%82%9D%E8%8F%8C",
+        "https://www.wikidata.org/wiki/Q254161",
+        "https://www.gbif.org/species/2519413",
+        "https://www.inaturalist.org/taxa/438013"
+      ],
+      "label": "光柄絨蓋牛肝菌"
+    },
+    "zh-hans": {
+      "description": "一种小型至中型的外生菌根牛肝菌，单生或成小群生长于阔叶林、混交林、针叶林及公园的土壤上。广泛分布于欧洲各地，并在北美洲部分地区和台湾有记录，也已被引入新西兰的落叶树林下。",
+      "cap": "宽3–10 cm（偶可达12–13 cm），幼时呈半球形，后转为凸镜形，老熟时平展。干燥而具绒毛质感的菌盖表面呈赭黄色、灰褐色、橄榄褐色或中至深褐色，成熟或干燥天气下常褪色并龟裂成不规则的多角形块片，裂纹中及有时边缘处露出表皮下方薄薄的粉红色至酒红色层。",
+      "hymenium": "菌管初为淡至鲜柠檬黄色，随成熟转为绿黄色至污橄榄黄色，彼此不易分离。菌孔与菌管同色，较大且呈角形，触碰或受伤时缓慢转为蓝绿色。",
+      "stipe": "高3–10 cm（偶可达11–13 cm），粗0.5–2 cm，圆柱形、实心，常略弯曲并向基部微细，无菌环与网纹。顶部鲜黄色，向下渐被细小的珊瑚红至酒红色纤丝或颗粒覆盖，受压变蓝并随老化褪色；基部具白色至淡黄色菌丝体。",
+      "flesh": "菌盖菌肉柔软且薄，白色至淡黄色，紧贴菌盖表皮下方有一道明显的薄粉红至酒红色带；菌柄上部淡黄色至奶油色，向基部渐变为红褐色或酒红色。暴露的菌肉仅轻微变蓝，主要见于菌管上方，随后可能略微泛红。气味淡而具菇香，味道温和不显著。",
+      "sporePrint": "橄榄褐色至橄榄黄色。担孢子狭纺锤形至近纺锤形，平滑，赭褐色，大小11–17 × 4–6.5 µm（常见12–15 × 4–6 µm）。",
+      "habitat": "与针叶树（尤以云杉属（Picea）为主）及阔叶树（如水青冈属（Fagus））均形成外生菌根，生长于从低地到山区的森林、公园和林荫道排水良好的土壤上。6月（偶见于5月）至11月出菇，8月至整个秋季最为常见。",
+      "uses": "彻底煮熟后可食，适合采集幼嫩结实的子实体用于混合菜肴。柔软的菌肉在采运过程中容易压伤、腐败迅速，烹调时常变得多水或发黏；成熟菌盖味淡且常遭昆虫幼虫蛀食，因此采摘后建议去除菌管孔层，且干燥保存效果通常不佳。遭寄生霉菌Hypomyces chrysospermus感染的子实体有毒，必须丢弃。",
+      "confusion": "Xerocomellus cisalpinus具有细纵纹孢子，切开或触碰时菌柄下部菌肉呈更明显的深蓝色，且偏好较温暖的阔叶林。Xerocomellus porosporus在菌盖裂纹和菌柄上均缺乏红色调，孢子顶端截形。Xerocomellus pruinatus菌盖较深且极少龟裂，菌肉呈更鲜亮的黄色并缓慢变蓝，孢子具纵纹。Xerocomus subtomentosus体型更结实，菌盖不开裂或呈橄榄色裂纹，菌孔更宽且很少变蓝。Hortiboletus rubellus和Hortiboletus engelii在菌柄基部菌肉中可见明显的橙红色小点。北美洲的Xerocomellus truncatus可通过显微镜下的截形孢子加以区分。幼龄深色菌盖个体可能酷似Imleria badia，但后者菌肉更厚实坚挺且无红色菌盖裂纹。Pseudoboletus parasiticus具有无红色纤丝的黄色菌柄，且专一生长在Scleroderma citrinum上。",
+      "notes": "由于菌盖龟裂和色泽等宏观特征在近缘牛肝菌之间高度重叠，可靠鉴定往往需要显微检查平滑、非截形的孢子和菌盖表皮菌丝；许多早期分布记录实际上指涉近缘物种，如Xerocomellus cisalpinus。子实体常被金色寄生霉菌Hypomyces chrysospermus侵染，使菌孔先覆上一层白色、继而转为黄色的粉末，导致受感染个体不宜食用且具有危险性。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/201805/W020180926382629921552.pdf"
+      ],
+      "label": "红小绒盖牛肝菌"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Boletus chrysenteron",
+      "author": "Bull.",
+      "year": 1791,
+      "rank": "species",
+      "type": "basionym",
+      "if": 208740
+    },
+    {
+      "name": "Suillus chrysenteron",
+      "author": "(Bull.) Poir.",
+      "year": 1806,
+      "rank": "species",
+      "type": "synonym",
+      "if": 586164
+    },
+    {
+      "name": "Versipellis chrysenteron",
+      "author": "(Bull.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "synonym",
+      "if": 498555
+    },
+    {
+      "name": "Xerocomus chrysenteron",
+      "author": "(Bull.) Quél.",
+      "year": 1888,
+      "rank": "species",
+      "type": "synonym",
+      "if": 356935
+    },
+    {
+      "name": "Boletus communis",
+      "author": "Bull.",
+      "year": 1789,
+      "rank": "species",
+      "type": "synonym",
+      "if": 206483
+    },
+    {
+      "name": "Ceriomyces communis",
+      "author": "(Bull.) Murrill",
+      "year": 1909,
+      "rank": "species",
+      "type": "synonym",
+      "if": 451661
+    },
+    {
+      "name": "Xerocomus communis",
+      "author": "(Bull.) Bon",
+      "year": 1985,
+      "rank": "species",
+      "type": "synonym",
+      "if": 105876
+    },
+    {
+      "name": "Boletus briosianum",
+      "author": "Farneti",
+      "year": 1902,
+      "rank": "species",
+      "type": "synonym",
+      "if": 654559
+    },
+    {
+      "name": "Tylopilus sphagnorum",
+      "author": "(Peck) A.H. Sm. & Thiers",
+      "year": 1971,
+      "rank": "species",
+      "type": "synonym",
+      "if": 325165
+    }
+  ],
+  "reserved": false,
+  "id": 335,
+  "citation": "Czech Mycol. 60(1): 49 (2008)"
+},
+{
+  "name": "Hygrophorus eburneus",
+  "author": "(Bull.) Fr.",
+  "family": "Hygrophoraceae",
+  "genus": "Hygrophorus",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Hygrophoraceae",
+    "Hygrophorus"
+  ],
+  "summary": [
+    "Agaricales",
+    "Hygrophoraceae",
+    "Hygrophorus"
+  ],
+  "edibility": "edible",
+  "hymenium": "gills",
+  "where": [
+    "ground",
+    "grass"
+  ],
+  "color": [
+    "white"
+  ],
+  "capFrom": 2.0,
+  "capTo": 7.0,
+  "stipeHeightFrom": 4.0,
+  "stipeHeightTo": 12.0,
+  "stipeThickFrom": 0.5,
+  "stipeThickTo": 1.5,
+  "fruitingFrom": 6,
+  "fruitingTo": 11,
+  "label": {
+    "ar": "ثرامة عاجية",
+    "bg": "бяла седефена гъба",
+    "cs": "šťavnatka slonovinová",
+    "da": "elfenbens-sneglehat",
+    "de": "Elfenbein-Schneckling",
+    "en": "ivory woodwax",
+    "es": "higróforo marfileño",
+    "et": "valge limanutt",
+    "fa": "قارچ کلاه‌چرب عاجی",
+    "fr": "hygrophore blanc d'ivoire",
+    "he": "לחלחת שנהב",
+    "hu": "elefántcsont-csigagomba",
+    "ja": "シロヌメリガサ",
+    "lt": "balsvoji guotė",
+    "nl": "ivoorzwam",
+    "no": "elfenbensvokssopp",
+    "pl": "wodnicha biała",
+    "ro": "burete melcesc",
+    "ru": "гигрофор желтовато-белый",
+    "sk": "šťavnačka slonovinová",
+    "sl": "bela polževka",
+    "sv": "elfenbensvaxskivling",
+    "uk": "гігрофор жовтувато-білий",
+    "zh": "象牙白蠟傘",
+    "zh-hans": "象牙白蜡伞"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Elfenbeinschneckling"
+    ],
+    "en": [
+      "ivory waxy cap",
+      "white waxy cap",
+      "cowboy's handkerchief"
+    ],
+    "es": [
+      "mocosa blanca"
+    ],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "hygrophore blanc"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [
+      "elfenbeinsvokssopp"
+    ],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "elfenbensvaxing"
+    ],
+    "tr": [],
+    "uk": [
+      "мокриця жовтувато-біла"
+    ],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=165322",
+      "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=165322",
+      "https://www.mycobank.org/page/Name%20details%20page/165322",
+      "https://www.gbif.org/species/9053531",
+      "https://species.wikimedia.org/wiki/Hygrophorus_eburneus",
+      "https://www.wikidata.org/wiki/Q1112614",
+      "https://en.wikipedia.org/wiki/Hygrophorus_eburneus",
+      "https://www.first-nature.com/fungi/hygrophorus-eburneus.php",
+      "https://www.mykoweb.com/CAF/species/Hygrophorus_eburneus.html",
+      "https://www.myko.cz/myko-atlas/Hygrophorus-eburneus/",
+      "https://de.wikipedia.org/wiki/Elfenbein-Schneckling"
+    ],
+    "ar": [
+      "https://ar.wikipedia.org/wiki/%D8%AB%D8%B1%D8%A7%D9%85%D8%A9_%D8%B9%D8%A7%D8%AC%D9%8A%D8%A9"
+    ],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q1112614"
+    ],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Hygrophorus-eburneus/",
+      "https://cs.wikipedia.org/wiki/%C5%A0%C5%A5avnatka_slonovinov%C3%A1"
+    ],
+    "da": [
+      "https://www.gbif.org/species/9053531"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Elfenbein-Schneckling",
+      "https://www.gbif.org/species/9053531"
+    ],
+    "es": [
+      "https://www.gbif.org/species/9053531",
+      "https://es.wikipedia.org/wiki/Hygrophorus_eburneus"
+    ],
+    "et": [
+      "https://www.wikidata.org/wiki/Q1112614"
+    ],
+    "fa": [
+      "https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D8%B1%DA%86_%DA%A9%D9%84%D8%A7%D9%87%E2%80%8C%DA%86%D8%B1%D8%A8_%D8%B9%D8%A7%D8%AC%DB%8C"
+    ],
+    "fi": [],
+    "fr": [
+      "https://www.gbif.org/species/9053531",
+      "https://fr.wikipedia.org/wiki/Hygrophorus_eburneus"
+    ],
+    "he": [
+      "https://www.gbif.org/species/9053531"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Elef%C3%A1ntcsont-csigagomba"
+    ],
+    "id": [],
+    "it": [
+      "https://it.wikipedia.org/wiki/Hygrophorus_eburneus"
+    ],
+    "ja": [
+      "https://www.gbif.org/species/9053531"
+    ],
+    "ko": [],
+    "lt": [
+      "https://www.gbif.org/species/9053531"
+    ],
+    "lv": [],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Ivoorzwam",
+      "https://www.gbif.org/species/9053531"
+    ],
+    "no": [
+      "https://www.gbif.org/species/9053531"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Wodnicha_bia%C5%82a"
+    ],
+    "pt": [
+      "https://pt.wikipedia.org/wiki/Hygrophorus_eburneus"
+    ],
+    "ro": [
+      "https://ro.wikipedia.org/wiki/Hygrophorus_eburneus"
+    ],
+    "ru": [
+      "https://species.wikimedia.org/wiki/Hygrophorus_eburneus",
+      "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B3%D1%80%D0%BE%D1%84%D0%BE%D1%80_%D0%B6%D0%B5%D0%BB%D1%82%D0%BE%D0%B2%D0%B0%D1%82%D0%BE-%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9"
+    ],
+    "sk": [
+      "https://www.gbif.org/species/9053531"
+    ],
+    "sl": [
+      "https://sl.wikipedia.org/wiki/Bela_pol%C5%BEevka"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Elfenbensvaxskivling",
+      "https://www.gbif.org/species/9053531"
+    ],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%B3%D1%80%D0%BE%D1%84%D0%BE%D1%80_%D0%B6%D0%BE%D0%B2%D1%82%D1%83%D0%B2%D0%B0%D1%82%D0%BE-%D0%B1%D1%96%D0%BB%D0%B8%D0%B9"
+    ],
+    "zh": [
+      "https://www.gbif.org/species/9053531"
+    ],
+    "zh-hans": [
+      "https://www.gbif.org/species/9053531"
+    ]
+  },
+  "added": "2026-12-10",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus@400.webp",
+  "plateCredit": {
+    "author": "Gemini",
+    "license": "CC0 1.0",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus_1.webp",
+      "author": "Holger Krisp",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Elfenbeinschneckling_Hygrophorus_eburneus.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus_2.webp",
+      "author": "Raphaël Blo.",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hygrophorus_eburneus_-_Hygrophore_blanc_d%27ivoire.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus_3.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hygrophorus_eburneus_342550618.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus_4.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hygrophorus_eburneus_342550623.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus_5.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hygrophorus_eburneus_in_Aveyron_(3).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus@1600.webp",
+      "author": "Gemini",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus@1600.webp"
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus_1.webp",
+      "author": "Holger Krisp",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elfenbeinschneckling_Hygrophorus_eburneus.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus_2.webp",
+      "author": "Raphaël Blo.",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hygrophorus_eburneus_-_Hygrophore_blanc_d%27ivoire.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus_3.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hygrophorus_eburneus_342550618.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus_4.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hygrophorus_eburneus_342550623.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_eburneus/Hygrophorus_eburneus_5.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hygrophorus_eburneus_in_Aveyron_(3).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "text": {
+    "ar": {
+      "label": "ثرامة عاجية",
+      "names": [],
+      "description": "فطر غابات متوسط الحجم جذري فطري خارجي (إكتوميكوريزي)، يثمر منفردًا أو في مجموعات على التربة الرطبة والطميية والكلسية تحت أشجار الزان والبلوط والشرد، وأحيانًا تحت المخروطيات. ينتشر على نطاق واسع في أنحاء أوروبا من الدول الإسكندنافية حتى حوض البحر الأبيض المتوسط، وفي جميع أنحاء أمريكا الشمالية، كما يوجد في شمال أفريقيا وإسرائيل.",
+      "cap": "عرض القبعة ٢–٧ سم (وأحيانًا حتى ٨ سم)، محدبة ذات حافة ملتفة نحو الداخل ومغطاة بألياف دقيقة عند صغرها، ثم تنبسط لتصبح محدبة عريضة أو شبه مسطحة، وأحيانًا ذات سنام مركزي منخفض أو انخفاض ضحل في الوسط وحافة مرفوعة نحو الأعلى مع التقدم في العمر. السطح أملس، أبيض ناصع إلى عاجي، وأحيانًا مائل قليلًا إلى الأصفر في الوسط، مغطى بطبقة سميكة وزلقة من المخاط عديم اللون عند البلل، ويجف ليصبح حريريًا ولامعًا، ويبقى أبيض عند الجفاف.",
+      "hymenium": "صفائح سميكة شمعية، شبه متباعدة إلى متباعدة، متصلة على نحو عريض إلى مقوسة نازلة على الساق، متوسطة العرض، تكون أعرض قرب الساق وتضيق نحو الحافة. لونها أبيض ناصع ذات حواف ملساء، وقد تميل قليلًا إلى الأصفر أو البرتقالي الباهت مع التقدم في العمر أو عند الجفاف. الدعامات رباعية الأبواغ بقياس ٤٢–٥٢ × ٦–٨ ميكرومتر؛ وتغيب السيستيدات الجانبية والهامشية، بينما توجد الوصلات المشبكية.",
+      "stipe": "طول الساق ٤–١٢ سم (وأحيانًا من ٣ سم أو حتى ١٥ سم) وسماكتها ٠٫٥–١٫٥ سم (وأحيانًا أرفع حتى ٠٫٢ سم)، أسطوانية إلى مستدقة نحو القاعدة التي تكون منحنية غالبًا، محشوة في البداية بنسيج قطني ثم تصبح مجوفة مع التقدم في العمر. لونها أبيض ناصع وحريرية تحت طبقة مخاطية لزجة سميكة تغطي الجزء السفلي، بينما تكون جافة ومغطاة بحبيبات ندفية دقيقة قرب القمة، وأحيانًا تفرز قطرات شفافة في الطقس الرطب، وتتحول قليلًا إلى الرمادي أو الأصفر المغري عند القاعدة مع التقدم في العمر. يحول هيدروكسيد البوتاسيوم (KOH) بشرة قاعدة الساق إلى الأصفر المغري حتى الأصفر البرتقالي.",
+      "flesh": "اللحم طري وأبيض، سميك في وسط القبعة ويترقق نحو الحافة، وقد يسمر قليلًا عند قاعدة الساق مع التقدم في العمر. الرائحة خفيفة إلى عطرية حلوة واضحة، وتُشبَّه أحيانًا بقشر اليوسفي أو الخزامى أو برائحة راتنجية حامضية خفيفة، وطعم اللحم معتدل، وإن كان المخاط السطحي قد يترك طعمًا لاذعًا قليلًا.",
+      "sporePrint": "بيضاء. الأبواغ إهليلجية وملساء وشفافة وغير نشوية (صفراء باهتة في كاشف ميلزر)، بقياس ٦–٨(–٩) × ٣٫٥–٥ ميكرومتر.",
+      "habitat": "جذري فطري خارجي على التربة الرطبة والطميية والكلسية في الغابات النفضية والمختلطة وحواف الغابات والأدغال والأطراف العشبية أو الطحلبية، وغالبًا تحت الزان (Fagus) وبدرجة أقل تحت البلوط (Quercus) والشرد (Carpinus) والتنوب أو الشوح. يثمر منفردًا أو في مجموعات من يونيو إلى نوفمبر في بريطانيا وأيرلندا، ومن أغسطس أو سبتمبر إلى نوفمبر في أوروبا القارية، وحتى أوائل إلى منتصف الشتاء في المناطق الساحلية المعتدلة بغرب أمريكا الشمالية.",
+      "uses": "صالح للأكل، غير أنه يُعد عمومًا ذا قيمة طهوية محدودة بسبب طبقته المخاطية السميكة والزلقة وحجمه المتواضع؛ ويُوصى بإزالة البشرة اللزجة عن القبعة والساق قبل الطهي. وفي أجزاء من الصين، استُخدم في التخمير اللبني لتحضير مشروب متخمر من حليب الياك.",
+      "confusion": "يرتبط Hygrophorus cossus عادة بالبلوط، وتظهر على قبعته وصفائحه درجات وردية باهتة إلى برتقالية مصفرة، ويبعث رائحة قوية نفاذة تُشبَّه بيرقات عثة الماعز أو دوار الشمس الدرني، ولا يُبدي أي تفاعل لوني مع KOH عند قاعدة الساق. أما Hygrophorus discoxanthus فيثمر في مواطن الزان المشابهة، لكنه يتحول إلى البني البرتقالي حتى البني الصدئ على حافة القبعة وحواف الصفائح مع العمر أو الكدمات، ويتفاعل مع KOH بلون أصفر مغري إلى بني أرجواني على كامل الجسم الثمري. ويتميز Hygrophorus piceae بقبعة أقل لزوجة وساق جافة إلى لزجة قليلًا فقط، ويفتقر إلى رائحة مميزة، وينمو مع التنوب على ارتفاعات أعلى. وغالبًا ما يمتلك Hygrophorus hedrychii وسط قبعة أصفر مغريًا ويرتبط بالبتولا. كما أن Hygrophorus gliocyclus لزج بالقدر نفسه لكن قبعته كريمية اللون وساقه أمتن وينمو مع الصنوبر. وينمو Cuphophyllus virgineus في المروج العشبية بدلًا من الغابات وتكون قبعته جافة غير لزجة. وتمتلك أنواع Clitocybe البيضاء السامة مثل Clitocybe rivulosa وClitocybe dealbata صفائح رفيعة ومزدحمة وغير شمعية وتفتقر إلى الطبقة اللزجة، بينما يمتلك Zhuliangomyces illinitus صفائح حرة غير شمعية ومنطقة حلقية لزجة.",
+      "notes": "عُزلت من الأجسام الثمرية عدة أحماض دهنية نشطة بيولوجيًا من نوع γ-oxocrotonate ذات نشاط مبيد للبكتيريا والفطريات، بما في ذلك حمض (E)-4-oxohexadec-2-enoic acid الذي يُظهر نشاطًا ضد Phytophthora infestans. كما تحتوي الأجسام الثمرية على السيراميد hygrophamide، وتمثل أول أجسام ثمرية فطرية رُصدت فيها قلويدات β-carboline المتمثلة في harmane وnorharmane.",
+      "wikipedia": "https://ar.wikipedia.org/wiki/%D8%AB%D8%B1%D8%A7%D9%85%D8%A9_%D8%B9%D8%A7%D8%AC%D9%8A%D8%A9",
+      "sourceUrls": [
+        "https://ar.wikipedia.org/wiki/%D8%AB%D8%B1%D8%A7%D9%85%D8%A9_%D8%B9%D8%A7%D8%AC%D9%8A%D8%A9"
+      ]
+    },
+    "bg": {
+      "label": "бяла седефена гъба",
+      "names": [],
+      "description": "Средно голяма ектомикоризна горска гъба, която плододава поединично или на групи върху влажни, глинести и варовити почви под бук, дъб, габър и понякога под иглолистни дървета. Широко разпространена е в цяла Европа от Скандинавия до Средиземноморието и в цяла Северна Америка, а се среща също в Северна Африка и Израел.",
+      "cap": "Гуглата е с диаметър 2–7 см (понякога до 8 см), в младо състояние изпъкнала с подвит, фино влакнест ръб, като по-късно се разперва до широко изпъкнала или почти плоска, при стареене понякога с ниска централна гърбица или плитко вдлъбнат център и извит нагоре ръб. Повърхността е гладка, чисто бяла до цвят на слонова кост, в центъра понякога бледожълтеникава, при влажно време покрита с дебел, хлъзгав слой безцветна слуз, а при изсъхване копринена и лъскава; при сушене остава бяла.",
+      "hymenium": "Ламелите са дебели, восъчни, сравнително редки до редки, широко прираснали до дъговидно низбягващи, умерено широки, най-широки до пънчето и стесняващи се към ръба. Те са чисто бели с гладки остриета, като с възрастта или при изсъхване понякога придобиват бледожълтеникав или кремаво-охрен оттенък. Базидиите са четириспорови, с размери 42–52 × 6–8 µm; плевроцистиди и хейлоцистиди липсват, а клампи (скоби) са налични.",
+      "stipe": "Пънчето е високо 4–12 см (понякога от 3 см или до 15 см) и дебело 0,5–1,5 см (понякога по-тънко, до 0,2 см), цилиндрично до стесняващо се към често извитата основа, отначало изпълнено с памукоподобна тъкан, а с възрастта кухо. Под дебелия слузест слой в долната част е чисто бяло и копринено, а близо до върха е сухо и фино люспесто-зърнесто; във влажно време понякога отделя бистри капчици, а в основата с възрастта леко посивява или придобива жълтеникаво-охрен оттенък. Калиевата основа (KOH) оцветява кожицата в основата на пънчето в жълто-охрено до оранжевожълто.",
+      "flesh": "Месото е меко, бяло, дебело в центъра на гуглата и изтъняващо към ръба, като в основата на пънчето с възрастта понякога леко покафенява. Миризмата е слаба до отчетливо сладникаво-ароматна, понякога сравнявана с мандаринова кора, зюмбюл или лек кисело-смолист аромат, а вкусът на месото е мек, макар повърхностната слуз да може да има леко лютив вкус.",
+      "sporePrint": "Споровият прашец е бял. Спорите са елипсоидни, гладки, безцветни и неамилоидни (бледожълти в реактива на Мелцер), с размери 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ектомикоризна гъба върху влажни, глинести, варовити почви в широколистни и смесени гори, по горски покрайнини, в храсталаци и по тревисти или мъхести ивици, най-често под бук (Fagus) и по-рядко под дъб (Quercus), габър (Carpinus), смърч или ела. Плододава поединично или на групи от юни до ноември във Великобритания и Ирландия, от август или септември до ноември в континентална Европа и до началото или средата на зимата в меките крайбрежни райони на западна Северна Америка.",
+      "uses": "Ядлива гъба, макар обикновено да се смята за слабо привлекателна в кулинарията заради дебелия, хлъзгав слой слуз и скромните си размери; преди готвене се препоръчва отстраняване на слузестата кожица от гуглата и пънчето. В някои части на Китай се използва при млечнокисела ферментация за приготвяне на ферментирала напитка от мляко на як.",
+      "confusion": "Hygrophorus cossus обикновено е свързан с дъб, развива бледорозово-охрени оттенъци по гуглата и ламелите, издава силна, остра миризма, сравнявана с гъсениците на дървесинояда или земна ябълка, и не показва цветова реакция с KOH в основата на пънчето. Hygrophorus discoxanthus плододава в сходни букови местообитания, с възрастта или при нараняване покафенява кафеникаво-оранжево до ръждивокафяво по ръба на гуглата и остриетата на ламелите и реагира с KOH в жълто-охрено до пурпурнокафяво по цялото плодно тяло. Hygrophorus piceae има по-малко слузеста гугла, сухо до само слабо лепкаво пънче, няма отчетлива миризма и расте със смърч на по-големи надморски височини. Hygrophorus hedrychii обикновено има жълто-охрен център на гуглата и расте с бреза. Hygrophorus gliocyclus е също толкова слузест, но има кремава гугла, по-дебело пънче и расте с бор. Cuphophyllus virgineus расте по ливади вместо в гори и има суха, неслузеста гугла. Отровните бели видове от род Clitocybe, като Clitocybe rivulosa и Clitocybe dealbata, имат тънки, гъсти, невосъчни ламели и нямат слузесто покритие, докато Zhuliangomyces illinitus има свободни, невосъчни ламели и слузеста пръстеновидна зона.",
+      "notes": "От плодните тела са изолирани няколко биоактивни γ-оксокротонатни мастни киселини с бактерицидно и фунгицидно действие, включително (E)-4-оксохексадек-2-енова киселина, която проявява активност срещу Phytophthora infestans. Плодните тела съдържат и церамида хигрофамид и представляват първите гъбни плодни тела, в които са открити β-карболиновите алкалоиди харман и норхарман.",
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1112614"
+      ]
+    },
+    "cs": {
+      "label": "šťavnatka slonovinová",
+      "names": [],
+      "description": "Středně velká ektomykorhizní lesní houba, která plodí jednotlivě nebo ve skupinách na vlhkých, hlinitých a vápenatých půdách pod buky, duby, habry a vzácněji pod jehličnany. Je široce rozšířená v celé Evropě od Skandinávie po Středomoří a v celé Severní Americe, vyskytuje se také v severní Africe a Izraeli.",
+      "cap": "Klobouk má průměr 2–7 cm (vzácně až 8 cm), v mládí je klenutý s podvinutým, jemně vláknitým okrajem, později se rozprostírá na široce klenutý až téměř plochý, ve stáří někdy s nízkým středovým hrbolem nebo mělce vmáčklým středem a zvednutým okrajem. Povrch je hladký, čistě bílý až slonovinový, ve středu občas slabě nažloutlý, za vlhka pokrytý silnou, kluzkou vrstvou bezbarvého slizu, za sucha hedvábný a lesklý; po vysušení zůstává bílý.",
+      "hymenium": "Lupeny jsou silné, voskovité, poměrně řídké až řídké, široce připojené až obloukovitě sbíhavé, středně široké, nejširší u třeně a zužující se směrem k okraji. Jsou čistě bílé s hladkým ostřím, ve stáří nebo po vysušení někdy získávají slabě nažloutlý nebo krémově okrový odstín. Bazidie jsou čtyřvýtrusné, velké 42–52 × 6–8 µm; pleurocystidy a cheilocystidy chybějí, přezky jsou přítomny.",
+      "stipe": "Třeň je vysoký 4–12 cm (vzácně od 3 cm nebo až 15 cm) a tlustý 0,5–1,5 cm (někdy tenčí, až 0,2 cm), válcovitý až k často zakřivené bázi zúžený, zpočátku vycpaný vatovitou dužninou a ve stáří dutý. Pod silnou slizkou vrstvou ve spodní části je čistě bílý a hedvábný, u vrcholu je suchý a jemně vločkatě zrnitý, za vlhkého počasí někdy roní čiré kapky a na bázi ve stáří slabě šedne nebo žlutookroví. Hydroxid draselný (KOH) zbarvuje pokožku na bázi třeně žlutookrově až oranžově žlutě.",
+      "flesh": "Dužnina je měkká, bílá, ve středu klobouku silná a k okraji se ztenčující, na bázi třeně ve stáří někdy slabě hnědnoucí. Vůně je slabá až výrazně nasládle aromatická, někdy přirovnávaná k mandarinkové kůře, hyacintu nebo k jemnému nakysle pryskyřičnému pachu, a chuť dužniny je mírná, ačkoli povrchový sliz může chutnat mírně palčivě.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou elipsoidní, hladké, bezbarvé a neamyloidní (v Melzerově činidle světle žluté), měří 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ektomykorhizní houba rostoucí na vlhkých, hlinitých, vápenatých půdách v listnatých a smíšených lesích, na okrajích lesů, v křovinách a na travnatých nebo mechových okrajích cest, nejčastěji pod buky (Fagus) a méně často pod duby (Quercus), habry (Carpinus), smrky nebo jedlemi. Plodí jednotlivě nebo ve skupinách od června do listopadu v Británii a Irsku, od srpna nebo září do listopadu v kontinentální Evropě a až do začátku či poloviny zimy v mírných pobřežních oblastech západní Severní Ameriky.",
+      "uses": "Jedlá houba, ačkoli se obecně považuje za kulinářsky málo atraktivní kvůli svému silnému, kluzkému slizu a nevelké velikosti; před vařením se doporučuje stáhnout slizkou pokožku klobouku i třeně. V některých částech Číny se používá při mléčném kvašení k přípravě fermentovaného nápoje z jačího mléka.",
+      "confusion": "Hygrophorus cossus se typicky váže na duby, na klobouku a lupenech získává světle narůžovělé až okrové odstíny, vydává silný, štiplavý zápach přirovnávaný k housenkám drvopleně obecného nebo k topinamburu a na bázi třeně nevykazuje žádnou barevnou reakci s KOH. Hygrophorus discoxanthus plodí na podobných bukových stanovištích, ve stáří nebo po otlačení se na okraji klobouku a ostří lupenů zbarvuje hnědooranžově až rezavě hnědě a s KOH reaguje žlutookrově až purpurově hnědě na celé plodnici. Hygrophorus piceae má méně slizký klobouk, suchý až jen slabě lepkavý třeň, nemá výraznou vůni a roste se smrkem ve vyšších polohách. Hygrophorus hedrychii má obvykle žlutookrový střed klobouku a váže se na břízu. Hygrophorus gliocyclus je stejně slizký, ale má krémově zbarvený klobouk, silnější třeň a roste s borovicí. Cuphophyllus virgineus roste na travnatých plochách místo lesů a má suchý, neslizký klobouk. Jedovaté bílé druhy rodu Clitocybe, jako Clitocybe rivulosa a Clitocybe dealbata, mají tenké, husté, nevoskovité lupeny a postrádají slizký povlak, zatímco Zhuliangomyces illinitus má volné, nevoskovité lupeny a slizkou prstenovou zónu.",
+      "notes": "Z plodnic bylo izolováno několik bioaktivních γ-oxokrotonátových mastných kyselin s baktericidním a fungicidním účinkem, včetně kyseliny (E)-4-oxohexadek-2-enové, která vykazuje aktivitu proti Phytophthora infestans. Plodnice obsahují také ceramid hygrophamid a představují první houbové plodnice, v nichž byly zjištěny β-karbolinové alkaloidy harman a norharman.",
+      "wikipedia": "https://cs.wikipedia.org/wiki/%C5%A0%C5%A5avnatka_slonovinov%C3%A1",
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Hygrophorus-eburneus/",
+        "https://cs.wikipedia.org/wiki/%C5%A0%C5%A5avnatka_slonovinov%C3%A1"
+      ]
+    },
+    "da": {
+      "label": "elfenbens-sneglehat",
+      "names": [],
+      "description": "En mellemstor, ektomykorrhizadannende skovsvamp, der danner frugtlegemer enkeltvis eller i grupper på fugtig, leret og kalkrig jord under bøg, eg, avnbøg og lejlighedsvis nåletræer. Den er vidt udbredt i hele Europa fra Skandinavien til Middelhavsområdet samt i Nordamerika og forekommer desuden i Nordafrika og Israel.",
+      "cap": "2–7 cm bred (lejlighedsvis op til 8 cm), som ung hvælvet med indrullet, fint fibret rand, senere bredt hvælvet til næsten flad, med alderen undertiden med en lav midtpukkel eller en lavt nedtrykt midte og opadbøjet rand. Overfladen er glat, rent hvid til elfenbenshvid, lejlighedsvis svagt gullig i midten, dækket af et tykt, slimet lag farveløst slim i fugtigt vejr og silkeagtig og blank i tør tilstand; den forbliver hvid ved tørring.",
+      "hymenium": "Tykke, voksagtige, ret fjerne til fjerne lameller, der er bredt tilvoksede til bueformet nedløbende, moderat brede, bredest nær stokken og smallere mod randen. De er rent hvide med glatte ægge og bliver med alderen eller ved tørring undertiden svagt gullige eller lædergule. Basidierne er firesporede og måler 42–52 × 6–8 µm; pleurocystider og cheilocystider mangler, og øskner er til stede.",
+      "stipe": "4–12 cm høj (lejlighedsvis fra 3 cm eller op til 15 cm) og 0,5–1,5 cm tyk (undertiden smallere ned til 0,2 cm), cylindrisk til afsmalnende mod den ofte krumme basis, først fyldt med vatagtigt væv og med alderen hul. Rent hvid og silkeagtig under et tykt, slimet lag på den nedre del, tør og fint fnugget-kornet nær toppen, i fugtigt vejr undertiden med klare dråber og med alderen svagt grålig eller gulokker ved basis. Kaliumhydroxid (KOH) farver huden ved stokbasis gulokker til orangegul.",
+      "flesh": "Blødt, hvidt, tykt i hattens midte og tyndere mod randen, med alderen undertiden let brunende ved stokbasis. Lugten er svag til tydeligt sødligt aromatisk, undertiden sammenlignet med mandarinskal, hyacint eller en mild syrligt-harpiksagtig duft, og kødet smager mildt, selvom overfladeslimet kan smage let skarpt.",
+      "sporePrint": "Hvidt. Sporerne er ellipsoide, glatte, hyaline og inamyloide (bleggule i Melzers reagens) og måler 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ektomykorrhizadannende på fugtig, leret, kalkrig jord i løv- og blandingsskove, skovbryn, krat og græs- eller mosklædte vejkanter, hyppigst under bøg (Fagus) og sjældnere under eg (Quercus), avnbøg (Carpinus), gran eller ædelgran. Den danner frugtlegemer enkeltvis eller i grupper fra juni til november i Storbritannien og Irland, fra august eller september til november på det europæiske fastland og ind i den tidlige til midterste vinter i milde kystområder i det vestlige Nordamerika.",
+      "uses": "Spiselig, men regnes generelt for at have ringe kulinarisk værdi på grund af det tykke, glatte slim og den beskedne størrelse; det anbefales at fjerne den slimede hat- og stokhud før tilberedning. I dele af Kina er den blevet anvendt i mælkesyregæring til fremstilling af en fermenteret drik af yakmælk.",
+      "confusion": "Hygrophorus cossus er typisk knyttet til eg, udvikler blegt rosa-lædergule nuancer på hat og lameller, udsender en stærk, skarp lugt, der sammenlignes med pileborerlarver eller jordskok, og viser ingen farvereaktion med KOH ved stokbasis. Hygrophorus discoxanthus vokser i lignende bøgeskove, bliver brunorange til rustbrun langs hatranden og lamelæggene med alderen eller ved tryk og reagerer gulokker til purpurbrun med KOH over hele frugtlegemet. Hygrophorus piceae har en mindre slimet hat, en tør til kun let klæbrig stok, mangler en tydelig lugt og vokser med gran i højere beliggende områder. Hygrophorus hedrychii har som regel en gulokker hatmidte og vokser med birk. Hygrophorus gliocyclus er lige så slimet, men har en cremefarvet hat, en kraftigere stok og vokser med fyr. Cuphophyllus virgineus vokser på græsarealer i stedet for i skove og har en tør, ikke-slimet hat. Giftige hvide Clitocybe-arter som Clitocybe rivulosa og Clitocybe dealbata har tynde, tætstillede, ikke-voksagtige lameller og mangler et slimet overtræk, mens Zhuliangomyces illinitus har frie, ikke-voksagtige lameller og en slimet ringzone.",
+      "notes": "Flere bioaktive γ-oxocrotonate-fedtsyrer med baktericid og fungicid virkning er blevet isoleret fra frugtlegemerne, herunder (E)-4-oxohexadec-2-enoic acid, som viser aktivitet mod Phytophthora infestans. Frugtlegemerne indeholder også ceramidet hygrophamid og udgør de første svampefrugtlegemer, hvori β-carboline-alkaloiderne harman og norharman blev påvist.",
+      "sourceUrls": [
+        "https://www.gbif.org/species/9053531"
+      ]
+    },
+    "de": {
+      "label": "Elfenbein-Schneckling",
+      "names": [
+        "Elfenbeinschneckling"
+      ],
+      "description": "Ein mittelgroßer, ektomykorrhizabildender Waldpilz, der einzeln oder in Gruppen auf feuchten, lehmigen und kalkhaltigen Böden unter Buchen, Eichen, Hainbuchen und gelegentlich Nadelbäumen fruktifiziert. Er ist in ganz Europa von Skandinavien bis zum Mittelmeerraum sowie in Nordamerika weit verbreitet und kommt zudem in Nordafrika und Israel vor.",
+      "cap": "2–7 cm breit (gelegentlich bis 8 cm), jung gewölbt mit eingerolltem, fein faserigem Rand, später breit gewölbt bis nahezu flach, im Alter mitunter mit niedrigem zentralem Buckel oder flach vertiefter Mitte und aufgebogenem Rand. Die Oberfläche ist glatt, reinweiß bis elfenbeinfarben, in der Mitte gelegentlich schwach gelblich, bei Feuchtigkeit von einer dicken, glitschigen Schicht farblosen Schleims überzogen und trocken seidig glänzend; beim Trocknen bleibt sie weiß.",
+      "hymenium": "Dicke, wachsartige, mäßig entfernt bis entfernt stehende Lamellen, breit angewachsen bis bogenförmig herablaufend, mäßig breit, in Stielnähe am breitesten und zum Rand hin verschmälert. Sie sind reinweiß mit glatten Schneiden und färben sich im Alter oder beim Trocknen mitunter schwach gelblich oder lederfarben. Die Basidien sind viersporig und messen 42–52 × 6–8 µm; Pleurozystiden und Cheilozystiden fehlen, Schnallen sind vorhanden.",
+      "stipe": "4–12 cm lang (gelegentlich ab 3 cm oder bis 15 cm) und 0,5–1,5 cm dick (mitunter schlanker bis 0,2 cm), zylindrisch bis zur oft gekrümmten Basis hin verjüngt, anfangs wattig ausgestopft und im Alter hohl werdend. Reinweiß und seidig unter einer dicken schleimigen Schicht im unteren Bereich, zur Spitze hin trocken und fein flockig-körnig, bei feuchtem Wetter manchmal klare Tröpfchen ausscheidend und im Alter an der Basis schwach gräulich oder gelblich-ockerlich verfärbend. Kaliumhydroxid (KOH) färbt die Rinde an der Stielbasis gelbocker bis orangegelb.",
+      "flesh": "Weich, weiß, in der Hutmitte dick und zum Rand hin dünner werdend, im Alter an der Stielbasis manchmal leicht bräunend. Der Geruch ist schwach bis deutlich süßlich-aromatisch, gelegentlich mit Mandarinenschale, Hyazinthe oder einem mild säuerlich-harzigen Duft verglichen; der Geschmack des Fleisches ist mild, wenngleich der Oberflächenschleim leicht scharf schmecken kann.",
+      "sporePrint": "Weiß. Die Sporen sind ellipsoid, glatt, hyalin und inamyloid (in Melzers Reagenz blassgelb) und messen 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ektomykorrhizabildend auf feuchten, lehmigen, kalkhaltigen Böden in Laub- und Mischwäldern, an Waldrändern, in Gebüschen sowie an grasigen oder moosigen Wegrändern, am häufigsten unter Buche (Fagus) und seltener unter Eiche (Quercus), Hainbuche (Carpinus), Fichte oder Tanne. Die Fruchtkörper erscheinen einzeln oder in Gruppen von Juni bis November in Großbritannien und Irland, von August oder September bis November in Kontinentaleuropa sowie bis in den Früh- und Hochwinter in milden Küstenregionen des westlichen Nordamerika.",
+      "uses": "Essbar, gilt jedoch wegen des dicken, glitschigen Schleims und der bescheidenen Größe allgemein als kulinarisch wenig attraktiv; vor dem Kochen empfiehlt es sich, die schleimige Hut- und Stielhaut abzuziehen. In Teilen Chinas wurde er in der Milchsäuregärung zur Herstellung eines fermentierten Yakmilch-Getränks verwendet.",
+      "confusion": "Hygrophorus cossus ist typischerweise mit Eiche vergesellschaftet, entwickelt blass rosa-lederfarbene Töne an Hut und Lamellen, verströmt einen starken, stechenden Geruch, der an Weidenbohrer-Raupen oder Topinambur erinnert, und zeigt an der Stielbasis keine Farbreaktion mit KOH. Hygrophorus discoxanthus fruktifiziert in ähnlichen Buchenwäldern, verfärbt sich im Alter oder bei Druck entlang des Hutrands und der Lamellenschneiden bräunlich-orange bis rostbraun und reagiert am gesamten Fruchtkörper gelblich-ocker bis purpurbraun mit KOH. Hygrophorus piceae hat einen weniger schleimigen Hut, einen trockenen bis nur leicht schmierigen Stiel, keinen ausgeprägten Geruch und wächst in höheren Lagen unter Fichte. Hygrophorus hedrychii besitzt meist eine gelblich-ockerfarbene Hutmitte und wächst bei Birke. Hygrophorus gliocyclus ist ebenso schleimig, hat jedoch einen cremefarbenen Hut, einen kräftigeren Stiel und wächst bei Kiefer. Cuphophyllus virgineus wächst auf Wiesen statt in Wäldern und hat einen trockenen, nicht schleimigen Hut. Giftige weiße Clitocybe-Arten wie Clitocybe rivulosa und Clitocybe dealbata besitzen dünne, gedrängte, nicht wachsartige Lamellen und keinen schleimigen Überzug, während Zhuliangomyces illinitus freie, nicht wachsartige Lamellen und eine schleimige Ringzone aufweist.",
+      "notes": "Aus den Fruchtkörpern wurden mehrere bioaktive γ-oxocrotonate-Fettsäuren mit bakterizider und fungizider Wirkung isoliert, darunter (E)-4-oxohexadec-2-enoic acid, die gegen Phytophthora infestans wirksam ist. Die Fruchtkörper enthalten zudem das Ceramid Hygrophamid und sind die ersten Pilzfruchtkörper, in denen die β-carboline-Alkaloide Harman und Norharman nachgewiesen wurden.",
+      "wikipedia": "https://de.wikipedia.org/wiki/Elfenbein-Schneckling",
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Elfenbein-Schneckling",
+        "https://www.gbif.org/species/9053531"
+      ]
+    },
+    "en": {
+      "label": "ivory woodwax",
+      "names": [
+        "ivory waxy cap",
+        "white waxy cap",
+        "cowboy's handkerchief"
+      ],
+      "description": "A medium-sized, ectomycorrhizal woodland mushroom that fruits singly or in groups on moist, loamy, and calcareous soils under beech, oak, hornbeam, and occasionally conifers. Widespread across Europe from Scandinavia to the Mediterranean and throughout North America, it also occurs in northern Africa and Israel.",
+      "cap": "2–7 cm across (occasionally up to 8 cm), convex with an inrolled, finely fibrillose margin when young, expanding to broadly convex or nearly flat, sometimes with a low central umbo or a shallowly depressed centre and upturned margin in age. The surface is smooth, pure white to ivory, occasionally faintly yellowish at the centre, covered in a thick, slippery layer of colourless slime when wet and drying silky and glossy; it remains white on drying.",
+      "hymenium": "Thick, waxy, subdistant to distant gills that are broadly attached to arcuate-decurrent, moderately broad, widest near the stipe, and narrowed toward the margin. They are pure white with smooth edges, sometimes becoming faintly yellowish or buff in age or when dried. Basidia are four-spored, measuring 42–52 × 6–8 µm; pleurocystidia and cheilocystidia are absent, and clamp connections are present.",
+      "stipe": "4–12 cm tall (occasionally from 3 cm or up to 15 cm) and 0.5–1.5 cm thick (sometimes narrower to 0.2 cm), cylindrical to tapering toward the often curved base, initially stuffed with cottony tissue and becoming hollow with age. Pure white and silky beneath a thick glutinous coating over the lower portion, it is dry and finely floccose-granulose near the apex, sometimes exuding clear droplets in wet weather and turning faintly greyish or yellowish-ochre at the base with age. Potassium hydroxide (KOH) turns the skin at the stipe base yellow-ochre to orange-yellow.",
+      "flesh": "Soft, white, thick at the centre of the cap and thinning toward the margin, sometimes browning slightly at the stipe base in age. The odour is faint to distinctly sweetish-aromatic, sometimes compared to mandarin peel, hyacinth, or a mild sour-resinous scent, and the taste of the flesh is mild, although the surface slime can taste slightly acrid.",
+      "sporePrint": "White. Spores are ellipsoid, smooth, hyaline, and inamyloid (pale yellow in Melzer's reagent), measuring 6–8(–9) × 3.5–5 µm.",
+      "habitat": "Ectomycorrhizal on moist, loamy, calcareous soils in deciduous and mixed woodlands, woodland edges, thickets, and grassy or mossy verges, most frequently under beech (Fagus) and less often under oak (Quercus), hornbeam (Carpinus), spruce, or fir. It fruits singly or in groups from June to November in Britain and Ireland, from August or September to November in continental Europe, and into early to mid-winter in mild coastal regions of western North America.",
+      "uses": "Edible, though generally regarded as having little culinary appeal because of its thick, slippery slime and modest size; removing the glutinous cap and stipe cuticle is recommended before cooking. In parts of China, it has been used in lactic-acid fermentation to prepare a cultured yak-milk beverage.",
+      "confusion": "Hygrophorus cossus typically associates with oak, develops pale pinkish-buff tints on the cap and gills, emits a strong, pungent odour compared to goat-moth caterpillars or Jerusalem artichoke, and shows no colour reaction with KOH on the stipe base. Hygrophorus discoxanthus fruits in similar beech habitats, turns brownish-orange to rusty-brown along the cap margin and gill edges with age or bruising, and reacts yellowish-ochre to purplish-brown with KOH across the entire fruit body. Hygrophorus piceae has a less slimy cap, a dry to only slightly viscid stipe, lacks a distinct odour, and grows with spruce at higher elevations. Hygrophorus hedrychii usually has a yellowish-ochre cap centre and associates with birch. Hygrophorus gliocyclus is equally slimy but has a cream-coloured cap, a stouter stipe, and grows with pine. Cuphophyllus virgineus grows in grasslands rather than woodlands and has a dry, non-glutinous cap. Toxic white Clitocybe species such as Clitocybe rivulosa and Clitocybe dealbata have thin, crowded, non-waxy gills and lack a glutinous coating, while Zhuliangomyces illinitus has free, non-waxy gills and a glutinous ring zone.",
+      "notes": "Several bioactive γ-oxocrotonate fatty acids with bactericidal and fungicidal activity have been isolated from the fruit bodies, including (E)-4-oxohexadec-2-enoic acid, which shows activity against Phytophthora infestans. The fruit bodies also contain the ceramide hygrophamide and represent the first fungal fruit bodies in which the β-carboline alkaloids harmane and norharmane were detected.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hygrophorus_eburneus",
+      "sourceUrls": [
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=165322",
+        "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=165322",
+        "https://www.mycobank.org/page/Name%20details%20page/165322",
+        "https://www.gbif.org/species/9053531",
+        "https://species.wikimedia.org/wiki/Hygrophorus_eburneus",
+        "https://www.wikidata.org/wiki/Q1112614",
+        "https://en.wikipedia.org/wiki/Hygrophorus_eburneus",
+        "https://www.first-nature.com/fungi/hygrophorus-eburneus.php",
+        "https://www.mykoweb.com/CAF/species/Hygrophorus_eburneus.html",
+        "https://www.myko.cz/myko-atlas/Hygrophorus-eburneus/",
+        "https://de.wikipedia.org/wiki/Elfenbein-Schneckling"
+      ]
+    },
+    "es": {
+      "label": "higróforo marfileño",
+      "names": [
+        "mocosa blanca"
+      ],
+      "description": "Seta forestal ectomicorrícica de tamaño mediano que fructifica de forma aislada o en grupos sobre suelos húmedos, francos y calcáreos bajo hayas, robles, carpes y, ocasionalmente, coníferas. Ampliamente distribuida por toda Europa, desde Escandinavia hasta el Mediterráneo, y por toda Norteamérica, también aparece en el norte de África y en Israel.",
+      "cap": "De 2–7 cm de diámetro (ocasionalmente hasta 8 cm), convexo y con el margen enrollado y finamente fibriloso en los ejemplares jóvenes, extendiéndose hasta hacerse ampliamente convexo o casi plano, a veces con un mamelón central bajo o el centro ligeramente deprimido y el margen levantado con la edad. La superficie es lisa, de color blanco puro a marfil, en ocasiones levemente amarillenta en el centro, cubierta por una gruesa capa resbaladiza de mucílago incoloro en tiempo húmedo que al secarse queda sedosa y brillante; permanece blanca al secarse.",
+      "hymenium": "Láminas gruesas, céreas, de subdistantes a distantes, ampliamente adnatas a arqueado-decurrentes, moderadamente anchas, más anchas cerca del pie y estrechadas hacia el margen. Son de color blanco puro con la arista lisa, tornándose a veces ligeramente amarillentas o anteadas con la edad o al secarse. Los basidios son tetraspóricos y miden 42–52 × 6–8 µm; carece de pleurocistidios y queilocistidios, y presenta fíbulas.",
+      "stipe": "De 4–12 cm de altura (ocasionalmente desde 3 cm o hasta 15 cm) y 0,5–1,5 cm de grosor (a veces más estrecho, hasta 0,2 cm), cilíndrico o atenuado hacia la base a menudo curvada, inicialmente relleno de tejido algodonoso y hueco con la edad. De color blanco puro y sedoso bajo una gruesa capa glutinosa en la parte inferior, es seco y finamente flocoso-granuloso cerca del ápice, exudando a veces gotitas transparentes en tiempo húmedo y tornándose ligeramente grisáceo o amarillo ocre en la base con la edad. El hidróxido de potasio (KOH) tiñe la cutícula de la base del pie de amarillo ocre a amarillo anaranjado.",
+      "flesh": "Blanda, blanca, gruesa en el centro del sombrero y más delgada hacia el margen, parduzca a veces de forma ligera en la base del pie con la edad. El olor es de débil a claramente dulzón-aromático, comparado a veces con la piel de mandarina, el jacinto o un suave aroma ácido-resinoso, y el sabor de la carne es suave, aunque el mucílago superficial puede resultar ligeramente acre.",
+      "sporePrint": "Blanca. Las esporas son elipsoidales, lisas, hialinas e inamiloides (amarillo pálido en reactivo de Melzer), de 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ectomicorrícica sobre suelos húmedos, francos y calcáreos en bosques caducifolios y mixtos, linderos, matorrales y bordes herbosos o musgosos, con mayor frecuencia bajo haya (Fagus) y menos a menudo bajo roble (Quercus), carpe (Carpinus), pícea o abeto. Fructifica de forma aislada o en grupos de junio a noviembre en Gran Bretaña e Irlanda, de agosto o septiembre a noviembre en Europa continental, y hasta principios o mediados del invierno en las regiones costeras templadas del oeste de Norteamérica.",
+      "uses": "Comestible, aunque por lo general se considera de escaso interés culinario debido a su espeso mucílago resbaladizo y a su tamaño modesto; se recomienda retirar la cutícula glutinosa del sombrero y del pie antes de cocinarla. En algunas partes de China se ha empleado en la fermentación láctica para elaborar una bebida fermentada a base de leche de yak.",
+      "confusion": "Hygrophorus cossus suele asociarse con el roble, desarrolla tonos rosado-ante pálidos en el sombrero y las láminas, desprende un olor fuerte y penetrante comparado con el de las orugas de la polilla de la madera o el tupinambo, y no muestra reacción de color con KOH en la base del pie. Hygrophorus discoxanthus fructifica en hayedos similares, vira a pardo anaranjado o pardo herrumbroso en el margen del sombrero y la arista de las láminas con la edad o al roce, y reacciona de amarillo ocre a pardo violáceo con KOH en todo el carpóforo. Hygrophorus piceae tiene un sombrero menos viscoso, un pie seco o solo ligeramente viscoso, carece de olor definido y crece bajo píceas a mayor altitud. Hygrophorus hedrychii suele presentar el centro del sombrero amarillo ocre y se asocia con el abedul. Hygrophorus gliocyclus es igual de viscoso, pero tiene el sombrero de color crema, un pie más robusto y crece bajo pinos. Cuphophyllus virgineus crece en praderas en lugar de bosques y tiene el sombrero seco, no glutinoso. Especies blancas tóxicas de Clitocybe, como Clitocybe rivulosa y Clitocybe dealbata, tienen láminas finas, apretadas y no céreas, y carecen de revestimiento glutinoso, mientras que Zhuliangomyces illinitus tiene láminas libres, no céreas, y una zona anular glutinosa.",
+      "notes": "De los carpóforos se han aislado varios ácidos grasos γ-oxocrotonate bioactivos con actividad bactericida y fungicida, incluido (E)-4-oxohexadec-2-enoic acid, que muestra actividad frente a Phytophthora infestans. Los carpóforos también contienen la ceramida higrofamida y representan los primeros cuerpos fructíferos fúngicos en los que se detectaron los alcaloides β-carboline harmano y norharmano.",
+      "wikipedia": "https://es.wikipedia.org/wiki/Hygrophorus_eburneus",
+      "sourceUrls": [
+        "https://www.gbif.org/species/9053531",
+        "https://es.wikipedia.org/wiki/Hygrophorus_eburneus"
+      ]
+    },
+    "et": {
+      "label": "valge limanutt",
+      "names": [],
+      "description": "Keskmise suurusega, ektomükoriisat moodustav metsaseen, mis moodustab viljakehi üksikult või rühmadena niiskel, savikal ja lubjarikkal mullal pöögi, tamme, valgepöögi ning aeg-ajalt okaspuude all. Ta on laialt levinud kogu Euroopas Skandinaaviast Vahemere piirkonnani ja üle kogu Põhja-Ameerika ning esineb ka Põhja-Aafrikas ja Iisraelis.",
+      "cap": "2–7 cm laiune (mõnikord kuni 8 cm), noorelt kumer sissepoole keerdunud peenekiulise servaga, hiljem laialt kumer kuni peaaegu lame, vanemalt kohati madala keskkühmu või madala kesklohuga ja ülespoole keerdunud servaga. Pind on sile, puhasvalge kuni elevandiluuvalge, keskelt mõnikord nõrgalt kollakas, niiskena kaetud paksu libeda värvitu limakihiga ning kuivades siidine ja läikiv; kuivamisel jääb kübar valgeks.",
+      "hymenium": "Paksud, vahajad, üsna hõredad kuni hõredad eoslehed, mis on laialt külge kasvanud kuni kaarjalt laskuvad, mõõdukalt laiad, kõige laiemad jala lähedal ja serva poole ahenevad. Need on puhasvalged siledate servadega ning muutuvad vanemalt või kuivamisel kohati nõrgalt kollakaks või seemisnahavärvi. Basiidiumid on neljaeosesed mõõtmetega 42–52 × 6–8 µm; pleurotsüstiidid ja heilotsüstiidid puuduvad, pandlad on olemas.",
+      "stipe": "4–12 cm pikk (mõnikord alates 3 cm või kuni 15 cm) ja 0,5–1,5 cm jäme (mõnikord peenem, kuni 0,2 cm), silinderjas kuni sageli kõvera aluse suunas ahenev, algul vatja sisuga ja vanemalt õõnes. Puhasvalge ja siidine alumist osa katva paksu limakihi all, tipu lähedal kuiv ja peenelt helbeline-teraline, märja ilmaga mõnikord selgeid piisku eritav ning vanemalt alusel nõrgalt hallikaks või kollakasookriks muutuv. Kaaliumhüdroksiid (KOH) värvib jala aluse naha kollakasookrist oranžikaskollaseks.",
+      "flesh": "Pehme, valge, kübara keskel paks ja serva poole õhenev, vanemalt jala alusel kohati kergelt pruunistuv. Lõhn on nõrk kuni selgelt magusalt aromaatne, mida võrreldakse vahel mandariinikoore, hüatsindi või maheda hapukalt vaiguse lõhnaga; seeneliha maitse on mahe, kuigi pinnalima võib maitseda kergelt kibedalt.",
+      "sporePrint": "Valge. Eosed on ellipsoidid, siledad, värvitud ja inamüloidsed (Melzeri reagendis kahvatukollased), mõõtmetega 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ektomükoriisat moodustav niiskel, savikal ja lubjarikkal mullal leht- ja segametsades, metsaservas, võsastikes ning rohtunud või sammaldunud teepervedel, kõige sagedamini pöögi (Fagus) ja harvem tamme (Quercus), valgepöögi (Carpinus), kuuse või nulu all. Viljakehad ilmuvad üksikult või rühmadena juunist novembrini Suurbritannias ja Iirimaal, augustist või septembrist novembrini Mandri-Euroopas ning varajase kuni kesktalveni Põhja-Ameerika lääneranniku pehmetes rannikupiirkondades.",
+      "uses": "Söödav, kuid paksu libeda lima ja tagasihoidliku suuruse tõttu peetakse seda üldiselt kulinaarselt väheatraktiivseks; enne kuumtöötlemist soovitatakse limane kübara- ja jalanahk eemaldada. Mõnes Hiina piirkonnas on seda kasutatud piimhappelisel kääritamisel hapendatud jakipiimajoogi valmistamiseks.",
+      "confusion": "Hygrophorus cossus kasvab tüüpiliselt koos tammega, omandab kübaral ja eoslehtedel kahvaturoosakalt seemisnahavärvi toone, eritab tugevat teravat lõhna, mida võrreldakse pajuüraski röövikute või maapirniga, ega anna jala alusel KOH-ga värvusreaktsiooni. Hygrophorus discoxanthus kasvab sarnastes pöögimetsades, muutub vanemalt või muljumisel kübaraserva ja eoslehtede servade mööda pruunikasoranžist roostepruuniks ning reageerib KOH-ga kogu viljakehal kollakasookrist lillakaspruunini. Hygrophorus piceae on vähem limase kübaraga, kuiva kuni vaid kergelt kleepuva jalaga, ilma selge lõhnata ning kasvab kõrgematel aladel kuuse all. Hygrophorus hedrychii on tavaliselt kollakasookri kübarakeskmega ja kasvab kase all. Hygrophorus gliocyclus on sama limane, kuid kreemika kübara ja jämedama jalaga ning kasvab männi all. Cuphophyllus virgineus kasvab metsade asemel rohumaadel ja tal on kuiv, mittelimane kübar. Mürgistel valgetel Clitocybe liikidel, nagu Clitocybe rivulosa ja Clitocybe dealbata, on õhukesed, tihedad ja mittevahajad eoslehed ning limakiht puudub, samas kui liigil Zhuliangomyces illinitus on vabad, mittevahajad eoslehed ja limane rõngasvöönd.",
+      "notes": "Viljakehadest on eraldatud mitmeid bioaktiivseid γ-oxocrotonate rasvhappeid, millel on bakteritsiidne ja fungitsiidne toime, sealhulgas (E)-4-oxohexadec-2-enoic acid, mis avaldab toimet liigi Phytophthora infestans vastu. Viljakehad sisaldavad ka keramiidi hügrophamiid ning on esimesed seeneviljakehad, millest tuvastati β-carboline alkaloidid harmaan ja norharmaan.",
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1112614"
+      ]
+    },
+    "fa": {
+      "label": "قارچ کلاه‌چرب عاجی",
+      "names": [],
+      "description": "قارچی جنگلی، میان‌جثه و اکتومیکوریز است که به‌صورت تکی یا گروهی روی خاک‌های مرطوب، لومی و آهکی زیر درختان راش، بلوط، ممرز و گاهی مخروطیان می‌روید. این قارچ در سراسر اروپا از اسکاندیناوی تا مدیترانه و در سراسر آمریکای شمالی پراکنش گسترده‌ای دارد و در شمال آفریقا و اسرائیل نیز یافت می‌شود.",
+      "cap": "قطر کلاهک ۲–۷ سانتی‌متر (گاهی تا ۸ سانتی‌متر) است؛ در جوانی محدب با لبه‌ای به داخل خمیده و پوشیده از الیاف ظریف است و با رشد به حالت محدب پهن یا تقریباً تخت درمی‌آید و گاهی در پیری دارای برآمدگی کم‌ارتفاع در مرکز یا فرورفتگی کم‌عمق در میان و لبه‌ای رو به بالا می‌شود. سطح کلاهک صاف، سفید خالص تا عاجی و گاهی در مرکز اندکی مایل به زرد است؛ در هوای مرطوب با لایه‌ای ضخیم و لغزنده از لعاب بی‌رنگ پوشیده می‌شود و هنگام خشک شدن ابریشمی و براق می‌گردد و در حالت خشک نیز سفید می‌ماند.",
+      "hymenium": "تیغه‌ها ضخیم، مومی، نسبتاً بافاصله تا بافاصله، با اتصال پهن تا قوسی-نازل روی ساقه و نسبتاً پهن هستند؛ در نزدیکی ساقه پهن‌ترین عرض را دارند و به سمت لبه باریک می‌شوند. رنگ آن‌ها سفید خالص با لبه‌های صاف است و در پیری یا پس از خشک شدن گاهی اندکی مایل به زرد یا نخودی می‌شوند. بازیدی‌ها چهارهاگی و به اندازه ۴۲–۵۲ × ۶–۸ میکرومتر هستند؛ پلوروسیستیدیوم و کیلوسستیدیوم وجود ندارند و اتصالات گیره‌ای حضور دارند.",
+      "stipe": "ارتفاع ساقه ۴–۱۲ سانتی‌متر (گاهی از ۳ سانتی‌متر یا تا ۱۵ سانتی‌متر) و ضخامت آن ۰٫۵–۱٫۵ سانتی‌متر (گاهی باریک‌تر تا ۰٫۲ سانتی‌متر) است؛ استوانه‌ای تا باریک‌شونده به سمت پایه که اغلب خمیده است، در ابتدا پر از بافت پنبه‌ای و در پیری توخالی می‌شود. رنگ آن سفید خالص و زیر پوشش لزج و ضخیم بخش پایینی، ابریشمی است؛ نزدیک رأس خشک و پوشیده از دانه‌های کرکی ظریف است، گاهی در هوای مرطوب قطره‌های شفاف ترشح می‌کند و در پیری در پایه اندکی خاکستری یا زرد اخرایی می‌شود. هیدروکسید پتاسیم (KOH) پوست پایه ساقه را به رنگ زرد اخرایی تا نارنجی-زرد درمی‌آورد.",
+      "flesh": "گوشت نرم و سفید، در مرکز کلاهک ضخیم و به سمت لبه نازک است و در پیری گاهی در پایه ساقه اندکی قهوه‌ای می‌شود. بوی آن خفیف تا آشکارا شیرین-معطر است که گاهی به پوست نارنگی، سنبل یا بوی ملایم ترش-صمغی تشبیه می‌شود؛ طعم گوشت ملایم است، هرچند لعاب سطحی ممکن است کمی گس و تند باشد.",
+      "sporePrint": "سفید. هاگ‌ها بیضوی، صاف، شفاف و غیرآمیلوئید (در معرف ملزر زرد کم‌رنگ) و به اندازه ۶–۸(–۹) × ۳٫۵–۵ میکرومتر هستند.",
+      "habitat": "اکتومیکوریز بر روی خاک‌های مرطوب، لومی و آهکی در جنگل‌های پهن‌برگ و مختلط، حاشیه جنگل‌ها، بیشه‌زارها و کناره‌های علفی یا خزه‌پوش است و بیشتر زیر راش (Fagus) و کمتر زیر بلوط (Quercus)، ممرز (Carpinus)، نوئل یا نراد دیده می‌شود. به‌صورت تکی یا گروهی از ژوئن تا نوامبر در بریتانیا و ایرلند، از اوت یا سپتامبر تا نوامبر در اروپای قاره‌ای، و تا اوایل تا اواسط زمستان در نواحی ساحلی معتدل غرب آمریکای شمالی میوه می‌دهد.",
+      "uses": "خوراکی است، اما به‌طور کلی به‌دلیل لعاب ضخیم و لغزنده و اندازه متوسط، ارزش آشپزی چندانی برای آن قائل نیستند؛ جدا کردن پوست لزج کلاهک و ساقه پیش از پخت توصیه می‌شود. در بخش‌هایی از چین، از آن در تخمیر اسید لاکتیک برای تهیه نوشیدنی تخمیری از شیر غژگاو استفاده شده است.",
+      "confusion": "گونه Hygrophorus cossus معمولاً با بلوط همزیستی دارد، ته‌رنگ‌های صورتی-نخودی کم‌رنگ روی کلاهک و تیغه‌ها پیدا می‌کند، بوی تند و زننده‌ای شبیه لارو شب‌پره بیدخوار یا سیب‌زمینی ترشی دارد و با KOH در پایه ساقه هیچ واکنش رنگی نشان نمی‌دهد. گونه Hygrophorus discoxanthus در زیستگاه‌های مشابه راش می‌روید، در پیری یا بر اثر کبودی در لبه کلاهک و لبه تیغه‌ها به نارنجی-قهوه‌ای تا قهوه‌ای زنگاری تغییر رنگ می‌دهد و سراسر اندام بارده آن با KOH به رنگ زرد اخرایی تا قهوه‌ای ارغوانی درمی‌آید. گونه Hygrophorus piceae کلاهک کم‌لعاب‌تر و ساقه‌ای خشک تا اندکی لزج دارد، فاقد بوی مشخص است و با نوئل در ارتفاعات بالاتر می‌روید. گونه Hygrophorus hedrychii معمولاً مرکز کلاهک زرد اخرایی دارد و با توس همزیستی می‌کند. گونه Hygrophorus gliocyclus به همان اندازه لزج است اما کلاهکی کرم‌رنگ و ساقه‌ای ستبرتر دارد و با کاج می‌روید. گونه Cuphophyllus virgineus به جای جنگل در علفزارها می‌روید و کلاهک خشک و غیرلزج دارد. گونه‌های سفید و سمی Clitocybe مانند Clitocybe rivulosa و Clitocybe dealbata تیغه‌های نازک، متراکم و غیرمومی دارند و فاقد پوشش لزج هستند، در حالی که Zhuliangomyces illinitus تیغه‌های آزاد و غیرمومی و یک ناحیه حلقه‌ای لزج دارد.",
+      "notes": "چندین اسید چرب زیست‌فعال از نوع γ-oxocrotonate با فعالیت باکتری‌کشی و قارچ‌کشی از اندام‌های بارده جدا شده است، از جمله اسید (E)-4-oxohexadec-2-enoic acid که در برابر Phytophthora infestans فعالیت نشان می‌دهد. اندام‌های بارده همچنین حاوی سرامید hygrophamide هستند و نخستین اندام‌های بارده قارچی به‌شمار می‌روند که آلکالوئیدهای β-carboline یعنی harmane و norharmane در آن‌ها شناسایی شده است.",
+      "wikipedia": "https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D8%B1%DA%86_%DA%A9%D9%84%D8%A7%D9%87%E2%80%8C%DA%86%D8%B1%D8%A8_%D8%B9%D8%A7%D8%AC%DB%8C",
+      "sourceUrls": [
+        "https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D8%B1%DA%86_%DA%A9%D9%84%D8%A7%D9%87%E2%80%8C%DA%86%D8%B1%D8%A8_%D8%B9%D8%A7%D8%AC%DB%8C"
+      ]
+    },
+    "fi": {
+      "names": [],
+      "description": "Keskikokoinen, ektomykorritsainen metsäsieni, joka tuottaa itiöemiä yksittäin tai ryhminä kostealla, savipitoisella ja kalkkipitoisella maaperällä pyökin, tammen, valkopyökin ja toisinaan havupuiden alla. Se on laajalle levinnyt koko Euroopassa Skandinaviasta Välimeren alueelle sekä kaikkialla Pohjois-Amerikassa, ja sitä esiintyy myös Pohjois-Afrikassa ja Israelissa.",
+      "cap": "2–7 cm leveä (toisinaan jopa 8 cm), nuorena kupera ja reunaltaan sisäänkiertynyt sekä hienosäikeinen, myöhemmin leveän kupera tai lähes laakea, vanhana toisinaan matalasti keskuskohoumainen tai keskeltä matalasti kuopalla ja reunaltaan ylöspäin kääntynyt. Pinta on sileä, puhtaanvalkoinen tai norsunluunvalkoinen, keskeltä toisinaan heikosti kellertävä, kosteana paksun, liukkaan ja värittömän limakerroksen peittämä sekä kuivuessaan silkkimäinen ja kiiltävä; se pysyy kuivuessaan valkoisena.",
+      "hymenium": "Paksut, vahamaiset, melko harvat tai harvat heltat, jotka ovat leveästi tasatyviset tai kaarevasti johteiset, kohtalaisen leveät, leveimmät jalan lähellä ja reunaan päin kapenevat. Ne ovat puhtaanvalkoiset ja sileäteräiset, vanhemmiten tai kuivuessaan toisinaan heikosti kellertävät tai säämiskänväriset. Basidit ovat neljäitiöisiä ja kooltaan 42–52 × 6–8 µm; pleurokystidit ja keilokystidit puuttuvat, ja sinkilöitä on.",
+      "stipe": "4–12 cm korkea (toisinaan 3 cm:stä jopa 15 cm:iin) ja 0,5–1,5 cm paksu (toisinaan kapeampi, 0,2 cm:iin asti), lieriömäinen tai tyveä kohti kapeneva, tyveltään usein käyrä, aluksi vanukkeisen täyteinen ja iän myötä ontto. Puhtaanvalkoinen ja silkkimäinen alaosaa peittävän paksun limakerroksen alla, yläosastaan kuiva ja hienosti hiutaleis-jyväinen, kostealla säällä toisinaan kirkkaita pisaroita erittävä ja vanhana tyveltään heikosti harmahtavaksi tai kellanokrahtavaksi muuttuva. Kaliumhydroksidi (KOH) värjää jalan tyven pintakerroksen kellanokrasta oranssinkeltaiseksi.",
+      "flesh": "Pehmeää, valkoista, lakin keskeltä paksua ja reunaan päin ohenevaa, vanhana jalan tyveltä toisinaan lievästi ruskettuvaa. Tuoksu on heikko tai selvästi makeahkon aromaattinen, ja sitä on toisinaan verrattu mandariininkuoreen, hyasinttiin tai mietoon happaman pihkamaiseen tuoksuun; malto on maultaan mietoa, vaikka pinnan lima voi maistua lievästi kirpeältä.",
+      "sporePrint": "Valkoinen. Itiöt ovat ellipsoideja, sileitä, värittömiä ja inamyloideja (vaaleankeltaisia Melzerin reagenssissa) ja kooltaan 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ektomykorritsainen kostealla, savipitoisella ja kalkkipitoisella maaperällä lehti- ja sekametsissä, metsänreunoissa, pensaikoissa sekä ruohoisilla tai sammalpeitteisillä pientareilla, yleisimmin pyökin (Fagus) ja harvemmin tammen (Quercus), valkopyökin (Carpinus), kuusen tai pihdan alla. Itiöemiä kehittyy yksittäin tai ryhminä kesäkuusta marraskuuhun Britanniassa ja Irlannissa, elokuusta tai syyskuusta marraskuuhun Manner-Euroopassa sekä alkutalveen tai keskitalveen asti Pohjois-Amerikan länsirannikon leudoilla alueilla.",
+      "uses": "Syötävä, mutta sitä pidetään yleisesti kulinaarisesti vähäarvoisena paksun, liukkaan liman ja vaatimattoman koon vuoksi; limaisen lakin ja jalan pintakelmun poistamista suositellaan ennen ruoanvalmistusta. Osissa Kiinaa sitä on käytetty maitohappokäymisessä hapatetun jakinmaitojuoman valmistamiseen.",
+      "confusion": "Hygrophorus cossus kasvaa tyypillisesti tammen seurassa, saa lakkiin ja helttoihin vaalean roosansäämiskäisiä sävyjä, tuoksuu voimakkaasti ja pistävästi puuntuhoojan toukkia tai maa-artisokkaa muistuttavasti eikä reagoi värimuutoksella KOH:n kanssa jalan tyvellä. Hygrophorus discoxanthus kasvaa samankaltaisissa pyökkimetsissä, muuttuu iän tai kolhiintumisen myötä lakin reunasta ja helttojen teristä ruskeanoranssiksi tai ruosteenruskeaksi ja reagoi KOH:n kanssa kellanokrasta purppuranruskeaksi koko itiöemässä. Hygrophorus piceae on lakiltaan vähemmän limainen, jalaltaan kuiva tai vain lievästi tahmea, vailla selvää tuoksua ja kasvaa kuusen seurassa korkeammilla alueilla. Hygrophorus hedrychii on yleensä lakin keskeltä kellanokra ja kasvaa koivun seurassa. Hygrophorus gliocyclus on yhtä limainen, mutta sen lakki on kermanvärinen, jalka tukevampi ja se kasvaa männyn seurassa. Cuphophyllus virgineus kasvaa metsien sijaan niityillä ja sen lakki on kuiva ja limaton. Myrkyllisillä valkoisilla Clitocybe-lajeilla, kuten Clitocybe rivulosa ja Clitocybe dealbata, on ohuet, tiheät ja ei-vahamaiset heltat eikä limakerrosta, kun taas lajilla Zhuliangomyces illinitus on irtotyviset, ei-vahamaiset heltat ja limainen rengasvyöhyke.",
+      "notes": "Itiöemistä on eristetty useita bioaktiivisia γ-oxocrotonate-rasvahappoja, joilla on bakterisidista ja fungisidista vaikutusta, mukaan lukien (E)-4-oxohexadec-2-enoic acid, joka tehoaa Phytophthora infestans -lajiin. Itiöemät sisältävät myös hygrophamidi-keramidia, ja ne ovat ensimmäiset sieni-itiöemät, joista havaittiin β-carboline-alkaloideja harmaania ja norharmaania.",
+      "sourceUrls": []
+    },
+    "fr": {
+      "label": "hygrophore blanc d'ivoire",
+      "names": [
+        "hygrophore blanc"
+      ],
+      "description": "Un champignon forestier ectomycorhizien de taille moyenne qui fructifie isolément ou en groupes sur des sols humides, limoneux et calcaires sous les hêtres, les chênes, les charmes et parfois sous les conifères. Répandu à travers l'Europe, de la Scandinavie à la Méditerranée, ainsi que dans toute l'Amérique du Nord, il se rencontre également en Afrique du Nord et en Israël.",
+      "cap": "2–7 cm de diamètre (parfois jusqu'à 8 cm), convexe avec une marge enroulée et finement fibrilleuse chez les jeunes sujets, s'étalant en devenant largement convexe ou presque plat, présentant parfois un mamelon central bas ou un centre légèrement déprimé et une marge relevée avec l'âge. La surface est lisse, d'un blanc pur à blanc ivoire, parfois légèrement jaunâtre au centre, recouverte d'une épaisse couche glissante de mucus incolore par temps humide et devenant soyeuse et brillante en séchant ; elle reste blanche au séchage.",
+      "hymenium": "Lames épaisses, cireuses, assez espacées à espacées, largement adnées à arquées-décurrentes, modérément larges, plus larges près du pied et atténuées vers la marge. Elles sont d'un blanc pur à arête lisse, prenant parfois une légère teinte jaunâtre ou chamois avec l'âge ou au séchage. Les basides sont tétrasporiques et mesurent 42–52 × 6–8 µm ; les pleurocystides et les cheilocystides sont absentes, et des boucles sont présentes.",
+      "stipe": "4–12 cm de hauteur (parfois dès 3 cm ou jusqu'à 15 cm) et 0,5–1,5 cm d'épaisseur (parfois plus fin jusqu'à 0,2 cm), cylindrique à atténué vers la base souvent courbée, d'abord farci d'un tissu cotonneux puis creux avec l'âge. D'un blanc pur et soyeux sous un épais revêtement glutineux sur la partie inférieure, il est sec et finement floconneux-granuleux près du sommet, exsudant parfois des gouttelettes limpides par temps humide et prenant avec l'âge une légère teinte grisâtre ou jaune ocre à la base. L'hydroxyde de potassium (KOH) colore le revêtement de la base du pied en jaune ocre à jaune orangé.",
+      "flesh": "Tendre, blanche, épaisse au centre du chapeau et s'amincissant vers la marge, brunissant parfois légèrement à la base du pied avec l'âge. L'odeur est faible à nettement douceâtre-aromatique, parfois comparée à l'écorce de mandarine, à la jacinthe ou à un léger parfum aigrelet-résineux, et la saveur de la chair est douce, bien que le mucus de surface puisse avoir un goût légèrement âcre.",
+      "sporePrint": "Blanche. Les spores sont ellipsoïdes, lisses, hyalines et inamyloïdes (jaune pâle dans le réactif de Melzer), mesurant 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ectomycorhizien sur sols humides, limoneux et calcaires dans les forêts de feuillus et les forêts mixtes, les lisières, les fourrés et les bordures herbeuses ou moussues, le plus souvent sous le hêtre (Fagus) et plus rarement sous le chêne (Quercus), le charme (Carpinus), l'épicéa ou le sapin. Il fructifie isolément ou en groupes de juin à novembre en Grande-Bretagne et en Irlande, d'août ou septembre à novembre en Europe continentale, et jusqu'au début ou au milieu de l'hiver dans les régions côtières douces de l'ouest de l'Amérique du Nord.",
+      "uses": "Comestible, bien que généralement considéré comme ayant peu d'intérêt culinaire en raison de son épais mucus glissant et de sa taille modeste ; il est recommandé de retirer la cuticule glutineuse du chapeau et du pied avant la cuisson. Dans certaines régions de Chine, il a été utilisé dans la fermentation lactique pour préparer une boisson fermentée au lait de yak.",
+      "confusion": "Hygrophorus cossus est généralement associé au chêne, prend des teintes rosâtre-chamois pâle sur le chapeau et les lames, dégage une odeur forte et piquante comparée à celle des chenilles du cossus gâte-bois ou du topinambour, et ne présente aucune réaction colorée au KOH à la base du pied. Hygrophorus discoxanthus fructifie dans des hêtraies semblables, vire au brun-orangé à brun rouille le long de la marge du chapeau et sur l'arête des lames avec l'âge ou au froissement, et réagit en jaune ocre à brun violacé au KOH sur l'ensemble du sporophore. Hygrophorus piceae possède un chapeau moins visqueux, un pied sec à seulement légèrement visqueux, est dépourvu d'odeur distincte et pousse sous les épicéas en altitude. Hygrophorus hedrychii présente habituellement un centre du chapeau jaune ocre et s'associe au bouleau. Hygrophorus gliocyclus est tout aussi visqueux, mais possède un chapeau de couleur crème, un pied plus robuste et pousse sous les pins. Cuphophyllus virgineus pousse dans les prairies plutôt que dans les forêts et possède un chapeau sec, non glutineux. Des espèces blanches toxiques du genre Clitocybe, telles que Clitocybe rivulosa et Clitocybe dealbata, ont des lames fines, serrées et non cireuses, et sont dépourvues de revêtement glutineux, tandis que Zhuliangomyces illinitus possède des lames libres non cireuses et une zone annulaire glutineuse.",
+      "notes": "Plusieurs acides gras γ-oxocrotonate bioactifs doués d'une activité bactéricide et fongicide ont été isolés des sporophores, notamment (E)-4-oxohexadec-2-enoic acid, qui présente une activité contre Phytophthora infestans. Les sporophores contiennent également le céramide hygrophamide et constituent les premiers sporophores fongiques chez lesquels les alcaloïdes β-carboline harmane et norharmane ont été détectés.",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Hygrophorus_eburneus",
+      "sourceUrls": [
+        "https://www.gbif.org/species/9053531",
+        "https://fr.wikipedia.org/wiki/Hygrophorus_eburneus"
+      ]
+    },
+    "he": {
+      "label": "לחלחת שנהב",
+      "names": [],
+      "description": "פטריית יער בינונית ואקטומיקוריזית הגדלה ביחידות או בקבוצות על קרקעות לחות, חרסיתיות-חוליות וגיריות תחת עצי אשור, אלון, קרפינוס ולעיתים תחת מחטניים. היא נפוצה ברחבי אירופה מסקנדינביה ועד הים התיכון וברחבי צפון אמריקה, ומופיעה גם בצפון אפריקה ובישראל.",
+      "cap": "קוטר הכובע 2–7 cm (לעיתים עד 8 cm); בצעירותו קמור עם שוליים גלולים פנימה ומכוסים בסיבים עדינים, ובהמשך נפתח לקמור רחב או כמעט שטוח, לעיתים עם בליטה מרכזית נמוכה או שקע רדוד במרכז ושוליים מתעקלים כלפי מעלה בבגרות. פני השטח חלקים, בצבע לבן טהור עד שנהב ולעיתים צהבהבים קלות במרכז, מכוסים בשכבה עבה וחלקלקה של ריר חסר צבע כשהם רטובים ומתייבשים למרקם משיי ומבריק; הכובע נשאר לבן גם בייבוש.",
+      "hymenium": "דפים עבים, שעווניים, מרווחים למחצה עד מרווחים, מחוברים לרגל בחיבור רחב עד קשתי-גולש, רחבים במידה בינונית, הרחבים ביותר סמוך לרגל והולכים וצרים כלפי השוליים. צבעם לבן טהור עם שוליים חלקים, ולעיתים הם מקבלים גוון צהבהב או בז' קלוש בבגרות או בייבוש. הבסידיות בעלות ארבעה נבגים, במידות 42–52 × 6–8 µm; פלאורוציסטידיות וכיילוציסטידיות נעדרות, וקיימים חיבורי מהדק.",
+      "stipe": "גובה הרגל 4–12 cm (לעיתים החל מ-3 cm או עד 15 cm) ועובייה 0.5–1.5 cm (לעיתים דקה יותר עד 0.2 cm), גלילית עד צרה כלפי הבסיס שלרוב כפוף, בתחילה מלאה ברקמה כותנתית והופכת חלולה עם הגיל. צבעה לבן טהור ומשיי מתחת לציפוי רירי עבה בחלקה התחתון, ואילו סמוך לקצה העליון היא יבשה וגרגירית-פתיתית עדינה, לעיתים מפרישה טיפות שקופות במזג אוויר רטוב ומקבלת גוון אפרפר או צהוב-אוכרה קלוש בבסיס בבגרות. אשלגן הידרוקסידי (KOH) משנה את צבע קליפת בסיס הרגל לצהוב-אוכרה עד כתום-צהוב.",
+      "flesh": "הבשר רך ולבן, עבה במרכז הכובע והולך ונעשה דק כלפי השוליים, ולעיתים משחים מעט בבסיס הרגל בבגרות. הריח חלש עד מתקתק-ארומטי מובהק, שלעיתים מושווה לקליפת מנדרינה, ליקינתון או לניחוח חמצמץ-שרפי עדין, וטעם הבשר עדין, אם כי הריר שעל פני השטח עשוי להיות חריף מעט.",
+      "sporePrint": "לבן. הנבגים אליפסואידיים, חלקים, שקופים ובלתי עמילניים (צהובים חיוורים בתמיסת מלצר), במידות 6–8(–9) × 3.5–5 µm.",
+      "habitat": "אקטומיקוריזית על קרקעות לחות, חרסיתיות-חוליות וגיריות ביערות נשירים ומעורבים, בשולי יערות, בחורשות ובשוליים עשבוניים או מכוסי טחב, לרוב תחת אשור (Fagus) ולעיתים רחוקות יותר תחת אלון (Quercus), קרפינוס (Carpinus), אשוחית או אשוח. היא מניבה גופי פרי ביחידות או בקבוצות מיוני עד נובמבר בבריטניה ובאירלנד, מאוגוסט או ספטמבר עד נובמבר באירופה היבשתית, ועד תחילת עד אמצע החורף באזורי החוף המתונים של מערב צפון אמריקה.",
+      "uses": "אכיל, אך נחשב בדרך כלל לבעל ערך קולינרי מועט בשל הריר העבה והחלקלק וגודלו הצנוע; מומלץ להסיר את הקליפה הרירית מהכובע ומהרגל לפני הבישול. באזורים מסוימים בסין שימש המין בתסיסת חומצה לקטית להכנת משקה מותסס מחלב יאק.",
+      "confusion": "Hygrophorus cossus קשור לרוב לאלון, מפתח גוונים ורדרדים-בז' חיוורים על הכובע והדפים, מפיץ ריח חזק וחריף המושווה לזחלי עש העץ או לארטישוק ירושלמי, ואינו מראה כל תגובת צבע עם KOH בבסיס הרגל. Hygrophorus discoxanthus גדל בבתי גידול דומים של אשור, הופך לחום-כתום עד חום-חלודה לאורך שולי הכובע וקצוות הדפים בבגרות או בפגיעה, ומגיב עם KOH בצבע צהוב-אוכרה עד חום-סגול בכל גוף הפרי. ל-Hygrophorus piceae כובע רירי פחות ורגל יבשה עד דביקה קלות בלבד, חסר ריח מובהק, והוא גדל עם אשוחית בגבהים רמים יותר. ל-Hygrophorus hedrychii לרוב מרכז כובע צהוב-אוכרה והוא גדל עם שדר. Hygrophorus gliocyclus רירי באותה מידה אך בעל כובע בצבע שמנת ורגל עבה יותר, וגדל עם אורן. Cuphophyllus virgineus גדל בשטחי עשב ולא ביערות ולו כובע יבש שאינו רירי. מיני Clitocybe לבנים רעילים כגון Clitocybe rivulosa ו-Clitocybe dealbata בעלי דפים דקים, צפופים ולא שעווניים וחסרים ציפוי רירי, ואילו ל-Zhuliangomyces illinitus דפים חופשיים שאינם שעווניים ואזור טבעת רירי.",
+      "notes": "מגופי הפרי בודדו מספר חומצות שומן ביואקטיביות מסוג γ-oxocrotonate בעלות פעילות קוטלת חיידקים וקוטלת פטריות, ובהן (E)-4-oxohexadec-2-enoic acid המציגה פעילות נגד Phytophthora infestans. גופי הפרי מכילים גם את הצראמיד hygrophamide ומהווים את גופי הפרי הפטרייתיים הראשונים שבהם זוהו אלקלואידי ה-β-carboline הרמאן ונורהרמאן.",
+      "sourceUrls": [
+        "https://www.gbif.org/species/9053531"
+      ]
+    },
+    "hi": {
+      "names": [],
+      "description": "एक मध्यम आकार का बाह्य-कवकमूलीय (एक्टोमाइकोराइज़ल) वनीय मशरूम है, जो बीच, ओक, हॉर्नबीम और कभी-कभी शंकुधारी वृक्षों के नीचे नम, दोमट और चूनेदार मिट्टी में अकेले या समूहों में फलता है। यह स्कैंडिनेविया से भूमध्य सागर तक पूरे यूरोप और पूरे उत्तरी अमेरिका में व्यापक रूप से फैला है, तथा उत्तरी अफ्रीका और इज़राइल में भी पाया जाता है।",
+      "cap": "टोपी 2–7 cm चौड़ी (कभी-कभी 8 cm तक) होती है; युवा अवस्था में उत्तल और अंदर की ओर मुड़े हुए महीन रेशेदार किनारे वाली होती है, जो फैलकर चौड़ी उत्तल या लगभग चपटी हो जाती है और परिपक्व होने पर कभी-कभी केंद्र में हल्का उभार या उथला गड्ढा और ऊपर की ओर मुड़ा हुआ किनारा बनाती है। इसकी सतह चिकनी, शुद्ध सफ़ेद से हाथीदांत जैसी होती है और कभी-कभी केंद्र में हल्की पीली पड़ती है; गीली होने पर यह रंगहीन चिपचिपे श्लेष्मा की मोटी, फिसलन भरी परत से ढकी रहती है और सूखने पर रेशमी व चमकदार हो जाती है, तथा सूखने पर भी सफ़ेद बनी रहती है।",
+      "hymenium": "गिल्स मोटे, मोमी, थोड़े दूर-दूर से लेकर दूर-दूर तक स्थित होते हैं, जो डंठल से चौड़े रूप में जुड़े या चापाकार-अवरोही होते हैं; ये मध्यम चौड़े, डंठल के पास सबसे चौड़े और किनारे की ओर संकरे होते हैं। ये चिकने किनारों के साथ शुद्ध सफ़ेद होते हैं और उम्र बढ़ने या सूखने पर कभी-कभी हल्के पीले या मटमैले पीले हो जाते हैं। बेसिडिया चार-बीजाणु वाले होते हैं जिनका माप 42–52 × 6–8 µm होता है; प्ल्यूरोसिस्टिडिया और कीलोसिस्टिडिया अनुपस्थित होते हैं, और क्लैंप कनेक्शन मौजूद होते हैं।",
+      "stipe": "डंठल 4–12 cm लंबा (कभी-कभी 3 cm से या 15 cm तक) और 0.5–1.5 cm मोटा (कभी-कभी 0.2 cm तक पतला) होता है, बेलनाकार से लेकर अक्सर मुड़े हुए आधार की ओर संकरा होता जाता है; प्रारंभ में रुई जैसे ऊतक से भरा रहता है और उम्र के साथ खोखला हो जाता है। निचले हिस्से पर मोटी चिपचिपी परत के नीचे यह शुद्ध सफ़ेद और रेशमी होता है, जबकि शीर्ष के पास सूखा और महीन दानेदार-रोएंदार होता है; गीले मौसम में कभी-कभी पारदर्शी बूंदें छोड़ता है और उम्र बढ़ने पर आधार पर हल्का स्लेटी या पीला-गेरुआ हो जाता है। पोटेशियम हाइड्रॉक्साइड (KOH) डंठल के आधार की त्वचा को पीले-गेरुए से नारंगी-पीले रंग में बदल देता है।",
+      "flesh": "गूदा नरम और सफ़ेद होता है, टोपी के केंद्र में मोटा और किनारे की ओर पतला होता जाता है, तथा उम्र के साथ डंठल के आधार पर कभी-कभी हल्का भूरा पड़ जाता है। गंध हल्की से लेकर स्पष्ट रूप से मीठी-सुगंधित होती है, जिसकी तुलना कभी-कभी संतरे के छिलके, हायसिंथ या हल्की खट्टी-रेज़िनी गंध से की जाती है; गूदे का स्वाद हल्का होता है, हालांकि सतह का श्लेष्मा स्वाद में थोड़ा तीखा लग सकता है।",
+      "sporePrint": "सफ़ेद। बीजाणु दीर्घवृत्ताकार, चिकने, पारदर्शी और अनएमाइलॉइड (मेल्ज़र के अभिकर्मक में हल्के पीले) होते हैं, जिनका माप 6–8(–9) × 3.5–5 µm होता है।",
+      "habitat": "यह पर्णपाती और मिश्रित वनों, वन किनारों, झाड़ियों तथा घास या काई से ढके किनारों पर नम, दोमट और चूनेदार मिट्टी में बाह्य-कवकमूलीय रूप से उगता है, सबसे अधिक बीच (Fagus) के नीचे और कम बार ओक (Quercus), हॉर्नबीम (Carpinus), स्प्रूस या फ़र के नीचे पाया जाता है। यह ब्रिटेन और आयरलैंड में जून से नवंबर तक, महाद्वीपीय यूरोप में अगस्त या सितंबर से नवंबर तक, और पश्चिमी उत्तरी अमेरिका के सौम्य तटीय क्षेत्रों में शुरुआती से मध्य सर्दियों तक अकेले या समूहों में फलता है।",
+      "uses": "खाद्य है, हालांकि इसके मोटे, फिसलन भरे श्लेष्मा और मामूली आकार के कारण इसे आम तौर पर पाक कला की दृष्टि से कम आकर्षक माना जाता है; पकाने से पहले टोपी और डंठल की चिपचिपी ऊपरी परत को हटाने की सलाह दी जाती है। चीन के कुछ हिस्सों में, इसका उपयोग याक के दूध से किण्वित पेय तैयार करने के लिए लैक्टिक-एसिड किण्वन में किया जाता रहा है।",
+      "confusion": "Hygrophorus cossus आम तौर पर ओक के साथ जुड़ा होता है, इसकी टोपी और गिल्स पर हल्के गुलाबी-मटमैले रंग की झलक विकसित होती है, इसमें से गोट-मॉथ कैटरपिलर या जेरूसलम आर्टिचोक जैसी तेज़, तीखी गंध आती है, और यह डंठल के आधार पर KOH के साथ कोई रंग प्रतिक्रिया नहीं दिखाता। Hygrophorus discoxanthus इसी तरह के बीच के प्राकृतिक वास में फलता है, उम्र बढ़ने या चोट लगने पर टोपी के किनारे और गिल्स के सिरों पर भूरे-नारंगी से जंग-भूरे रंग का हो जाता है, और पूरे फलनकाय पर KOH के साथ पीले-गेरुए से बैंगनी-भूरे रंग की प्रतिक्रिया देता है। Hygrophorus piceae की टोपी कम चिपचिपी और डंठल सूखा से लेकर केवल हल्का चिपचिपा होता है, इसमें कोई स्पष्ट गंध नहीं होती, और यह अधिक ऊंचाई पर स्प्रूस के साथ उगता है। Hygrophorus hedrychii की टोपी का केंद्र आमतौर पर पीला-गेरुआ होता है और यह बर्च के साथ जुड़ा होता है। Hygrophorus gliocyclus भी उतना ही चिपचिपा होता है लेकिन इसकी टोपी क्रीम रंग की और डंठल अधिक मोटा होता है, और यह चीड़ के साथ उगता है। Cuphophyllus virgineus वनों के बजाय घास के मैदानों में उगता है और इसकी टोपी सूखी तथा गैर-चिपचिपी होती है। Clitocybe rivulosa और Clitocybe dealbata जैसी विषाक्त सफ़ेद Clitocybe प्रजातियों में पतले, घने, गैर-मोमी गिल्स होते हैं और चिपचिपी परत का अभाव होता है, जबकि Zhuliangomyces illinitus में मुक्त, गैर-मोमी गिल्स और एक चिपचिपा वलय क्षेत्र होता है।",
+      "notes": "फलनकायों से जीवाणुनाशक और कवकनाशी गतिविधि वाले कई जैवसक्रिय γ-oxocrotonate फैटी एसिड अलग किए गए हैं, जिनमें (E)-4-oxohexadec-2-enoic acid शामिल है, जो Phytophthora infestans के विरुद्ध सक्रियता दर्शाता है। फलनकायों में सेरामाइड hygrophamide भी पाया जाता है और ये पहले कवक फलनकाय हैं जिनमें β-carboline एल्कलॉइड harmane और norharmane का पता चला था।",
+      "sourceUrls": []
+    },
+    "hr": {
+      "names": [],
+      "description": "Srednje velika ektomikorizna šumska gljiva koja plodonosi pojedinačno ili u skupinama na vlažnim, ilovastim i vapnenačkim tlima ispod bukve, hrasta, graba te povremeno ispod četinjača. Široko je rasprostranjena diljem Europe od Skandinavije do Sredozemlja i po cijeloj Sjevernoj Americi, a javlja se i u sjevernoj Africi i Izraelu.",
+      "cap": "Klobuk je promjera 2–7 cm (povremeno do 8 cm), u mladosti ispupčen s podvinutim, fino vlaknastim rubom, zatim se širi u široko ispupčen ili gotovo ravan, u starosti ponekad s niskim središnjim ispupčenjem ili plitko udubljenim središtem i uzdignutim rubom. Površina je glatka, čisto bijela do boje bjelokosti, u središtu povremeno blago žućkasta, po vlažnom vremenu prekrivena debelim, skliskim slojem bezbojne sluzi, a kad se osuši svilenkasta i sjajna; sušenjem ostaje bijela.",
+      "hymenium": "Listići su debeli, voštani, prilično rijetki do rijetki, široko prirasli do lučno silazni po stručku, umjereno široki, najširi uz stručak i suženi prema rubu. Čisto su bijeli s glatkim oštricama, a u starosti ili pri sušenju ponekad poprimaju blago žućkastu ili kremasto oker nijansu. Bazidiji su četverosporni, veličine 42–52 × 6–8 µm; pleurocistide i heilocistide nisu prisutne, dok su kopče prisutne.",
+      "stipe": "Stručak je visok 4–12 cm (povremeno od 3 cm ili do 15 cm) i debeo 0,5–1,5 cm (ponekad tanji, do 0,2 cm), valjkast do sužen prema često zakrivljenoj osnovi, u početku ispunjen vatenim mesom, a sa starošću šupalj. Ispod debelog sluzavog sloja u donjem dijelu čisto je bijel i svilenkast, pri vrhu je suh i fino pahuljasto-zrnast, po vlažnom vremenu ponekad luči bistre kapljice, a pri osnovi sa starošću postaje blago sivkast ili žućkasto-oker. Kalijev hidroksid (KOH) boji kožicu na osnovi stručka žuto-oker do narančastožuto.",
+      "flesh": "Meso je meko, bijelo, debelo u središtu klobuka i tanje prema rubu, pri osnovi stručka u starosti ponekad blago posmeđi. Miris je slab do izrazito slatkasto-aromatičan, ponekad usporediv s korom mandarine, zumbulom ili blagim kiselkasto-smolastim mirisom, a okus mesa je blag, iako površinska sluz može imati blago ljutkast okus.",
+      "sporePrint": "Otisak spora je bijel. Spore su elipsoidne, glatke, bezbojne i neamiloidne (blijedožute u Melzerovom reagensu), veličine 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ektomikorizna gljiva na vlažnim, ilovastim, vapnenačkim tlima u bjelogoričnim i mješovitim šumama, na rubovima šuma, u šikarama te na travnatim ili mahovinom obraslim rubovima putova, najčešće ispod bukve (Fagus), a rjeđe ispod hrasta (Quercus), graba (Carpinus), smreke ili jele. Plodonosi pojedinačno ili u skupinama od lipnja do studenoga u Britaniji i Irskoj, od kolovoza ili rujna do studenoga u kontinentalnoj Europi te sve do početka ili sredine zime u blagim obalnim područjima zapadne Sjeverne Amerike.",
+      "uses": "Jestiva gljiva, iako se općenito smatra slabo cijenjenom u kulinarstvu zbog debelog, skliskog sloja sluzi i skromne veličine; prije kuhanja preporučuje se oguliti sluzavu kožicu s klobuka i stručka. U nekim dijelovima Kine koristi se u mliječno-kiseloj fermentaciji za pripremu fermentiranog napitka od jakovog mlijeka.",
+      "confusion": "Hygrophorus cossus tipično raste uz hrast, razvija blijedoružičasto-oker nijanse na klobuku i listićima, ispušta jak, oštar miris usporediv s gusjenicama vrbotoča ili čičokom i ne pokazuje reakciju boje s KOH na osnovi stručka. Hygrophorus discoxanthus plodonosi na sličnim bukovim staništima, sa starošću ili na dodir mijenja boju u smeđenarančastu do hrđavosmeđu duž ruba klobuka i oštrica listića te s KOH reagira žuto-oker do purpurnosmeđe na cijelom plodištu. Hygrophorus piceae ima manje sluzav klobuk, suh do samo blago ljepljiv stručak, nema izražen miris i raste uz smreku na višim nadmorskim visinama. Hygrophorus hedrychii obično ima žuto-oker središte klobuka i raste uz brezu. Hygrophorus gliocyclus je jednako sluzav, ali ima kremasto obojen klobuk, zdepastiji stručak i raste uz bor. Cuphophyllus virgineus raste na travnjacima umjesto u šumama i ima suh, nesluzav klobuk. Otrovne bijele vrste roda Clitocybe, poput Clitocybe rivulosa i Clitocybe dealbata, imaju tanke, guste, nevoštane listiće i nemaju sluzavi sloj, dok Zhuliangomyces illinitus ima slobodne, nevoštane listiće i sluzavu prstenastu zonu.",
+      "notes": "Iz plodišta je izolirano nekoliko bioaktivnih γ-oksokrotonatnih masnih kiselina s baktericidnim i fungicidnim djelovanjem, uključujući (E)-4-oksoheksadek-2-ensku kiselinu, koja pokazuje aktivnost protiv Phytophthora infestans. Plodišta također sadrže ceramid higrofamid i predstavljaju prva gljivna plodišta u kojima su otkriveni β-karbolinski alkaloidi harman i norharman.",
+      "sourceUrls": []
+    },
+    "hu": {
+      "label": "elefántcsont-csigagomba",
+      "names": [],
+      "description": "Közepes termetű, ektomikorrhizás erdei gomba, amely egyesével vagy csoportosan terem nedves, vályogos, meszes talajon bükk, tölgy, gyertyán, ritkábban fenyőfélék alatt. Európa-szerte elterjedt Skandináviától a Földközi-tenger térségéig, valamint egész Észak-Amerikában, továbbá előfordul Észak-Afrikában és Izraelben is.",
+      "cap": "2–7 cm átmérőjű (alkalmanként akár 8 cm), fiatalon domború, begöngyölt, finoman szálas széllel, később szélesen domborúvá vagy majdnem lapossá kiterülő, idősebben néha alacsony középső púppal vagy sekélyen bemélyedő középpel és felhajló széllel. Felülete sima, hófehér vagy elefántcsontszínű, a közepén olykor halványan sárgás, nedves időben vastag, csúszós, színtelen nyálkaréteg borítja, szárazon selymes és fényes; száradáskor is fehér marad.",
+      "hymenium": "Vastag, viaszos, ritkás vagy ritka állású lemezek, amelyek szélesen tönkhöz nőttek vagy ívesen lefutók, mérsékelten szélesek, a tönk közelében a legszélesebbek, a kalap széle felé keskenyedők. Hófehérek, sima élűek, idősebben vagy száradáskor néha halványan sárgás vagy krémszínű árnyalatot kapnak. A bazídiumok négyspórásak, 42–52 × 6–8 µm méretűek; pleurocisztídiumok és keilocisztídiumok nincsenek, csatok jelen vannak.",
+      "stipe": "4–12 cm magas (alkalmanként 3 cm-től vagy akár 15 cm-ig) és 0,5–1,5 cm vastag (néha vékonyabb, 0,2 cm-ig), hengeres vagy a gyakran görbült alja felé elvékonyodó, kezdetben vattás szövettel kitöltött, idősebben üregessé váló. Hófehér és selymes az alsó részét borító vastag, nyálkás bevonat alatt, a csúcsa közelében száraz és finoman pelyhes-szemcsés, nedves időben néha tiszta cseppeket választ ki, idősebben pedig az alján halványan szürkés vagy sárgásokrű árnyalatúvá válik. A kálium-hidroxid (KOH) a tönk tövén lévő bőrt sárgásokrűre vagy narancssárgára színezi.",
+      "flesh": "Puha, fehér, a kalap közepén vastag, a széle felé elvékonyodó, idősebben a tönk tövén néha enyhén barnuló. Szaga gyengétől határozottan édeskés-aromásig terjed, néha mandarinhéjhoz, jácinthoz vagy enyhe savanykás-gyantás illathoz hasonlítják, a hús íze pedig enyhe, bár a felszíni nyálka kissé csípős ízű lehet.",
+      "sporePrint": "Fehér. A spórák ellipszoid alakúak, simák, hialinok és inamiloidok (Melzer-reagensben halványsárgák), 6–8(–9) × 3,5–5 µm méretűek.",
+      "habitat": "Ektomikorrhizás nedves, vályogos, meszes talajon lombos és vegyes erdőkben, erdőszéleken, cserjésekben és füves vagy mohás szegélyeken, leggyakrabban bükk (Fagus), ritkábban tölgy (Quercus), gyertyán (Carpinus), lucfenyő vagy jegenyefenyő alatt. Egyesével vagy csoportosan terem júniustól novemberig Nagy-Britanniában és Írországban, augusztustól vagy szeptembertől novemberig a kontinentális Európában, és egészen kora vagy közép télig Észak-Amerika nyugati részének enyhe tengerparti vidékein.",
+      "uses": "Ehető, bár vastag, csúszós nyálkája és szerény mérete miatt általában csekély kulináris értékűnek tartják; főzés előtt ajánlott eltávolítani a kalap és a tönk nyálkás bőrét. Kína egyes részein tejsavas erjesztéshez használták fel erjesztett jaktejes ital készítésére.",
+      "confusion": "A Hygrophorus cossus jellemzően tölgyhöz kötődik, kalapján és lemezein halvány rózsás-krémszínű árnyalatok jelennek meg, erős, átható szagot áraszt, amelyet a fűzfarontó lepke hernyóihoz vagy a csicsókához hasonlítanak, és a tönk tövén nem ad színreakciót KOH-val. A Hygrophorus discoxanthus hasonló bükkös élőhelyeken terem, idősebben vagy sérülésre barnásnarancs vagy rozsdabarna lesz a kalap szélén és a lemezek élén, és KOH-val az egész termőtesten sárgásokrűtől bíborbarnáig színeződik. A Hygrophorus piceae kalapja kevésbé nyálkás, tönkje száraz vagy csak enyhén tapadós, nincs határozott szaga, és magasabb fekvésű lucfenyvesekben nő. A Hygrophorus hedrychii kalapjának közepe rendszerint sárgásokrű, és nyírfához kötődik. A Hygrophorus gliocyclus hasonlóan nyálkás, de krémszínű kalapja és zömökebb tönkje van, és fenyő alatt terem. A Cuphophyllus virgineus nem erdőkben, hanem gyepekben nő, kalapja pedig száraz, nem nyálkás. A mérgező fehér Clitocybe fajok, mint a Clitocybe rivulosa és a Clitocybe dealbata vékony, sűrűn álló, nem viaszos lemezekkel rendelkeznek, és nincs nyálkás bevonatuk, míg a Zhuliangomyces illinitus lemezei szabadon állók, nem viaszosak, és nyálkás gallérzónája van.",
+      "notes": "A termőtestekből több, baktericid és fungicid hatású bioaktív γ-oxocrotonate zsírsavat izoláltak, köztük a (E)-4-oxohexadec-2-enoic acid vegyületet, amely hatásos a Phytophthora infestans ellen. A termőtestek tartalmazzák a higrofamid nevű ceramidot is, és ezek az első olyan gombatermőtestek, amelyekben kimutatták a harman és a norharman β-carboline alkaloidokat.",
+      "wikipedia": "https://hu.wikipedia.org/wiki/Elef%C3%A1ntcsont-csigagomba",
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Elef%C3%A1ntcsont-csigagomba"
+      ]
+    },
+    "id": {
+      "names": [],
+      "description": "Jamur hutan ektomikoriza berukuran sedang yang berbuah tunggal atau berkelompok di tanah lembap, berlempung, dan berkapur di bawah pohon beech, ek, hornbeam, serta sesekali konifer. Tersebar luas di seluruh Eropa mulai dari Skandinavia hingga Mediterania dan di seluruh Amerika Utara, jamur ini juga ditemukan di Afrika Utara dan Israel.",
+      "cap": "Berdiameter 2–7 cm (sesekali hingga 8 cm), cembung dengan tepi menggulung ke dalam dan berserat halus saat muda, melebar menjadi cembung lebar atau hampir datar, terkadang dengan tonjolan tengah rendah atau bagian tengah yang agak cekung serta tepi melengkung ke atas saat tua. Permukaannya halus, putih bersih hingga putih gading, sesekali sedikit kekuningan di bagian tengah, tertutup lapisan lendir tak berwarna yang tebal dan licin saat basah, lalu mengering menjadi seperti sutra dan mengilap; warnanya tetap putih saat kering.",
+      "hymenium": "Lamela tebal, berlilin, agak renggang hingga renggang, melekat lebar hingga melengkung-dekuren, cukup lebar, paling lebar di dekat tangkai dan menyempit ke arah tepi. Warnanya putih bersih dengan tepi halus, terkadang menjadi agak kekuningan atau krem kekuningan saat tua atau ketika dikeringkan. Basidium berspora empat, berukuran 42–52 × 6–8 µm; pleurosistidia dan keilosistidia tidak ada, dan sambungan klem hadir.",
+      "stipe": "Tinggi 4–12 cm (sesekali mulai 3 cm atau hingga 15 cm) dan tebal 0,5–1,5 cm (terkadang lebih ramping hingga 0,2 cm), silindris hingga meruncing ke arah pangkal yang sering melengkung, awalnya berisi jaringan seperti kapas dan menjadi berongga seiring bertambahnya usia. Putih bersih dan seperti sutra di bawah lapisan lendir tebal pada bagian bawah, kering dan berbulu-berbutir halus di dekat puncak, terkadang mengeluarkan tetesan bening saat cuaca basah dan berubah agak keabu-abuan atau kuning oker di bagian pangkal saat tua. Kalium hidroksida (KOH) mengubah kulit pada pangkal tangkai menjadi kuning oker hingga kuning jingga.",
+      "flesh": "Lunak, putih, tebal di bagian tengah tudung dan menipis ke arah tepi, terkadang agak kecokelatan di pangkal tangkai saat tua. Baunya lemah hingga jelas manis-aromatik, terkadang dibandingkan dengan kulit jeruk mandarin, bunga eceng gondok hias (hyacinth), atau aroma asam-bergetah yang ringan, dan rasa dagingnya ringan, meskipun lendir permukaannya dapat terasa sedikit tajam.",
+      "sporePrint": "Putih. Spora berbentuk elipsoid, halus, hialin, dan inamiloid (kuning pucat dalam reagen Melzer), berukuran 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ektomikoriza pada tanah lembap, berlempung, dan berkapur di hutan gugur dan hutan campuran, tepi hutan, semak belukar, serta pinggiran berumput atau berlumut, paling sering di bawah pohon beech (Fagus) dan lebih jarang di bawah ek (Quercus), hornbeam (Carpinus), spruce, atau fir. Berbuah tunggal atau berkelompok dari Juni hingga November di Britania dan Irlandia, dari Agustus atau September hingga November di Eropa kontinental, dan hingga awal sampai pertengahan musim dingin di wilayah pesisir yang sejuk di Amerika Utara bagian barat.",
+      "uses": "Dapat dimakan, meskipun umumnya dianggap kurang menarik secara kuliner karena lendirnya yang tebal dan licin serta ukurannya yang sedang; dianjurkan untuk membuang kutikula berlendir pada tudung dan tangkai sebelum dimasak. Di beberapa bagian Tiongkok, jamur ini digunakan dalam fermentasi asam laktat untuk membuat minuman susu yak fermentasi.",
+      "confusion": "Hygrophorus cossus biasanya berasosiasi dengan ek, memunculkan semburat merah muda krem pucat pada tudung dan lamela, mengeluarkan bau kuat dan menyengat yang dibandingkan dengan ulat ngengat kayu atau artichoke Yerusalem, dan tidak menunjukkan reaksi warna dengan KOH pada pangkal tangkai. Hygrophorus discoxanthus berbuah di habitat beech yang serupa, berubah menjadi jingga kecokelatan hingga cokelat karat di sepanjang tepi tudung dan tepi lamela saat tua atau memar, serta bereaksi kuning oker hingga cokelat keunguan dengan KOH di seluruh tubuh buah. Hygrophorus piceae memiliki tudung yang kurang berlendir, tangkai kering hingga hanya sedikit lengket, tidak memiliki bau khas, dan tumbuh bersama spruce di dataran lebih tinggi. Hygrophorus hedrychii biasanya memiliki bagian tengah tudung kuning oker dan berasosiasi dengan birch. Hygrophorus gliocyclus sama berlendirnya tetapi memiliki tudung berwarna krem, tangkai lebih kekar, dan tumbuh bersama pinus. Cuphophyllus virgineus tumbuh di padang rumput alih-alih hutan dan memiliki tudung kering yang tidak berlendir. Spesies Clitocybe putih beracun seperti Clitocybe rivulosa dan Clitocybe dealbata memiliki lamela tipis, rapat, tidak berlilin, dan tidak memiliki lapisan lendir, sedangkan Zhuliangomyces illinitus memiliki lamela bebas yang tidak berlilin serta zona cincin berlendir.",
+      "notes": "Beberapa asam lemak γ-oxocrotonate bioaktif dengan aktivitas bakterisida dan fungisida telah diisolasi dari tubuh buahnya, termasuk (E)-4-oxohexadec-2-enoic acid, yang menunjukkan aktivitas terhadap Phytophthora infestans. Tubuh buahnya juga mengandung seramida higrofamida dan merupakan tubuh buah jamur pertama tempat alkaloid β-carboline harman dan norharman terdeteksi.",
+      "sourceUrls": []
+    },
+    "it": {
+      "names": [],
+      "description": "Fungo boschivo ectomicorrizico di medie dimensioni che fruttifica isolato o in gruppi su suoli umidi, argilloso-limosi e calcarei sotto faggi, querce, carpini e occasionalmente conifere. Diffuso in tutta Europa, dalla Scandinavia al Mediterraneo, e in tutto il Nord America, è presente anche in Nord Africa e in Israele.",
+      "cap": "2–7 cm di diametro (occasionalmente fino a 8 cm), convesso con margine involuto e finemente fibrilloso nei giovani esemplari, che si distende fino a diventare largamente convesso o quasi piano, talvolta con un basso umbone centrale o con centro leggermente depresso e margine rialzato a maturità. La superficie è liscia, bianco puro fino ad avorio, occasionalmente lievemente giallastra al centro, ricoperta da uno spesso strato scivoloso di mucillagine incolore a tempo umido e sericea e lucida con il secco; rimane bianca all'essiccazione.",
+      "hymenium": "Lamelle spesse, ceracee, da subdistanti a distanti, largamente adnate fino ad arcuato-decorrenti, moderatamente larghe, più ampie vicino al gambo e assottigliate verso il margine. Sono bianco puro con filo liscio, diventando talvolta leggermente giallastre o camoscio con l'età o all'essiccazione. I basidi sono tetrasporici e misurano 42–52 × 6–8 µm; pleurocistidi e cheilocistidi sono assenti e sono presenti giunti a fibbia.",
+      "stipe": "4–12 cm di altezza (occasionalmente da 3 cm o fino a 15 cm) e 0,5–1,5 cm di spessore (talvolta più sottile fino a 0,2 cm), cilindrico o attenuato verso la base spesso ricurva, inizialmente farcito di tessuto cotonoso e poi cavo con l'età. Bianco puro e sericeo sotto uno spesso rivestimento glutinoso nella porzione inferiore, è asciutto e finemente fioccoso-granuloso vicino all'apice, trasudando talvolta goccioline limpide con tempo umido e assumendo con l'età una lieve sfumatura grigiastra o giallo-ocra alla base. L'idrossido di potassio (KOH) colora la cuticola alla base del gambo di giallo-ocra fino a giallo-arancio.",
+      "flesh": "Morbida, bianca, spessa al centro del cappello e sottile verso il margine, talvolta leggermente imbrunente alla base del gambo a maturità. L'odore è da debole a nettamente dolciastro-aromatico, talvolta paragonato alla scorza di mandarino, al giacinto o a un lieve sentore acidulo-resinoso, e il sapore della carne è mite, sebbene la mucillagine superficiale possa risultare leggermente acre.",
+      "sporePrint": "Bianca. Le spore sono ellissoidi, lisce, ialine e inamiloidi (giallo pallido nel reagente di Melzer), di 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ectomicorrizico su suoli umidi, argilloso-limosi e calcarei in boschi di latifoglie e misti, margini boschivi, macchie e bordi erbosi o muschiosi, più frequentemente sotto faggio (Fagus) e più raramente sotto quercia (Quercus), carpino (Carpinus), abete rosso o abete bianco. Fruttifica isolato o in gruppi da giugno a novembre in Gran Bretagna e Irlanda, da agosto o settembre a novembre nell'Europa continentale, e fino all'inizio o alla metà dell'inverno nelle miti regioni costiere del Nord America occidentale.",
+      "uses": "Commestibile, sebbene generalmente considerato di scarso interesse gastronomico a causa della spessa mucillagine scivolosa e delle dimensioni modeste; prima della cottura si consiglia di rimuovere la cuticola glutinosa del cappello e del gambo. In alcune zone della Cina è stato impiegato nella fermentazione lattica per preparare una bevanda fermentata a base di latte di yak.",
+      "confusion": "Hygrophorus cossus si associa tipicamente alla quercia, sviluppa pallide sfumature rosato-camoscio su cappello e lamelle, emana un odore forte e pungente paragonato a quello dei bruchi del rodilegno rosso o del topinambur, e non mostra alcuna reazione cromatica al KOH alla base del gambo. Hygrophorus discoxanthus fruttifica in faggete simili, vira al bruno-arancio fino al bruno ruggine lungo il margine del cappello e sul filo delle lamelle con l'età o allo sfregamento, e reagisce al KOH dal giallo-ocra al bruno-porporino su tutto il carpoforo. Hygrophorus piceae ha un cappello meno viscido, un gambo asciutto o solo leggermente viscido, è privo di un odore definito e cresce sotto abete rosso a quote più elevate. Hygrophorus hedrychii presenta solitamente un centro del cappello giallo-ocra e si associa alla betulla. Hygrophorus gliocyclus è altrettanto viscido ma ha un cappello color crema, un gambo più robusto e cresce sotto pino. Cuphophyllus virgineus cresce nei prati anziché nei boschi e ha un cappello asciutto, non glutinoso. Specie bianche velenose del genere Clitocybe, come Clitocybe rivulosa e Clitocybe dealbata, hanno lamelle sottili, fitte e non ceracee e mancano di rivestimento glutinoso, mentre Zhuliangomyces illinitus ha lamelle libere, non ceracee, e una zona anulare glutinosa.",
+      "notes": "Dai carpofori sono stati isolati diversi acidi grassi γ-oxocrotonate bioattivi con attività battericida e fungicida, tra cui (E)-4-oxohexadec-2-enoic acid, che mostra attività contro Phytophthora infestans. I carpofori contengono inoltre la ceramide igrofamide e rappresentano i primi corpi fruttiferi fungini in cui sono stati rilevati gli alcaloidi β-carboline armano e norarmano.",
+      "wikipedia": "https://it.wikipedia.org/wiki/Hygrophorus_eburneus",
+      "sourceUrls": [
+        "https://it.wikipedia.org/wiki/Hygrophorus_eburneus"
+      ]
+    },
+    "ja": {
+      "label": "シロヌメリガサ",
+      "names": [],
+      "description": "ブナ、ナラ類、クマシデ類、まれに針葉樹の下の湿ったローム質および石灰質の土壌に単生または群生する、中型の外生菌根性の森林性キノコです。スカンジナビアから地中海にかけてのヨーロッパ全域および北アメリカ全域に広く分布し、北アフリカやイスラエルにも発生します。",
+      "cap": "傘は径2–7 cm（ときに8 cmに達します）で、幼時は丸山形、縁は内側に巻き込み微細な繊維状です。のちに広丸山形からほぼ平らに開き、老成すると中央に低い突出部や浅いくぼみを生じたり、縁が反り返ったりすることがあります。表面は平滑で純白色から象牙色、ときに中央がわずかに帯黄色になります。湿時には無色の厚く滑りやすい粘液層に覆われ、乾くと絹糸状の光沢を帯び、乾燥しても白色を保ちます。",
+      "hymenium": "ひだは厚くろう質で、やや疎から疎、柄に広直生から弧状垂生します。幅は中程度で、柄の近くが最も広く縁に向かって狭まります。純白色で縁は平滑ですが、老成時や乾燥時にはわずかに帯黄色または淡黄土色を帯びることがあります。担子器は4胞子性で42–52 × 6–8 µm、側シスチジアおよび縁シスチジアを欠き、クランプ結合を有します。",
+      "stipe": "柄は高さ4–12 cm（ときに3 cmから、または15 cmに達します）、太さ0.5–1.5 cm（ときに0.2 cmまで細くなります）で、円柱状からしばしば湾曲する基部に向かって細まります。初め綿状の組織で充満していますが、老成すると中空になります。下部は厚い粘液層に覆われ、その下は純白色で絹糸状です。頂部付近は乾いて微細な綿毛状から細粒状を呈し、湿潤な天候では透明な水滴を分泌することがあり、老成すると基部がわずかに帯灰色または黄土色を帯びます。水酸化カリウム（KOH）により、柄の基部の表皮は黄土色から橙黄色に呈色します。",
+      "flesh": "肉は柔らかく白色で、傘の中央は厚く縁に向かって薄くなり、老成すると柄の基部がわずかに褐変することがあります。臭いは弱いか明瞭な甘い芳香があり、マンダリンの果皮やヒヤシンス、あるいは穏やかな酸味のある樹脂臭にたとえられることがあります。肉の味は穏やかですが、表面の粘液はわずかに辛味を呈することがあります。",
+      "sporePrint": "白色です。胞子は楕円形で平滑、無色透明、非アミロイド（メルツァー試薬で淡黄色）で、大きさは6–8(–9) × 3.5–5 µmです。",
+      "habitat": "落葉広葉樹林や混交林、林縁、やぶ、草地やコケに覆われた道端などの湿ったローム質・石灰質土壌に発生する外生菌根菌で、ブナ属（Fagus）の下に最も多く、コナラ属（Quercus）、クマシデ属（Carpinus）、トウヒ属、モミ属の下ではややまれです。イギリスおよびアイルランドでは6月から11月、ヨーロッパ大陸では8月または9月から11月、北アメリカ西部の温暖な沿岸地域では初冬から真冬にかけて単生または群生します。",
+      "uses": "食用ですが、厚く滑りやすい粘液と小ぶりな大きさのため、一般に食用としての評価は高くありません。調理前に傘と柄の粘液質の表皮を取り除くことが推奨されます。中国の一部地域では、ヤク乳を用いた発酵乳飲料を作るための乳酸発酵に利用されてきました。",
+      "confusion": "Hygrophorus cossusは通常ナラ類に随伴し、傘とひだに淡い帯桃淡黄土色を帯び、ボクトウガの幼虫やキクイモにたとえられる強く刺激的な臭いを発し、柄の基部でKOHによる呈色反応を示しません。Hygrophorus discoxanthusは同様のブナ林環境に発生しますが、老成や傷により傘の縁とひだの縁が帯褐橙色から錆褐色に変わり、子実体全体がKOHで黄土色から帯紫褐色に反応します。Hygrophorus piceaeは傘の粘性がより弱く、柄は乾燥性からわずかに粘性がある程度で、明瞭な臭いを欠き、より高標高のトウヒ林に発生します。Hygrophorus hedrychiiは通常傘の中央が黄土色を帯び、カバノキ類と結びつきます。Hygrophorus gliocyclusは同様に粘性が強いものの、傘はクリーム色で柄がより太く、マツ類とともに発生します。Cuphophyllus virgineusは森林ではなく草地に発生し、傘は乾いて非粘性です。Clitocybe rivulosaやClitocybe dealbataなどの有毒な白色のClitocybe属菌は、ひだが薄く密で非ろう質であり粘液層を欠きます。また、Zhuliangomyces illinitusは非ろう質の離生するひだと粘液質のつば状帯をもちます。",
+      "notes": "子実体からは、Phytophthora infestansに対して活性を示す(E)-4-oxohexadec-2-enoic acidをはじめ、殺菌・抗真菌活性をもつ複数の生理活性γ-oxocrotonate脂肪酸が単離されています。また、子実体はセラミドの一種であるhygrophamideを含み、β-carbolineアルカロイドであるharmaneおよびnorharmaneが初めて検出されたキノコの子実体でもあります。",
+      "sourceUrls": [
+        "https://www.gbif.org/species/9053531"
+      ]
+    },
+    "ko": {
+      "names": [],
+      "description": "너도밤나무, 참나무, 서어나무 및 드물게 침엽수 아래의 습하고 양질이며 석회질인 토양에서 홀로 또는 무리 지어 발생하는 중간 크기의 외생균근성 삼림 버섯입니다. 스칸디나비아에서 지중해에 이르는 유럽 전역과 북아메리카 전역에 널리 분포하며, 북아프리카와 이스라엘에서도 나타납니다.",
+      "cap": "갓은 지름 2–7 cm(간혹 8 cm까지)로, 어릴 때는 안쪽으로 말리고 미세한 섬유질이 있는 가장자리를 지닌 볼록형이었다가 자라면서 넓은 볼록형이나 거의 편평형으로 펴지며, 노숙하면 중앙에 낮은 돌기나 얕은 오목부가 생기고 가장자리가 위로 젖혀지기도 합니다. 표면은 매끄럽고 순백색에서 상아색을 띠며 간혹 중앙이 희미하게 노란빛을 띱니다. 습할 때는 무색의 두껍고 미끄러운 점액층으로 덮여 있으며, 마르면 비단결 같고 광택이 나며 건조해도 흰색을 유지합니다.",
+      "hymenium": "주름살은 두껍고 밀랍질이며 약간 성글거나 성글고, 대에 넓게 붙거나 활 모양으로 내린주름살을 이룹니다. 너비는 보통이며 대 근처에서 가장 넓고 가장자리로 갈수록 좁아집니다. 순백색에 날은 매끄러우며, 노숙하거나 마르면 간혹 희미한 노란빛이나 담황갈색을 띠기도 합니다. 담자기는 4포자성으로 크기가 42–52 × 6–8 µm이며, 측낭상체와 연낭상체는 없고 꺾쇠연결이 있습니다.",
+      "stipe": "대는 높이 4–12 cm(간혹 3 cm부터 또는 15 cm까지), 굵기 0.5–1.5 cm(간혹 0.2 cm까지 가늘어짐)로, 원통형에서 대개 휘어진 밑동 쪽으로 가늘어집니다. 처음에는 솜 같은 조직으로 차 있다가 노숙하면 속이 빕니다. 아래쪽은 두꺼운 점액층으로 덮여 있고 그 아래는 순백색이며 비단결 같습니다. 꼭대기 근처는 건조하고 미세한 솜털상 과립으로 덮여 있으며, 습한 날씨에는 투명한 물방울을 분비하기도 하고 노숙하면 밑동이 희미하게 회색빛이나 황토색을 띱니다. 수산화칼륨(KOH)을 떨어뜨리면 대 밑동의 표피가 황토색에서 주황노란색으로 변합니다.",
+      "flesh": "살은 부드럽고 흰색이며 갓 중앙에서 두껍고 가장자리로 갈수록 얇아지며, 노숙하면 대 밑동이 약간 갈변하기도 합니다. 냄새는 약하거나 뚜렷한 달콤한 방향성이 있어 간혹 만다린 껍질, 히아신스, 또는 은은한 새콤한 수지 냄새에 비유됩니다. 살의 맛은 순하지만 표면의 점액은 약간 매운맛이 날 수 있습니다.",
+      "sporePrint": "흰색입니다. 포자는 타원형이고 매끄러우며 무색 투명하고 비아밀로이드성(멜처 시약에서 연한 노란색)으로, 크기는 6–8(–9) × 3.5–5 µm입니다.",
+      "habitat": "활엽수림과 혼효림, 숲 가장자리, 덤불, 풀이나 이끼가 덮인 길가의 습하고 양질인 석회질 토양에서 자라는 외생균근성 버섯으로, 너도밤나무속(Fagus) 아래에서 가장 흔하며 참나무속(Quercus), 서어나무속(Carpinus), 가문비나무속, 전나무속 아래에서는 덜 자주 나타납니다. 영국과 아일랜드에서는 6월부터 11월, 유럽 대륙에서는 8월이나 9월부터 11월, 북아메리카 서부의 온화한 해안 지역에서는 초겨울부터 한겨울까지 홀로 또는 무리 지어 자실체를 형성합니다.",
+      "uses": "식용이지만, 두껍고 미끄러운 점액과 소박한 크기 때문에 일반적으로 요리용으로서의 매력은 적은 것으로 평가됩니다. 조리하기 전에 갓과 대의 점액질 표피를 제거하는 것이 권장됩니다. 중국의 일부 지역에서는 야크 젖으로 발효 유음료를 만들기 위한 젖산 발효에 사용되었습니다.",
+      "confusion": "Hygrophorus cossus는 주로 참나무와 공생하며, 갓과 주름살에 연한 분홍빛 담황갈색이 돌고, 굴벌레나방 애벌레나 돼지감자에 비유되는 강하고 자극적인 냄새를 풍기며, 대 밑동에서 KOH에 색 반응을 보이지 않습니다. Hygrophorus discoxanthus는 비슷한 너도밤나무 서식지에서 발생하지만, 노숙하거나 상처가 나면 갓 가장자리와 주름살 날이 갈색빛 주황색에서 녹갈색으로 변하고, 자실체 전체가 KOH에 황토색에서 자갈색으로 반응합니다. Hygrophorus piceae는 갓의 점성이 덜하고 대가 건조하거나 약간 점성이 있을 뿐이며, 뚜렷한 냄새가 없고 더 높은 고도의 가문비나무와 함께 자랍니다. Hygrophorus hedrychii는 보통 갓 중앙이 황토색을 띠며 자작나무와 공생합니다. Hygrophorus gliocyclus는 마찬가지로 점성이 강하지만 갓이 크림색이고 대가 더 굵으며 소나무와 함께 자랍니다. Cuphophyllus virgineus는 숲이 아닌 초지에서 자라며 갓이 건조하고 점액이 없습니다. Clitocybe rivulosa와 Clitocybe dealbata 같은 독성의 흰색 Clitocybe 종들은 주름살이 얇고 빽빽하며 밀랍질이 아니고 점액층이 없는 반면, Zhuliangomyces illinitus는 밀랍질이 아닌 떨어진주름살과 점액질의 턱받이 띠를 지닙니다.",
+      "notes": "자실체에서는 Phytophthora infestans에 활성을 보이는 (E)-4-oxohexadec-2-enoic acid를 포함하여 살균 및 항진균 활성을 지닌 여러 생리활성 γ-oxocrotonate 지방산이 분리되었습니다. 또한 자실체에는 세라마이드인 hygrophamide가 함유되어 있으며, β-carboline 알칼로이드인 harmane과 norharmane이 최초로 검출된 버섯 자실체이기도 합니다.",
+      "sourceUrls": []
+    },
+    "lt": {
+      "label": "balsvoji guotė",
+      "names": [],
+      "description": "Vidutinio dydžio, ektomikorizinis miško grybas, derantis pavieniui arba grupėmis drėgname, priemolio ir kalkingame dirvožemyje po bukais, ąžuolais, skroblais, rečiau po spygliuočiais. Plačiai paplitęs visoje Europoje nuo Skandinavijos iki Viduržemio jūros regiono ir visoje Šiaurės Amerikoje, taip pat aptinkamas Šiaurės Afrikoje ir Izraelyje.",
+      "cap": "2–7 cm skersmens (kartais iki 8 cm), jauna išgaubta, užsilenkusiu, smulkiai plaušuotu kraštu, vėliau plačiai išgaubta arba beveik plokščia, senstant kartais su žemu gūbreliu centre arba negiliai įdubusiu viduriu ir užsirietusiu kraštu. Paviršius lygus, grynai baltas arba dramblio kaulo spalvos, centre kartais blankiai gelsvas, drėgnu oru padengtas storu, slidžiu bespalvių gleivių sluoksniu, o džiūdamas tampa šilkiškas ir blizgus; džiūdama kepurėlė išlieka balta.",
+      "hymenium": "Stori, vaškiški, gana reti arba reti lakšteliai, plačiai priaugę arba lanku nuaugtiniai, vidutinio pločio, plačiausi prie koto ir siaurėjantys krašto link. Jie yra grynai balti, lygiais kraštais, senstant arba džiūstant kartais tampa blankiai gelsvi ar šviesiai rusvai gelsvi. Bazidijos ketursporės, 42–52 × 6–8 µm dydžio; pleurocistidžių ir cheilocistidžių nėra, sagtys yra.",
+      "stipe": "4–12 cm aukščio (kartais nuo 3 cm arba iki 15 cm) ir 0,5–1,5 cm storio (kartais plonesnis, iki 0,2 cm), cilindriškas arba siaurėjantis dažnai išlenkto pagrindo link, pradžioje pilnaviduris su vatišku audiniu, o senstant tampa tuščiaviduris. Grynai baltas ir šilkiškas po storu gleivėtu sluoksniu apatinėje dalyje, prie viršūnės sausas ir smulkiai dribsniuotai grūdėtas, drėgnu oru kartais išskiria skaidrius lašelius, o senstant pagrinde tampa blankiai pilkšvas ar gelsvai ochrinis. Kalio hidroksidas (KOH) koto pagrindo luobelę nudažo gelsvai ochrine arba oranžiškai geltona spalva.",
+      "flesh": "Minkšta, balta, kepurėlės viduryje stora ir krašto link plonėjanti, senstant koto pagrinde kartais šiek tiek paruduojanti. Kvapas silpnas arba ryškiai salstelėjęs aromatingas, kartais lyginamas su mandarinų žievele, hiacintu arba švelniu rūgščiai sakingu aromatu, o tramos skonis švelnus, nors paviršiaus gleivės gali būti lengvai aštraus skonio.",
+      "sporePrint": "Baltas. Sporos elipsoidinės, lygios, bespalvės ir neamiloidinės (Melcerio reagente blankiai geltonos), 6–8(–9) × 3,5–5 µm dydžio.",
+      "habitat": "Ektomikorizinis drėgname, priemolio, kalkingame dirvožemyje lapuočių ir mišriuose miškuose, pamiškėse, krūmynuose bei žolėtuose ar samanotuose pakraščiuose, dažniausiai po bukais (Fagus), rečiau po ąžuolais (Quercus), skroblais (Carpinus), eglėmis ar kėniais. Vaisiakūniai dygsta pavieniui arba grupėmis nuo birželio iki lapkričio Didžiojoje Britanijoje ir Airijoje, nuo rugpjūčio ar rugsėjo iki lapkričio žemyninėje Europoje, o švelnaus klimato Šiaurės Amerikos vakarų pakrantės regionuose – iki žiemos pradžios ar vidurio.",
+      "uses": "Valgomas, tačiau dėl storų, slidžių gleivių ir nedidelio dydžio paprastai laikomas menkos kulinarinės vertės; prieš gaminant rekomenduojama nulupti gleivėtą kepurėlės ir koto luobelę. Kai kuriose Kinijos dalyse jis buvo naudojamas pieno rūgšties fermentacijoje raugintam jako pieno gėrimui gaminti.",
+      "confusion": "Hygrophorus cossus paprastai auga su ąžuolais, ant kepurėlės ir lakštelių įgauna blankiai rausvai rusvų atspalvių, skleidžia stiprų, aitrų kvapą, lyginamą su gluosninio medgręžio vikšrais arba topinambu, ir nesuteikia spalvinės reakcijos su KOH ties koto pagrindu. Hygrophorus discoxanthus dygsta panašiuose bukynuose, senstant ar paspaudus palei kepurėlės kraštą ir lakštelių pakraščius tampa rusvai oranžinis ar rūdžių rudumo ir visame vaisiakūnyje su KOH reaguoja gelsvai ochrine arba purpuriškai ruda spalva. Hygrophorus piceae turi mažiau gleivėtą kepurėlę, sausą arba tik šiek tiek lipnų kotą, neturi ryškaus kvapo ir auga su eglėmis aukštesnėse vietovėse. Hygrophorus hedrychii paprastai turi gelsvai ochrinį kepurėlės vidurį ir auga su beržais. Hygrophorus gliocyclus yra lygiai toks pat gleivėtas, bet turi kreminės spalvos kepurėlę, stambesnį kotą ir auga su pušimis. Cuphophyllus virgineus auga pievose, o ne miškuose, ir turi sausą, negleivėtą kepurėlę. Nuodingos baltos Clitocybe rūšys, tokios kaip Clitocybe rivulosa ir Clitocybe dealbata, turi plonus, tankius, nevaškiškus lakštelius ir neturi gleivėto sluoksnio, o Zhuliangomyces illinitus turi laisvus, nevaškiškus lakštelius ir gleivėtą žiedo zoną.",
+      "notes": "Iš vaisiakūnių išskirta keletas bioaktyvių γ-oxocrotonate riebalų rūgščių, pasižyminčių baktericidiniu ir fungicidiniu poveikiu, tarp jų (E)-4-oxohexadec-2-enoic acid, veikianti prieš Phytophthora infestans. Vaisiakūniuose taip pat yra keramido higrofamido, ir tai pirmieji grybų vaisiakūniai, kuriuose aptikti β-carboline alkaloidai harmanas ir norharmanas.",
+      "sourceUrls": [
+        "https://www.gbif.org/species/9053531"
+      ]
+    },
+    "lv": {
+      "names": [],
+      "description": "Vidēja lieluma ektomikorizas veidotājs — meža sēne, kas aug pa vienai vai grupās mitrās, mālainās un kaļķainās augsnēs zem dižskābaržiem, ozoliem, skābaržiem un reizēm skujkokiem. Plaši izplatīta visā Eiropā no Skandināvijas līdz Vidusjūras reģionam un visā Ziemeļamerikā, sastopama arī Ziemeļāfrikā un Izraēlā.",
+      "cap": "2–7 cm plata (reizēm līdz 8 cm), jaunībā izliekta ar ieritinātu, smalki šķiedrainu malu, vēlāk plaši izliekta līdz gandrīz plakana, vecumā reizēm ar zemu viduspauguru vai seklu iedobi vidū un uz augšu atliektu malu. Virsma gluda, tīri balta līdz ziloņkaula krāsā, vidū reizēm vāji dzeltenīga, mitrā laikā klāta ar biezu, slidenu bezkrāsainu gļotu slāni, bet izžūstot zīdaina un spīdīga; žūstot tā saglabā baltu krāsu.",
+      "hymenium": "Biezas, vaskainas, samērā retas līdz retas lapiņas, kas ir plaši pieaugušas līdz lokveidā nolaidenas, mēreni platas, visplatākās pie kātiņa un sašaurinātas malas virzienā. Tās ir tīri baltas ar gludām šķautnēm, vecumā vai izžūstot reizēm kļūst vāji dzeltenīgas vai gaiši dzeltenbrūnas. Bazīdijas ir četru sporu, 42–52 × 6–8 µm lielas; pleirocistīdas un heilocistīdas nav, skavas ir klātesošas.",
+      "stipe": "4–12 cm garš (reizēm no 3 cm vai līdz 15 cm) un 0,5–1,5 cm resns (reizēm tievāks, līdz 0,2 cm), cilindrisks līdz sašaurināts bieži izliektās pamatnes virzienā, sākotnēji pildīts ar vatei līdzīgu audumu, vecumā kļūst dobs. Tīri balts un zīdains zem bieza gļotaina pārklājuma apakšējā daļā, pie galotnes sauss un smalki pārslaini graudains, mitrā laikā reizēm izdala dzidrus pilienus, bet vecumā pie pamatnes kļūst vāji pelēcīgs vai dzeltenokrs. Kālija hidroksīds (KOH) kātiņa pamatnes miziņu iekrāso dzeltenokrā līdz oranždzeltenā krāsā.",
+      "flesh": "Mīksts, balts, cepurītes vidū biezs un malas virzienā plānāks, vecumā kātiņa pamatnē reizēm viegli brūnējošs. Smarža vāja līdz izteikti saldeni aromātiska, ko reizēm salīdzina ar mandarīna mizu, hiacinti vai maigu skābeni sveķainu smaržu; mīkstuma garša maiga, lai gan virsmas gļotām var būt viegli asa piegarša.",
+      "sporePrint": "Balts. Sporas elipsoidālas, gludas, bezkrāsainas un inamiloīdas (Melcera reaģentā bāli dzeltenas), 6–8(–9) × 3,5–5 µm lielas.",
+      "habitat": "Ektomikorizas veidotājs mitrās, mālainās, kaļķainās augsnēs lapu koku un jauktos mežos, mežmalās, krūmājos un zālainās vai sūnainās ceļmalās, visbiežāk zem dižskābaržiem (Fagus), retāk zem ozoliem (Quercus), skābaržiem (Carpinus), eglēm vai balteglēm. Augļķermeņi parādās pa vienam vai grupās no jūnija līdz novembrim Lielbritānijā un Īrijā, no augusta vai septembra līdz novembrim kontinentālajā Eiropā un līdz agras vai vidējas ziemas periodam maigajos Ziemeļamerikas rietumu piekrastes reģionos.",
+      "uses": "Ēdama, taču biezo, slideno gļotu un nelielā izmēra dēļ parasti tiek uzskatīta par kulināri mazvērtīgu; pirms gatavošanas ieteicams noņemt gļotaino cepurītes un kātiņa virsmiziņu. Dažos Ķīnas reģionos to izmanto pienskābajā rūgšanā raudzēta jaka piena dzēriena pagatavošanai.",
+      "confusion": "Hygrophorus cossus parasti saistīta ar ozoliem, uz cepurītes un lapiņām attīsta bāli sārtbrūnganas nokrāsas, izdala spēcīgu, asu smaržu, ko salīdzina ar vītolu koksngrauža kāpuriem vai topinambūru, un pie kātiņa pamatnes nedod krāsu reakciju ar KOH. Hygrophorus discoxanthus aug līdzīgos dižskābaržu mežos, vecumā vai nospieduma vietās gar cepurītes malu un lapiņu šķautnēm kļūst brūnganoranža līdz rūsganbrūna un visā augļķermenī ar KOH reaģē dzeltenokrā līdz purpurbrūnā krāsā. Hygrophorus piceae ir ar mazāk gļotainu cepurīti, sausu līdz tikai viegli lipīgu kātiņu, bez izteiktas smaržas un aug kopā ar eglēm augstākās vietās. Hygrophorus hedrychii parasti ir ar dzeltenokru cepurītes vidu un aug kopā ar bērziem. Hygrophorus gliocyclus ir tikpat gļotaina, taču tai ir krēmkrāsas cepurīte, masīvāks kātiņš un tā aug kopā ar priedēm. Cuphophyllus virgineus aug pļavās, nevis mežos, un tai ir sausa, negļotaina cepurīte. Indīgajām baltajām Clitocybe sugām, piemēram, Clitocybe rivulosa un Clitocybe dealbata, ir plānas, ciešas, nevaskainas lapiņas un nav gļotaina pārklājuma, savukārt Zhuliangomyces illinitus ir brīvas, nevaskainas lapiņas un gļotaina gredzena zona.",
+      "notes": "No augļķermeņiem izolētas vairākas bioaktīvas γ-oxocrotonate taukskābes ar baktericīdu un fungicīdu iedarbību, tostarp (E)-4-oxohexadec-2-enoic acid, kas uzrāda aktivitāti pret Phytophthora infestans. Augļķermeņi satur arī keramīdu higrofamīdu un ir pirmie sēņu augļķermeņi, kuros konstatēti β-carboline alkaloīdi harmāns un norharmāns.",
+      "sourceUrls": []
+    },
+    "nl": {
+      "label": "ivoorzwam",
+      "names": [],
+      "description": "Een middelgrote, ectomycorrhizavormende bospaddenstoel die alleen of in groepen vruchtlichamen vormt op vochtige, lemige en kalkrijke bodems onder beuk, eik, haagbeuk en soms naaldbomen. Hij is wijdverspreid in heel Europa van Scandinavië tot het Middellandse Zeegebied en in Noord-Amerika, en komt ook voor in Noord-Afrika en Israël.",
+      "cap": "2–7 cm breed (soms tot 8 cm), jong gewelfd met een ingerolde, fijn vezelige rand, later breed gewelfd tot bijna vlak, soms met een lage centrale bult of een ondiep ingedeukt centrum en opstaande rand bij ouderdom. Het oppervlak is glad, zuiver wit tot ivoorwit, soms zwak gelig in het midden, bij vochtig weer bedekt met een dikke, glibberige laag kleurloos slijm en bij opdrogen zijdeachtig en glanzend; bij het drogen blijft de hoed wit.",
+      "hymenium": "Dikke, wasachtige, vrij ver tot ver uiteenstaande plaatjes die breed aangehecht tot boogvormig aflopend zijn, matig breed, het breedst bij de steel en smaller naar de rand toe. Ze zijn zuiver wit met gladde sneden en worden bij ouderdom of droging soms zwak gelig of zeemkleurig. De basidiën zijn viersporig en meten 42–52 × 6–8 µm; pleurocystiden en cheilocystiden ontbreken, en gespen zijn aanwezig.",
+      "stipe": "4–12 cm hoog (soms vanaf 3 cm of tot 15 cm) en 0,5–1,5 cm dik (soms smaller tot 0,2 cm), cilindrisch tot versmald naar de vaak gekromde basis, aanvankelijk gevuld met wattig weefsel en bij ouderdom hol wordend. Zuiver wit en zijdeachtig onder een dikke slijmerige laag op het onderste deel, naar de top toe droog en fijn vlokkig-korrelig, bij nat weer soms heldere druppeltjes afscheidend en bij ouderdom aan de basis zwak grijsachtig of geeloker verkleurend. Kaliumhydroxide (KOH) kleurt de huid aan de steelbasis geeloker tot oranjegeel.",
+      "flesh": "Zacht, wit, dik in het midden van de hoed en dunner naar de rand toe, bij ouderdom aan de steelbasis soms licht bruinend. De geur is zwak tot duidelijk zoetig-aromatisch, soms vergeleken met mandarijnenschil, hyacint of een mild zuur-harsachtige geur, en de smaak van het vlees is mild, al kan het oppervlakteslijm licht scherp smaken.",
+      "sporePrint": "Wit. De sporen zijn ellipsoïde, glad, hyalien en inamyloïde (lichtgeel in Melzers reagens) en meten 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ectomycorrhizavormend op vochtige, lemige, kalkrijke bodems in loof- en gemengde bossen, bosranden, struwelen en grazige of bemoste bermen, het vaakst onder beuk (Fagus) en minder vaak onder eik (Quercus), haagbeuk (Carpinus), spar of zilverspar. De soort vormt alleen of in groepen vruchtlichamen van juni tot november in Groot-Brittannië en Ierland, van augustus of september tot november op het Europese vasteland en tot in het begin of midden van de winter in milde kustgebieden van westelijk Noord-Amerika.",
+      "uses": "Eetbaar, maar wordt over het algemeen als culinair weinig aantrekkelijk beschouwd vanwege het dikke, glibberige slijm en het bescheiden formaat; het verwijderen van de slijmerige hoed- en steelhuid vóór het koken wordt aanbevolen. In delen van China is de paddenstoel gebruikt bij melkzuurfermentatie voor de bereiding van een gefermenteerde drank op basis van jakmelk.",
+      "confusion": "Hygrophorus cossus groeit doorgaans bij eik, krijgt bleek rozig-zeemkleurige tinten op hoed en plaatjes, verspreidt een sterke, indringende geur die wordt vergeleken met rupsen van de wilgenhoutrups of aardpeer, en vertoont geen kleurreactie met KOH aan de steelbasis. Hygrophorus discoxanthus groeit in vergelijkbare beukenbossen, verkleurt bij ouderdom of kneuzing bruinoranje tot roestbruin langs de hoedrand en de sneden van de plaatjes, en reageert over het hele vruchtlichaam geeloker tot purperbruin met KOH. Hygrophorus piceae heeft een minder slijmerige hoed, een droge tot slechts licht kleverige steel, mist een duidelijke geur en groeit op grotere hoogte bij spar. Hygrophorus hedrychii heeft meestal een geeloker hoedcentrum en groeit bij berk. Hygrophorus gliocyclus is even slijmerig maar heeft een crèmekleurige hoed, een stevigere steel en groeit bij den. Cuphophyllus virgineus groeit in graslanden in plaats van bossen en heeft een droge, niet-slijmerige hoed. Giftige witte Clitocybe-soorten zoals Clitocybe rivulosa en Clitocybe dealbata hebben dunne, dicht opeenstaande, niet-wasachtige plaatjes en missen een slijmlaag, terwijl Zhuliangomyces illinitus vrije, niet-wasachtige plaatjes en een slijmerige ringzone heeft.",
+      "notes": "Uit de vruchtlichamen zijn verschillende bioactieve γ-oxocrotonate-vetzuren met bactericide en fungicide werking geïsoleerd, waaronder (E)-4-oxohexadec-2-enoic acid, dat werkzaam is tegen Phytophthora infestans. De vruchtlichamen bevatten ook het ceramide hygrophamide en vormen de eerste schimmelvruchtlichamen waarin de β-carboline-alkaloïden harmaan en norharmaan werden aangetoond.",
+      "wikipedia": "https://nl.wikipedia.org/wiki/Ivoorzwam",
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Ivoorzwam",
+        "https://www.gbif.org/species/9053531"
+      ]
+    },
+    "no": {
+      "label": "elfenbensvokssopp",
+      "names": [
+        "elfenbeinsvokssopp"
+      ],
+      "description": "En middels stor, ektomykorrhizadannende skogsopp som danner fruktlegemer enkeltvis eller i grupper på fuktig, leirholdig og kalkrik jord under bøk, eik, agnbøk og av og til bartrær. Den er vidt utbredt i hele Europa fra Skandinavia til Middelhavsområdet og i hele Nord-Amerika, og forekommer også i Nord-Afrika og Israel.",
+      "cap": "2–7 cm bred (av og til opptil 8 cm), som ung hvelvet med innrullet, fint fibret kant, senere bredt hvelvet til nesten flat, med alderen noen ganger med en lav midtpukkel eller en grunt nedsenket midte og oppbøyd kant. Overflaten er glatt, rent hvit til elfenbenshvit, av og til svakt gulaktig i midten, dekket av et tykt, glatt lag med fargeløst slim i fuktig vær og silkeaktig og blank når den tørker; den forblir hvit ved tørking.",
+      "hymenium": "Tykke, voksaktige, ganske fjerne til fjerne skiver som er bredt tilvokst til bueformet nedløpende, moderat brede, bredest nær stilken og smalere mot kanten. De er rent hvite med glatte egger og blir noen ganger svakt gulaktige eller lærbrune med alderen eller ved tørking. Basidiene er firesporede og måler 42–52 × 6–8 µm; pleurocystider og cheilocystider mangler, og bøyler er til stede.",
+      "stipe": "4–12 cm høy (av og til fra 3 cm eller opptil 15 cm) og 0,5–1,5 cm tykk (noen ganger smalere ned til 0,2 cm), sylindrisk til avsmalnende mot den ofte krumme basisen, først fylt med bomullsaktig vev og hul med alderen. Rent hvit og silkeaktig under et tykt, slimete lag på den nedre delen, tørr og fint fnugget-kornet nær toppen, i fuktig vær noen ganger med klare dråper og med alderen svakt gråaktig eller guloker ved basis. Kaliumhydroksid (KOH) farger huden ved stilkbasisen guloker til orangegul.",
+      "flesh": "Mykt, hvitt, tykt i midten av hatten og tynnere mot kanten, med alderen noen ganger svakt brunende ved stilkbasisen. Lukten er svak til tydelig søtlig-aromatisk, noen ganger sammenlignet med mandarinskall, svibel eller en mild syrlig-harpiksaktig duft, og smaken på kjøttet er mild, selv om overflateslimet kan smake svakt skarpt.",
+      "sporePrint": "Hvitt. Sporene er ellipsoide, glatte, hyaline og inamyloide (blekgule i Melzers reagens) og måler 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ektomykorrhizadannende på fuktig, leirholdig, kalkrik jord i løv- og blandingsskog, skogbryn, kratt og gress- eller mosekledde veikanter, oftest under bøk (Fagus) og sjeldnere under eik (Quercus), agnbøk (Carpinus), gran eller edelgran. Den danner fruktlegemer enkeltvis eller i grupper fra juni til november i Storbritannia og Irland, fra august eller september til november på det europeiske fastlandet og inn i tidlig til midtre vinter i milde kystområder i vestlige Nord-Amerika.",
+      "uses": "Spiselig, men regnes generelt for å ha liten kulinarisk verdi på grunn av det tykke, glatte slimet og den beskjedne størrelsen; det anbefales å fjerne den slimete hatt- og stilkhuden før tilberedning. I deler av Kina har den blitt brukt i melkesyregjæring for å lage en syrnet drikk av jakmelk.",
+      "confusion": "Hygrophorus cossus er typisk knyttet til eik, utvikler blekt rosa-lærbrune toner på hatt og skiver, avgir en sterk, stikkende lukt som sammenlignes med larver av løvtredreper eller jordskokk, og gir ingen fargereaksjon med KOH ved stilkbasisen. Hygrophorus discoxanthus vokser i lignende bøkeskoger, blir brunoransje til rustbrun langs hattekanten og skiveeggene med alderen eller ved trykk, og reagerer guloker til purpurbrun med KOH på hele fruktlegemet. Hygrophorus piceae har en mindre slimete hatt, tørr til bare svakt klebrig stilk, mangler tydelig lukt og vokser med gran i høyereliggende områder. Hygrophorus hedrychii har vanligvis en guloker hattmidte og vokser med bjørk. Hygrophorus gliocyclus er like slimete, men har kremfarget hatt, kraftigere stilk og vokser med furu. Cuphophyllus virgineus vokser på gressmark i stedet for i skog og har en tørr, ikke-slimete hatt. Giftige hvite Clitocybe-arter som Clitocybe rivulosa og Clitocybe dealbata har tynne, tette, ikke-voksaktige skiver og mangler et slimete lag, mens Zhuliangomyces illinitus har frie, ikke-voksaktige skiver og en slimete ringsone.",
+      "notes": "Flere bioaktive γ-oxocrotonate-fettsyrer med baktericid og fungicid aktivitet er blitt isolert fra fruktlegemene, inkludert (E)-4-oxohexadec-2-enoic acid, som viser aktivitet mot Phytophthora infestans. Fruktlegemene inneholder også ceramidet hygrophamid og utgjør de første soppfruktlegemene der β-carboline-alkaloidene harman og norharman ble påvist.",
+      "sourceUrls": [
+        "https://www.gbif.org/species/9053531"
+      ]
+    },
+    "pl": {
+      "label": "wodnicha biała",
+      "names": [],
+      "description": "Średniej wielkości ektomikoryzowy grzyb leśny, owocnikujący pojedynczo lub w grupach na wilgotnych, gliniastych i wapiennych glebach pod bukami, dębami, grabami, a sporadycznie pod drzewami iglastymi. Szeroko rozpowszechniony w całej Europie od Skandynawii po basen Morza Śródziemnego oraz w całej Ameryce Północnej, występuje także w północnej Afryce i Izraelu.",
+      "cap": "Kapelusz ma średnicę 2–7 cm (sporadycznie do 8 cm), u młodych owocników wypukły z podwiniętym, delikatnie włókienkowatym brzegiem, później rozpostarty do szeroko wypukłego lub niemal płaskiego, u starszych czasem z niskim garbem pośrodku lub płytko wgłębionym środkiem i podwiniętym ku górze brzegiem. Powierzchnia jest gładka, czysto biała do kości słoniowej, pośrodku czasem lekko żółtawa, w stanie wilgotnym pokryta grubą, śliską warstwą bezbarwnego śluzu, a po wyschnięciu jedwabista i lśniąca; po wysuszeniu pozostaje biała.",
+      "hymenium": "Blaszki są grube, woskowate, dość rzadkie do rzadkich, szeroko przyrośnięte do łukowato zbiegających, średnio szerokie, najszersze przy trzonie i zwężające się ku brzegowi. Są czysto białe o gładkich ostrzach, z wiekiem lub po wysuszeniu niekiedy nabierają lekko żółtawego lub kremowoochrowego odcienia. Podstawki są czterozarodnikowe, o wymiarach 42–52 × 6–8 µm; pleurocystydy i cheilocystydy nie występują, obecne są sprzążki.",
+      "stipe": "Trzon ma wysokość 4–12 cm (sporadycznie od 3 cm lub do 15 cm) i grubość 0,5–1,5 cm (czasem cieńszy, do 0,2 cm), cylindryczny do zwężającego się ku często wygiętej podstawie, początkowo wypełniony watowatym miąższem, z wiekiem pusty. Pod grubą, śluzowatą warstwą w dolnej części jest czysto biały i jedwabisty, natomiast przy szczycie suchy i drobno kłaczkowato-ziarnisty; podczas wilgotnej pogody czasem wydziela przezroczyste krople, a u podstawy z wiekiem lekko szarzeje lub przybiera żółtawoochrowy odcień. Wodorotlenek potasu (KOH) barwi skórkę u podstawy trzonu na żółtoochrowo do pomarańczowożółto.",
+      "flesh": "Miąższ jest miękki, biały, gruby w środku kapelusza i cieniejący ku brzegowi, z wiekiem u podstawy trzonu czasem lekko brązowiejący. Zapach jest słaby do wyraźnie słodkawo-aromatycznego, niekiedy porównywany do skórki mandarynki, hiacyntu lub łagodnej kwaskowo-żywicznej woni, a smak miąższu jest łagodny, choć powierzchniowy śluz może mieć lekko ostry posmak.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są elipsoidalne, gładkie, bezbarwne i nieamyloidalne (bladożółte w odczynniku Melzera), o wymiarach 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Gatunek ektomikoryzowy rosnący na wilgotnych, gliniastych, wapiennych glebach w lasach liściastych i mieszanych, na skrajach lasów, w zaroślach oraz na trawiastych lub mszystych poboczach, najczęściej pod bukami (Fagus), a rzadziej pod dębami (Quercus), grabami (Carpinus), świerkami lub jodłami. Owocnikuje pojedynczo lub w grupach od czerwca do listopada w Wielkiej Brytanii i Irlandii, od sierpnia lub września do listopada w Europie kontynentalnej oraz aż do początku lub połowy zimy w łagodnych regionach przybrzeżnych zachodniej Ameryki Północnej.",
+      "uses": "Grzyb jadalny, choć na ogół uznawany za mało atrakcyjny kulinarnie z powodu grubej, śliskiej warstwy śluzu i niewielkich rozmiarów; przed przyrządzeniem zaleca się usunięcie śluzowatej skórki z kapelusza i trzonu. W niektórych regionach Chin bywa wykorzystywany w fermentacji mlekowej do wytwarzania fermentowanego napoju z mleka jaka.",
+      "confusion": "Hygrophorus cossus zazwyczaj wiąże się z dębami, nabiera bladoróżowawo-ochrowych odcieni na kapeluszu i blaszkach, wydziela silny, ostry zapach porównywany do gąsienic trociniarki czerwicy lub bulw topinamburu i nie wykazuje reakcji barwnej z KOH u podstawy trzonu. Hygrophorus discoxanthus owocnikuje w podobnych siedliskach bukowych, z wiekiem lub po uciśnięciu przebarwia się brązowopomarańczowo do rdzawobrązowo na brzegu kapelusza i ostrzach blaszek oraz reaguje z KOH żółtoochrowo do purpurowobrązowo na całym owocniku. Hygrophorus piceae ma mniej śluzowaty kapelusz, suchy do jedynie lekko lepkiego trzon, nie ma wyraźnego zapachu i rośnie ze świerkiem w wyższych położeniach. Hygrophorus hedrychii ma zwykle żółtoochrowy środek kapelusza i tworzy mikoryzę z brzozą. Hygrophorus gliocyclus jest równie śluzowaty, ale ma kremowy kapelusz, grubszy trzon i rośnie pod sosnami. Cuphophyllus virgineus występuje na łąkach i pastwiskach zamiast w lasach i ma suchy, nieśluzowaty kapelusz. Trujące białe gatunki z rodzaju Clitocybe, takie jak Clitocybe rivulosa i Clitocybe dealbata, mają cienkie, gęste, niewoskowate blaszki i nie posiadają śluzowatej powłoki, natomiast Zhuliangomyces illinitus ma wolne, niewoskowate blaszki i śluzowatą strefę pierścieniową.",
+      "notes": "Z owocników wyizolowano kilka bioaktywnych kwasów tłuszczowych typu γ-oksokrotonianów o działaniu bakteriobójczym i grzybobójczym, w tym kwas (E)-4-oksoheksadek-2-enowy wykazujący aktywność przeciwko Phytophthora infestans. Owocniki zawierają także ceramid hygrophamid i są pierwszymi owocnikami grzybów, w których wykryto alkaloidy β-karbolinowe harman i norharman.",
+      "wikipedia": "https://pl.wikipedia.org/wiki/Wodnicha_bia%C5%82a",
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Wodnicha_bia%C5%82a"
+      ]
+    },
+    "pt": {
+      "names": [],
+      "description": "Cogumelo florestal ectomicorrízico de tamanho médio que frutifica isoladamente ou em grupos em solos húmidos, argilo-limosos e calcários sob faias, carvalhos, carpas e, ocasionalmente, coníferas. Amplamente distribuído por toda a Europa, da Escandinávia ao Mediterrâneo, e por toda a América do Norte, ocorre também no Norte de África e em Israel.",
+      "cap": "2–7 cm de diâmetro (ocasionalmente até 8 cm), convexo com margem enrolada e finamente fibrilosa quando jovem, expandindo-se até ficar largamente convexo ou quase plano, por vezes com um umbo central baixo ou com o centro ligeiramente deprimido e a margem revirada para cima na maturidade. A superfície é lisa, branca pura a marfim, ocasionalmente levemente amarelada no centro, coberta por uma camada espessa e escorregadia de mucilagem incolor em tempo húmido e ficando sedosa e brilhante ao secar; permanece branca após a secagem.",
+      "hymenium": "Lâminas espessas, cerosas, subdistantes a distantes, largamente adnatas a arqueado-decorrentes, moderadamente largas, mais largas junto ao estipe e estreitando-se em direção à margem. São brancas puras com aresta lisa, adquirindo por vezes um ligeiro tom amarelado ou camurça com a idade ou quando secas. Os basídios são tetraspóricos, medindo 42–52 × 6–8 µm; pleurocistídios e queilocistídios estão ausentes, e existem ansas de anastomose.",
+      "stipe": "4–12 cm de altura (ocasionalmente desde 3 cm ou até 15 cm) e 0,5–1,5 cm de espessura (por vezes mais fino, até 0,2 cm), cilíndrico ou atenuado em direção à base frequentemente curvada, inicialmente preenchido por tecido algodonoso e tornando-se oco com a idade. Branco puro e sedoso sob um espesso revestimento glutinoso na porção inferior, é seco e finamente flocoso-granuloso junto ao ápice, exsudando por vezes gotículas límpidas em tempo húmido e tornando-se ligeiramente acinzentado ou amarelo-ocre na base com a idade. O hidróxido de potássio (KOH) colore a cutícula da base do estipe de amarelo-ocre a amarelo-alaranjado.",
+      "flesh": "Macia, branca, espessa no centro do chapéu e afinando-se em direção à margem, acastanhando por vezes ligeiramente na base do estipe com a idade. O odor é fraco a distintamente adocicado-aromático, por vezes comparado à casca de tangerina, ao jacinto ou a um aroma ácido-resinoso suave, e o sabor da carne é suave, embora a mucilagem superficial possa saber ligeiramente acre.",
+      "sporePrint": "Branca. Os esporos são elipsoides, lisos, hialinos e inamiloides (amarelo-pálido no reagente de Melzer), medindo 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ectomicorrízico em solos húmidos, argilo-limosos e calcários em bosques de folhosas e mistos, orlas florestais, matagais e bermas relvadas ou musgosas, mais frequentemente sob faia (Fagus) e menos frequentemente sob carvalho (Quercus), carpa (Carpinus), espruce ou abeto. Frutifica isoladamente ou em grupos de junho a novembro na Grã-Bretanha e na Irlanda, de agosto ou setembro a novembro na Europa continental, e até ao início ou meio do inverno nas regiões costeiras amenas do oeste da América do Norte.",
+      "uses": "Comestível, embora seja geralmente considerado de escasso interesse culinário devido à sua mucilagem espessa e escorregadia e ao tamanho modesto; recomenda-se retirar a cutícula glutinosa do chapéu e do estipe antes de cozinhar. Em algumas partes da China, tem sido utilizado na fermentação láctica para preparar uma bebida fermentada de leite de iaque.",
+      "confusion": "Hygrophorus cossus associa-se tipicamente ao carvalho, desenvolve tons rosado-camurça pálidos no chapéu e nas lâminas, liberta um odor forte e pungente comparado às lagartas da traça-da-madeira ou ao topinambo, e não apresenta reação de cor com KOH na base do estipe. Hygrophorus discoxanthus frutifica em faiais semelhantes, torna-se castanho-alaranjado a castanho-ferrugem ao longo da margem do chapéu e na aresta das lâminas com a idade ou ao toque, e reage de amarelo-ocre a castanho-purpúreo com KOH em todo o corpo frutífero. Hygrophorus piceae apresenta um chapéu menos viscoso, um estipe seco a apenas ligeiramente viscoso, carece de odor distinto e cresce sob espruces a maiores altitudes. Hygrophorus hedrychii tem geralmente o centro do chapéu amarelo-ocre e associa-se à bétula. Hygrophorus gliocyclus é igualmente viscoso, mas tem chapéu cor de creme, estipe mais robusto e cresce sob pinheiros. Cuphophyllus virgineus cresce em prados em vez de bosques e tem chapéu seco, não glutinoso. Espécies brancas venenosas de Clitocybe, como Clitocybe rivulosa e Clitocybe dealbata, têm lâminas finas, cerradas e não cerosas e não possuem revestimento glutinoso, enquanto Zhuliangomyces illinitus tem lâminas livres, não cerosas, e uma zona anular glutinosa.",
+      "notes": "Vários ácidos gordos γ-oxocrotonate bioativos com atividade bactericida e fungicida foram isolados dos corpos frutíferos, incluindo (E)-4-oxohexadec-2-enoic acid, que apresenta atividade contra Phytophthora infestans. Os corpos frutíferos contêm também a ceramida higrofamida e constituem os primeiros corpos frutíferos fúngicos nos quais foram detetados os alcaloides β-carboline harmano e norharmano.",
+      "wikipedia": "https://pt.wikipedia.org/wiki/Hygrophorus_eburneus",
+      "sourceUrls": [
+        "https://pt.wikipedia.org/wiki/Hygrophorus_eburneus"
+      ]
+    },
+    "ro": {
+      "label": "burete melcesc",
+      "names": [],
+      "description": "Ciupercă forestieră ectomicorizică de talie medie care fructifică solitar sau în grupuri pe soluri umede, lutoase și calcaroase, sub fagi, stejari, carpeni și ocazional sub conifere. Răspândită pe scară largă în Europa, din Scandinavia până la Mediterana, și în întreaga Americă de Nord, apare și în nordul Africii și în Israel.",
+      "cap": "2–7 cm în diametru (ocazional până la 8 cm), convex, cu marginea răsfrântă spre interior și fin fibriloasă la exemplarele tinere, întinzându-se până devine larg convex sau aproape plat, uneori cu un mamelon central jos sau cu centrul ușor adâncit și marginea ridicată la maturitate. Suprafața este netedă, alb pur până la fildeșiu, ocazional slab gălbuie în centru, acoperită pe vreme umedă de un strat gros și alunecos de mucus incolor, iar la uscare devine mătăsoasă și lucioasă; rămâne albă prin uscare.",
+      "hymenium": "Lamele groase, ceroase, subdistanțate până la distanțate, larg adnate până la arcuat-decurente, moderat de late, mai late lângă picior și îngustate spre margine. Sunt alb pur, cu muchia netedă, devenind uneori slab gălbui sau gălbui-ocraceu pal cu vârsta ori la uscare. Bazidiile sunt tetrasporice, măsurând 42–52 × 6–8 µm; pleurocistidele și cheilocistidele lipsesc, iar cataramele sunt prezente.",
+      "stipe": "4–12 cm înălțime (ocazional de la 3 cm sau până la 15 cm) și 0,5–1,5 cm grosime (uneori mai subțire, până la 0,2 cm), cilindric până la subțiat spre baza adesea curbată, inițial plin cu țesut vatos, devenind gol cu vârsta. Alb pur și mătăsos sub un înveliș gros glutinos pe porțiunea inferioară, este uscat și fin floconos-granulos spre vârf, exsudând uneori picături limpezi pe vreme umedă și devenind slab cenușiu sau galben-ocru la bază cu vârsta. Hidroxidul de potasiu (KOH) colorează cuticula de la baza piciorului în galben-ocru până la galben-portocaliu.",
+      "flesh": "Moale, albă, groasă în centrul pălăriei și subțiindu-se spre margine, brunificându-se uneori ușor la baza piciorului cu vârsta. Mirosul este slab până la clar dulceag-aromatic, comparat uneori cu coaja de mandarină, cu zambila sau cu o aromă ușor acrișor-rășinoasă, iar gustul cărnii este blând, deși mucusul de la suprafață poate avea un gust ușor iute.",
+      "sporePrint": "Albă. Sporii sunt elipsoidali, netezi, hialini și inamiloizi (galben pal în reactivul Melzer), măsurând 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ectomicorizică pe soluri umede, lutoase și calcaroase în păduri de foioase și mixte, la liziera pădurilor, în tufișuri și pe margini ierboase sau acoperite cu mușchi, cel mai frecvent sub fag (Fagus) și mai rar sub stejar (Quercus), carpen (Carpinus), molid sau brad. Fructifică solitar sau în grupuri din iunie până în noiembrie în Marea Britanie și Irlanda, din august sau septembrie până în noiembrie în Europa continentală și până la începutul sau mijlocul iernii în regiunile de coastă blânde din vestul Americii de Nord.",
+      "uses": "Comestibilă, deși în general considerată de interes culinar redus din cauza mucusului gros și alunecos și a dimensiunii modeste; se recomandă îndepărtarea cuticulei glutinoase de pe pălărie și picior înainte de gătire. În unele părți ale Chinei, a fost folosită în fermentația lactică pentru prepararea unei băuturi fermentate din lapte de iac.",
+      "confusion": "Hygrophorus cossus se asociază de obicei cu stejarul, capătă nuanțe palide roz-gălbui pe pălărie și lamele, emană un miros puternic și pătrunzător comparat cu cel al omizilor sfredelitorului trunchiurilor sau cu topinamburul și nu prezintă nicio reacție de culoare cu KOH la baza piciorului. Hygrophorus discoxanthus fructifică în făgete similare, virează spre brun-portocaliu până la brun-ruginiu de-a lungul marginii pălăriei și pe muchia lamelelor cu vârsta sau la atingere și reacționează galben-ocru până la brun-purpuriu cu KOH pe întregul corp de fructificare. Hygrophorus piceae are pălăria mai puțin mucilaginoasă, piciorul uscat până la doar ușor vâscos, este lipsită de un miros distinct și crește sub molid la altitudini mai mari. Hygrophorus hedrychii are de obicei centrul pălăriei galben-ocru și se asociază cu mesteacănul. Hygrophorus gliocyclus este la fel de mucilaginoasă, dar are pălăria de culoare crem, piciorul mai robust și crește sub pin. Cuphophyllus virgineus crește în pajiști, nu în păduri, și are pălăria uscată, neglutinoasă. Speciile albe otrăvitoare din genul Clitocybe, precum Clitocybe rivulosa și Clitocybe dealbata, au lamele subțiri, dese, neceroase și lipsite de înveliș glutinos, în timp ce Zhuliangomyces illinitus are lamele libere, neceroase și o zonă inelară glutinoasă.",
+      "notes": "Din corpurile de fructificare au fost izolați mai mulți acizi grași bioactivi de tip γ-oxocrotonate cu activitate bactericidă și fungicidă, inclusiv (E)-4-oxohexadec-2-enoic acid, care prezintă activitate împotriva Phytophthora infestans. Corpurile de fructificare conțin, de asemenea, ceramida higrofamidă și reprezintă primele corpuri de fructificare fungice în care au fost detectați alcaloizii β-carboline harman și norharman.",
+      "wikipedia": "https://ro.wikipedia.org/wiki/Hygrophorus_eburneus",
+      "sourceUrls": [
+        "https://ro.wikipedia.org/wiki/Hygrophorus_eburneus"
+      ]
+    },
+    "ru": {
+      "label": "гигрофор желтовато-белый",
+      "names": [],
+      "description": "Среднего размера эктомикоризный лесной гриб, плодоносящий одиночно или группами на влажных, суглинистых и известковых почвах под буком, дубом, грабом и изредка под хвойными деревьями. Широко распространён по всей Европе от Скандинавии до Средиземноморья и по всей Северной Америке, встречается также в Северной Африке и Израиле.",
+      "cap": "Шляпка диаметром 2–7 см (иногда до 8 см), у молодых плодовых тел выпуклая с подвёрнутым, тонковолокнистым краем, позже раскрывается до широковыпуклой или почти плоской, в старости иногда с низким центральным бугорком или неглубоко вдавленным центром и приподнятым краем. Поверхность гладкая, чисто-белая до цвета слоновой кости, в центре иногда слегка желтоватая, во влажную погоду покрыта толстым, скользким слоем бесцветной слизи, а при подсыхании становится шелковистой и блестящей; при высушивании остаётся белой.",
+      "hymenium": "Пластинки толстые, восковидные, довольно редкие до редких, широко приросшие до дуговидно нисходящих, умеренно широкие, наиболее широкие у ножки и сужающиеся к краю. Они чисто-белые с ровным краем, с возрастом или при высушивании иногда приобретают слегка желтоватый или кремово-охристый оттенок. Базидии четырёхспоровые, размером 42–52 × 6–8 мкм; плевроцистиды и хейлоцистиды отсутствуют, пряжки имеются.",
+      "stipe": "Ножка высотой 4–12 см (иногда от 3 см или до 15 см) и толщиной 0,5–1,5 см (порой тоньше, до 0,2 см), цилиндрическая до сужающейся к часто изогнутому основанию, вначале выполненная ватообразной тканью, с возрастом полая. Под толстым слизистым слоем в нижней части она чисто-белая и шелковистая, у вершины сухая и мелко хлопьевидно-зернистая; во влажную погоду иногда выделяет прозрачные капли, а у основания с возрастом слегка сереет или становится желтовато-охристой. Гидроксид калия (KOH) окрашивает кожицу у основания ножки в жёлто-охристый до оранжево-жёлтого цвет.",
+      "flesh": "Мякоть мягкая, белая, толстая в центре шляпки и утончающаяся к краю, у основания ножки с возрастом иногда слегка буреет. Запах слабый до отчётливо сладковато-ароматного, иногда сравниваемый с кожурой мандарина, гиацинтом или лёгким кисловато-смолистым запахом, а вкус мякоти мягкий, хотя поверхностная слизь может иметь слегка едкий привкус.",
+      "sporePrint": "Споровый порошок белый. Споры эллипсоидные, гладкие, бесцветные и неамилоидные (бледно-жёлтые в реактиве Мельцера), размером 6–8(–9) × 3,5–5 мкм.",
+      "habitat": "Эктомикоризный гриб на влажных, суглинистых, известковых почвах в лиственных и смешанных лесах, на опушках, в зарослях кустарников и на травянистых или мшистых обочинах, чаще всего под буком (Fagus) и реже под дубом (Quercus), грабом (Carpinus), елью или пихтой. Плодоносит одиночно или группами с июня по ноябрь в Великобритании и Ирландии, с августа или сентября по ноябрь в континентальной Европе и до начала или середины зимы в мягких прибрежных районах запада Северной Америки.",
+      "uses": "Съедобный гриб, хотя обычно считается малопривлекательным в кулинарном отношении из-за толстого, скользкого слоя слизи и скромных размеров; перед приготовлением рекомендуется снимать слизистую кожицу со шляпки и ножки. В некоторых районах Китая используется в молочнокислом брожении для приготовления кисломолочного напитка из молока яка.",
+      "confusion": "Hygrophorus cossus обычно связан с дубом, приобретает бледно-розовато-охристые оттенки на шляпке и пластинках, издаёт сильный, резкий запах, сравниваемый с гусеницами древоточца пахучего или топинамбуром, и не даёт цветовой реакции с KOH у основания ножки. Hygrophorus discoxanthus плодоносит в сходных буковых местообитаниях, с возрастом или при надавливании буреет до коричневато-оранжевого или ржаво-коричневого по краю шляпки и краям пластинок и реагирует с KOH жёлто-охристым до пурпурно-коричневого окрашиванием по всему плодовому телу. Hygrophorus piceae имеет менее слизистую шляпку, сухую до лишь слегка клейкой ножку, лишён выраженного запаха и растёт с елью на больших высотах. Hygrophorus hedrychii обычно имеет жёлто-охристый центр шляпки и образует микоризу с берёзой. Hygrophorus gliocyclus столь же слизистый, но имеет кремовую шляпку, более толстую ножку и растёт под сосной. Cuphophyllus virgineus растёт на лугах, а не в лесах, и имеет сухую, неслизистую шляпку. Ядовитые белые виды рода Clitocybe, такие как Clitocybe rivulosa и Clitocybe dealbata, имеют тонкие, частые, невосковидные пластинки и лишены слизистого покрова, тогда как Zhuliangomyces illinitus имеет свободные, невосковидные пластинки и слизистую кольцевую зону.",
+      "notes": "Из плодовых тел выделено несколько биоактивных γ-оксокротонатных жирных кислот с бактерицидной и фунгицидной активностью, включая (E)-4-оксогексадек-2-еновую кислоту, проявляющую активность против Phytophthora infestans. Плодовые тела также содержат церамид гигрофамид и стали первыми плодовыми телами грибов, в которых были обнаружены β-карболиновые алкалоиды гарман и норгарман.",
+      "wikipedia": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B3%D1%80%D0%BE%D1%84%D0%BE%D1%80_%D0%B6%D0%B5%D0%BB%D1%82%D0%BE%D0%B2%D0%B0%D1%82%D0%BE-%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9",
+      "sourceUrls": [
+        "https://species.wikimedia.org/wiki/Hygrophorus_eburneus",
+        "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B3%D1%80%D0%BE%D1%84%D0%BE%D1%80_%D0%B6%D0%B5%D0%BB%D1%82%D0%BE%D0%B2%D0%B0%D1%82%D0%BE-%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9"
+      ]
+    },
+    "sk": {
+      "label": "šťavnačka slonovinová",
+      "names": [],
+      "description": "Stredne veľká ektomykorízna lesná huba, ktorá plodí jednotlivo alebo v skupinách na vlhkých, hlinitých a vápenatých pôdach pod bukmi, dubmi, hrabmi a zriedkavejšie pod ihličnanmi. Je široko rozšírená v celej Európe od Škandinávie po Stredomorie a v celej Severnej Amerike, vyskytuje sa aj v severnej Afrike a Izraeli.",
+      "cap": "Klobúk má priemer 2–7 cm (zriedkavo do 8 cm), za mladi je klenutý s podvinutým, jemne vláknitým okrajom, neskôr sa rozprestiera na široko klenutý až takmer plochý, v starobe niekedy s nízkym stredovým hrboľom alebo plytko preliačeným stredom a zdvihnutým okrajom. Povrch je hladký, čisto biely až slonovinový, v strede občas slabo žltkastý, za vlhka pokrytý hrubou, klzkou vrstvou bezfarebného slizu, za sucha hodvábny a lesklý; po vysušení zostáva biely.",
+      "hymenium": "Lupene sú hrubé, voskovité, pomerne riedke až riedke, široko pripojené až oblúkovito zbiehavé, stredne široké, najširšie pri hlúbiku a zužujúce sa smerom k okraju. Sú čisto biele s hladkým ostrím, v starobe alebo po vysušení niekedy nadobúdajú slabo žltkastý alebo krémovo okrový odtieň. Bazídiá sú štvorvýtrusné, veľké 42–52 × 6–8 µm; pleurocystidy a cheilocystidy chýbajú, pracky sú prítomné.",
+      "stipe": "Hlúbik je vysoký 4–12 cm (zriedkavo od 3 cm alebo do 15 cm) a hrubý 0,5–1,5 cm (niekedy užší, až 0,2 cm), valcovitý až smerom k často zakrivenej báze zúžený, spočiatku vyplnený vatovitou dužinou a v starobe dutý. Pod hrubou slizkou vrstvou v dolnej časti je čisto biely a hodvábny, pri vrchole je suchý a jemne vločkato-zrnitý, za vlhkého počasia niekedy roní číre kvapky a na báze v starobe slabo sivie alebo žlto-okrovie. Hydroxid draselný (KOH) sfarbuje pokožku na báze hlúbika na žlto-okrovú až oranžovožltú.",
+      "flesh": "Dužina je mäkká, biela, v strede klobúka hrubá a smerom k okraju sa stenčujúca, na báze hlúbika v starobe niekedy slabo hnednúca. Vôňa je slabá až výrazne sladkasto-aromatická, niekedy prirovnávaná k mandarínkovej kôre, hyacintu alebo k jemnému kyslasto-živicovému pachu, a chuť dužiny je mierna, hoci povrchový sliz môže chutiť mierne štipľavo.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú elipsoidné, hladké, bezfarebné a neamyloidné (v Melzerovom činidle svetložlté), merajú 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ektomykorízna huba rastúca na vlhkých, hlinitých, vápenatých pôdach v listnatých a zmiešaných lesoch, na okrajoch lesov, v krovinách a na trávnatých alebo machnatých okrajoch ciest, najčastejšie pod bukmi (Fagus) a menej často pod dubmi (Quercus), hrabmi (Carpinus), smrekmi alebo jedľami. Plodí jednotlivo alebo v skupinách od júna do novembra v Británii a Írsku, od augusta alebo septembra do novembra v kontinentálnej Európe a až do začiatku či polovice zimy v miernych pobrežných oblastiach západnej Severnej Ameriky.",
+      "uses": "Jedlá huba, hoci sa vo všeobecnosti považuje za kulinársky málo atraktívnu pre svoj hrubý, klzký sliz a neveľkú veľkosť; pred varením sa odporúča stiahnuť slizkú pokožku klobúka aj hlúbika. V niektorých častiach Číny sa používa pri mliečnom kvasení na prípravu fermentovaného nápoja z jačieho mlieka.",
+      "confusion": "Hygrophorus cossus sa typicky viaže na duby, na klobúku a lupenoch nadobúda svetloružovkasté až okrové odtiene, vydáva silný, štipľavý zápach prirovnávaný k húseniciam drevotoča obyčajného alebo topinamburu a na báze hlúbika nevykazuje žiadnu farebnú reakciu s KOH. Hygrophorus discoxanthus plodí na podobných bukových stanovištiach, v starobe alebo po otlačení sa na okraji klobúka a ostrí lupeňov sfarbuje do hnedooranžova až hrdzavohneda a s KOH reaguje žlto-okrovo až purpurovohnedo na celej plodnici. Hygrophorus piceae má menej slizký klobúk, suchý až len slabo lepkavý hlúbik, nemá výraznú vôňu a rastie so smrekom vo vyšších polohách. Hygrophorus hedrychii má zvyčajne žlto-okrový stred klobúka a viaže sa na brezu. Hygrophorus gliocyclus je rovnako slizký, ale má krémovo sfarbený klobúk, hrubší hlúbik a rastie s borovicou. Cuphophyllus virgineus rastie na trávnatých plochách namiesto lesov a má suchý, neslizký klobúk. Jedovaté biele druhy rodu Clitocybe, ako Clitocybe rivulosa a Clitocybe dealbata, majú tenké, husté, nevoskovité lupene a chýba im slizký povlak, zatiaľ čo Zhuliangomyces illinitus má voľné, nevoskovité lupene a slizkú prsteňovú zónu.",
+      "notes": "Z plodníc bolo izolovaných niekoľko bioaktívnych γ-oxokrotonátových mastných kyselín s baktericídnym a fungicídnym účinkom, vrátane kyseliny (E)-4-oxohexadek-2-énovej, ktorá vykazuje aktivitu proti Phytophthora infestans. Plodnice obsahujú aj ceramid hygrophamid a predstavujú prvé hubové plodnice, v ktorých boli zistené β-karbolínové alkaloidy harmán a norharmán.",
+      "sourceUrls": [
+        "https://www.gbif.org/species/9053531"
+      ]
+    },
+    "sl": {
+      "label": "bela polževka",
+      "names": [],
+      "description": "Srednje velika ektomikorizna gozdna goba, ki uspeva posamično ali v skupinah na vlažnih, ilovnatih in apnenčastih tleh pod bukvami, hrasti, gabri ter občasno pod iglavci. Široko je razširjena po vsej Evropi od Skandinavije do Sredozemlja in po vsej Severni Ameriki, pojavlja pa se tudi v severni Afriki in Izraelu.",
+      "cap": "Klobuk meri 2–7 cm v premeru (občasno do 8 cm), mlad je izbočen s podvihanim, drobno vlaknatim robom, kasneje se razpre v široko izbočenega do skoraj ravnega, v starosti včasih z nizko osrednjo grbico ali plitvo vdrto sredino in privzdignjenim robom. Površina je gladka, čisto bela do slonokoščena, na sredini občasno rahlo rumenkasta, v vlažnem vremenu prekrita z debelo, spolzko plastjo brezbarvne sluzi, v suhem pa svilnata in sijoča; pri sušenju ostane bela.",
+      "hymenium": "Lističi so debeli, voskasti, dokaj redki do redki, široko priraščeni do ločno poraščeni po betu, srednje široki, najširši pri betu in zoženi proti robu. So čisto beli z gladko ostrinko, v starosti ali po sušenju pa včasih dobijo rahlo rumenkast ali kremno okrast odtenek. Bazidiji so štiritrosni, veliki 42–52 × 6–8 µm; plevrocistide in heilocistide manjkajo, prisotne so zaponke.",
+      "stipe": "Bet je visok 4–12 cm (občasno od 3 cm ali do 15 cm) in debel 0,5–1,5 cm (včasih tanjši, do 0,2 cm), valjast do zožen proti pogosto ukrivljenemu dnišču, sprva poln z vatastim mesom, s starostjo pa votel. Pod debelo sluzasto oblogo v spodnjem delu je čisto bel in svilnat, pri vrhu pa suh in drobno kosmičasto-zrnat; v vlažnem vremenu včasih izloča prozorne kapljice, pri dnišču pa s starostjo rahlo posivi ali dobi rumenkasto okrast odtenek. Kalijev hidroksid (KOH) obarva kožico v dnišču beta rumeno-okrasto do oranžnorumeno.",
+      "flesh": "Meso je mehko, belo, na sredini klobuka debelo in proti robu tanjše, v dnišču beta pa s starostjo včasih rahlo porjavi. Vonj je šibek do izrazito sladkasto-aromatičen, včasih primerljiv z lupino mandarine, hijacinto ali blagim kiselkasto-smolnatim vonjem, okus mesa pa je mil, čeprav je lahko površinska sluz rahlo pekoča.",
+      "sporePrint": "Trosni prah je bel. Trosi so elipsoidni, gladki, brezbarvni in neamiloidni (bledo rumeni v Melzerjevem reagentu), veliki 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ektomikorizna goba na vlažnih, ilovnatih, apnenčastih tleh v listnatih in mešanih gozdovih, na gozdnih robovih, v grmovju ter na travnatih ali mahnatih obrobjih, najpogosteje pod bukvami (Fagus), redkeje pod hrasti (Quercus), gabri (Carpinus), smrekami ali jelkami. Uspeva posamično ali v skupinah od junija do novembra v Britaniji in na Irskem, od avgusta ali septembra do novembra v celinski Evropi ter vse do začetka ali sredine zime v milih obalnih predelih zahodne Severne Amerike.",
+      "uses": "Užitna goba, čeprav na splošno velja za kulinarično manj zanimivo zaradi debele, spolzke sluzi in skromne velikosti; pred kuhanjem je priporočljivo odstraniti sluzasto kožico s klobuka in beta. V nekaterih delih Kitajske jo uporabljajo pri mlečnokislinski fermentaciji za pripravo fermentiranega napitka iz jakovega mleka.",
+      "confusion": "Hygrophorus cossus se značilno veže na hrast, na klobuku in lističih razvije bledo rožnato-okraste odtenke, oddaja močan, oster vonj, ki spominja na gosenice vrbovega zavrtača ali topinambur, in v dnišču beta ne daje barvne reakcije s KOH. Hygrophorus discoxanthus uspeva v podobnih bukovih rastiščih, s starostjo ali ob dotiku porjavi rjavooranžno do rjasto rjavo ob robu klobuka in ostrinki lističev ter s KOH reagira rumeno-okrasto do škrlatno rjavo po celotnem trosnjaku. Hygrophorus piceae ima manj sluzast klobuk, suh do le rahlo lepljiv bet, nima izrazitega vonja in raste s smreko na višjih legah. Hygrophorus hedrychii ima običajno rumeno-okrasto sredino klobuka in uspeva pod brezo. Hygrophorus gliocyclus je prav tako sluzast, vendar ima kremast klobuk, čokatejši bet in raste pod borom. Cuphophyllus virgineus raste na travnikih namesto v gozdovih in ima suh, nesluzast klobuk. Strupene bele vrste rodu Clitocybe, kot sta Clitocybe rivulosa in Clitocybe dealbata, imajo tanke, goste, nevoskaste lističe in nimajo sluzaste obloge, medtem ko ima Zhuliangomyces illinitus proste, nevoskaste lističe in sluzast obročasti pas.",
+      "notes": "Iz trosnjakov je bilo izoliranih več bioaktivnih γ-oksokrotonatnih maščobnih kislin z baktericidnim in fungicidnim delovanjem, vključno s kislino (E)-4-oksoheksadek-2-enojsko, ki deluje proti Phytophthora infestans. Trosnjaki vsebujejo tudi ceramid higrofamid in predstavljajo prve glivne trosnjake, v katerih sta bila odkrita β-karbolinska alkaloida harman in norharman.",
+      "wikipedia": "https://sl.wikipedia.org/wiki/Bela_pol%C5%BEevka",
+      "sourceUrls": [
+        "https://sl.wikipedia.org/wiki/Bela_pol%C5%BEevka"
+      ]
+    },
+    "sr": {
+      "names": [],
+      "description": "Средње велика ектомикоризна шумска гљива која плодоноси појединачно или у групама на влажним, иловастим и кречњачким земљиштима испод букве, храста, граба и повремено испод четинара. Широко је распрострањена широм Европе од Скандинавије до Средоземља и по целој Северној Америци, а јавља се и у северној Африци и Израелу.",
+      "cap": "Шешир је пречника 2–7 цм (повремено до 8 цм), у младости испупчен са подвијеним, фино влакнастим рубом, затим се шири у широко испупчен или готово раван, у старости понекад са ниским средишњим испупчењем или плитко удубљеним средиштем и уздигнутим рубом. Површина је глатка, чисто бела до боје слоноваче, у средишту повремено благо жућкаста, по влажном времену прекривена дебелим, клизавим слојем безбојне слузи, а по сувом свиленкаста и сјајна; при сушењу остаје бела.",
+      "hymenium": "Листићи су дебели, воштани, прилично ретки до ретки, широко прирасли до лучно силазни низ дршку, умерено широки, најшири уз дршку и сужени према рубу. Чисто су бели са глатким оштрицама, а у старости или при сушењу понекад попримају благо жућкасту или кремасто окер нијансу. Базидије су четвороспорне, величине 42–52 × 6–8 µm; плеуроцистиде и хеилоцистиде недостају, а копче су присутне.",
+      "stipe": "Дршка је висока 4–12 цм (повремено од 3 цм или до 15 цм) и дебела 0,5–1,5 цм (понекад тања, до 0,2 цм), ваљкаста до сужена према често закривљеној основи, у почетку испуњена памучастим месом, а са старошћу шупља. Испод дебелог слузавог слоја у доњем делу чисто је бела и свиленкаста, при врху је сува и фино пахуљасто-зрнаста, по влажном времену понекад лучи бистре капљице, а при основи са старошћу постаје благо сивкаста или жућкасто-окер. Калијум-хидроксид (KOH) боји кожицу на основи дршке жуто-окер до наранџастожуто.",
+      "flesh": "Месо је меко, бело, дебело у средишту шешира и тање према рубу, при основи дршке у старости понекад благо посмеђи. Мирис је слаб до изразито слаткасто-ароматичан, понекад упоредив са кором мандарине, зумбулом или благим киселкасто-смоластим мирисом, а укус меса је благ, иако површинска слуз може имати благо љуткаст укус.",
+      "sporePrint": "Отисак спора је бео. Споре су елипсоидне, глатке, безбојне и неамилоидне (бледожуте у Мелцеровом реагенсу), величине 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ектомикоризна гљива на влажним, иловастим, кречњачким земљиштима у листопадним и мешовитим шумама, на рубовима шума, у шикарама и на травнатим или маховином обраслим ивицама, најчешће испод букве (Fagus), а ређе испод храста (Quercus), граба (Carpinus), смрче или јеле. Плодоноси појединачно или у групама од јуна до новембра у Британији и Ирској, од августа или септембра до новембра у континенталној Европи и све до почетка или средине зиме у благим приобалним подручјима западне Северне Америке.",
+      "uses": "Јестива гљива, иако се уопштено сматра кулинарски мало привлачном због дебелог, клизавог слоја слузи и скромне величине; пре кувања препоручује се уклањање слузаве кожице са шешира и дршке. У неким деловима Кине користи се у млечнокиселинској ферментацији за припрему ферментисаног напитка од јаковог млека.",
+      "confusion": "Hygrophorus cossus типично расте уз храст, развија бледоружичасто-окер нијансе на шеширу и листићима, одаје јак, оштар мирис упоредив са гусеницама врботоча или чичоком и не показује реакцију боје са KOH на основи дршке. Hygrophorus discoxanthus плодоноси на сличним буковим стаништима, са старошћу или на додир мења боју у смеђенаранџасту до рђастосмеђу дуж руба шешира и оштрица листића и са KOH реагује жуто-окер до пурпурносмеђе на целом плодном телу. Hygrophorus piceae има мање слузав шешир, суву до само благо лепљиву дршку, нема изражен мирис и расте уз смрчу на вишим надморским висинама. Hygrophorus hedrychii обично има жуто-окер средиште шешира и расте уз брезу. Hygrophorus gliocyclus је подједнако слузав, али има кремаст шешир, здепастију дршку и расте уз бор. Cuphophyllus virgineus расте на травњацима уместо у шумама и има сув, неслузав шешир. Отровне беле врсте рода Clitocybe, попут Clitocybe rivulosa и Clitocybe dealbata, имају танке, густе, невоштане листиће и немају слузави слој, док Zhuliangomyces illinitus има слободне, невоштане листиће и слузаву прстенасту зону.",
+      "notes": "Из плодних тела изоловано је неколико биоактивних γ-оксокротонатних масних киселина са бактерицидним и фунгицидним дејством, укључујући (E)-4-оксохексадек-2-енску киселину, која показује активност против Phytophthora infestans. Плодна тела такође садрже церамид хигрофамид и представљају прва плодна тела гљива у којима су откривени β-карболински алкалоиди харман и норхарман.",
+      "sourceUrls": []
+    },
+    "sv": {
+      "label": "elfenbensvaxskivling",
+      "names": [
+        "elfenbensvaxing"
+      ],
+      "description": "En medelstor, ektomykorrhizabildande skogssvamp som bildar fruktkroppar enstaka eller i grupper på fuktig, lerig och kalkrik mark under bok, ek, avenbok och ibland barrträd. Den är vida spridd i hela Europa från Skandinavien till Medelhavsområdet samt i Nordamerika och förekommer även i Nordafrika och Israel.",
+      "cap": "2–7 cm bred (ibland upp till 8 cm), som ung välvd med inrullad, fint trådig kant, senare brett välvd till nästan plan, hos äldre exemplar ibland med låg mittpuckel eller grunt nedsänkt mitt och uppböjd kant. Ytan är slät, rent vit till elfenbensvit, ibland svagt gulaktig i mitten, täckt av ett tjockt, halt lager färglöst slem i fuktigt väder och silkesglänsande i torrt tillstånd; den förblir vit vid torkning.",
+      "hymenium": "Tjocka, vaxartade, glesa till mycket glesa skivor som är brett vidväxta till bågigt nedlöpande, måttligt breda, bredast nära foten och avsmalnande mot kanten. De är rent vita med släta eggar och blir ibland svagt gulaktiga eller sämskskinnsfärgade med åldern eller vid torkning. Basidierna är fyrsporiga och mäter 42–52 × 6–8 µm; pleurocystider och cheilocystider saknas, och söljor finns.",
+      "stipe": "4–12 cm hög (ibland från 3 cm eller upp till 15 cm) och 0,5–1,5 cm tjock (ibland smalare ned till 0,2 cm), cylindrisk till avsmalnande mot den ofta böjda basen, först fylld med bomullsartad vävnad och ihålig med åldern. Rent vit och silkeslen under ett tjockt slemmigt överdrag på den nedre delen, torr och fint flockigt-kornig nära toppen, i fuktigt väder ibland med klara droppar och hos äldre exemplar svagt gråaktig eller gulockra vid basen. Kaliumhydroxid (KOH) färgar huden vid fotbasen gulockra till orangegul.",
+      "flesh": "Mjukt, vitt, tjockt i hattens mitt och tunnare mot kanten, ibland lätt brunaktigt vid fotbasen med åldern. Doften är svag till tydligt sötaktigt aromatisk, ibland jämförd med mandarinskal, hyacint eller en mild syrligt-hartsartad doft, och smaken i köttet är mild, även om ytslemmet kan smaka svagt skarpt.",
+      "sporePrint": "Vitt. Sporerna är ellipsoida, släta, hyalina och inamyloida (blekgula i Melzers reagens) och mäter 6–8(–9) × 3,5–5 µm.",
+      "habitat": "Ektomykorrhizabildande på fuktig, lerig, kalkrik mark i löv- och blandskogar, skogsbryn, snår samt gräs- eller mossbevuxna vägkanter, oftast under bok (Fagus) och mer sällan under ek (Quercus), avenbok (Carpinus), gran eller ädelgran. Den fruktificerar enstaka eller i grupper från juni till november i Storbritannien och Irland, från augusti eller september till november på den europeiska kontinenten samt in i tidig till mellersta vinter i milda kusttrakter i västra Nordamerika.",
+      "uses": "Ätlig, men anses i allmänhet ha litet kulinariskt värde på grund av det tjocka, hala slemmet och den blygsamma storleken; det rekommenderas att dra av den slemmiga hatt- och fothuden före tillagning. I delar av Kina har den använts vid mjölksyrning för att framställa en fermenterad dryck av jakmjölk.",
+      "confusion": "Hygrophorus cossus är typiskt knuten till ek, får blekt rosabeige toner på hatt och skivor, avger en stark, stickande lukt som jämförs med larver av större träfjäril eller jordärtskocka och ger ingen färgreaktion med KOH vid fotbasen. Hygrophorus discoxanthus växer i liknande bokskogar, mörknar till brunorange eller rostbrunt längs hattkanten och skiveggarna med åldern eller vid beröring och reagerar gulockra till purpurbrunt med KOH på hela fruktkroppen. Hygrophorus piceae har en mindre slemmig hatt, torr till endast svagt klibbig fot, saknar tydlig lukt och växer med gran på högre höjd. Hygrophorus hedrychii har vanligen en gulockra hattmitt och växer med björk. Hygrophorus gliocyclus är lika slemmig men har gräddfärgad hatt, kraftigare fot och växer med tall. Cuphophyllus virgineus växer på gräsmarker i stället för i skog och har en torr, icke-slemmig hatt. Giftiga vita Clitocybe-arter som Clitocybe rivulosa och Clitocybe dealbata har tunna, tätt ställda, icke-vaxartade skivor och saknar slemmigt överdrag, medan Zhuliangomyces illinitus har fria, icke-vaxartade skivor och en slemmig ringzon.",
+      "notes": "Flera bioaktiva γ-oxocrotonate-fettsyror med baktericid och fungicid aktivitet har isolerats från fruktkropparna, däribland (E)-4-oxohexadec-2-enoic acid, som visar aktivitet mot Phytophthora infestans. Fruktkropparna innehåller även ceramiden hygrophamid och utgör de första svampfruktkropparna där β-carboline-alkaloiderna harman och norharman påvisades.",
+      "wikipedia": "https://sv.wikipedia.org/wiki/Elfenbensvaxskivling",
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Elfenbensvaxskivling",
+        "https://www.gbif.org/species/9053531"
+      ]
+    },
+    "tr": {
+      "names": [],
+      "description": "Kayın, meşe, gürgen ve zaman zaman iğne yapraklı ağaçların altında, nemli, tınlı ve kireçli topraklarda tek tek ya da gruplar hâlinde meyve veren orta boylu, ektomikorizal bir orman mantarıdır. İskandinavya'dan Akdeniz'e kadar Avrupa genelinde ve Kuzey Amerika'nın tamamında yaygın olarak bulunur; Kuzey Afrika ve İsrail'de de görülür.",
+      "cap": "2–7 cm çapındadır (zaman zaman 8 cm'ye kadar), gençken içe kıvrık ve ince lifli kenarlı dışbükey şekildedir, geliştikçe genişçe dışbükey veya neredeyse düz bir hâl alır; yaşlandıkça bazen alçak bir merkez tümseği veya sığ çökük bir merkez ve yukarı kıvrık bir kenar gösterir. Yüzeyi pürüzsüz, saf beyazdan fildişi rengine kadar değişir, merkezde zaman zaman hafifçe sarımsıdır; nemli havada kalın, kaygan ve renksiz bir sümüksü tabaka ile kaplıdır, kuruduğunda ipeksi ve parlak bir görünüm alır ve kuruyunca da beyaz kalır.",
+      "hymenium": "Kalın, mumsu, orta aralıktan seyrek aralığa kadar dizilen lameller genişçe bağlıdan yay şeklinde inen yapıdadır; orta genişlikte olup sapa yakın kısımda en geniştir ve kenara doğru daralır. Pürüzsüz kenarlı ve saf beyazdır, yaşlandıkça veya kurutulduğunda bazen hafifçe sarımsı ya da açık devetüyü rengine döner. Bazidiyumlar dört sporlu olup 42–52 × 6–8 µm ölçülerindedir; plörosistitler ve keylosistitler yoktur, kanca bağlantıları mevcuttur.",
+      "stipe": "4–12 cm boyunda (zaman zaman 3 cm'den başlayıp 15 cm'ye kadar) ve 0,5–1,5 cm kalınlığındadır (bazen 0,2 cm'ye kadar incelebilir), silindirik veya çoğunlukla kıvrık olan tabana doğru incelen yapıdadır; başlangıçta pamuksu dokuyla doludur ve yaşlandıkça içi boşalır. Alt kısmındaki kalın yapışkan kaplamanın altında saf beyaz ve ipeksidir, tepeye yakın kısmı kuru ve ince pulcuklu-taneciklidir; nemli havada bazen berrak damlacıklar çıkarır ve yaşlandıkça tabanda hafifçe grimsi ya da sarımsı okra rengine döner. Potasyum hidroksit (KOH), sap tabanındaki kabuğu sarımsı okradan turuncu-sarıya çevirir.",
+      "flesh": "Yumuşak, beyaz, şapka merkezinde kalın ve kenara doğru incelen yapıdadır, yaşlandıkça sap tabanında bazen hafifçe kahverengileşir. Kokusu zayıftan belirgin tatlımsı-aromatik kokuya kadar değişir, bazen mandalina kabuğuna, sümbüle veya hafif ekşimsi-reçineli bir kokuya benzetilir; etli kısmın tadı yumuşaktır, ancak yüzeydeki sümüksü tabaka hafifçe yakıcı bir tat verebilir.",
+      "sporePrint": "Beyaz. Sporlar elipsoit, pürüzsüz, hiyalin ve inamiloiddir (Melzer reaktifinde soluk sarı), 6–8(–9) × 3,5–5 µm ölçülerindedir.",
+      "habitat": "Yaprak döken ve karışık ormanlarda, orman kenarlarında, çalılıklarda ve çimenli ya da yosunlu yol kenarlarında nemli, tınlı, kireçli topraklarda ektomikorizal olarak yetişir; en sık kayın (Fagus), daha seyrek olarak meşe (Quercus), gürgen (Carpinus), ladin veya göknar altında görülür. Britanya ve İrlanda'da hazirandan kasıma, kıta Avrupası'nda ağustos veya eylülden kasıma, Kuzey Amerika'nın batısındaki ılıman kıyı bölgelerinde ise kış başı ile kış ortasına kadar tek tek veya gruplar hâlinde meyve verir.",
+      "uses": "Yenilebilir olmakla birlikte kalın, kaygan sümüksü yapısı ve mütevazı boyutu nedeniyle genellikle mutfak değeri düşük kabul edilir; pişirmeden önce şapka ve saptaki yapışkan kabuğun soyulması önerilir. Çin'in bazı bölgelerinde, fermente yak sütü içeceği hazırlamak için laktik asit fermantasyonunda kullanılmıştır.",
+      "confusion": "Hygrophorus cossus tipik olarak meşe ile ilişkilidir, şapka ve lamellerde soluk pembemsi-devetüyü tonları geliştirir, ağaç kurdu tırtıllarına veya yer elmasına benzetilen güçlü, keskin bir koku yayar ve sap tabanında KOH ile renk tepkimesi vermez. Hygrophorus discoxanthus benzer kayın yaşam alanlarında meyve verir, yaşlandıkça veya zedelendiğinde şapka kenarı ve lamel kenarları boyunca kahverengimsi-turuncudan pas kahverengisine döner ve tüm meyve gövdesinde KOH ile sarımsı okradan morumsu-kahverengiye renk değişimi gösterir. Hygrophorus piceae daha az sümüksü bir şapkaya, kuru ya da yalnızca hafif yapışkan bir sapa sahiptir, belirgin bir kokusu yoktur ve daha yüksek rakımlarda ladin altında yetişir. Hygrophorus hedrychii genellikle sarımsı okra bir şapka merkezine sahiptir ve huş ile ilişkilidir. Hygrophorus gliocyclus aynı derecede sümüksüdür ancak krem rengi bir şapkası ve daha kalın bir sapı vardır ve çam altında yetişir. Cuphophyllus virgineus ormanlar yerine çayırlarda yetişir ve kuru, yapışkan olmayan bir şapkaya sahiptir. Clitocybe rivulosa ve Clitocybe dealbata gibi zehirli beyaz Clitocybe türlerinin ince, sık, mumsu olmayan lamelleri vardır ve yapışkan kaplamadan yoksundurlar; Zhuliangomyces illinitus ise serbest, mumsu olmayan lamellere ve yapışkan bir halka bölgesine sahiptir.",
+      "notes": "Meyve gövdelerinden, Phytophthora infestans'a karşı etkinlik gösteren (E)-4-oxohexadec-2-enoic acid dâhil olmak üzere bakterisit ve fungisit etkili çeşitli biyoaktif γ-oxocrotonate yağ asitleri izole edilmiştir. Meyve gövdeleri ayrıca higrofamid seramidini içerir ve harman ile norharman β-carboline alkaloidlerinin tespit edildiği ilk mantar meyve gövdeleridir.",
+      "sourceUrls": []
+    },
+    "uk": {
+      "label": "гігрофор жовтувато-білий",
+      "names": [
+        "мокриця жовтувато-біла"
+      ],
+      "description": "Середнього розміру ектомікоризний лісовий гриб, що плодоносить поодинці або групами на вологих, суглинкових і вапнякових ґрунтах під буком, дубом, грабом та зрідка під хвойними деревами. Широко поширений по всій Європі від Скандинавії до Середземномор'я та по всій Північній Америці, трапляється також у Північній Африці та Ізраїлі.",
+      "cap": "Шапинка діаметром 2–7 см (іноді до 8 см), у молодих плодових тіл опукла із загнутим, тонковолокнистим краєм, пізніше розкривається до широкоопуклої або майже пласкої, у старості інколи з низьким центральним горбиком або неглибоко ввігнутим центром і піднятим краєм. Поверхня гладенька, чисто-біла до кольору слонової кістки, у центрі іноді злегка жовтувата, у вологу погоду вкрита товстим, слизьким шаром безбарвного слизу, а при підсиханні стає шовковистою і блискучою; при висушуванні залишається білою.",
+      "hymenium": "Пластинки товсті, воскоподібні, досить рідкі до рідких, широко прирослі до дугоподібно збіжних, помірно широкі, найширші біля ніжки й звужуються до краю. Вони чисто-білі з рівним краєм, із віком або при висушуванні іноді набувають злегка жовтуватого чи кремово-вохристого відтінку. Базидії чотириспорові, розміром 42–52 × 6–8 мкм; плевроцистиди і хейлоцистиди відсутні, пряжки наявні.",
+      "stipe": "Ніжка заввишки 4–12 см (іноді від 3 см або до 15 см) і завтовшки 0,5–1,5 см (подекуди тонша, до 0,2 см), циліндрична до звуженої до часто вигнутої основи, спочатку виповнена ватоподібною тканиною, із віком порожниста. Під товстим слизистим шаром у нижній частині вона чисто-біла й шовковиста, біля верхівки суха і дрібно пластівчасто-зерниста; у вологу погоду іноді виділяє прозорі краплі, а біля основи з віком злегка сіріє або стає жовтувато-вохристою. Гідроксид калію (KOH) забарвлює шкірку біля основи ніжки в жовто-вохристий до оранжево-жовтого колір.",
+      "flesh": "М'якуш м'який, білий, товстий у центрі шапинки й тоншає до краю, біля основи ніжки з віком іноді злегка буріє. Запах слабкий до виразно солодкувато-ароматного, іноді порівнюваний зі шкіркою мандарина, гіацинтом або легким кислувато-смолистим запахом, а смак м'якуша м'який, хоча поверхневий слиз може мати злегка їдкий присмак.",
+      "sporePrint": "Споровий порошок білий. Спори еліпсоїдні, гладенькі, безбарвні та неамілоїдні (блідо-жовті в реактиві Мельцера), розміром 6–8(–9) × 3,5–5 мкм.",
+      "habitat": "Ектомікоризний гриб на вологих, суглинкових, вапнякових ґрунтах у листяних і мішаних лісах, на узліссях, у чагарниках і на трав'янистих або моховитих узбіччях, найчастіше під буком (Fagus) і рідше під дубом (Quercus), грабом (Carpinus), ялиною або ялицею. Плодоносить поодинці або групами з червня по листопад у Великій Британії та Ірландії, із серпня або вересня по листопад у континентальній Європі та до початку або середини зими в м'яких прибережних районах заходу Північної Америки.",
+      "uses": "Їстівний гриб, хоча зазвичай вважається малопривабливим у кулінарному сенсі через товстий, слизький шар слизу та скромні розміри; перед приготуванням рекомендується знімати слизисту шкірку із шапинки й ніжки. У деяких регіонах Китаю його використовують у молочнокислому бродінні для приготування ферментованого напою з молока яка.",
+      "confusion": "Hygrophorus cossus зазвичай пов'язаний із дубом, набуває блідо-рожевувато-вохристих відтінків на шапинці й пластинках, видає сильний, різкий запах, порівнюваний із гусеницями червиці пахучої або топінамбуром, і не дає кольорової реакції з KOH біля основи ніжки. Hygrophorus discoxanthus плодоносить у подібних букових місцезростаннях, із віком або при натисканні буріє до коричнево-оранжевого чи іржаво-коричневого по краю шапинки й краях пластинок та реагує з KOH жовто-вохристим до пурпурово-коричневого забарвленням по всьому плодовому тілу. Hygrophorus piceae має менш слизисту шапинку, суху до лише злегка клейкої ніжку, позбавлений виразного запаху та росте з ялиною на більших висотах. Hygrophorus hedrychii зазвичай має жовто-вохристий центр шапинки й утворює мікоризу з березою. Hygrophorus gliocyclus такий самий слизистий, але має кремову шапинку, товстішу ніжку й росте під сосною. Cuphophyllus virgineus росте на луках, а не в лісах, і має суху, неслизисту шапинку. Отруйні білі види роду Clitocybe, такі як Clitocybe rivulosa і Clitocybe dealbata, мають тонкі, густі, невоскоподібні пластинки й позбавлені слизистого покриву, тоді як Zhuliangomyces illinitus має вільні, невоскоподібні пластинки та слизисту кільцеву зону.",
+      "notes": "Із плодових тіл виділено кілька біоактивних γ-оксокротонатних жирних кислот із бактерицидною та фунгіцидною активністю, зокрема (E)-4-оксогексадек-2-енову кислоту, що виявляє активність проти Phytophthora infestans. Плодові тіла також містять церамід гігрофамід і стали першими плодовими тілами грибів, у яких було виявлено β-карболінові алкалоїди гарман і норгарман.",
+      "wikipedia": "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%B3%D1%80%D0%BE%D1%84%D0%BE%D1%80_%D0%B6%D0%BE%D0%B2%D1%82%D1%83%D0%B2%D0%B0%D1%82%D0%BE-%D0%B1%D1%96%D0%BB%D0%B8%D0%B9",
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%B3%D1%80%D0%BE%D1%84%D0%BE%D1%80_%D0%B6%D0%BE%D0%B2%D1%82%D1%83%D0%B2%D0%B0%D1%82%D0%BE-%D0%B1%D1%96%D0%BB%D0%B8%D0%B9"
+      ]
+    },
+    "zh": {
+      "label": "象牙白蠟傘",
+      "names": [],
+      "description": "一種中等大小的外生菌根林地菇類，單生或群生於水青岡、櫟樹、鵝耳櫪及偶爾見於針葉樹下潮濕、壤質且富含石灰質的土壤上。廣泛分布於從斯堪地那維亞至地中海的歐洲各地以及整個北美洲，也見於北非與以色列。",
+      "cap": "菌蓋直徑2–7 cm（偶爾可達8 cm），幼時呈凸圓形，邊緣內捲並具細微纖維狀毛，隨成熟漸展開為寬凸形或近扁平，老熟時中央有時具低矮鈍突起或淺凹陷，且邊緣上翹。表面平滑，純白色至象牙色，中央偶爾略帶淡黃色；潮濕時覆有一層厚而滑溜的無色黏液，乾燥後呈絲狀且具光澤，乾燥時仍保持白色。",
+      "hymenium": "菌褶厚實、具蠟質、近疏至稀疏，寬直生至弧狀延生，中等寬度，近菌柄處最寬並向邊緣漸窄。菌褶純白色，褶緣平滑，老熟或乾燥時有時略帶淡黃色或淺黃褐色。擔子具4個孢子，大小為42–52 × 6–8 µm；無側囊狀體及緣囊狀體，具扣子體。",
+      "stipe": "菌柄高4–12 cm（偶爾低至3 cm或高達15 cm）、粗0.5–1.5 cm（有時細至0.2 cm），呈圓柱形並向常彎曲的基部漸細，初時內部填充棉絮狀組織，老熟後中空。下部覆有厚黏液層，其下呈純白色且具絲狀光澤；頂部附近乾燥並具細微絮狀顆粒，潮濕天氣時有時會滲出透明液滴，老熟時基部略呈淡灰色或黃赭色。氫氧化鉀（KOH）會使菌柄基部表皮變為黃赭色至橙黃色。",
+      "flesh": "菌肉柔軟、白色，菌蓋中央較厚並向邊緣漸薄，老熟時菌柄基部有時略微褐變。氣味微弱至明顯帶甜香芳香，有時被比作橘皮、風信子或溫和的酸樹脂氣味；菌肉味道溫和，不過表面的黏液嚐起來可能略帶辛辣味。",
+      "sporePrint": "白色。孢子呈橢圓形、平滑、無色透明且非類澱粉質（在梅爾澤試劑中呈淡黃色），大小為6–8(–9) × 3.5–5 µm。",
+      "habitat": "為外生菌根真菌，生長於落葉林、混交林、林緣、灌叢及長草或覆苔路緣潮濕、壤質的石灰質土壤上，最常見於水青岡屬（Fagus）樹下，較少見於櫟屬（Quercus）、鵝耳櫪屬（Carpinus）、雲杉或冷杉下。在英國與愛爾蘭於6月至11月單生或群生，在歐洲大陸於8月或9月至11月出菇，而在北美洲西部氣候溫和的沿海地區則可持續至初冬至仲冬。",
+      "uses": "可食，但由於表面覆有厚而滑溜的黏液且個頭不大，一般認為烹飪價值有限；烹調前建議先去除菌蓋與菌柄上的黏液表皮。在中國部分地區，曾被用於乳酸發酵，以製作犛牛奶發酵飲品。",
+      "confusion": "Hygrophorus cossus通常與櫟樹共生，菌蓋與菌褶會呈現淡粉黃褐色調，散發類似木蠹蛾幼蟲或菊芋的強烈刺鼻氣味，且菌柄基部遇KOH不產生顯色反應。Hygrophorus discoxanthus生長於類似的水青岡林地，但老熟或擦傷時菌蓋邊緣與菌褶邊緣會轉為褐橙色至鏽褐色，且整個子實體遇KOH均呈黃赭色至紫褐色反應。Hygrophorus piceae菌蓋黏滑度較低，菌柄乾燥至僅微黏，缺乏明顯氣味，並與雲杉共生於較高海拔處。Hygrophorus hedrychii菌蓋中央通常呈黃赭色，並與樺木共生。Hygrophorus gliocyclus同樣高度黏滑，但菌蓋呈奶油色、菌柄較粗壯，且與松樹共生。Cuphophyllus virgineus生長於草地而非林地，且菌蓋乾燥不具黏液。有毒的白色Clitocybe屬種類如Clitocybe rivulosa與Clitocybe dealbata菌褶薄而密集、非蠟質且無黏液覆蓋；而Zhuliangomyces illinitus則具有離生、非蠟質的菌褶及黏液狀菌環帶。",
+      "notes": "已從子實體中分離出多種具殺菌與抗真菌活性的生物活性γ-oxocrotonate脂肪酸，其中包括對Phytophthora infestans具有活性的(E)-4-oxohexadec-2-enoic acid。子實體還含有神經醯胺hygrophamide，也是首次檢測出β-carboline生物鹼harmane與norharmane的真菌子實體。",
+      "sourceUrls": [
+        "https://www.gbif.org/species/9053531"
+      ]
+    },
+    "zh-hans": {
+      "label": "象牙白蜡伞",
+      "names": [],
+      "description": "一种中等大小的外生菌根林地蘑菇，单生或群生于水青冈、栎树、鹅耳枥及偶尔见于针叶树下潮湿、壤质且富含石灰质的土壤上。广泛分布于从斯堪的纳维亚至地中海的欧洲各地以及整个北美洲，也见于北非和以色列。",
+      "cap": "菌盖直径2–7 cm（偶尔可达8 cm），幼时呈凸圆形，边缘内卷并具细微纤维状毛，随成熟渐展开为宽凸形或近扁平，老熟时中央有时具低矮钝突起或浅凹陷，且边缘上翘。表面平滑，纯白色至象牙色，中央偶尔略带淡黄色；潮湿时覆有一层厚而滑溜的无色黏液，干燥后呈丝状且具光泽，干燥时仍保持白色。",
+      "hymenium": "菌褶厚实、具蜡质、近疏至稀疏，宽直生至弧状延生，中等宽度，近菌柄处最宽并向边缘渐窄。菌褶纯白色，褶缘平滑，老熟或干燥时有时略带淡黄色或浅黄褐色。担子具4个孢子，大小为42–52 × 6–8 µm；无侧囊状体及缘囊状体，具锁状联合。",
+      "stipe": "菌柄高4–12 cm（偶尔低至3 cm或高达15 cm）、粗0.5–1.5 cm（有时细至0.2 cm），呈圆柱形并向常弯曲的基部渐细，初时内部填充棉絮状组织，老熟后中空。下部覆有厚黏液层，其下呈纯白色且具丝状光泽；顶部附近干燥并具细微絮状颗粒，潮湿天气时有时会渗出透明液滴，老熟时基部略呈淡灰色或黄赭色。氢氧化钾（KOH）会使菌柄基部表皮变为黄赭色至橙黄色。",
+      "flesh": "菌肉柔软、白色，菌盖中央较厚并向边缘渐薄，老熟时菌柄基部有时略微褐变。气味微弱至明显带甜香芳香，有时被比作橘皮、风信子或温和的酸树脂气味；菌肉味道温和，不过表面的黏液尝起来可能略带辛辣味。",
+      "sporePrint": "白色。孢子呈椭圆形、平滑、无色透明且非淀粉质（在梅尔泽试剂中呈淡黄色），大小为6–8(–9) × 3.5–5 µm。",
+      "habitat": "为外生菌根真菌，生长于落叶林、混交林、林缘、灌丛及长草或覆苔路缘潮湿、壤质的石灰质土壤上，最常见于水青冈属（Fagus）树下，较少见于栎属（Quercus）、鹅耳枥属（Carpinus）、云杉或冷杉下。在英国和爱尔兰于6月至11月单生或群生，在欧洲大陆于8月或9月至11月出菇，而在北美洲西部气候温和的沿海地区则可持续至初冬至仲冬。",
+      "uses": "可食，但由于表面覆有厚而滑溜的黏液且个头不大，一般认为烹饪价值有限；烹调前建议先去除菌盖和菌柄上的黏液表皮。在中国部分地区，曾被用于乳酸发酵，以制作牦牛奶发酵饮品。",
+      "confusion": "Hygrophorus cossus通常与栎树共生，菌盖和菌褶会呈现淡粉黄褐色调，散发类似木蠹蛾幼虫或菊芋的强烈刺鼻气味，且菌柄基部遇KOH不产生显色反应。Hygrophorus discoxanthus生长于类似的水青冈林地，但老熟或擦伤时菌盖边缘和菌褶边缘会转为褐橙色至锈褐色，且整个子实体遇KOH均呈黄赭色至紫褐色反应。Hygrophorus piceae菌盖黏滑度较低，菌柄干燥至仅微黏，缺乏明显气味，并与云杉共生于较高海拔处。Hygrophorus hedrychii菌盖中央通常呈黄赭色，并与桦木共生。Hygrophorus gliocyclus同样高度黏滑，但菌盖呈奶油色、菌柄较粗壮，且与松树共生。Cuphophyllus virgineus生长于草地而非林地，且菌盖干燥不具黏液。有毒的白色Clitocybe属种类如Clitocybe rivulosa和Clitocybe dealbata菌褶薄而密集、非蜡质且无黏液覆盖；而Zhuliangomyces illinitus则具有离生、非蜡质的菌褶及黏液状菌环带。",
+      "notes": "已从子实体中分离出多种具杀菌和抗真菌活性的生物活性γ-oxocrotonate脂肪酸，其中包括对Phytophthora infestans具有活性的(E)-4-oxohexadec-2-enoic acid。子实体还含有神经酰胺hygrophamide，也是首次检测出β-carboline生物碱harmane和norharmane的真菌子实体。",
+      "sourceUrls": [
+        "https://www.gbif.org/species/9053531"
+      ]
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus eburneus",
+      "author": "Bull.",
+      "year": 1783,
+      "rank": "species",
+      "type": "basionym",
+      "if": 202582
+    },
+    {
+      "name": "Gymnopus eburneus",
+      "author": "(Bull.) Gray",
+      "year": 1821,
+      "rank": "species",
+      "type": "synonym",
+      "if": 456907
+    },
+    {
+      "name": "Limacium eburneum",
+      "author": "(Bull.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "synonym",
+      "if": 477875
+    }
+  ],
+  "reserved": false,
+  "id": 336,
+  "citation": "Epicr. syst. mycol. (Upsaliae): 321 (1838) [1836-1838]"
+},
+{
+  "name": "Macrolepiota excoriata",
+  "author": "(Schaeff.) Wasser",
+  "family": "Agaricaceae",
+  "genus": "Macrolepiota",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Agaricaceae",
+    "Macrolepiota"
+  ],
+  "summary": [
+    "Agaricales",
+    "Agaricaceae",
+    "Macrolepiota"
+  ],
+  "edibility": "edible",
+  "hymenium": "gills",
+  "where": [
+    "ground",
+    "grass"
+  ],
+  "color": [
+    "white",
+    "brown"
+  ],
+  "capFrom": 5,
+  "capTo": 10,
+  "stipeHeightFrom": 5,
+  "stipeHeightTo": 12,
+  "stipeThickFrom": 0.6,
+  "stipeThickTo": 1.5,
+  "fruitingFrom": 7,
+  "fruitingTo": 11,
+  "label": {
+    "bg": "полска сърнела",
+    "cs": "bedla odřená",
+    "de": "Acker-Schirmling",
+    "en": "field parasol",
+    "es": "paloma excoriada",
+    "et": "sametsirmik",
+    "fi": "tarhaukonsieni",
+    "fr": "lépiote excoriée",
+    "hu": "csipkés őzlábgomba",
+    "it": "bubbola buona",
+    "lv": "sēnalainā dižsardzene",
+    "nl": "rafelige parasolzwam",
+    "no": "åkerparasollsopp",
+    "pl": "czubajka białotrzonowa",
+    "ro": "ghebă de pășune",
+    "ru": "гриб-зонтик белый",
+    "sk": "bedľa čipkovaná",
+    "sl": "poljski dežnik",
+    "sv": "fnasig fjällskivling",
+    "zh": "脫皮大環柄菇",
+    "zh-hans": "脱皮大环柄菇"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Ackerschirmpilz",
+      "Acker-Riesenschirmling"
+    ],
+    "en": [
+      "frayed parasol"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [
+      "bubbola di prato"
+    ],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "гриб-зонтик полевой"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "裂皮大環柄菇"
+    ],
+    "zh-hans": [
+      "裂皮大环柄菇"
+    ]
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=299967",
+        "detail": "299967"
+      },
+      {
+        "group": "name",
+        "name": "Species Fungorum",
+        "href": "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=299967",
+        "detail": "299967"
+      },
+      {
+        "group": "name",
+        "name": "MycoBank",
+        "href": "https://www.mycobank.org/page/Name%20details%20page/299967"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2536733",
+        "detail": "2536733"
+      },
+      {
+        "group": "name",
+        "name": "Wikidata",
+        "href": "https://www.wikidata.org/wiki/Q2567074"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Macrolepiota_excoriata"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/macrolepiota-excoriata.php"
+      },
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Macrolepiota-excoriata/"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B8%D0%B1-%D0%B7%D0%BE%D0%BD%D1%82%D0%B8%D0%BA_%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9",
+        "detail": "ru"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Csipk%C3%A9s_%C5%91zl%C3%A1bgomba",
+        "detail": "hu"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Rafelige_parasolzwam",
+        "detail": "nl"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://lv.wikipedia.org/wiki/S%C4%93nalain%C4%81_di%C5%BEsardzene",
+        "detail": "lv"
+      }
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q2567074"
+    ],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Macrolepiota-excoriata/",
+      "https://cs.wikipedia.org/wiki/Bedla_od%C5%99en%C3%A1"
+    ],
+    "da": [],
+    "de": [
+      "https://www.gbif.org/species/2536733",
+      "https://www.wikidata.org/wiki/Q2567074"
+    ],
+    "es": [
+      "https://www.gbif.org/species/2536733",
+      "https://es.wikipedia.org/wiki/Macrolepiota_excoriata"
+    ],
+    "et": [
+      "https://et.wikipedia.org/wiki/Sametsirmik"
+    ],
+    "fa": [],
+    "fi": [
+      "https://www.gbif.org/species/2536733",
+      "https://fi.wikipedia.org/wiki/Tarhaukonsieni"
+    ],
+    "fr": [
+      "https://www.gbif.org/species/2536733",
+      "https://fr.wikipedia.org/wiki/Macrolepiota_excoriata"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Csipk%C3%A9s_%C5%91zl%C3%A1bgomba"
+    ],
+    "id": [],
+    "it": [
+      "https://it.wikipedia.org/wiki/Macrolepiota_excoriata"
+    ],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [
+      "https://lv.wikipedia.org/wiki/S%C4%93nalain%C4%81_di%C5%BEsardzene"
+    ],
+    "nl": [
+      "https://www.gbif.org/species/2536733",
+      "https://nl.wikipedia.org/wiki/Rafelige_parasolzwam"
+    ],
+    "no": [
+      "https://www.gbif.org/species/2536733"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Czubajka_bia%C5%82otrzonowa"
+    ],
+    "pt": [],
+    "ro": [
+      "https://ro.wikipedia.org/wiki/Macrolepiota_excoriata"
+    ],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B8%D0%B1-%D0%B7%D0%BE%D0%BD%D1%82%D0%B8%D0%BA_%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9"
+    ],
+    "sk": [],
+    "sl": [
+      "https://www.gobe.si/Gobe/MacrolepiotaExcoriata"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.gbif.org/species/2536733",
+      "https://sv.wikipedia.org/wiki/Fnasig_fj%C3%A4llskivling"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "https://www.wikidata.org/wiki/Q2567074"
+    ],
+    "zh-hans": [
+      "https://www.wikidata.org/wiki/Q2567074"
+    ]
+  },
+  "added": "2026-12-10",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata@400.webp",
+  "plateCredit": {
+    "author": "Gemini",
+    "license": "CC0 1.0",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata_1.webp",
+      "author": "Dr. Hans-Günter Wagner",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Macrolepiota_excoriata_(49151624931).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata_2.webp",
+      "author": "Dr. Hans-Günter Wagner",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:DSC09771_(49151121648).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata_3.webp",
+      "author": "Dr. Hans-Günter Wagner",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Macrolepiota_excoriata_(50545418552).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata_4.webp",
+      "author": "jacilluch",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Apagador_blanco_(8364748512).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata_5.webp",
+      "author": "MichelBeeckman",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Macrolepiota_excoriata_Schaeff_514357.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata@1600.webp",
+      "author": "Gemini",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata@1600.webp"
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata_1.webp",
+      "author": "Dr. Hans-Günter Wagner",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macrolepiota_excoriata_(49151624931).jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata_2.webp",
+      "author": "Dr. Hans-Günter Wagner",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC09771_(49151121648).jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata_3.webp",
+      "author": "Dr. Hans-Günter Wagner",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macrolepiota_excoriata_(50545418552).jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata_4.webp",
+      "author": "jacilluch",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apagador_blanco_(8364748512).jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Agaricaceae/Macrolepiota_excoriata/Macrolepiota_excoriata_5.webp",
+      "author": "MichelBeeckman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macrolepiota_excoriata_Schaeff_514357.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر رمّي من فطريات المروج ذو حجم متوسط، يثمر منفردًا أو في مجموعات صغيرة عبر أوروبا المعتدلة وأجزاء من أمريكا الشمالية وغرب آسيا. يفضّل الموائل المفتوحة والمشمسة بدلًا من الغابات الكثيفة، فيظهر في المراعي والمروج والمسطحات العشبية وحواف الطرق وأطراف الغابات العشبية، وأحيانًا على الكثبان الرملية الساحلية المثبّتة.",
+      "cap": "قطرها ٥–١٠ سم وقد تصل أحيانًا إلى ١٢ سم؛ تكون في البداية بيضوية أو نصف كروية أو جرسية الشكل، ثم تتمدد لتصبح محدّبة بشكل عريض وأخيرًا مسطّحة مع سنام مركزي منخفض غير حاد وحافة مائلة قليلًا إلى الأسفل. السطح أبيض إلى كريمي مع مركز أملس سليم بلون بني فاتح إلى بني مغري. ومع توسّع القبعة، تتشقق القشرة الخارجية وتتقشّر إلى بقع غير منتظمة ليفية أو نجمية الشكل ذات لون بني فاتح إلى أصفر مغري وحواف مقلوبة للأعلى، تاركةً المنطقة الهامشية البيضاء عارية إلى حد كبير ومخططة بألياف دقيقة.",
+      "hymenium": "صفائح عريضة ومزدحمة وطرية، حرة عن الساق وتنتهي قريبًا منها، وتتصل أحيانًا في طوق رقيق. تكون بيضاء إلى كريمية عندما تكون طازجة، وقد تكتسب أحيانًا مسحة وردية أو بنية خفيفة مع التقدم في العمر، ولها حواف قطنية دقيقة. الدعامات رباعية الأبواغ، هراوية الشكل، أبعادها ٣٥–٤٠ × ١٢–١٥ ميكرومتر، وتفتقر إلى الروابط المشبكية عند القاعدة؛ أما خلايا حافة الصفيحة فمغزلية وشفافة ورقيقة الجدار، يصل حجمها إلى نحو ٥٠ × ١٠ ميكرومتر.",
+      "stipe": "طولها ٥–١٢ سم، وقد تصل أحيانًا إلى ١٤ سم، وسمكها ٠٫٦–١٫٥ سم، أسطوانية وتستدق قليلًا نحو الأعلى انطلاقًا من قاعدة منتفخة بصلية ملحوظة يصل عرضها إلى ٢ سم. ملساء أو مخملية دقيقة أسفل الحلقة، بيضاء إلى كريمية باهتة مع مسحة وردية أو بنية خفيفة قد تتحول إلى بني فاتح عند اللمس، وتفتقر إلى الأشرطة الداكنة الشبيهة بجلد الأفعى. تكون مصمتة وليفية في الصغر، ثم تصبح مجوّفة مع التقدم في العمر. تحمل حلقة بيضاء مفردة متدلية قطنية ذات حافة بنية ضيقة، وغالبًا ما تصبح متحركة أو تنزلق إلى الأسفل في العينات الناضجة.",
+      "flesh": "أبيض وطري أو قطني في القبعة، وأكثر صلابة وليفي طوليًا في الساق، لا يتغير لونه عند القطع أو يتحول ببطء إلى بني خفيف في قاعدة الساق. الرائحة خفيفة ومستساغة، وتذكّر أحيانًا برائحة Macrolepiota procera بدرجة طفيفة؛ والطعم لطيف يشبه البندق.",
+      "sporePrint": "أبيض إلى كريمي باهت. الأبواغ إهليلجية إلى بيضوية، ملساء، سميكة الجدار، شفافة، ذات ثقب إنبات صغير، ودكسترينويدية (تتلوّن بالبني المحمر في كاشف ميلتسر)، أبعادها ١١–١٨ × ٧–١٠ ميكرومتر.",
+      "habitat": "رمّي على التربة في الأماكن العشبية المفتوحة والمعرّضة للشمس خارج الغابات المغلقة، بما في ذلك المراعي الدائمة والمروج ومروج السهوب والمسطحات العشبية وحواف الطرق ذات التربة الرملية أو الفقيرة بالمغذيات وأطراف الغابات العشبية، وأحيانًا الكثبان الساحلية المغطاة بالعشب. يثمر منفردًا أو في مجموعات صغيرة متقاربة من يوليو إلى نوفمبر، ويمتد إلى ديسمبر في المناطق الجنوبية المعتدلة.",
+      "uses": "صالح للأكل ومستحسن عندما يكون فتيًا، إذ يتميز لحم قبعته بالطراوة ونكهة البندق الخفيفة ويُحضَّر بطريقة مشابهة لأنواع الفطر المظلي الأكبر حجمًا، بينما يُستبعد الساق الصلب الليفي عادةً. ونظرًا لنموه المتكرر على حواف الطرق حيث قد تتراكم بقايا عوادم المركبات أو ملوثات أخرى في التربة، يُفضَّل تجنب الأجسام الثمرية النامية على جوانب الطرق.",
+      "confusion": "يتميز Macrolepiota procera بحجم أكبر بكثير وبحلقة سميكة مزدوجة الحافة وبأشرطة بنية داكنة واضحة شبيهة بجلد الأفعى على الساق. أما Macrolepiota mastoidea فعادةً ما يكون أطول مع سنام أكثر حدة وحراشف بنية دقيقة متباينة على الساق وروابط مشبكية عند قاعدة الدعامات. في حين يكون كل من Chlorophyllum rhacodes وChlorophyllum brunneum أكثر امتلاءً، ويتحول لحمهما عند القطع إلى برتقالي محمر فبني محمر، وقد يسببان تسممًا معديًا معويًا. أما أنواع Lepiota الصغيرة القاتلة مثل Lepiota brunneoincarnata وLepiota cristata فيقل قطرها عمومًا عن ٥ سم، وتكون حلقتها غير واضحة أو غير متحركة، وغالبًا ما تكون لها رائحة نفاذة.",
+      "notes": "يرتبط التراجع الإقليمي في أجزاء من أوروبا بهجر المروج غير المرعية أو غير المحصودة وتغطّيها بالنباتات الكثيفة، إضافةً إلى تكثيف الزراعة. يعطي اللحم تفاعلًا ورديًا بنفسجيًا مع الفينول أنيلين ويتحول إلى اللون البني مع اللاكتوفينول، في حين تكون التفاعلات مع الغواياكول والأنيلين سلبية."
+    },
+    "bg": {
+      "description": "Средно едра сапротрофна ливадна пластинчеста гъба, която плододава поединично или на малки групи в умерените части на Европа, части от Северна Америка и Западна Азия. Предпочита открити, слънчеви местообитания пред гъсти гори и се среща по пасища, ливади, тревни площи, крайпътни ивици, затревени горски покрайнини и понякога по укрепени крайбрежни пясъчни дюни.",
+      "cap": "5–10 см в диаметър, понякога достига до 12 см; отначало яйцевидна, полусферична или звънчевидна, по-късно се разперва до широко изпъкнала и накрая плоска с ниска, тъпа централна гърбица и леко подвит навътре ръб. Повърхността е бяла до кремава с гладък, цялостен бледокафяв до охренокафяв център. При разперването на гуглата външната кожица се напуква и разкъсва на неправилни, бледокафяви до охреножълти влакнести или звездовидни люспи с подвити нагоре краища, като оставя бялата периферна зона до голяма степен оголена и фино влакнеста.",
+      "hymenium": "Широки, гъсти, меки ламели, свободни от пънчето и завършващи близо до него, понякога съединени в тънък колариум. Бели до кремави в свежо състояние, с възрастта понякога придобиват слаб розов или кафеникав оттенък, с фино пухести ръбове. Базидиите са четириспорови, бухалковидни, 35–40 × 12–15 мкм, без катарами в основата; хейлоцистидиите са вретеновидни, безцветни и тънкостенни, до около 50 × 10 мкм.",
+      "stipe": "5–12 см високо, понякога до 14 см, и 0,6–1,5 см дебело, цилиндрично и леко стесняващо се нагоре от забележимо удебелена, луковицовидна основа с ширина до 2 см. Гладко или фино кадифено под пръстена, бяло до бледокремаво със слаб розов или кафеникав оттенък, който при допир може да покафенее бледо, без тъмна змиевидна шарка. Плътно и влакнесто при младите гъби, с възрастта става кухо. Носи единичен, висящ, пухест бял пръстен с тесен кафеникав ръб, който при зрелите екземпляри често става подвижен или се свлича надолу.",
+      "flesh": "Бяло и меко или памуковидно в гуглата, по-жилаво и надлъжно влакнесто в пънчето, оставащо неизменно при разрязване или бавно придобиващо слаб кафеникав оттенък в основата на пънчето. Миризмата е слаба и приятна, понякога леко напомняща Macrolepiota procera; вкусът е мек и орехов, подобен на лешник.",
+      "sporePrint": "Бял до бледокремав. Спорите са елипсовидни до яйцевидни, гладки, дебелостенни, безцветни, с малка кълнителна пора, декстриноидни (оцветяват се червеникавокафяво в реактива на Мелцер), 11–18 × 7–10 мкм.",
+      "habitat": "Сапротрофна върху почва на открити, огрявани от слънцето затревени места извън сключени гори, включително постоянни пасища, ливади, степни тревни съобщества, тревни площи, крайпътни ивици върху песъчлива или бедна на хранителни вещества почва, затревени горски покрайнини и понякога обрасли с трева крайбрежни дюни. Плододава поединично или на малки групи от юли до ноември, а в меките южни райони до декември.",
+      "uses": "Ядлива и високо ценена в младо състояние, с крехко, леко орехово месо на гуглата, което се приготвя подобно на по-едрите видове сърнели; жилавото, влакнесто пънче обикновено се отстранява. Тъй като често расте по крайпътни ивици, където почвата може да натрупва изгорели газове или други замърсители, плодните тела от крайпътни места е най-добре да се избягват.",
+      "confusion": "Macrolepiota procera е значително по-едра, има дебел двуръб пръстен и ясно изразена тъмнокафява змиевидна шарка по пънчето. Macrolepiota mastoidea обикновено е по-висока, с по-остро изразена гърбица, фини контрастни кафеникави люспички по пънчето и катарами в основата на базидиите. Chlorophyllum rhacodes и Chlorophyllum brunneum са по-набити, имат месо, което при разрязване почервенява оранжевочервено до червеникавокафяво, и могат да причинят стомашно-чревни отравяния. Дребните, смъртоносно отровни видове от род Lepiota като Lepiota brunneoincarnata и Lepiota cristata обикновено са с диаметър под 5 см, с неясен или неподвижен пръстен и често с остра миризма.",
+      "notes": "Регионалният спад в части от Европа е свързан с изоставянето и обрастването на непасени или некосени ливади, както и с интензификацията на земеделието. Месото дава виолетово-розова реакция с феноланилин и покафенява с лактофенол, докато реакциите с гваякол и анилин са отрицателни."
+    },
+    "cs": {
+      "description": "Středně velká saprotrofní luční houba, která plodí jednotlivě nebo v malých skupinách v mírném pásmu Evropy, v částech Severní Ameriky a v západní Asii. Dává přednost otevřeným, slunným stanovištím před hustým lesem a objevuje se na pastvinách, loukách, trávnících, krajnicích cest, travnatých okrajích lesů a příležitostně i na stabilizovaných pobřežních písečných dunách.",
+      "cap": "Široký 5–10 cm, příležitostně až 12 cm; v mládí vejčitý, polokulovitý nebo zvoncovitý, později se rozkládá do široce sklenutého až plochého tvaru s nízkým, tupým středovým hrbolem a mírně podvinutým okrajem. Povrch je bílý až krémový s hladkým, neporušeným světle hnědým až okrově hnědým středem. Jak se klobouk rozvírá, vnější pokožka praská a odlupuje se v nepravidelných, světle hnědých až okrově žlutých vláknitých nebo hvězdicovitých šupinách se zdviženými okraji, takže bílá okrajová zóna zůstává převážně holá a jemně vláknitá.",
+      "hymenium": "Lupeny jsou široké, husté, měkké, volné od třeně a končí těsně u něj, někdy spojené v tenké kolárium. Za čerstva jsou bílé až krémové, ve stáří někdy získávají slabý narůžovělý nebo nahnědlý nádech, s jemně vločkatým ostřím. Bazidie jsou čtyřvýtrusé, kyjovité, 35–40 × 12–15 µm, bez přezek na bázi; cheilocystidy jsou vřetenovité, hyalinní a tenkostěnné, velké až přibližně 50 × 10 µm.",
+      "stipe": "Vysoký 5–12 cm, příležitostně až 14 cm, a tlustý 0,6–1,5 cm, válcovitý a směrem nahoru se mírně zužující ze zřetelně ztlustlé, hlízovité báze široké až 2 cm. Pod prstenem je hladký nebo jemně sametový, bílý až světle krémový se slabým narůžovělým nebo nahnědlým nádechem, který může po otlačení světle zhnědnout; bez tmavé hadí kresby. V mládí je plný a vláknitý, ve stáří dutý. Nese jednoduchý, převislý, vločkatý bílý prsten s úzkým nahnědlým okrajem, který bývá u dospělých plodnic často posuvný nebo sjíždí dolů.",
+      "flesh": "V klobouku bílá a měkká či vatovitá, ve třeni tužší a podélně vláknitá; na řezu nemění barvu nebo v bázi třeně pomalu slabě hnědne. Vůně je slabá a příjemná, někdy jemně připomíná Macrolepiota procera; chuť je mírná a oříšková, jako lískový ořech.",
+      "sporePrint": "Výtrusný prach je bílý až světle krémový. Výtrusy jsou elipsoidní až vejčité, hladké, tlustostěnné, hyalinní, s malým klíčním pórem, dextrinoidní (v Melzerově činidle se barví červenohnědě), 11–18 × 7–10 µm.",
+      "habitat": "Saprotrofní na půdě na otevřených, osluněných travnatých místech mimo zapojený les, včetně trvalých pastvin, luk, stepních trávníků, trávníků, krajnic cest na písčité nebo na živiny chudé půdě, travnatých okrajů lesů a příležitostně travou porostlých pobřežních dun. Plodí jednotlivě nebo v malých skupinách od července do listopadu, v mírných jižních oblastech až do prosince.",
+      "uses": "Jedlá a v mládí ceněná houba s jemnou, mírně oříškovou dužninou klobouku, která se připravuje podobně jako větší druhy bedel; tuhý, vláknitý třeň se obvykle odstraňuje. Protože často roste na krajnicích silnic, kde se v půdě mohou hromadit zplodiny z výfuků nebo jiné škodliviny, je lepší se plodnicím od cest vyhnout.",
+      "confusion": "Macrolepiota procera je podstatně větší, má tlustý dvojokrajový prsten a výraznou tmavě hnědou hadí kresbu na třeni. Macrolepiota mastoidea je obvykle vyšší, má ostřeji zašpičatělý hrbol, jemné kontrastní nahnědlé šupinky na třeni a přezky na bázi bazidií. Chlorophyllum rhacodes a Chlorophyllum brunneum jsou zavalitější, mají dužninu, která na řezu oranžovočervená až červenohnědne, a mohou způsobovat gastrointestinální otravy. Malé, smrtelně jedovaté druhy rodu Lepiota, jako jsou Lepiota brunneoincarnata a Lepiota cristata, mají obvykle průměr pod 5 cm, nevýrazný nebo neposuvný prsten a často štiplavý zápach.",
+      "notes": "Regionální úbytek v částech Evropy souvisí s opouštěním a zarůstáním nepasených či nesekaných luk i s intenzifikací zemědělství. Dužnina reaguje fialovorůžově s fenolanilinem a hnědne s laktofenolem, zatímco reakce s guajakolem a anilinem jsou negativní.",
+      "wikipedia": "https://cs.wikipedia.org/wiki/Bedla_od%C5%99en%C3%A1"
+    },
+    "da": {
+      "description": "En saprotrof græslands-bladhat af mellemstor vækst, som danner frugtlegemer enkeltvis eller i små grupper i tempererede dele af Europa, dele af Nordamerika og det vestlige Asien. Den foretrækker åbne, solrige voksesteder frem for tæt skov og optræder på græsgange, enge, plæner, vejkanter, græsklædte skovbryn og lejlighedsvis på stabiliserede kystklitter.",
+      "cap": "5–10 cm bred, lejlighedsvis op til 12 cm; først ægformet, halvkugleformet eller klokkeformet, før den breder sig ud til bredt hvælvet og til sidst flad med en lav, stump pukkel i midten og en svagt nedadbøjet rand. Overfladen er hvid til cremefarvet med et glat, sammenhængende lysebrunt til okkerbrunt midterparti. Efterhånden som hatten breder sig ud, sprækker den ydre hathud og løsner sig i uregelmæssige, lysebrune til okkergule trævlede eller stjerneformede skæl med opadbøjede rande, så den hvide randzone står overvejende bar og fint trævlet tilbage.",
+      "hymenium": "Brede, tætte, bløde lameller, der er frie af stokken og slutter tæt ved den, undertiden samlet i et tyndt collarium. Hvide til cremefarvede i frisk tilstand, med alderen lejlighedsvis med et svagt lyserødt eller brunligt skær, og med fint fnuggede ægge. Basidierne er firesporede, kølleformede, 35–40 × 12–15 µm og mangler øskner ved basis; cheilocystiderne er tenformede, farveløse og tyndvæggede, op til omkring 50 × 10 µm.",
+      "stipe": "5–12 cm høj, lejlighedsvis op til 14 cm, og 0,6–1,5 cm tyk, cylindrisk og svagt afsmalnende opad fra en tydeligt opsvulmet, knoldformet basis på op til 2 cm i bredden. Glat eller fint fløjlsagtig under ringen, hvid til blegt cremefarvet med et svagt lyserødt eller brunligt anstrøg, som kan brunes svagt ved berøring, uden mørk slangeskindsmarmorering. Fast og trævlet som ung, bliver hul med alderen. Bærer en enkelt, hængende, fnugget hvid ring med en smal brunlig kant, der hos modne frugtlegemer ofte bliver forskydelig eller glider nedad.",
+      "flesh": "Hvidt og blødt eller vatagtigt i hatten, sejere og længdetrævlet i stokken, uforanderligt ved gennemskæring eller langsomt svagt brunende i stokbasis. Lugten er svag og behagelig og kan svagt minde om Macrolepiota procera; smagen er mild og nøddeagtig som hasselnød.",
+      "sporePrint": "Hvidt til blegt cremefarvet. Sporerne er ellipsoide til ægformede, glatte, tykvæggede, farveløse, med en lille spirepore, dextrinoide (farves rødbrune i Melzers reagens), 11–18 × 7–10 µm.",
+      "habitat": "Saprotrof på jord på åbne, soleksponerede græsbevoksede steder uden for sluttet skov, herunder vedvarende græsgange, enge, steppegræsland, plæner, vejkanter på sandet eller næringsfattig jord, græsklædte skovbryn og lejlighedsvis græsklædte kystklitter. Danner frugtlegemer enkeltvis eller i små flokke fra juli til november, og ind i december i milde sydlige egne.",
+      "uses": "Spiselig og vellidt som ung, med mørt, mildt nøddeagtigt hatkød, der tilberedes ligesom større arter af slægten; den seje, trævlede stok kasseres som regel. Da den ofte vokser i vejkanter, hvor jorden kan ophobe udstødningsrester eller andre forurenende stoffer, bør frugtlegemer fra vejkanter undgås.",
+      "confusion": "Macrolepiota procera er væsentligt større, har en tyk dobbeltrandet ring og tydelig mørkebrun slangeskindsmarmorering på stokken. Macrolepiota mastoidea er typisk højere med en skarpere tilspidset pukkel, fine kontrasterende brunlige skæl på stokken og øskner ved basis af basidierne. Chlorophyllum rhacodes og Chlorophyllum brunneum er mere kraftigt byggede, har kød der farves orangerødt til rødbrunt ved gennemskæring, og kan forårsage mave-tarm-forgiftning. Små, dødeligt giftige arter af Lepiota som Lepiota brunneoincarnata og Lepiota cristata er som regel under 5 cm brede med en utydelig eller ikke-forskydelig ring og ofte en skarp lugt.",
+      "notes": "Regionale tilbagegange i dele af Europa hænger sammen med opgivelse og tilgroning af ugræssede eller uslåede enge samt intensivering af landbruget. Kødet giver en violet-lyserød reaktion med phenolanilin og bliver brunt med laktophenol, mens reaktioner med guaiakol og anilin er negative."
+    },
+    "de": {
+      "description": "Ein mittelgroßer, saprotropher Grasland-Blätterpilz, der einzeln oder in kleinen Gruppen im gemäßigten Europa, in Teilen Nordamerikas und in Westasien fruktifiziert. Er bevorzugt offene, sonnige Standorte gegenüber dichtem Wald und erscheint auf Weiden, Wiesen, Rasenflächen, Straßenrändern, grasigen Waldrändern und gelegentlich auf befestigten Küstendünen.",
+      "cap": "5–10 cm breit, gelegentlich bis 12 cm; anfangs eiförmig, halbkugelig oder glockig, bevor er sich breit konvex und schließlich flach ausbreitet, mit einem niedrigen, stumpfen zentralen Buckel und einem leicht herabgebogenen Rand. Die Oberfläche ist weiß bis cremefarben mit einer glatten, unversehrten blassbraunen bis ockerbraunen Mitte. Beim Aufschirmen reißt die äußere Huthaut auf und löst sich in unregelmäßigen, blassbraunen bis ockergelben faserigen oder sternförmigen Schuppen mit aufgebogenen Rändern ab, sodass die weiße Randzone weitgehend kahl und fein faserig bleibt.",
+      "hymenium": "Breite, gedrängte, weiche Lamellen, die frei vom Stiel stehen und dicht an ihm enden, bisweilen in einem dünnen Kollarium verbunden. Frisch weiß bis cremefarben, im Alter gelegentlich mit schwachem rosa oder bräunlichem Anflug, mit fein flockigen Schneiden. Die Basidien sind viersporig, keulig, 35–40 × 12–15 µm, ohne Schnallen an der Basis; Cheilozystiden sind spindelförmig, hyalin und dünnwandig, bis etwa 50 × 10 µm.",
+      "stipe": "5–12 cm hoch, gelegentlich bis 14 cm, und 0,6–1,5 cm dick, zylindrisch und sich von einer deutlich geschwollenen, knolligen Basis von bis zu 2 cm Breite nach oben leicht verjüngend. Unterhalb des Rings glatt oder fein samtig, weiß bis blass cremefarben mit schwachem rosa oder bräunlichem Hauch, der bei Berührung blassbraun anlaufen kann, ohne dunkle Schlangenhautzeichnung. Jung voll und faserig, im Alter hohl. Trägt einen einfachen, hängenden, flockigen weißen Ring mit schmalem bräunlichem Rand, der bei reifen Fruchtkörpern oft verschiebbar wird oder nach unten abrutscht.",
+      "flesh": "Im Hut weiß und weich oder wattig, im Stiel zäher und längsfaserig; im Schnitt unveränderlich oder in der Stielbasis langsam schwach bräunend. Der Geruch ist schwach und angenehm, bisweilen leicht an Macrolepiota procera erinnernd; der Geschmack ist mild und nussig, wie Haselnuss.",
+      "sporePrint": "Sporenpulver weiß bis blass cremefarben. Sporen ellipsoid bis eiförmig, glatt, dickwandig, hyalin, mit kleinem Keimporus, dextrinoid (färben sich in Melzers Reagenz rotbraun), 11–18 × 7–10 µm.",
+      "habitat": "Saprotroph auf dem Boden an offenen, sonnenexponierten grasigen Stellen außerhalb geschlossener Wälder, darunter Dauerweiden, Wiesen, Steppenrasen, Rasenflächen, Straßenränder auf sandigem oder nährstoffarmem Boden, grasige Waldränder und gelegentlich grasbewachsene Küstendünen. Fruktifiziert einzeln oder in kleinen Trupps von Juli bis November, in milden südlichen Regionen bis in den Dezember.",
+      "uses": "Essbar und jung sehr geschätzt, mit zartem, mild nussigem Hutfleisch, das ähnlich wie größere Schirmlingsarten zubereitet wird; der zähe, faserige Stiel wird üblicherweise verworfen. Da die Art häufig an Straßenrändern wächst, wo sich im Boden Abgasrückstände oder andere Schadstoffe anreichern können, sollten Fruchtkörper von Straßenrändern besser gemieden werden.",
+      "confusion": "Macrolepiota procera ist deutlich größer, besitzt einen dicken, doppelrandigen Ring und zeigt eine auffällige dunkelbraune Schlangenhautzeichnung am Stiel. Macrolepiota mastoidea ist meist höher mit einem schärfer zugespitzten Buckel, feinen kontrastierenden bräunlichen Schüppchen am Stiel und Schnallen an der Basis der Basidien. Chlorophyllum rhacodes und Chlorophyllum brunneum sind gedrungener, haben Fleisch, das sich im Schnitt orangerot bis rotbraun verfärbt, und können Magen-Darm-Vergiftungen verursachen. Kleine, tödlich giftige Lepiota-Arten wie Lepiota brunneoincarnata und Lepiota cristata bleiben meist unter 5 cm Hutdurchmesser, haben einen undeutlichen oder nicht verschiebbaren Ring und oft einen stechenden Geruch.",
+      "notes": "Regionale Rückgänge in Teilen Europas hängen mit der Aufgabe und Verbuschung unbeweideter oder ungemähter Wiesen sowie mit der Intensivierung der Landwirtschaft zusammen. Das Fleisch zeigt mit Phenolanilin eine violettrosa Reaktion und färbt sich mit Lactophenol braun, während die Reaktionen mit Guajakol und Anilin negativ ausfallen."
+    },
+    "en": {
+      "description": "A saprotrophic grassland agaric of medium stature, fruiting singly or in small groups across temperate Europe, parts of North America, and western Asia. It favours open, sunny habitats rather than dense forest, appearing in pastures, meadows, lawns, roadside verges, grassy woodland margins, and occasionally stabilised coastal sand dunes.",
+      "cap": "5–10 cm across, occasionally reaching 12 cm; initially ovoid, hemispherical, or bell-shaped before expanding to broadly convex and eventually flat with a low, blunt central umbo and a slightly downturned margin. The surface is white to cream with a smooth, intact pale brown to ochre-brown centre. As the cap expands, the outer cuticle splits and peels back into irregular, pale brown to ochre-yellow fibrous or star-like patches with upturned edges, leaving the white marginal zone largely bare and finely fibrillose.",
+      "hymenium": "Broad, crowded, soft gills that are free from the stipe and terminate close to it, sometimes joined in a thin collarium. White to cream when fresh, occasionally developing a faint pinkish or brownish tint with age, with finely floccose edges. Basidia are four-spored, clavate, 35–40 × 12–15 µm, lacking clamp connections at the base; cheilocystidia are fusiform, hyaline, and thin-walled, up to about 50 × 10 µm.",
+      "stipe": "5–12 cm tall, occasionally to 14 cm, and 0.6–1.5 cm thick, cylindrical and tapering slightly upward from a noticeably swollen, bulbous base up to 2 cm wide. Smooth or finely velvety below the ring, white to pale cream with a faint pinkish or brownish tinge that may bruise pale brown on handling, lacking dark snakeskin banding. Solid and fibrous when young, becoming hollow with age. Bears a single, pendent, floccose white ring with a narrow brownish rim that often becomes movable or slips downward in mature specimens.",
+      "flesh": "White and soft or cottony in the cap, tougher and longitudinally fibrous in the stipe, remaining unchanging when cut or slowly turning faintly brownish in the stem base. Odour is faint and pleasant, sometimes faintly reminiscent of Macrolepiota procera; taste is mild and nutty, like hazelnut.",
+      "sporePrint": "White to pale cream. Spores are ellipsoid to ovoid, smooth, thick-walled, hyaline, with a small germ pore, dextrinoid (staining reddish-brown in Melzer's reagent), 11–18 × 7–10 µm.",
+      "habitat": "Saprotrophic on soil in open, sun-exposed grassy places outside closed woodland, including permanent pastures, meadows, steppe grasslands, lawns, roadside verges on sandy or nutrient-poor soil, grassy forest edges, and occasionally grass-covered coastal dunes. Fruits singly or in small trooping groups from July to November, extending into December in mild southern regions.",
+      "uses": "Edible and well-regarded when young, with tender, mildly nutty cap flesh prepared much like larger parasol species; the tough, fibrous stipe is usually discarded. Because it frequently grows on roadside verges where soil may accumulate exhaust residues or other pollutants, fruit bodies from roadsides are best avoided.",
+      "confusion": "Macrolepiota procera is substantially larger, has a thick double-edged ring, and displays prominent dark brown snakeskin banding on the stipe. Macrolepiota mastoidea is typically taller with a more sharply pointed umbo, fine contrasting brownish scales on the stipe, and clamp connections at the base of its basidia. Chlorophyllum rhacodes and Chlorophyllum brunneum are stockier, have flesh that turns orange-red to reddish-brown when cut, and can cause gastrointestinal poisoning. Small, deadly Lepiota species such as Lepiota brunneoincarnata and Lepiota cristata are generally under 5 cm across with an indistinct or non-movable ring and often a pungent odour.",
+      "notes": "Regional declines in parts of Europe are linked to the abandonment and overgrowth of ungrazed or unmowed meadows, as well as agricultural intensification. The flesh gives a violet-pink reaction with phenolaniline and turns brown with lactophenol, while reactions with guaiacol and aniline are negative.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Macrolepiota_excoriata"
+    },
+    "es": {
+      "description": "Seta saprótrofa de pradera y porte mediano que fructifica de forma aislada o en pequeños grupos por toda la Europa templada, partes de Norteamérica y Asia occidental. Prefiere hábitats abiertos y soleados frente a los bosques densos, apareciendo en pastos, prados, céspedes, cunetas, márgenes herbosos de bosques y, ocasionalmente, en dunas costeras estabilizadas.",
+      "cap": "De 5–10 cm de diámetro, alcanzando ocasionalmente los 12 cm; inicialmente ovoide, hemisférico o acampanado, luego ampliamente convexo y finalmente aplanado, con un mamelón central bajo y obtuso y el margen ligeramente incurvado. La superficie es blanca a crema, con el centro liso e intacto de color pardo pálido a pardo ocre. Al expandirse el sombrero, la cutícula externa se agrieta y se despega en placas fibrosas o estrelladas irregulares de color pardo pálido a amarillo ocre con bordes levantados, dejando la zona marginal blanca en gran medida desnuda y finamente fibrilosa.",
+      "hymenium": "Láminas anchas, apretadas, blandas y libres respecto al pie, terminando cerca de este y a veces reunidas en un fino colario. Blancas a crema en fresco, adquiriendo ocasionalmente un ligero matiz rosado o pardusco con la edad, con la arista finamente flocosa. Basidios tetraspóricos, claviformes, de 35–40 × 12–15 µm, sin fíbulas en la base; queilocistidios fusiformes, hialinos y de pared delgada, de hasta unos 50 × 10 µm.",
+      "stipe": "De 5–12 cm de altura, ocasionalmente hasta 14 cm, y 0,6–1,5 cm de grosor, cilíndrico y ligeramente atenuado hacia arriba desde una base bulbosa claramente engrosada de hasta 2 cm de anchura. Liso o finamente aterciopelado por debajo del anillo, blanco a crema pálido con un ligero tinte rosado o pardusco que puede mancharse de pardo claro al manipularlo, sin bandas oscuras atigradas. Macizo y fibroso de joven, volviéndose hueco con la edad. Presenta un anillo simple, colgante, flocoso y blanco con un estrecho borde pardusco, que a menudo se vuelve móvil o se desliza hacia abajo en los ejemplares maduros.",
+      "flesh": "Blanca y blanda o algodonosa en el sombrero, más tenaz y longitudinalmente fibrosa en el pie, manteniéndose inmutable al corte o tornándose lentamente de un pardusco tenue en la base del pie. Olor débil y agradable, que a veces recuerda ligeramente al de Macrolepiota procera; sabor suave y anuezado, a avellana.",
+      "sporePrint": "Blanca a crema pálido. Esporas elipsoides a ovoides, lisas, de pared gruesa, hialinas, con un pequeño poro germinativo, dextrinoides (se tiñen de pardo rojizo con el reactivo de Melzer), de 11–18 × 7–10 µm.",
+      "habitat": "Saprótrofa sobre el suelo en lugares herbosos abiertos y soleados fuera del bosque cerrado, incluyendo pastizales permanentes, prados, praderas esteparias, céspedes, cunetas sobre suelos arenosos o pobres en nutrientes, linderos herbosos de bosques y, ocasionalmente, dunas costeras cubiertas de hierba. Fructifica de forma aislada o en pequeños grupos de julio a noviembre, prolongándose hasta diciembre en regiones meridionales templadas.",
+      "uses": "Comestible y apreciada cuando es joven, con la carne del sombrero tierna y de suave sabor a avellana, preparada de forma similar a las especies mayores del género; el pie, tenaz y fibroso, suele desecharse. Dado que crece con frecuencia en cunetas donde el suelo puede acumular residuos de gases de escape u otros contaminantes, conviene evitar los ejemplares recolectados junto a carreteras.",
+      "confusion": "Macrolepiota procera es considerablemente más grande, tiene un anillo grueso de doble borde y muestra un marcado jaspeado pardo oscuro en el pie. Macrolepiota mastoidea suele ser más esbelta, con un mamelón más agudo, finas escamas parduscas contrastantes en el pie y fíbulas en la base de los basidios. Chlorophyllum rhacodes y Chlorophyllum brunneum son más robustas, tienen carne que enrojece de rojo anaranjado a pardo rojizo al corte y pueden provocar intoxicaciones gastrointestinales. Las pequeñas especies mortales del género Lepiota, como Lepiota brunneoincarnata y Lepiota cristata, suelen medir menos de 5 cm de diámetro, poseen un anillo poco definido o inmóvil y desprenden a menudo un olor penetrante.",
+      "notes": "El declive regional en partes de Europa está vinculado al abandono y matorralización de prados no pastoreados ni segados, así como a la intensificación agrícola. La carne da una reacción rosa violácea con fenolanilina y se torna parda con lactofenol, mientras que las reacciones con guayacol y anilina son negativas.",
+      "wikipedia": "https://es.wikipedia.org/wiki/Macrolepiota_excoriata"
+    },
+    "et": {
+      "description": "Keskmise kasvuga saprotroofne rohumaa-eoslehtseen, mis viljub üksikult või väikeste rühmadena parasvöötme Euroopas, osas Põhja-Ameerikast ja Lääne-Aasias. Ta eelistab tihedale metsale avatud ja päikeselisi kasvukohti, kasvades karjamaadel, niitudel, muruplatsidel, teepeenardel, rohtunud metsaservadel ning vahel ka kinnistunud rannikuluidetel.",
+      "cap": "Läbimõõt 5–10 cm, harva kuni 12 cm; noorelt munajas, poolkerajas või kellukjas, hiljem laiemalt kumer ja lõpuks lame, madala tömbi keskse kühmuga ja kergelt allapoole pöördunud servaga. Pind on valge kuni kreemjas, keskosa sile, terve ja kahvatupruun kuni ookerpruun. Kübara avanedes rebeneb väline kübaranahk ja koorub ebakorrapärasteks kahvatupruunideks kuni ookerkollasteks kiulisteks või tähekujulisteks ülespoole keerdunud servaga laikudeks, jättes valge servaala suuresti paljaks ja peenelt kiuliseks.",
+      "hymenium": "Laiad, tihedad ja pehmed eoslehed on jalast vabad ja lõpevad selle lähedal, mõnikord ühendatuna õhukeseks kollariumiks. Värskelt valged kuni kreemjad, vanusega vahel õrna roosaka või pruunika varjundiga, peenelt helbelise servaga. Basiidiumid on neljaeouselised, nuiakujulised, 35–40 × 12–15 µm, alusel ilma pandlata; heilotüstiidid on värtnakujulised, hüaliinsed ja õhukeseseinalised, kuni umbes 50 × 10 µm.",
+      "stipe": "5–12 cm kõrge, harva kuni 14 cm, ja 0,6–1,5 cm jäme, silindriline ning aheneb veidi ülespoole märgatavalt paisunud, kuni 2 cm laiast muguljast alusest. Rõngast allpool sile või peenelt sametine, valge kuni kahvatukreemjas õrna roosaka või pruunika tooniga, mis puudutamisel võib muutuda kahvatupruuniks; tume ussinahamuster puudub. Noorelt täidisene ja kiuline, vanusega õõnestuv. Jalal on üksik rippuv, helbeline valge rõngas kitsa pruunika servaga, mis küpsetel viljakehadel muutub sageli nihutatavaks või libiseb allapoole.",
+      "flesh": "Kübaras valge ja pehme või vatjas, jalas sitkem ja pikikiuline, lõikepinnal värvi ei muuda või muutub jala alusel aeglaselt nõrgalt pruunikaks. Lõhn on nõrk ja meeldiv, vahel kergelt Macrolepiota procera lõhna meenutav; maitse on mahe ja pähkline, sarapuupähklit meenutav.",
+      "sporePrint": "Valge kuni kahvatukreemjas. Eosed on ellipsoidid kuni munajad, siledad, paksuseinalised, hüaliinsed, väikese idupooriga, dekstrinoidsed (värvuvad Melzeri reaktiivis punakaspruuniks), 11–18 × 7–10 µm.",
+      "habitat": "Saprotroofne mullal avatud, päikesepaistelistes rohtunud paikades väljaspool suletud metsa, sealhulgas püsikarjamaadel, niitudel, stepirohumaadel, muruplatsidel, liivasel või toitainevaesel mullal asuvatel teepeenardel, rohtunud metsaservadel ning vahel rohtunud rannikuluidetel. Viljub üksikult või väikeste rühmadena juulist novembrini, pehmetes lõunapiirkondades kuni detsembrini.",
+      "uses": "Söödav ja noorelt kõrgelt hinnatud; õrna, mahedalt pähklise maitsega kübara seeneliha valmistatakse sarnaselt suuremate sirmikutega, samas kui sitke ja kiuline jalg visatakse tavaliselt ära. Kuna seen kasvab sageli teepeenardel, kus mulda võivad koguneda heitgaaside jäägid või muud saasteained, on teeäärseid viljakehi parem vältida.",
+      "confusion": "Macrolepiota procera on märgatavalt suurem, paksu kaheservalise rõngaga ning jalal on silmatorkav tumepruun ussinahamuster. Macrolepiota mastoidea on tavaliselt kõrgem, teravama kühmuga, jalal peente kontrastsete pruunikate soomustega ning basiidiumide alusel pannaldega. Chlorophyllum rhacodes ja Chlorophyllum brunneum on jässakamad, nende seeneliha muutub lõikamisel oranžikaspunaseks kuni punakaspruuniks ning nad võivad põhjustada seedetrakti mürgistust. Väikesed surmavalt mürgised Lepiota liigid, näiteks Lepiota brunneoincarnata ja Lepiota cristata, on tavaliselt alla 5 cm läbimõõduga, ebaselge või mittenihutatava rõngaga ning sageli terava lõhnaga.",
+      "notes": "Piirkondlik arvukuse langus osas Euroopast on seotud karjatamata ja niitmata niitude mahajätmise ja kinnikasvamisega ning põllumajanduse intensiivistumisega. Seeneliha annab fenoolaniliiniga violetjasroosa reaktsiooni ja muutub laktofenooliga pruuniks, samas kui reaktsioonid guajakooli ja aniliiniga on negatiivsed.",
+      "wikipedia": "https://et.wikipedia.org/wiki/Sametsirmik"
+    },
+    "fa": {
+      "description": "قارچی ساپروتروف و تیغه‌دار با جثهٔ متوسط در علفزارها است که به‌صورت تکی یا در گروه‌های کوچک در سراسر اروپای معتدل، بخش‌هایی از آمریکای شمالی و غرب آسیا می‌روید. به جای جنگل‌های انبوه، زیستگاه‌های باز و آفتابی را ترجیح می‌دهد و در چراگاه‌ها، چمنزارها، مرغزارها، حاشیهٔ جاده‌ها، لبه‌های علفی جنگل و گاهی بر روی تپه‌های شنی تثبیت‌شدهٔ ساحلی دیده می‌شود.",
+      "cap": "قطر آن ۵–۱۰ سانتی‌متر است و گاهی به ۱۲ سانتی‌متر می‌رسد؛ در ابتدا تخم‌مرغی، نیم‌کروی یا زنگوله‌ای است و سپس به‌صورت محدب پهن و در نهایت تخت با برآمدگی مرکزی کوتاه و کند و لبه‌ای اندکی خمیده به پایین باز می‌شود. سطح آن سفید تا کرم با مرکزی صاف، سالم و قهوه‌ای کم‌رنگ تا قهوه‌ای اخرایی است. با باز شدن کلاهک، پوستک بیرونی ترک می‌خورد و به‌صورت لکه‌های نامنظم لیفی یا ستاره‌ای‌شکل به رنگ قهوه‌ای کم‌رنگ تا زرد اخرایی با لبه‌های برگشته به بالا جدا می‌شود و ناحیهٔ حاشیه‌ای سفید را عمدتاً برهنه و دارای الیاف ظریف باقی می‌گذارد.",
+      "hymenium": "تیغه‌های پهن، متراکم و نرم که از ساقه آزادند و در نزدیکی آن پایان می‌یابند و گاهی در یک کولاریوم نازک به هم می‌پیوندند. در حالت تازه سفید تا کرم هستند و با گذشت زمان گاهی ته‌رنگ صورتی یا قهوه‌ای ملایم پیدا می‌کنند و لبه‌هایی ظریف و کرکی دارند. بازیدی‌ها چهارهاگی، چماقی‌شکل و به ابعاد ۳۵–۴۰ × ۱۲–۱۵ میکرومترند و در پایه فاقد اتصالات گیره‌ای هستند؛ کیلوسیستیدها دوکی‌شکل، بی‌رنگ و نازک‌دیواره و تا حدود ۵۰ × ۱۰ میکرومترند.",
+      "stipe": "۵–۱۲ سانتی‌متر ارتفاع دارد و گاهی تا ۱۴ سانتی‌متر می‌رسد، با ضخامت ۰٫۶–۱٫۵ سانتی‌متر؛ استوانه‌ای است و از پایه‌ای پیازی و به‌وضوح متورم با پهنای تا ۲ سانتی‌متر، به‌سمت بالا اندکی باریک می‌شود. در زیر حلقه صاف یا مخملی ظریف است، به رنگ سفید تا کرم کم‌رنگ با ته‌رنگ ملایم صورتی یا قهوه‌ای که ممکن است در اثر لمس به قهوه‌ای کم‌رنگ تغییر رنگ دهد و فاقد نوارهای تیرهٔ پوست‌ماری است. در جوانی توپر و لیفی است و با افزایش سن توخالی می‌شود. دارای یک حلقهٔ تکی، آویزان، کرکی و سفید با حاشیهٔ باریک قهوه‌ای است که در نمونه‌های بالغ اغلب متحرک می‌شود یا به سمت پایین می‌لغزد.",
+      "flesh": "در کلاهک سفید و نرم یا پنبه‌ای، و در ساقه سفت‌تر و دارای الیاف طولی است؛ هنگام برش تغییر رنگ نمی‌دهد یا در پایهٔ ساقه به‌آهستگی اندکی قهوه‌ای می‌شود. بویی ملایم و مطبوع دارد که گاهی اندکی یادآور Macrolepiota procera است؛ طعم آن ملایم و آجیلی، شبیه فندق است.",
+      "sporePrint": "سفید تا کرم کم‌رنگ. هاگ‌ها بیضی‌شکل تا تخم‌مرغی، صاف، ضخیم‌دیواره، بی‌رنگ، دارای منفذ جوانه‌زنی کوچک و دکسترینوئید (در معرف ملزر به رنگ قهوه‌ای مایل به قرمز درمی‌آیند)، به ابعاد ۱۱–۱۸ × ۷–۱۰ میکرومتر.",
+      "habitat": "ساپروتروف روی خاک در مکان‌های علفی باز و آفتاب‌گیر خارج از جنگل‌های بسته، از جمله چراگاه‌های دائمی، مرغزارها، علفزارهای استپی، چمنزارها، حاشیهٔ جاده‌ها با خاک شنی یا فقیر از مواد مغذی، لبه‌های علفی جنگل و گاهی تپه‌های شنی ساحلی پوشیده از علف. از ژوئیه تا نوامبر و در مناطق جنوبی معتدل تا دسامبر، به‌صورت تکی یا در دسته‌های کوچک می‌روید.",
+      "uses": "در جوانی خوراکی و خوش‌نام است و گوشت لطیف و ملایم فندقی کلاهک آن همانند گونه‌های بزرگ‌تر قارچ چتری طبخ می‌شود؛ ساقهٔ سفت و لیفی آن معمولاً دور انداخته می‌شود. از آنجا که اغلب در حاشیهٔ جاده‌ها می‌روید و ممکن است خاک آن بقایای اگزوز یا سایر آلاینده‌ها را در خود جمع کند، بهتر است از مصرف اندام‌های میوه‌ای کنار جاده خودداری شود.",
+      "confusion": "Macrolepiota procera به‌طور قابل توجهی بزرگ‌تر است، حلقهٔ ضخیم دولبه دارد و نوارهای تیرهٔ قهوه‌ای پوست‌ماری برجسته‌ای روی ساقه نشان می‌دهد. Macrolepiota mastoidea معمولاً بلندتر است و برآمدگی نوک‌تیزتر، فلس‌های ظریف و متمایز قهوه‌ای روی ساقه و اتصالات گیره‌ای در پایهٔ بازیدی‌های خود دارد. Chlorophyllum rhacodes و Chlorophyllum brunneum تنومندترند، گوشت آن‌ها پس از برش به نارنجی-قرمز تا قهوه‌ای مایل به قرمز تغییر رنگ می‌دهد و می‌توانند باعث مسمومیت گوارشی شوند. گونه‌های کوچک و کشندهٔ Lepiota مانند Lepiota brunneoincarnata و Lepiota cristata عموماً قطری کمتر از ۵ سانتی‌متر دارند، حلقه‌ای نامشخص یا غیرمتحرک دارند و اغلب بوی تندی از خود متصاعد می‌کنند.",
+      "notes": "کاهش منطقه‌ای در بخش‌هایی از اروپا با رها شدن و بیشه‌زار شدن مرغزارهایی که چرا یا درو نمی‌شوند، و همچنین با تشدید کشاورزی مرتبط است. گوشت قارچ با فنول‌آنیلین واکنش صورتی-بنفش می‌دهد و با لاکتوفنول قهوه‌ای می‌شود، در حالی که واکنش‌های آن با گایاکول و آنیلین منفی است."
+    },
+    "fi": {
+      "description": "Keskikokoinen nurmiympäristöjen lahottajahelttasieni, joka kasvaa yksittäin tai pieninä ryhminä lauhkeassa Euroopassa, osissa Pohjois-Amerikkaa ja Länsi-Aasiassa. Se suosii tiheän metsän sijaan avoimia, aurinkoisia kasvupaikkoja ja esiintyy laitumilla, niityillä, nurmikoilla, tienpientareilla, heinikkoisilla metsänreunoilla ja toisinaan vakiintuneilla rannikkohiekkadyyneillä.",
+      "cap": "5–10 cm leveä, toisinaan jopa 12 cm; aluksi munanmuotoinen, puolipallomainen tai kellomainen, myöhemmin laakeneva leveän kuperaksi ja lopulta laakeaksi, keskellä matala, tylppä nipukka ja reuna lievästi alaspäin taipunut. Pinta on valkoinen tai kermanvärinen, ja keskellä on sileä, ehyt vaaleanruskea tai okranruskea keskusta. Lakin laajetessa pintakelmu halkeilee ja repeytyy epäsäännöllisiksi, vaaleanruskeiksi tai okrankeltaisiksi säikeisiksi tai tähtimäisiksi suomuiksi, joiden reunat kaartuvat ylöspäin, jättäen valkoisen reunavyöhykkeen suurelta osin paljaaksi ja hienosäikeiseksi.",
+      "hymenium": "Leveät, tiheät, pehmeät heltat, jotka ovat jalasta irtotyvisiä ja päättyvät lähelle jalkaa, joskus ohuen kauluksen yhdistäminä. Tuoreena valkoiset tai kermanväriset, vanhemmiten toisinaan heikosti punertava- tai ruskehtavasävyiset, terät hienonukkaiset. Itiökannat (basidiot) ovat neli-itiöisiä, nuijamaisia, 35–40 × 12–15 µm, ja niiden tyveltä puuttuvat sinkilät; keilokystidit ovat sukkulamaisia, värittömiä ja ohutseinäisiä, enintään noin 50 × 10 µm.",
+      "stipe": "5–12 cm korkea, toisinaan jopa 14 cm, ja 0,6–1,5 cm paksu, liereä ja ylöspäin lievästi suippeneva selvästi pullistuneesta, enintään 2 cm leveästä mukulamaisesta tyvestä. Renkaan alapuolelta sileä tai hienosamettinen, valkoinen tai vaalean kermanvärinen, heikosti punertava- tai ruskehtavasävyinen ja kosketeltaessa mahdollisesti vaaleanruskeaksi tummuva, ilman tummaa käärmeennahkakuviota. Nuorena täyteinen ja säikeinen, vanhemmiten ontto. Jalassa on yksinkertainen, riippuva, nukkainen valkoinen rengas, jossa on kapea ruskehtava reuna ja joka usein muuttuu täysikasvuisilla itiöemillä irtonaiseksi tai liukuu alaspäin.",
+      "flesh": "Valkoista ja pehmeää tai vanumaista lakissa, sitkeämpää ja pitkittäissäikeistä jalassa; väri pysyy leikkauspinnassa muuttumattomana tai muuttuu hitaasti heikosti ruskehtavaksi jalan tyvessä. Haju on heikko ja miellyttävä, joskus hieman Macrolepiota procera -lajia muistuttava; maku on mieto ja pähkinäinen, hasselpähkinän kaltainen.",
+      "sporePrint": "Valkoinen tai vaalean kermanvärinen. Itiöt ovat soikeita tai munanmuotoisia, sileitä, paksuseinäisiä, värittömiä, pienellä ituhuokosella varustettuja, dekstrinoidisia (värjäytyvät punaruskeiksi Melzerin reagenssissa), 11–18 × 7–10 µm.",
+      "habitat": "Lahottajasieni maassa avoimilla, aurinkoisilla heinikkoisilla paikoilla sulkeutuneen metsän ulkopuolella, mukaan lukien pysyvät laitumet, niityt, aroniityt, nurmikot, hiekkaisten tai vähäravinteisten maiden tienpientareet, heinikkoiset metsänreunat ja toisinaan heinittyneet rannikkodyynit. Kasvaa yksittäin tai pieninä ryhminä heinäkuusta marraskuuhun, leudoilla eteläisillä alueilla joulukuuhun asti.",
+      "uses": "Syötävä ja nuorena arvostettu sieni, jonka mureaa, miedosti pähkinäistä lakkimaltoa valmistetaan samaan tapaan kuin kookkaampia ukonsieniä; sitkeä, säikeinen jalka jätetään yleensä käyttämättä. Koska se kasvaa usein tienpientareilla, joiden maaperään voi kertyä pakokaasujäämiä tai muita epäpuhtauksia, tienvarsilta kerättyjä itiöemiä on parasta välttää.",
+      "confusion": "Macrolepiota procera on huomattavasti suurempi, sillä on paksu kaksireunainen rengas ja jalassa selvä tummanruskea käärmeennahkakuvio. Macrolepiota mastoidea on tyypillisesti korkeampi, sen nipukka on teräväkärkisempi, jalassa on hienoja erottuvia ruskehtavia suomuja ja itiökantojen tyvellä on sinkilöitä. Chlorophyllum rhacodes ja Chlorophyllum brunneum ovat tanakampia, niiden malto muuttuu leikattaessa oranssinpunaiseksi tai punaruskeaksi, ja ne voivat aiheuttaa ruoansulatuskanavan myrkytyksiä. Pienet, tappavan myrkylliset Lepiota-lajit, kuten Lepiota brunneoincarnata ja Lepiota cristata, ovat yleensä alle 5 cm leveitä, niiden rengas on epäselvä tai liikkumaton ja haju usein pistävä.",
+      "notes": "Alueellinen taantuminen osissa Eurooppaa liittyy laiduntamattomien tai niittämättömien niittyjen hylkäämiseen ja umpeenkasvuun sekä maatalouden tehostumiseen. Malto antaa fenolianiliinin kanssa violetinpunaisen reaktion ja muuttuu laktofenolin kanssa ruskeaksi, kun taas reaktiot guajakolin ja aniliinin kanssa ovat negatiivisia.",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Tarhaukonsieni"
+    },
+    "fr": {
+      "description": "Un agaric prairial saprotrophe de taille moyenne, fructifiant isolément ou en petits groupes dans l'Europe tempérée, certaines parties de l'Amérique du Nord et l'Asie occidentale. Il préfère les milieux ouverts et ensoleillés aux forêts denses, apparaissant dans les pâturages, les prairies, les pelouses, les bords de routes, les lisières herbeuses de bois et occasionnellement les dunes côtières stabilisées.",
+      "cap": "De 5–10 cm de diamètre, atteignant parfois 12 cm ; d'abord ovoïde, hémisphérique ou campanulé avant de s'étaler en un chapeau largement convexe puis plat, muni d'un mamelon central bas et obtus et d'une marge légèrement infléchie. La surface est blanche à crème avec un centre lisse et intact, brun pâle à brun ocracé. En s'étalant, la cuticule externe se fissure et se décolle en plaques irrégulières, fibreuses ou étoilées, brun pâle à jaune ocracé, à bords relevés, laissant la zone marginale blanche largement nue et finement fibrilleuse.",
+      "hymenium": "Lames larges, serrées et molles, libres par rapport au pied et s'arrêtant tout près de celui-ci, parfois réunies en un fin collarium. Blanches à crème à l'état frais, prenant parfois une légère teinte rosâtre ou brunâtre avec l'âge, à arêtes finement floconneuses. Basides tétrasporiques, clavées, de 35–40 × 12–15 µm, dépourvues de boucles à la base ; cheilocystides fusiformes, hyalines et à paroi mince, jusqu'à environ 50 × 10 µm.",
+      "stipe": "Haut de 5–12 cm, occasionnellement jusqu'à 14 cm, et épais de 0,6–1,5 cm, cylindrique et s'amincissant légèrement vers le haut à partir d'une base nettement renflée et bulbeuse atteignant 2 cm de large. Lisse ou finement velouté sous l'anneau, blanc à crème pâle avec une légère nuance rosâtre ou brunâtre pouvant brunir légèrement au toucher, sans chinures sombres en peau de serpent. Plein et fibreux dans la jeunesse, devenant creux avec l'âge. Porte un anneau simple, pendant, floconneux et blanc à fin rebord brunâtre, qui devient souvent coulissant ou glisse vers le bas chez les exemplaires matures.",
+      "flesh": "Blanche et tendre ou cotonneuse dans le chapeau, plus coriace et longitudinalement fibreuse dans le pied, immuable à la coupe ou brunissant lentement et faiblement dans la base du pied. L'odeur est faible et agréable, rappelant parfois légèrement Macrolepiota procera ; la saveur est douce et de noisette.",
+      "sporePrint": "Sporée blanche à crème pâle. Spores ellipsoïdes à ovoïdes, lisses, à paroi épaisse, hyalines, munies d'un petit pore germinatif, dextrinoïdes (se colorant en brun rougeâtre dans le réactif de Melzer), de 11–18 × 7–10 µm.",
+      "habitat": "Saprotrophe sur le sol dans les lieux herbeux ouverts et ensoleillés hors des bois fermés, notamment les pâturages permanents, les prairies, les pelouses steppiques, les gazons, les bords de routes sur sol sableux ou pauvre en nutriments, les lisières forestières herbeuses et occasionnellement les dunes côtières enherbées. Fructifie isolément ou en petits groupes de juillet à novembre, se prolongeant jusqu'en décembre dans les régions méridionales douces.",
+      "uses": "Comestible et apprécié jeune, avec une chair du chapeau tendre et légèrement parfumée à la noisette, préparée de manière semblable aux plus grandes lépiotes élevées ; le pied coriace et fibreux est généralement écarté. Comme il pousse fréquemment sur les bords de routes où le sol peut accumuler des résidus d'échappement ou d'autres polluants, il vaut mieux éviter les fructifications récoltées en bordure de voirie.",
+      "confusion": "Macrolepiota procera est nettement plus grande, possède un anneau épais à double rebord et présente de nettes chinures brun foncé en peau de serpent sur le pied. Macrolepiota mastoidea est généralement plus élancée, avec un mamelon plus nettement pointu, de fines écailles brunâtres contrastées sur le pied et des boucles à la base des basides. Chlorophyllum rhacodes et Chlorophyllum brunneum sont plus trapues, ont une chair qui vire au rouge orangé à brun rougeâtre à la coupe et peuvent provoquer des intoxications gastro-intestinales. Les petites espèces mortelles du genre Lepiota, telles que Lepiota brunneoincarnata et Lepiota cristata, mesurent généralement moins de 5 cm de diamètre, possèdent un anneau peu distinct ou non coulissant et dégagent souvent une odeur pénétrante.",
+      "notes": "Les déclins régionaux observés dans certaines parties de l'Europe sont liés à l'abandon et à l'embroussaillement des prairies non pâturées ou non fauchées, ainsi qu'à l'intensification agricole. La chair donne une réaction rose violacé avec la phénolaniline et brunit avec le lactophénol, tandis que les réactions au gaïacol et à l'aniline sont négatives.",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Macrolepiota_excoriata"
+    },
+    "he": {
+      "description": "פטריית דפים סאפרוטרופית בינונית בגודלה של בתי גידול עשבוניים, המניבה גופי פרי יחידים או בקבוצות קטנות ברחבי אירופה הממוזגת, בחלקים מצפון אמריקה ובמערב אסיה. היא מעדיפה בתי גידול פתוחים ושטופי שמש על פני יער צפוף, ומופיעה בשטחי מרעה, באחו, במדשאות, בשולי דרכים, בשולי יער עשבוניים ולעיתים גם בדיונות חול חופיות מיוצבות.",
+      "cap": "קוטרו 5–10 ס\"מ, ולעיתים מגיע ל-12 ס\"מ; בתחילה ביצתי, חצי-כדורי או פעמוני, לפני שהוא נפרש לקמור רחב ולבסוף לשטוח עם פיטם מרכזי נמוך וקהה ושוליים כפופים מעט כלפי מטה. פני השטח לבנים עד קרם, עם מרכז חלק ושלם בגוון חום בהיר עד חום אוכרה. עם התפשטות הכובע, הקוטיקולה החיצונית נסדקת ומתקלפת לכתמים בלתי סדירים, סיביים או כוכביים בצבע חום בהיר עד צהוב אוכרה ששוליהם מופשלים כלפי מעלה, ומשאירה את אזור השוליים הלבן חשוף ברובו ובעל סיבים עדינים.",
+      "hymenium": "דפים רחבים, צפופים ורכים, חופשיים מהרגל ומסתיימים קרוב אליה, ולעיתים מתחברים לקולריום דק. לבנים עד קרם בהיותם טריים, ולעיתים מקבלים גוון ורדרד או חום חלש עם ההזדקנות, עם שוליים פתיתיים עדינים. הבסידיות הן בעלות ארבעה נבגים, אלתיות, 35–40 × 12–15 מיקרומטר, ללא חיבורי אבזם בבסיסן; הכילוסיסטידיות כישוריות, שקופות ודקות דופן, עד כ-50 × 10 מיקרומטר.",
+      "stipe": "גובהה 5–12 ס\"מ, לעיתים עד 14 ס\"מ, ועובייה 0.6–1.5 ס\"מ, גלילית והולכת ונעשית צרה מעט כלפי מעלה מבסיס בולבוסי נפוח באופן ניכר ברוחב של עד 2 ס\"מ. חלקה או קטיפתית עדינה מתחת לטבעת, לבנה עד קרם חיוור עם גוון ורדרד או חום חלש שעשוי להשחים לחום בהיר במגע, ללא פסים כהים דמויי עור נחש. מוצקה וסיבית בצעירותה, ונעשית חלולה עם ההזדקנות. נושאת טבעת לבנה יחידה, תלויה ופתיתית עם שוליים חומים צרים, שלעיתים קרובות הופכת לניידת או מחליקה מטה בפרטים בוגרים.",
+      "flesh": "לבן ורך או צמרירי בכובע, קשיח יותר וסיבי לאורכו ברגל, ואינו משנה את צבעו בחיתוך או משחים באיטיות לחום חלש בבסיס הרגל. הריח חלש ונעים, ולעיתים מזכיר במעומעם את Macrolepiota procera; הטעם עדין ואגוזי, דומה לאגוזי לוז.",
+      "sporePrint": "לבן עד קרם חיוור. הנבגים אליפסואידיים עד ביצתיים, חלקים, עבי דופן, שקופים, בעלי נקב נביטה קטן ודקסטרינואידיים (נצבעים חום-אדמדם בריאגנט מלצר), 11–18 × 7–10 מיקרומטר.",
+      "habitat": "סאפרוטרופית על הקרקע במקומות עשבוניים פתוחים ושטופי שמש מחוץ ליער סגור, כולל שטחי מרעה קבועים, אחו, ערבות עשב, מדשאות, שולי דרכים בקרקע חולית או דלת חומרי הזנה, שולי יער עשבוניים ולעיתים דיונות חופיות מכוסות עשב. מניבה גופי פרי יחידים או בקבוצות קטנות מיולי עד נובמבר, ועד דצמבר באזורים דרומיים ממוזגים.",
+      "uses": "אכילה ומוערכת בצעירותה, ובשר הכובע העדין בעל הטעם האגוזי הקל מוכן בדומה למיני מטריינית גדולים יותר; הרגל הקשה והסיבית מושלכת בדרך כלל. מכיוון שהיא גדלה לעיתים קרובות בשולי דרכים שבהם עלולים להצטבר בקרקע שאריות גזי פליטה או מזהמים אחרים, מוטב להימנע מגופי פרי הגדלים לצד דרכים.",
+      "confusion": "Macrolepiota procera גדולה ממנה באופן ניכר, בעלת טבעת עבה כפולת שוליים ומציגה פסים חומים כהים בולטים דמויי עור נחש על הרגל. Macrolepiota mastoidea גבוהה יותר בדרך כלל, בעלת פיטם מחודד יותר, קשקשים חומים עדינים וניגודיים על הרגל וחיבורי אבזם בבסיס הבסידיות שלה. Chlorophyllum rhacodes ו-Chlorophyllum brunneum מוצקות יותר, בשרן הופך כתום-אדום עד חום-אדמדם בחיתוך, והן עלולות לגרום להרעלת מערכת העיכול. מיני Lepiota קטנים וקטלניים כגון Lepiota brunneoincarnata ו-Lepiota cristata הם בדרך כלל בקוטר של פחות מ-5 ס\"מ, עם טבעת בלתי ברורה או שאינה ניידת ולעיתים קרובות עם ריח חריף.",
+      "notes": "ירידות אזוריות בתפוצה בחלקים מאירופה קשורות לנטישה ולהשתלטות צמחייה בשטחי אחו שאינם נתונים לרעייה או לקציר, וכן להעצמת החקלאות. הבשר נותן תגובה ורודה-סגולה עם פנולאנילין והופך לחום עם לקטופנול, ואילו התגובות עם גואיאקול ואנילין הן שליליות."
+    },
+    "hi": {
+      "description": "मध्यम आकार का मृतोपजीवी घास के मैदानों का गिल्स वाला मशरूम, जो शीतोष्ण यूरोप, उत्तरी अमेरिका के कुछ हिस्सों और पश्चिमी एशिया में अकेले या छोटे समूहों में फलता है। यह घने जंगलों के बजाय खुले, धूप वाले स्थानों को पसंद करता है और चरागाहों, घास के मैदानों, लॉन, सड़क किनारे की पट्टियों, घासदार वन किनारों तथा कभी-कभी स्थिर तटीय रेत के टीलों पर उगता है।",
+      "cap": "टोपी 5–10 cm चौड़ी, कभी-कभी 12 cm तक पहुंचती है; शुरू में अंडाकार, अर्धगोलाकार या घंटी के आकार की होती है, फिर चौड़ी उत्तल और अंततः चपटी हो जाती है, जिसके केंद्र में एक नीचा, भोथरा उभार और किनारा हल्का नीचे की ओर मुड़ा होता है। सतह सफेद से क्रीम रंग की होती है और केंद्र चिकना, साबुत, हल्के भूरे से गेरुआ-भूरे रंग का होता है। जैसे-जैसे टोपी फैलती है, बाहरी परत फटकर अनियमित, हल्के भूरे से गेरुआ-पीले रेशेदार या तारे जैसे टुकड़ों में पीछे मुड़ जाती है जिनके किनारे ऊपर उठे होते हैं, जिससे सफेद किनारी वाला भाग अधिकतर खुला और बारीक रेशेदार रह जाता है।",
+      "hymenium": "गिल्स चौड़े, घने और मुलायम होते हैं, जो डंठल से मुक्त रहते हैं और उसके पास समाप्त होते हैं, कभी-कभी एक पतले कॉलेरियम से जुड़े होते हैं। ताजा होने पर सफेद से क्रीम रंग के होते हैं, उम्र के साथ कभी-कभी हल्का गुलाबी या भूरापन ले लेते हैं, और उनके किनारे बारीक रुईदार होते हैं। बेसिडियम चार-बीजाणु वाले, गदाकार, 35–40 × 12–15 µm होते हैं और आधार पर क्लैंप कनेक्शन नहीं होते; काइलोसिस्टिडिया तकुआकार, पारदर्शी और पतली भित्ति वाले होते हैं, लगभग 50 × 10 µm तक।",
+      "stipe": "डंठल 5–12 cm लंबा, कभी-कभी 14 cm तक, और 0.6–1.5 cm मोटा होता है, बेलनाकार तथा स्पष्ट रूप से फूले हुए, 2 cm तक चौड़े कंदनुमा आधार से ऊपर की ओर हल्का पतला होता जाता है। छल्ले के नीचे चिकना या बारीक मखमली, सफेद से हल्के क्रीम रंग का होता है जिसमें हल्का गुलाबी या भूरा आभास रहता है और छूने पर हल्का भूरा पड़ सकता है; इस पर गहरी सांप की खाल जैसी धारियां नहीं होतीं। युवा अवस्था में ठोस और रेशेदार होता है, उम्र के साथ खोखला हो जाता है। इस पर एक एकल, लटकता हुआ, रुईदार सफेद छल्ला होता है जिसका किनारा संकरा और भूरा होता है, जो परिपक्व फलनकायों में अक्सर हिलने योग्य हो जाता है या नीचे खिसक जाता है।",
+      "flesh": "गूदा टोपी में सफेद और मुलायम या रुई जैसा, जबकि डंठल में अधिक सख्त और लंबाई में रेशेदार होता है; काटने पर रंग नहीं बदलता या डंठल के आधार में धीरे-धीरे हल्का भूरा पड़ जाता है। गंध हल्की और सुखद होती है, कभी-कभी Macrolepiota procera की हल्की याद दिलाती है; स्वाद सौम्य और मेवे जैसा, हेज़लनट के समान होता है।",
+      "sporePrint": "बीजाणु छाप सफेद से हल्की क्रीम रंग की होती है। बीजाणु दीर्घवृत्ताकार से अंडाकार, चिकने, मोटी भित्ति वाले, पारदर्शी, छोटे अंकुरण छिद्र युक्त और डेक्सट्रिनॉइड (मेलज़र अभिकर्मक में लाल-भूरे रंग से रंगे जाने वाले), 11–18 × 7–10 µm होते हैं।",
+      "habitat": "घने जंगल के बाहर खुले, धूप वाले घास के स्थानों की मिट्टी में मृतोपजीवी रूप से उगता है, जिनमें स्थायी चरागाह, घास के मैदान, स्टेपी घासभूमि, लॉन, रेतीली या कम पोषक मिट्टी वाली सड़क किनारे की पट्टियां, घासदार वन किनारे और कभी-कभी घास से ढके तटीय रेत के टीले शामिल हैं। जुलाई से नवंबर तक अकेले या छोटे समूहों में फलता है, और हल्की सर्दियों वाले दक्षिणी क्षेत्रों में दिसंबर तक उगता है।",
+      "uses": "खाद्य है और युवा अवस्था में अच्छा माना जाता है; इसकी मुलायम, हल्के मेवे जैसे स्वाद वाली टोपी का गूदा बड़े पैरासोल मशरूमों की तरह पकाया जाता है, जबकि सख्त और रेशेदार डंठल आमतौर पर हटा दिया जाता है। चूंकि यह अक्सर सड़क किनारे की पट्टियों पर उगता है जहां मिट्टी में वाहनों के धुएं के अवशेष या अन्य प्रदूषक जमा हो सकते हैं, इसलिए सड़क किनारे से फलनकाय इकट्ठा करने से बचना बेहतर है।",
+      "confusion": "Macrolepiota procera काफी बड़ा होता है, इसमें मोटा दोहरे किनारे वाला छल्ला होता है और डंठल पर गहरे भूरे रंग की स्पष्ट सांप की खाल जैसी धारियां होती हैं। Macrolepiota mastoidea आमतौर पर अधिक लंबा होता है, इसकी टोपी का उभार अधिक नुकीला होता है, डंठल पर बारीक विपरीत भूरे शल्क होते हैं और इसके बेसिडियम के आधार पर क्लैंप कनेक्शन मौजूद होते हैं। Chlorophyllum rhacodes और Chlorophyllum brunneum अधिक गठीले होते हैं, इनका गूदा काटने पर नारंगी-लाल से लाल-भूरा हो जाता है और ये जठरांत्र संबंधी विषाक्तता पैदा कर सकते हैं। छोटे, घातक Lepiota वर्ग के मशरूम जैसे Lepiota brunneoincarnata और Lepiota cristata आमतौर पर 5 cm से कम चौड़े होते हैं, इनका छल्ला अस्पष्ट या अचल होता है और इनमें अक्सर तीखी गंध होती है।",
+      "notes": "यूरोप के कुछ हिस्सों में क्षेत्रीय गिरावट का संबंध बिना चराई या बिना कटाई वाले घास के मैदानों के परित्याग और झाड़ियों से भर जाने तथा कृषि के गहन होने से है। गूदा फीनॉलएनिलीन के साथ बैंगनी-गुलाबी अभिक्रिया देता है और लैक्टोफीनॉल के साथ भूरा हो जाता है, जबकि ग्वायाकॉल और एनिलीन के साथ अभिक्रियाएं नकारात्मक होती हैं।"
+    },
+    "hr": {
+      "description": "Saprotrofna travnjačka gljiva lističarka srednje veličine koja plodi pojedinačno ili u manjim skupinama diljem umjerene Europe, dijelova Sjeverne Amerike i zapadne Azije. Prednost daje otvorenim, osunčanim staništima umjesto gustih šuma, a pojavljuje se na pašnjacima, livadama, travnjacima, rubovima cesta, travnatim rubovima šuma te povremeno na stabiliziranim obalnim pješčanim dinama.",
+      "cap": "Promjera 5–10 cm, povremeno do 12 cm; isprva jajolik, polukuglast ili zvonolik, a zatim se širi u široko ispupčen i naposljetku ravan s niskim, tupim središnjim ispupčenjem i blago podvrnutim rubom. Površina je bijela do krem s glatkim, cjelovitim svijetlosmeđim do oker-smeđim središtem. Kako se klobuk širi, vanjska kožica puca i ljušti se u nepravilne, svijetlosmeđe do oker-žute vlaknaste ili zvjezdaste krpe s uzdignutim rubovima, ostavljajući bijeli rubni pojas uglavnom golim i fino vlaknastim.",
+      "hymenium": "Široki, gusti, mekani listići slobodni su od stručka i završavaju blizu njega, ponekad spojeni u tanki ovratnik (kolarij). Svježi su bijeli do krem, sa starošću povremeno dobivaju blagu ružičastu ili smećkastu nijansu, s fino pahuljastim oštricama. Bazidiji su četverosporni, batinasti, veličine 35–40 × 12–15 µm, bez kopči na osnovi; heilocistide su vretenaste, bezbojne i tankostjene, velike do oko 50 × 10 µm.",
+      "stipe": "Visok 5–12 cm, povremeno do 14 cm, i debeo 0,6–1,5 cm, valjkast i blago sužen prema gore iz zamjetno zadebljane, gomoljaste osnove široke do 2 cm. Ispod prstena gladak ili fino baršunast, bijel do blijedokrem s blagim ružičastim ili smećkastim tonom koji na dodir može poprimiti svijetlosmeđe mrlje, bez tamnih zmijskih pruga. Mlad je pun i vlaknast, a sa starošću postaje šupalj. Nosi jednostruk, viseći, pahuljast bijeli prsten s uskim smećkastim rubom koji kod zrelih primjeraka često postaje pomičan ili sklizne prema dolje.",
+      "flesh": "U klobuku bijelo i mekano ili pamučasto, u stručku žilavije i uzdužno vlaknasto; na presjeku ostaje nepromijenjeno ili u osnovi stručka polako postaje blago smećkasto. Miris je slab i ugodan, ponekad blago podsjeća na Macrolepiota procera; okus je blag i orašast, nalik na lješnjak.",
+      "sporePrint": "Bijel do blijedokrem. Spore su elipsoidne do jajolike, glatke, debelostjene, bezbojne, s malom klijavom porom, dekstrinoidne (u Melzerovu reagensu boje se crvenkastosmeđe), veličine 11–18 × 7–10 µm.",
+      "habitat": "Saprotrofna na tlu na otvorenim, suncu izloženim travnatim mjestima izvan zatvorenih šuma, uključujući trajne pašnjake, livade, stepske travnjake, travnjake, rubove cesta na pjeskovitom ili hranjivima siromašnom tlu, travnate rubove šuma i povremeno travom obrasle obalne dine. Plodi pojedinačno ili u manjim skupinama od srpnja do studenoga, a u blagim južnim krajevima sve do prosinca.",
+      "uses": "Jestiva i cijenjena dok je mlada, s nježnim, blago orašastim mesom klobuka koje se priprema slično većim vrstama roda; žilav, vlaknast stručak obično se odbacuje. Budući da često raste uz rubove cesta gdje tlo može nakupljati ostatke ispušnih plinova ili druga onečišćenja, plodišta uz prometnice najbolje je izbjegavati.",
+      "confusion": "Macrolepiota procera znatno je veća, ima debeo prsten s dvostrukim rubom i izražene tamnosmeđe zmijske pruge na stručku. Macrolepiota mastoidea obično je viša sa šiljastijim ispupčenjem, finim kontrastnim smećkastim ljuskicama na stručku i kopčama u osnovi bazidija. Chlorophyllum rhacodes i Chlorophyllum brunneum zdepastije su, imaju meso koje na presjeku poprima narančastocrvenu do crvenkastosmeđu boju i mogu izazvati probavna trovanja. Sitne, smrtno otrovne vrste roda Lepiota, poput Lepiota brunneoincarnata i Lepiota cristata, obično imaju promjer klobuka manji od 5 cm, neizrazit ili nepomičan prsten te često oštar miris.",
+      "notes": "Regionalni pad brojnosti u dijelovima Europe povezan je s napuštanjem i zarastanjem nepašenih ili nekošenih livada, kao i s intenzifikacijom poljoprivrede. Meso s fenolanilinom daje ljubičastoružičastu reakciju, a s laktofenolom posmeđi, dok su reakcije s gvajakolom i anilinom negativne."
+    },
+    "hu": {
+      "description": "Közepes termetű, szaprotróf gyepi lemezes gomba, amely egyesével vagy kisebb csoportokban terem Európa mérsékelt övi részein, Észak-Amerika egyes vidékein és Nyugat-Ázsiában. A zárt erdők helyett a nyílt, napos élőhelyeket kedveli; legelőkön, réteken, pázsitokon, útszéleken, füves erdőszéleken és olykor megkötött tengerparti homokdűnéken jelenik meg.",
+      "cap": "5–10 cm átmérőjű, esetenként eléri a 12 cm-t; kezdetben tojásdad, félgömb vagy harang alakú, majd szélesen domborúvá, végül lapossá terül ki, közepén alacsony, tompa púppal és enyhén lehajló peremmel. Felszíne fehér vagy krémszínű, közepén sima, ép, halványbarna vagy okkerbarna felülettel. A kalap kiterülésével a külső kalapbőr felszakadozik és szabálytalan, halványbarna–okkersárga, szálas vagy csillag alakú, felkunkorodó szélű foltokban hámlik le, a fehér peremzónát nagyrészt csupaszon és finoman szálasan hagyva.",
+      "hymenium": "Széles, sűrűn álló, puha lemezei szabadok, a tönk közelében végződnek, néha vékony gallérszerű gyűrűben (kolláriumban) összenőnek. Frissen fehérek vagy krémszínűek, idősebben olykor halvány rózsás vagy barnás árnyalatot kapnak, élük finoman pelyhes. A bazídiumok négyspórásak, bunkó alakúak, 35–40 × 12–15 µm méretűek, alapjuknál csat nélküliek; a keilocisztídiumok orsó alakúak, színtelenek és vékony falúak, legfeljebb mintegy 50 × 10 µm-esek.",
+      "stipe": "5–12 cm, esetenként akár 14 cm magas és 0,6–1,5 cm vastag, hengeres, a feltűnően duzzadt, legfeljebb 2 cm széles gumós alaptól felfelé enyhén elvékonyodó. A gallér alatt sima vagy finoman bársonyos, fehér vagy halvány krémszínű, enyhe rózsás vagy barnás árnyalattal, amely érintésre halványbarnán foltosodhat; sötét kígyóbőrszerű mintázata nincs. Fiatalon tömör és szálas, idővel üregesedik. Egyetlen, lelógó, pelyhes, fehér, keskeny barnás szegélyű gallért visel, amely az érett termőtesteken gyakran elmozdíthatóvá válik vagy lejjebb csúszik.",
+      "flesh": "A kalapban fehér és puha vagy vattaszerű, a tönkben szívósabb és hosszában szálas; vágásra nem színeződik el, vagy a tönk aljában lassan halványbarnás árnyalatot vesz fel. Szaga gyenge és kellemes, néha kissé a Macrolepiota procera illatára emlékeztet; íze enyhe és diós, mogyoróra emlékeztető.",
+      "sporePrint": "Fehér vagy halvány krémszínű. Spórái ellipszoidok vagy tojásdadok, simák, vastag falúak, színtelenek, kis csírapórussal, dextrinoidok (Melzer-reagensben vörösbarnára festődnek), 11–18 × 7–10 µm méretűek.",
+      "habitat": "Szaprotróf faj, amely zárt erdőkön kívüli nyílt, napos füves területek talaján nő, így állandó legelőkön, réteken, sztyeppréteken, pázsitokon, homokos vagy tápanyagszegény talajú útszéleken, füves erdőszéleken és esetenként fűvel borított tengerparti dűnéken. Egyesével vagy kisebb csoportokban terem júliustól novemberig, enyhébb déli vidékeken egészen decemberig.",
+      "uses": "Fiatalon ehető és nagyra értékelt gomba; a kalap húsa zsenge, enyhén diós ízű, a nagyobb őzlábgombákhoz hasonlóan készíthető el, míg a szívós, szálas tönköt rendszerint eldobják. Mivel gyakran nő útszéleken, ahol a talaj kipufogógáz-maradványokat vagy más szennyező anyagokat halmozhat fel, az utak mentén növő termőtestek gyűjtését érdemes kerülni.",
+      "confusion": "A Macrolepiota procera jóval nagyobb termetű, vastag, kettős peremű gallérja van, és tönkjét feltűnő sötétbarna kígyóbőrszerű mintázat borítja. A Macrolepiota mastoidea általában magasabb, kalapján hegyesebb púp található, tönkjén finom, elütő barnás pikkelyek láthatók, bazídiumainak alapján pedig csatok vannak. A Chlorophyllum rhacodes és a Chlorophyllum brunneum zömökebbek, húsuk vágásra narancsvörösre–vörösbarnára színeződik, és gyomor-bélrendszeri mérgezést okozhatnak. A kis termetű, halálosan mérgező Lepiota fajok, például a Lepiota brunneoincarnata és a Lepiota cristata általában 5 cm-nél kisebb kalapúak, gallérjuk jellegtelen vagy nem elmozdítható, és gyakran szúrós szagúak.",
+      "notes": "Európa egyes részein tapasztalható regionális visszaszorulása a nem legeltetett és nem kaszált rétek felhagyásával és beerdősülésével, valamint a mezőgazdaság intenzívebbé válásával függ össze. Húsa fenolanilinnal ibolyásrózsaszín reakciót ad, laktofenollal megbarnul, míg a guajakollal és anilinnal adott reakciók negatívak.",
+      "wikipedia": "https://hu.wikipedia.org/wiki/Csipk%C3%A9s_%C5%91zl%C3%A1bgomba"
+    },
+    "id": {
+      "description": "Jamur berlamela saprotrof berukuran sedang penghuni padang rumput yang tumbuh soliter atau dalam kelompok kecil di seluruh Eropa beriklim sedang, sebagian Amerika Utara, dan Asia Barat. Jamur ini menyukai habitat terbuka yang terkena sinar matahari dibandingkan hutan lebat, muncul di padang penggembalaan, padang rumput, halaman rumput, tepi jalan, pinggiran hutan berumput, dan sesekali bukit pasir pesisir yang telah stabil.",
+      "cap": "Tudung berdiameter 5–10 cm, sesekali mencapai 12 cm; mula-mula berbentuk bulat telur, setengah bola, atau lonceng sebelum melebar menjadi cembung lebar dan akhirnya datar dengan umbo tengah yang rendah dan tumpul serta tepi yang sedikit melengkung ke bawah. Permukaannya putih hingga krem dengan bagian tengah yang halus, utuh, berwarna cokelat pucat hingga cokelat oker. Saat tudung melebar, kutikula luar terbelah dan mengelupas menjadi bercak-bercak berserat atau menyerupai bintang yang tidak beraturan, berwarna cokelat pucat hingga kuning oker dengan tepi terangkat, sehingga zona tepi yang putih sebagian besar terbuka dan berserat halus.",
+      "hymenium": "Lamela lebar, rapat, dan lunak, bebas dari tangkai dan berakhir dekat dengannya, terkadang menyatu dalam kolarium tipis. Berwarna putih hingga krem saat segar, sesekali menampakkan semburat merah muda atau kecokelatan samar seiring bertambahnya usia, dengan tepi berbulu halus seperti kapas. Basidium berspora empat, berbentuk gada, 35–40 × 12–15 µm, tanpa sambungan kait pada pangkalnya; keilosistidia berbentuk gelendong, hialin, dan berdinding tipis, hingga sekitar 50 × 10 µm.",
+      "stipe": "Tangkai setinggi 5–12 cm, sesekali hingga 14 cm, dan setebal 0,6–1,5 cm, berbentuk silinder dan sedikit meruncing ke atas dari pangkal yang membengkak jelas seperti umbi hingga selebar 2 cm. Halus atau berbulu beludru halus di bawah cincin, berwarna putih hingga krem pucat dengan semburat merah muda atau kecokelatan samar yang dapat memar menjadi cokelat pucat saat disentuh, tanpa pola pita kulit ular yang gelap. Padat dan berserat saat muda, menjadi berongga seiring bertambahnya usia. Memiliki satu cincin putih menggantung dan berbulu kapas dengan tepi kecokelatan sempit yang sering dapat digeser atau melorot ke bawah pada spesimen dewasa.",
+      "flesh": "Daging berwarna putih dan lunak atau seperti kapas di tudung, lebih liat dan berserat memanjang di tangkai, tidak berubah warna saat dipotong atau perlahan berubah menjadi kecokelatan samar di pangkal tangkai. Baunya samar dan sedap, terkadang sedikit mengingatkan pada Macrolepiota procera; rasanya ringan dan gurih seperti kacang hazel.",
+      "sporePrint": "Jejak spora berwarna putih hingga krem pucat. Spora berbentuk elipsoid hingga bulat telur, halus, berdinding tebal, hialin, memiliki pori kecambah kecil, dekstrinoid (berwarna merah kecokelatan dalam reagen Melzer), berukuran 11–18 × 7–10 µm.",
+      "habitat": "Saprotrof pada tanah di tempat berumput terbuka yang terpapar sinar matahari di luar hutan tertutup, termasuk padang penggembalaan permanen, padang rumput, padang rumput stepa, halaman rumput, tepi jalan pada tanah berpasir atau miskin hara, pinggiran hutan berumput, dan sesekali bukit pasir pesisir yang ditumbuhi rumput. Berbuah soliter atau dalam kelompok kecil dari Juli hingga November, meluas hingga Desember di wilayah selatan yang beriklim sejuk.",
+      "uses": "Dapat dimakan dan dinilai baik saat masih muda, dengan daging tudung yang empuk dan beraroma kacang ringan yang diolah serupa spesies jamur payung berukuran lebih besar; tangkai yang liat dan berserat biasanya dibuang. Karena sering tumbuh di tepi jalan tempat tanah dapat menimbun residu gas buang atau polutan lain, tubuh buah dari tepi jalan sebaiknya dihindari.",
+      "confusion": "Macrolepiota procera jauh lebih besar, memiliki cincin tebal bertepi ganda, dan menampilkan pola pita kulit ular cokelat tua yang mencolok pada tangkai. Macrolepiota mastoidea umumnya lebih tinggi dengan umbo yang lebih runcing, sisik kecokelatan halus yang kontras pada tangkai, serta sambungan kait di pangkal basidiumnya. Chlorophyllum rhacodes dan Chlorophyllum brunneum lebih kekar, memiliki daging yang berubah menjadi merah jingga hingga merah kecokelatan saat dipotong, dan dapat menyebabkan keracunan saluran pencernaan. Spesies Lepiota kecil yang mematikan seperti Lepiota brunneoincarnata dan Lepiota cristata umumnya berdiameter di bawah 5 cm dengan cincin yang tidak jelas atau tidak dapat digeser serta sering berbau menyengat.",
+      "notes": "Penurunan populasi regional di sebagian wilayah Eropa berkaitan dengan ditinggalkannya dan tumbuhnya semak belukar pada padang rumput yang tidak lagi digembalai atau dipangkas, serta intensifikasi pertanian. Dagingnya memberikan reaksi merah muda keunguan dengan fenolanilina dan berubah cokelat dengan laktofenol, sedangkan reaksi dengan guaiakol dan anilina bersifat negatif."
+    },
+    "it": {
+      "description": "Fungo agaricoide saprotrofo di prateria di taglia media, che fruttifica isolato o in piccoli gruppi nell'Europa temperata, in parti del Nord America e nell'Asia occidentale. Predilige ambienti aperti e soleggiati rispetto ai boschi fitti, comparendo in pascoli, prati, tappeti erbosi, margini stradali, radure e margini erbosi dei boschi e occasionalmente su dune sabbiose costiere stabilizzate.",
+      "cap": "Largo 5–10 cm, occasionalmente fino a 12 cm; inizialmente ovoide, emisferico o campanulato, poi disteso fino a largamente convesso e infine piano con un umbone centrale basso e ottuso e margine leggermente ricurvo verso il basso. La superficie è da bianca a crema con un centro liscio e intatto, da bruno pallido a bruno-ocraceo. Con l'espansione del cappello la cuticola esterna si fessura e si solleva in placche irregolari fibrose o stellate, da bruno pallido a giallo-ocraceo, con bordi rialzati, lasciando la zona marginale bianca in gran parte nuda e finemente fibrillosa.",
+      "hymenium": "Lamelle larghe, fitte, morbide, libere al gambo e terminanti vicino a esso, talvolta unite in un sottile collarium. Da bianche a crema da fresche, con l'età talvolta soffuse di una leggera sfumatura rosata o brunastra, con filo finemente fioccoso. Basidi tetrasporici, clavati, 35–40 × 12–15 µm, privi di giunti a fibbia alla base; cheilocistidi fusiformi, ialini e a parete sottile, fino a circa 50 × 10 µm.",
+      "stipe": "Alto 5–12 cm, occasionalmente fino a 14 cm, e spesso 0,6–1,5 cm, cilindrico e leggermente attenuato verso l'alto a partire da una base nettamente ingrossata e bulbosa larga fino a 2 cm. Liscio o finemente vellutato sotto l'anello, da bianco a crema pallido con una leggera sfumatura rosata o brunastra che può imbrunire debolmente al tocco, privo di zebrature scure a pelle di serpente. Pieno e fibroso da giovane, poi cavo con l'età. Porta un anello semplice, pendente, fioccoso e bianco con stretto bordo brunastro, spesso mobile o tendente a scivolare verso il basso negli esemplari maturi.",
+      "flesh": "Bianca e tenera o cotonosa nel cappello, più tenace e longitudinalmente fibrosa nel gambo, immutabile al taglio o lentamente e debolmente imbrunente alla base del gambo. L'odore è debole e gradevole, talvolta leggermente simile a quello di Macrolepiota procera; il sapore è dolce e di nocciola.",
+      "sporePrint": "Impronta sporale da bianca a crema pallido. Spore da ellissoidi a ovoidi, lisce, a parete spessa, ialine, con piccolo poro germinativo, destrinoidi (si colorano di bruno-rossastro nel reagente di Melzer), 11–18 × 7–10 µm.",
+      "habitat": "Saprotrofo sul terreno in luoghi erbosi aperti ed esposti al sole al di fuori del bosco chiuso, tra cui pascoli permanenti, prati, praterie steppiche, tappeti erbosi, margini stradali su suoli sabbiosi o poveri di nutrienti, margini erbosi dei boschi e occasionalmente dune costiere inerbite. Fruttifica isolato o in piccoli gruppi da luglio a novembre, protraendosi fino a dicembre nelle regioni meridionali miti.",
+      "uses": "Commestibile e apprezzato da giovane, con carne del cappello tenera e dal lieve gusto di nocciola, preparata in modo simile alle specie affini di taglia maggiore; il gambo tenace e fibroso viene solitamente scartato. Poiché cresce frequentemente lungo i margini stradali dove il terreno può accumulare residui di gas di scarico o altri inquinanti, è preferibile evitare gli esemplari raccolti a bordo strada.",
+      "confusion": "Macrolepiota procera è sensibilmente più grande, presenta un anello spesso a doppio bordo e vistose zebrature bruno scuro a pelle di serpente sul gambo. Macrolepiota mastoidea è di norma più slanciata, con umbone più nettamente appuntito, fini squamette brunastre contrastanti sul gambo e giunti a fibbia alla base dei basidi. Chlorophyllum rhacodes e Chlorophyllum brunneum sono più tozze, hanno carne che vira al rosso-arancio fino al bruno-rossastro al taglio e possono provocare intossicazioni gastrointestinali. Le piccole specie mortali del genere Lepiota, come Lepiota brunneoincarnata e Lepiota cristata, misurano generalmente meno di 5 cm di diametro, hanno un anello poco distinto o non mobile e spesso un odore pungente.",
+      "notes": "I cali regionali in alcune parti d'Europa sono legati all'abbandono e all'avanzata della vegetazione spontanea nei prati non pascolati o non falciati, nonché all'intensificazione agricola. La carne dà una reazione rosa-violetta con la fenolanilina e imbrunisce con il lattofenolo, mentre le reazioni con guaiacolo e anilina sono negative.",
+      "wikipedia": "https://it.wikipedia.org/wiki/Macrolepiota_excoriata"
+    },
+    "ja": {
+      "description": "温帯ヨーロッパ、北アメリカの一部、西アジアにかけて単生または小群生する、中型の腐生性草原キノコです。鬱蒼とした森林よりも開けた日当たりのよい環境を好み、牧草地、草地、芝生、道端の草むら、草の生えた林縁、ときには安定した海岸砂丘にも発生します。",
+      "cap": "傘の直径は5–10 cm、ときに12 cmに達します。はじめ卵形、半球形、または鐘形で、のちに広いまんじゅう形から平らに開き、中央に低く丸みのあるこぶがあり、縁はわずかに内側に垂れ下がります。表面は白色からクリーム色で、中央部は平滑で破れず淡褐色から黄土褐色です。傘が開くにつれて外皮が裂けてめくれ、縁が反り返った不規則な淡褐色から黄土色の繊維状または星状の鱗片となり、白色の周縁部は大部分が露出して細かな繊維状になります。",
+      "hymenium": "ひだは幅が広く密で軟らかく、柄から離生して柄の近くで終わり、ときに薄い襟状帯でつながります。新鮮なときは白色からクリーム色で、古くなるとときにわずかに桃色や褐色を帯び、縁は細かな綿毛状になります。担子器は4胞子性、こん棒形で35–40 × 12–15 µm、基部にクランプを欠きます。縁シスチジアは紡錘形で無色、薄壁、最大約50 × 10 µmです。",
+      "stipe": "柄は高さ5–12 cm（ときに14 cmまで）、太さ0.6–1.5 cmで、円柱形をしており、幅2 cmに達する顕著に膨らんだ球根状の基部から上方に向かってわずかに細くなります。つばの下は平滑または細かなビロード状で、白色から淡クリーム色を呈し、かすかな桃色や褐色を帯び、触れると淡褐色に変色することがありますが、暗色の蛇皮状の横縞模様はありません。幼時は中実で繊維質ですが、成熟すると中空になります。白色の綿毛状で垂れ下がる単一のつばがあり、細い褐色の縁取りを備え、成熟した子実体では可動性になるか下方にずり落ちることがよくあります。",
+      "flesh": "肉は傘では白色で軟らかく綿状ですが、柄ではより硬く縦方向の繊維質で、切断しても変色しないか、柄の基部でゆっくりとかすかに褐変します。においは弱く快く、ときにMacrolepiota proceraをかすかに思わせます。味は穏やかで、ヘーゼルナッツのようなナッツ風味があります。",
+      "sporePrint": "胞子紋は白色から淡クリーム色です。胞子は楕円形から卵形で平滑、厚壁、無色、小さな発芽孔をもち、デキストリノイド性（メルツァー試薬で赤褐色に染まる）を示し、大きさは11–18 × 7–10 µmです。",
+      "habitat": "閉鎖した森林の外にある開けた日当たりのよい草地の土壌に腐生します。永年牧草地、草地、ステップ草原、芝生、砂質または貧栄養土壌の道端の草むら、草の生えた林縁、さらには草に覆われた海岸砂丘にも見られます。7月から11月にかけて単生または小さな群れを作って発生し、温暖な南部地域では12月まで続きます。",
+      "uses": "食用で、幼菌は高く評価されています。軟らかく穏やかなナッツ風味のある傘の肉は大型のカラカサタケ類と同様に調理されますが、硬く繊維質の柄は通常取り除かれます。排気ガスの残留物やその他の汚染物質が土壌に蓄積しやすい道端の草むらによく発生するため、道端の子実体は避けるのが望ましいです。",
+      "confusion": "Macrolepiota proceraははるかに大型で、厚い二重縁のつばをもち、柄に顕著な暗褐色の蛇皮状の横縞模様があります。Macrolepiota mastoideaは一般に背が高く、傘の中央のこぶがより鋭く尖り、柄に対照的な細かな褐色鱗片をもち、担子器の基部にクランプがあります。Chlorophyllum rhacodesやChlorophyllum brunneumはよりずんぐりしており、肉は切断すると橙赤色から赤褐色に変色し、胃腸系の中毒を引き起こすことがあります。Lepiota brunneoincarnataやLepiota cristataなどの小型で猛毒のLepiota属のキノコは一般に傘の直径が5 cm未満で、つばが不明瞭または可動せず、しばしば刺激臭があります。",
+      "notes": "ヨーロッパの一部地域における減少は、放牧や草刈りが行われなくなった草地の放棄と藪化、ならびに農業の集約化に関連しています。肉はフェノールアニリンで紫桃色の反応を示し、ラクトフェノールで褐色になりますが、グアヤコールとアニリンに対する反応は陰性です。"
+    },
+    "ko": {
+      "description": "온대 유럽, 북아메리카 일부 및 서아시아 전역에서 단생하거나 작은 무리를 이루어 자라는 중간 크기의 부생성 초원 버섯입니다. 울창한 숲보다는 탁 트이고 햇볕이 잘 드는 서식지를 선호하며, 목초지, 초지, 잔디밭, 길가 풀밭, 풀 우거진 숲 가장자리, 그리고 간혹 안정화된 해안 사구에서도 발생합니다.",
+      "cap": "갓의 지름은 5–10 cm이며 간혹 12 cm에 이릅니다. 처음에는 달걀형, 반구형 또는 종형이었다가 넓게 볼록해지고 결국 중앙에 낮고 뭉툭한 돌기가 있고 가장자리가 약간 아래로 숙은 평평한 모양으로 퍼집니다. 표면은 흰색에서 크림색이며 중앙부는 매끄럽고 온전한 연갈색에서 황토갈색을 띱니다. 갓이 퍼지면서 외피가 갈라져 벗겨져 가장자리가 위로 말린 불규칙한 연갈색에서 황토색의 섬유상 또는 별 모양 조각을 이루고, 흰색 가장자리 구역은 대부분 드러나며 미세한 섬유상을 띱니다.",
+      "hymenium": "주름살은 폭이 넓고 빽빽하며 부드럽고, 대에서 떨어져 붙으며 대 가까이에서 끝나고 때로는 얇은 칼라(collarium)로 연결됩니다. 신선할 때는 흰색에서 크림색이며 오래되면 간혹 옅은 분홍빛이나 갈색빛을 띠고, 주름살 끝은 미세한 솜털 모양입니다. 담자기는 4포자성, 곤봉형으로 35–40 × 12–15 µm이며 기부에 꺾쇠연결이 없습니다. 연낭상체는 방추형이고 무색이며 벽이 얇고 최대 약 50 × 10 µm입니다.",
+      "stipe": "대는 높이 5–12 cm(간혹 14 cm까지), 굵기 0.6–1.5 cm이며 원통형으로, 너비 2 cm에 달하는 뚜렷하게 부풀어 오른 구근상 기부에서 위쪽으로 갈수록 약간 가늘어집니다. 턱받이 아래는 매끄럽거나 미세한 벨벳 모양이며, 흰색에서 연한 크림색 바탕에 옅은 분홍빛이나 갈색빛이 돌고 만지면 연갈색으로 변할 수 있으나 어두운 뱀가죽 무늬는 없습니다. 어릴 때는 속이 차고 섬유질이지만 성숙하면 속이 빕니다. 좁은 갈색 테두리가 있는 솜털 모양의 흰색 단일 턱받이가 아래로 늘어져 있으며, 성숙한 개체에서는 종종 움직이거나 아래로 미끄러집니다.",
+      "flesh": "살은 갓에서는 흰색이고 부드럽거나 솜 같으며, 대에서는 더 질기고 세로 방향의 섬유질입니다. 자르면 변색하지 않거나 대 기부에서 서서히 옅은 갈색으로 변합니다. 냄새는 은은하고 기분 좋으며 때로는 Macrolepiota procera를 살짝 연상시키고, 맛은 순하고 헤이즐넛처럼 고소합니다.",
+      "sporePrint": "포자문은 흰색에서 연한 크림색입니다. 포자는 타원형에서 달걀형이며 매끄럽고 벽이 두꺼우며 무색이고 작은 발아공이 있으며, 덱스트리노이드 반응(멜처 시약에서 적갈색으로 염색됨)을 보이고 크기는 11–18 × 7–10 µm입니다.",
+      "habitat": "울창한 숲 바깥의 탁 트이고 햇볕이 잘 드는 풀밭 토양에서 부생합니다. 영구 목초지, 초지, 스텝 초원, 잔디밭, 모래질이거나 양분이 적은 토양의 길가 풀밭, 풀 우거진 숲 가장자리, 그리고 간혹 풀이 덮인 해안 사구에서 자랍니다. 7월부터 11월까지 단생하거나 작은 무리로 발생하며, 기후가 온화한 남부 지역에서는 12월까지 이어집니다.",
+      "uses": "식용이며 어릴 때 좋은 평가를 받습니다. 부드럽고 은은한 견과류 풍미가 있는 갓의 살은 대형 갓버섯류와 비슷하게 조리해 먹으며, 질기고 섬유질인 대는 대개 버립니다. 배기가스 잔류물이나 기타 오염 물질이 토양에 축적될 수 있는 길가 풀밭에서 자주 자라므로, 길가에서 채취한 자실체는 피하는 것이 좋습니다.",
+      "confusion": "Macrolepiota procera는 훨씬 더 크고 두꺼운 이중 테두리 턱받이를 가지며 대에 뚜렷한 암갈색 뱀가죽 무늬가 있습니다. Macrolepiota mastoidea는 대체로 키가 더 크고 중앙 돌기가 더 뾰족하며 대에 대비되는 미세한 갈색 비늘이 있고 담자기 기부에 꺾쇠연결이 있습니다. Chlorophyllum rhacodes와 Chlorophyllum brunneum은 더 뭉툭하며 자르면 살이 주황적색에서 적갈색으로 변하고 위장관 중독을 일으킬 수 있습니다. Lepiota brunneoincarnata 및 Lepiota cristata와 같은 소형 치명적 Lepiota 속 버섯은 대개 갓 지름이 5 cm 미만이고 턱받이가 불분명하거나 움직이지 않으며 종종 자극적인 냄새가 납니다.",
+      "notes": "유럽 일부 지역에서의 국지적 감소는 방목이나 예초가 중단된 초지의 방치와 덤불화, 그리고 농업의 집약화와 관련이 있습니다. 살은 페놀아닐린에 자홍색 반응을 보이고 락토페놀에는 갈색으로 변하며, 구아야콜과 아닐린에 대해서는 음성 반응을 보입니다."
+    },
+    "lt": {
+      "description": "Vidutinio dydžio saprotrofinis pievų lakštelinis grybas, augantis pavieniui arba nedidelėmis grupėmis vidutinio klimato Europoje, dalyje Šiaurės Amerikos ir Vakarų Azijoje. Mėgsta atviras, saulėtas augavietes, o ne tankų mišką, todėl aptinkamas ganyklose, pievose, vejose, pakelėse, žolėtose pamiškėse ir retkarčiais įtvirtintose pajūrio smėlio kopose.",
+      "cap": "5–10 cm skersmens, retkarčiais siekia 12 cm; iš pradžių kiaušiniška, pusrutuliška arba varpiška, vėliau išsiplečia iki plačiai iškilios ir galiausiai plokščios su žemu, buku centriniu gūbreliu ir lengvai užlenktu kraštu. Paviršius baltas arba kreminis, viduryje lygus, nepažeistas, šviesiai rudas arba ochriškai rudas. Kepurėlei plečiantis, išorinė odelė sutrūkinėja ir atsilupa netaisyklingais, šviesiai rudais arba ochriškai gelsvais plaušingais ar žvaigždiškais lopais su užsirietusiais kraštais, palikdama baltą pakraščio juostą daugiausia pliką ir smulkiai plaušuotą.",
+      "hymenium": "Platūs, tankūs, minkšti lakšteliai, laisvi nuo koto ir pasibaigiantys arti jo, kartais sujungti į ploną koliariumą. Švieži būna balti arba kreminiai, senstant kartais įgauna silpną rausvą ar rusvą atspalvį, jų pakraščiai smulkiai pūkuoti. Bazidijos ketursporės, buožiškos, 35–40 × 12–15 µm, prie pagrindo be sąsagų; cheilocistidės verpstiškos, bespalvės ir plonasienės, maždaug iki 50 × 10 µm.",
+      "stipe": "5–12 cm aukščio, kartais iki 14 cm, ir 0,6–1,5 cm storio, cilindriškas, šiek tiek siaurėjantis į viršų nuo pastebimai sustorėjusio, gumbiško pagrindo iki 2 cm pločio. Žemiau žiedo lygus arba smulkiai aksomiškas, baltas arba šviesiai kreminis su silpnu rausvu ar rusvu atspalviu, palietus gali paruduoti iki šviesiai rudos spalvos; tamsaus gyvatės odos rašto neturi. Jaunas pilnaviduris ir plaušingas, senstant tampa tuščiaviduris. Turi vieną nusvirusį, pūkuotą baltą žiedą su siauru rusvu apvadu, kuris brandžiuose vaisiakūniuose dažnai tampa slankiojantis arba nuslysta žemyn.",
+      "flesh": "Kepurėlėje balta ir minkšta arba vatiška, kote tvirtesnė ir išilgai plaušinga, perpjovus spalvos nekeičia arba koto pagrinde pamažu tampa vos rusva. Kvapas silpnas ir malonus, kartais šiek tiek primenantis Macrolepiota procera; skonis švelnus ir riešutinis, panašus į lazdyno riešutų.",
+      "sporePrint": "Baltas arba šviesiai kreminis. Sporos elipsoidiškos arba kiaušiniškos, lygios, storasienės, bespalvės, su maža daigumo pora, dekstrinoidinės (Melzerio reagente nusidažo rausvai rudai), 11–18 × 7–10 µm.",
+      "habitat": "Saprotrofinis ant dirvožemio atvirose, saulėtose žolėtose vietose už uždaro miško ribų, įskaitant daugiametes ganyklas, pievas, stepines pievas, vejas, pakeles smėlingame arba skurdžiame dirvožemyje, žolėtas pamiškes ir retkarčiais apžėlusias pajūrio kopas. Vaisiakūnius augina pavieniui arba nedidelėmis grupelėmis nuo liepos iki lapkričio, o švelniuose pietiniuose regionuose – iki gruodžio.",
+      "uses": "Valgomas ir vertinamas jaunas, turi švelnią, lengvai riešutinio skonio kepurėlės tramą, ruošiamą panašiai kaip stambesnės skėtinių rūšys; kietas, plaušingas kotas dažniausiai išmetamas. Kadangi dažnai auga pakelėse, kur dirvožemyje gali kauptis išmetamųjų dujų likučiai ar kiti teršalai, pakelėse augančių vaisiakūnių geriau vengti.",
+      "confusion": "Macrolepiota procera yra gerokai stambesnė, turi storą dvikraštį žiedą ir ryškų tamsiai rudą gyvatės odos raštą ant koto. Macrolepiota mastoidea paprastai yra aukštesnė, su smailesniu gūbreliu, smulkiais kontrastingais rusvais žvyneliais ant koto ir sąsagomis prie bazidijų pagrindo. Chlorophyllum rhacodes ir Chlorophyllum brunneum yra kresnesnės, jų trama perpjovus parausta iki oranžiškai raudonos ar rausvai rudos spalvos, be to, jos gali sukelti virškinamojo trakto apsinuodijimą. Smulkios, mirtinai nuodingos Lepiota rūšys, tokios kaip Lepiota brunneoincarnata ir Lepiota cristata, paprastai būna mažesnės nei 5 cm skersmens, su neryškiu arba neslankiojančiu žiedu ir dažnai aštriu kvapu.",
+      "notes": "Regioninis nykimas dalyje Europos siejamas su neganomų ir nešienaujamų pievų apleidimu bei užžėlimu, taip pat su žemės ūkio intensyvinimu. Trama su fenolanilinu duoda violetiškai rausvą reakciją, o su laktofenoliu paruduoja, tuo tarpu reakcijos su gvajakoliu ir anilinu yra neigiamos."
+    },
+    "lv": {
+      "description": "Vidēja auguma saprotrofa zālāju lapiņu sēne, kas aug pa vienai vai nelielās grupās mērenās joslas Eiropā, daļā Ziemeļamerikas un Rietumāzijā. Tā dod priekšroku atklātiem, saulainiem biotopiem, nevis blīvam mežam, un sastopama ganībās, pļavās, zālienos, ceļmalās, zālainās mežmalās un reizēm arī nostiprinātās piekrastes smilšu kāpās.",
+      "cap": "5–10 cm plata, reizēm sasniedzot 12 cm; sākotnēji olveida, puslodveida vai zvanveida, vēlāk izplešas līdz plaši izliektai un visbeidzot plakanai ar zemu, trulu centrālu pauguru un viegli nolocītu malu. Virsma ir balta līdz krēmkrāsas, ar gludu, neskartu gaiši brūnu līdz okerbrūnu vidu. Cepurītei izplešoties, ārējā virsmiziņa saplaisā un atlobās neregulāros gaiši brūnos līdz okerdzeltenos šķiedrainos vai zvaigžņveida plankumos ar uzliektām malām, atstājot balto malas joslu lielākoties kailu un smalki šķiedrainu.",
+      "hymenium": "Platas, ciešas, mīkstas lapiņas, kas ir brīvas no kātiņa un beidzas tuvu tam, dažkārt savienotas plānā kolārijā. Svaigas ir baltas līdz krēmkrāsas, ar vecumu reizēm iegūstot vāju sārtu vai brūnganu nokrāsu, ar smalki pārslainām šķautnēm. Bazīdijas ir četrsporu, vālīšveida, 35–40 × 12–15 µm, bez skavām pie pamatnes; heilocistīdas ir vārpstveida, bezkrāsainas un plānsienainas, līdz aptuveni 50 × 10 µm.",
+      "stipe": "5–12 cm garš, reizēm līdz 14 cm, un 0,6–1,5 cm resns, cilindrisks un nedaudz sašaurinās uz augšu no izteikti uzpūstas, bumbuļveida pamatnes līdz 2 cm platumā. Zem gredzena gluds vai smalki samtains, balts līdz gaiši krēmkrāsas ar vāju sārtu vai brūnganu nokrāsu, pieskaroties var kļūt gaiši brūns; bez tumša čūskādas raksta. Jaunībā blīvs un šķiedrains, ar vecumu kļūst dobs. Uz kātiņa ir viens nokarens, pārslains balts gredzens ar šauru brūnganu apmali, kas nobriedušiem augļķermeņiem bieži kļūst bīdāms vai noslīd uz leju.",
+      "flesh": "Cepurītē balts un mīksts vai vatveidīgs, kātiņā sīkstāks un gareniski šķiedrains, griezumā krāsu nemaina vai kātiņa pamatnē lēni kļūst viegli brūngans. Smarža ir vāja un patīkama, reizēm nedaudz atgādinot Macrolepiota procera; garša ir maiga un riekstaina, līdzīga lazdu riekstiem.",
+      "sporePrint": "Balts līdz gaiši krēmkrāsas. Sporas ir elipsoīdas līdz olveida, gludas, biezsienainas, bezkrāsainas, ar nelielu dīgšanas poru, dekstrinoīdas (Melcera reaģentā krāsojas sarkanbrūnas), 11–18 × 7–10 µm.",
+      "habitat": "Saprotrofa uz augsnes atklātās, saules apspīdētās zālainās vietās ārpus slēgta meža, tostarp ilggadīgās ganībās, pļavās, stepju zālājos, zālienos, ceļmalās smilšainā vai barības vielām nabadzīgā augsnē, zālainās mežmalās un reizēm zālainās piekrastes kāpās. Aug pa vienai vai nelielās grupās no jūlija līdz novembrim, maigākos dienvidu reģionos līdz decembrim.",
+      "uses": "Ēdama un augstu vērtēta jaunībā, ar maigu, viegli riekstainu cepurītes mīkstumu, ko gatavo līdzīgi lielākām dižsardzeņu sugām; sīksto, šķiedraino kātiņu parasti izmet. Tā kā sēne bieži aug ceļmalās, kur augsnē var uzkrāties izplūdes gāzu atliekas vai citi piesārņotāji, no ceļmalās augušu augļķermeņu vākšanas labāk izvairīties.",
+      "confusion": "Macrolepiota procera ir ievērojami lielāka, ar biezu divmalu gredzenu un izteiktu tumši brūnu čūskādas rakstu uz kātiņa. Macrolepiota mastoidea parasti ir garāka, ar asāk smailu pauguru, smalkām kontrastējošām brūnganām zvīņām uz kātiņa un skavām pie bazīdiju pamatnes. Chlorophyllum rhacodes un Chlorophyllum brunneum ir druknākas, to mīkstums griezumā kļūst oranžsarkans līdz sarkanbrūns, un tās var izraisīt kuņģa un zarnu trakta saindēšanos. Nelielās, nāvīgi indīgās Lepiota sugas, piemēram, Lepiota brunneoincarnata un Lepiota cristata, parasti ir šaurākas par 5 cm, ar neizteiktu vai nekustīgu gredzenu un bieži vien asu smaržu.",
+      "notes": "Reģionāla izplatības samazināšanās daļā Eiropas ir saistīta ar neganītu un nepļautu pļavu pamešanu un aizaugšanu, kā arī lauksaimniecības intensifikāciju. Mīkstums ar fenolanilīnu dod violeti sārtu reakciju un ar laktofenolu kļūst brūns, savukārt reakcijas ar gvajakolu un anilīnu ir negatīvas.",
+      "wikipedia": "https://lv.wikipedia.org/wiki/S%C4%93nalain%C4%81_di%C5%BEsardzene"
+    },
+    "nl": {
+      "description": "Een middelgrote saprotrofe graslandpaddenstoel die alleenstaand of in kleine groepjes vruchtlichamen vormt in gematigd Europa, delen van Noord-Amerika en West-Azië. De soort geeft de voorkeur aan open, zonnige standplaatsen boven dichte bossen en verschijnt in weilanden, hooilanden, gazons, wegbermen, grazige bosranden en soms op vastgelegde kustduinen.",
+      "cap": "5–10 cm breed, soms tot 12 cm; aanvankelijk eivormig, halfbolvormig of klokvormig, later uitspreidend tot breed gewelfd en uiteindelijk vlak met een lage, stompe centrale bult en een iets omlaaggebogen rand. Het oppervlak is wit tot crèmekleurig met een glad, gaaf bleekbruin tot okerbruin centrum. Bij het opengaan van de hoed scheurt de buitenste hoedhuid open en schilfert af in onregelmatige, bleekbruine tot okergele vezelige of stervormige schubben met omkrullende randen, waardoor de witte randzone grotendeels kaal en fijn vezelig blijft.",
+      "hymenium": "Brede, dicht opeenstaande, zachte plaatjes die vrij staan van de steel en er dichtbij eindigen, soms verbonden in een dun collarium. Vers wit tot crèmekleurig, bij ouderdom soms met een zwakke roze of bruinachtige tint, met fijn vlokkige sneden. De basidiën zijn viersporig, knotsvormig, 35–40 × 12–15 µm, zonder gespen aan de basis; cheilocystiden zijn spoelvormig, hyalien en dunwandig, tot ongeveer 50 × 10 µm.",
+      "stipe": "5–12 cm hoog, soms tot 14 cm, en 0,6–1,5 cm dik, cilindrisch en naar boven toe licht versmallend vanuit een opvallend verdikte, knolvormige basis tot 2 cm breed. Onder de ring glad of fijn fluwelig, wit tot bleek crèmekleurig met een zwakke roze of bruinachtige tint die bij aanraking bleekbruin kan verkleuren, zonder donkere slangenhuidtekening. Jong vol en vezelig, bij ouderdom hol. Draagt een enkelvoudige, afhangende, vlokkige witte ring met een smalle bruinachtige rand die bij rijpe exemplaren vaak verschuifbaar wordt of naar beneden zakt.",
+      "flesh": "Wit en zacht of wollig in de hoed, taaier en overlangs vezelig in de steel, bij doorsnijden onveranderlijk of in de steelbasis langzaam zwak bruinend. De geur is zwak en aangenaam, soms vaag herinnerend aan Macrolepiota procera; de smaak is mild en nootachtig, als hazelnoot.",
+      "sporePrint": "Sporenprint wit tot bleek crèmekleurig. Sporen ellipsoïde tot eivormig, glad, dikwandig, hyalien, met een kleine kiemopening, dextrinoïde (kleurend roodbruin in Melzers reagens), 11–18 × 7–10 µm.",
+      "habitat": "Saprotroof op de bodem op open, zonbeschenen grazige plaatsen buiten gesloten bossen, waaronder blijvende weilanden, hooilanden, steppegraslanden, gazons, wegbermen op zandige of voedselarme bodem, grazige bosranden en soms met gras begroeide kustduinen. Vormt vruchtlichamen alleenstaand of in kleine groepjes van juli tot november, in milde zuidelijke streken doorlopend tot in december.",
+      "uses": "Eetbaar en jong gewaardeerd, met mals, mild nootachtig hoedvlees dat op vergelijkbare wijze wordt bereid als grotere parasolzwammen; de taaie, vezelige steel wordt doorgaans weggegooid. Omdat de soort vaak in wegbermen groeit waar de bodem uitlaatgassen of andere verontreinigingen kan ophopen, kunnen vruchtlichamen uit wegbermen beter worden gemeden.",
+      "confusion": "Macrolepiota procera is aanzienlijk groter, heeft een dikke ring met dubbele rand en vertoont een opvallende donkerbruine slangenhuidtekening op de steel. Macrolepiota mastoidea is doorgaans hoger met een scherper gepunte bult, fijne contrasterende bruinachtige schubjes op de steel en gespen aan de basis van de basidiën. Chlorophyllum rhacodes en Chlorophyllum brunneum zijn forser, hebben vlees dat bij doorsnijden oranjerood tot roodbruin verkleurt en kunnen maag-darmvergiftiging veroorzaken. Kleine, dodelijk giftige Lepiota-soorten zoals Lepiota brunneoincarnata en Lepiota cristata zijn doorgaans kleiner dan 5 cm in doorsnede, hebben een onduidelijke of niet-verschuifbare ring en vaak een penetrante geur.",
+      "notes": "Regionale achteruitgang in delen van Europa houdt verband met het verlaten en dichtgroeien van onbegraasde of ongemaaide graslanden, evenals met intensivering van de landbouw. Het vlees geeft een violetroze reactie met fenolaniline en kleurt bruin met lactofenol, terwijl reacties met guajacol en aniline negatief zijn.",
+      "wikipedia": "https://nl.wikipedia.org/wiki/Rafelige_parasolzwam"
+    },
+    "no": {
+      "description": "En middels stor saprotrof engskivesopp som danner fruktlegemer enkeltvis eller i små grupper i tempererte deler av Europa, deler av Nord-Amerika og Vest-Asia. Den foretrekker åpne, solrike voksesteder fremfor tett skog, og forekommer på beitemarker, enger, plener, veikantsoner, gresskledde skogbryn og av og til på stabiliserte kystsanddyner.",
+      "cap": "5–10 cm bred, av og til opptil 12 cm; først eggformet, halvkuleformet eller klokkeformet før den brer seg ut til bredt hvelvet og til slutt flat med en lav, butt pukkel i midten og en svakt nedoverbøyd kant. Overflaten er hvit til kremfarget med et glatt, helt lysebrunt til okerbrunt midtparti. Etter hvert som hatten brer seg ut, sprekker den ytre hatthuden og flasser tilbake i uregelmessige, lysebrune til okergule trevlete eller stjerneformede skjell med oppoverbøyde kanter, slik at den hvite kantsonen blir stort sett bar og fint trevlet.",
+      "hymenium": "Brede, tette, myke skiver som er frie fra stilken og slutter nær den, av og til forent i et tynt kollarium. Hvite til kremfargede som ferske, får med alderen av og til et svakt rosa eller brunlig skjær, med fint fnokket egg. Basidiene er firesporede, kølleformede, 35–40 × 12–15 µm og mangler bøyler ved basis; cheilocystidene er spoleformede, fargeløse og tynnveggede, opptil omtrent 50 × 10 µm.",
+      "stipe": "5–12 cm høy, av og til opptil 14 cm, og 0,6–1,5 cm tykk, sylindrisk og svakt avsmalnende oppover fra en tydelig oppsvulmet, knollformet basis opptil 2 cm bred. Glatt eller fint fløyelsaktig under ringen, hvit til blekt kremfarget med et svakt rosa eller brunlig skjær som kan bli svakt brunt ved berøring, uten mørkt slangeskinnsmønster. Fast og trevlet som ung, blir hul med alderen. Bærer en enkel, hengende, fnokket hvit ring med smal brunlig kant som hos modne eksemplarer ofte blir bevegelig eller glir nedover.",
+      "flesh": "Hvitt og mykt eller bomullsaktig i hatten, seigere og langsgående trevlet i stilken, uforanderlig ved gjennomskjæring eller langsomt svakt brunfarget i stilkbasis. Lukten er svak og behagelig, av og til svakt påminnende om Macrolepiota procera; smaken er mild og nøtteaktig, som hasselnøtt.",
+      "sporePrint": "Hvitt til blekt kremfarget. Sporene er ellipsoide til eggformede, glatte, tykkveggede, fargeløse, med en liten spirepore, dextrinoide (farges rødbrune i Melzers reagens), 11–18 × 7–10 µm.",
+      "habitat": "Saprotrof på jord på åpne, soleksponerte gresskledde steder utenfor sluttet skog, inkludert varige beitemarker, enger, steppegressmarker, plener, veikantsoner på sandholdig eller næringsfattig jord, gresskledde skogbryn og av og til gresskledde kystdyner. Danner fruktlegemer enkeltvis eller i små grupper fra juli til november, og inn i desember i milde sørlige strøk.",
+      "uses": "Spiselig og godt ansett som ung, med mørt, mildt nøtteaktig hattkjøtt som tilberedes på lignende måte som større parasollsopper; den seige, trevlede stilken kastes vanligvis. Fordi den ofte vokser i veikantsoner der jorden kan hope opp eksosrester eller andre forurensninger, bør fruktlegemer fra veikantsoner unngås.",
+      "confusion": "Macrolepiota procera er vesentlig større, har en tykk dobbeltkantet ring og tydelig mørkebrunt slangeskinnsmønster på stilken. Macrolepiota mastoidea er typisk høyere med en skarpere spiss pukkel, fine kontrasterende brunlige skjell på stilken og bøyler ved basis av basidiene. Chlorophyllum rhacodes og Chlorophyllum brunneum er kraftigere, har kjøtt som blir oransjerødt til rødbrunt ved gjennomskjæring, og kan forårsake mage- og tarmforgiftning. Små, dødelig giftige arter av Lepiota som Lepiota brunneoincarnata og Lepiota cristata er som regel under 5 cm brede med en utydelig eller ubevegelig ring og ofte en stikkende lukt.",
+      "notes": "Regional tilbakegang i deler av Europa er knyttet til opphør av beite og slått med påfølgende gjengroing av enger, samt intensivering av jordbruket. Kjøttet gir en fiolett-rosa reaksjon med fenolanilin og blir brunt med laktofenol, mens reaksjoner med guajakol og anilin er negative."
+    },
+    "pl": {
+      "description": "Średniej wielkości saprotroficzny grzyb łąkowy, owocnikujący pojedynczo lub w niewielkich grupach w strefie umiarkowanej Europy, części Ameryki Północnej oraz zachodniej Azji. Preferuje otwarte, nasłonecznione siedliska zamiast zwartego lasu, pojawiając się na pastwiskach, łąkach, trawnikach, przydrożach, trawiastych skrajach lasów oraz niekiedy na utrwalonych nadmorskich wydmach piaszczystych.",
+      "cap": "Średnicy 5–10 cm, sporadycznie do 12 cm; początkowo jajowaty, półkulisty lub dzwonkowaty, następnie rozpościerający się do szeroko wypukłego i w końcu płaskiego z niskim, tępym garbkiem pośrodku oraz lekko podwiniętym brzegiem. Powierzchnia biała do kremowej z gładkim, nienaruszonym jasnobrązowym do ochrowobrązowego środkiem. W miarę rozrastania się kapelusza zewnętrzna skórka pęka i odstaje w postaci nieregularnych, jasnobrązowych do ochrowożółtych włóknistych lub gwiazdkowatych łatek o uniesionych brzegach, pozostawiając białą strefę brzeżną w dużej mierze nagą i delikatnie włóknistą.",
+      "hymenium": "Blaszki szerokie, gęste, miękkie, wolne od trzonu i kończące się tuż przy nim, niekiedy połączone cienkim kołnierzykiem. Za młodu białe do kremowych, z wiekiem czasem nabierające słabego różowawego lub brązowawego odcienia, o delikatnie kłaczkowatych ostrzach. Podstawki czterozarodnikowe, maczugowate, 35–40 × 12–15 µm, bez sprzążek u podstawy; cheilocystydy wrzecionowate, hialinowe i cienkościenne, do około 50 × 10 µm.",
+      "stipe": "Wysokości 5–12 cm, sporadycznie do 14 cm, i grubości 0,6–1,5 cm, walcowaty i lekko zwężający się ku górze od wyraźnie zgrubiałej, bulwiastej podstawy szerokości do 2 cm. Poniżej pierścienia gładki lub delikatnie aksamitny, biały do bladokremowego ze słabym różowawym lub brązowawym odcieniem, który po uciśnięciu może bledzie brązowieć, bez ciemnego, wężowatego wzoru. Za młodu pełny i włóknisty, z wiekiem pusty. Zaopatrzony w pojedynczy, zwisający, kłaczkowaty biały pierścień z wąskim brązowawym brzegiem, który u dojrzałych owocników często staje się ruchomy lub zsuwa się w dół.",
+      "flesh": "Biały i miękki lub watowaty w kapeluszu, twardszy i podłużnie włóknisty w trzonie, niezmieniający barwy po przekrojeniu lub powoli lekko brązowiejący u podstawy trzonu. Zapach słaby i przyjemny, niekiedy lekko przypominający Macrolepiota procera; smak łagodny i orzechowy, jak orzech laskowy.",
+      "sporePrint": "Wysyp zarodników biały do bladokremowego. Zarodniki elipsoidalne do jajowatych, gładkie, grubościenne, hialinowe, z małą porą rostkową, dekstrynoidalne (barwiące się czerwonobrązowo w odczynniku Melzera), 11–18 × 7–10 µm.",
+      "habitat": "Saprotroficzny na glebie w otwartych, nasłonecznionych miejscach trawiastych poza zwartym lasem, w tym na trwałych pastwiskach, łąkach, murawach stepowych, trawnikach, przydrożach na piaszczystej lub ubogiej w składniki pokarmowe glebie, trawiastych skrajach lasów oraz sporadycznie na porośniętych trawą wydmach nadmorskich. Owocnikuje pojedynczo lub w niewielkich grupach od lipca do listopada, a w łagodnych regionach południowych aż do grudnia.",
+      "uses": "Jadalny i ceniony za młodu, o delikatnym, lekko orzechowym miąższu kapelusza, przyrządzany podobnie jak większe gatunki czubajek; twardy, włóknisty trzon zwykle się odrzuca. Ponieważ często rośnie na przydrożach, gdzie gleba może gromadzić pozostałości spalin lub inne zanieczyszczenia, owocników z poboczy dróg najlepiej unikać.",
+      "confusion": "Macrolepiota procera jest znacznie większa, ma gruby pierścień o podwójnym brzegu i wyraźny ciemnobrązowy, wężowaty wzór na trzonie. Macrolepiota mastoidea jest zazwyczaj wyższa, ma ostrzej zakończony garbek, drobne kontrastujące brązowawe łuski na trzonie oraz sprzążki u podstawy podstawek. Chlorophyllum rhacodes i Chlorophyllum brunneum są bardziej krępe, mają miąższ przebarwiający się po przekrojeniu na pomarańczowoczerwono do czerwonobrązowo i mogą powodować zatrucia żołądkowo-jelitowe. Małe, śmiertelnie trujące gatunki z rodzaju Lepiota, takie jak Lepiota brunneoincarnata i Lepiota cristata, mają zwykle poniżej 5 cm średnicy, niewyraźny lub nieruchomy pierścień i często ostry zapach.",
+      "notes": "Regionalne spadki liczebności w części Europy wiążą się z porzucaniem i zarastaniem niewypasanych lub niekoszonych łąk, a także z intensyfikacją rolnictwa. Miąższ daje fioletoworóżową reakcję z fenoloaniliną i brązowieje pod wpływem laktofenolu, podczas gdy reakcje z gwajakolem i aniliną są negatywne.",
+      "wikipedia": "https://pl.wikipedia.org/wiki/Czubajka_bia%C5%82otrzonowa"
+    },
+    "pt": {
+      "description": "Cogumelo saprotrófico de prado e porte médio, que frutifica isoladamente ou em pequenos grupos por toda a Europa temperada, partes da América do Norte e Ásia ocidental. Prefere habitats abertos e soalheiros em vez de florestas densas, surgindo em pastagens, prados, relvados, bermas de estradas, orlas herbosas de bosques e, ocasionalmente, em dunas costeiras estabilizadas.",
+      "cap": "De 5–10 cm de diâmetro, atingindo ocasionalmente 12 cm; inicialmente ovoide, hemisférico ou campanulado, expandindo-se depois para amplamente convexo e por fim aplanado, com um umbo central baixo e obtuso e margem ligeiramente recurvada para baixo. A superfície é branca a creme, com o centro liso e intacto, de cor castanho-clara a castanho-ocre. À medida que o chapéu se expande, a cutícula externa fende-se e destaca-se em placas irregulares fibrosas ou estreladas, castanho-claras a amarelo-ocre, com bordos revirados para cima, deixando a zona marginal branca em grande parte nua e finamente fibrilosa.",
+      "hymenium": "Lâminas largas, apertadas, macias e livres do estipe, terminando próximo deste e por vezes unidas num fino colário. Brancas a creme quando frescas, adquirindo ocasionalmente um leve tom rosado ou acastanhado com a idade, com arestas finamente flocosas. Os basídios são tetraspóricos, clavados, com 35–40 × 12–15 µm, sem ansas de anastomose na base; os queilocistídios são fusiformes, hialinos e de parede fina, até cerca de 50 × 10 µm.",
+      "stipe": "De 5–12 cm de altura, ocasionalmente até 14 cm, e 0,6–1,5 cm de espessura, cilíndrico e atenuando-se ligeiramente para cima a partir de uma base bulbosa nitidamente dilatada até 2 cm de largura. Liso ou finamente aveludado abaixo do anel, branco a creme-pálido com um ténue matiz rosado ou acastanhado que pode manchar de castanho-claro ao manusear, sem faixas escuras zebradas. Maciço e fibroso quando jovem, tornando-se oco com a idade. Apresenta um anel simples, pendente, flocoso e branco, com um estreito rebordo acastanhado, que frequentemente se torna móvel ou desliza para baixo nos exemplares maduros.",
+      "flesh": "Branca e macia ou algodoada no chapéu, mais rija e longitudinalmente fibrosa no estipe, mantendo-se imutável ao corte ou tornando-se lentamente de um acastanhado ténue na base do estipe. O odor é suave e agradável, lembrando por vezes ligeiramente o de Macrolepiota procera; o sabor é suave e amendoado, a avelã.",
+      "sporePrint": "Branca a creme-pálida. Esporos elipsoides a ovoides, lisos, de parede espessa, hialinos, com um pequeno poro germinativo, dextrinoides (corando de castanho-avermelhado com o reagente de Melzer), de 11–18 × 7–10 µm.",
+      "habitat": "Saprotrófico no solo em locais herbosos abertos e expostos ao sol fora de bosques fechados, incluindo pastagens permanentes, prados, prados estépicos, relvados, bermas de estradas em solos arenosos ou pobres em nutrientes, orlas herbosas de florestas e, ocasionalmente, dunas costeiras cobertas de erva. Frutifica isoladamente ou em pequenos grupos de julho a novembro, estendendo-se até dezembro em regiões meridionais amenas.",
+      "uses": "Comestível e apreciado quando jovem, com carne do chapéu tenra e de sabor suave a avelã, preparada de modo semelhante às espécies maiores do género; o estipe, rijo e fibroso, é geralmente rejeitado. Uma vez que cresce frequentemente em bermas de estradas, onde o solo pode acumular resíduos de gases de escape ou outros poluentes, é preferível evitar os exemplares colhidos junto a estradas.",
+      "confusion": "Macrolepiota procera é substancialmente maior, tem um anel espesso de rebordo duplo e exibe faixas zebradas castanho-escuras bem marcadas no estipe. Macrolepiota mastoidea é tipicamente mais alta, com um umbo mais pontiagudo, finas escamas acastanhadas contrastantes no estipe e ansas de anastomose na base dos basídios. Chlorophyllum rhacodes e Chlorophyllum brunneum são mais robustos, têm carne que muda para vermelho-alaranjado a castanho-avermelhado ao corte e podem causar intoxicações gastrointestinais. Pequenas espécies mortais de Lepiota, como Lepiota brunneoincarnata e Lepiota cristata, têm geralmente menos de 5 cm de diâmetro, anel indistinto ou imóvel e frequentemente um odor penetrante.",
+      "notes": "Os declínios regionais em partes da Europa estão ligados ao abandono e ao avanço de mato em prados não pastoreados nem ceifados, bem como à intensificação agrícola. A carne dá uma reação rosa-violácea com fenolanilina e torna-se castanha com lactofenol, enquanto as reações com guaiacol e anilina são negativas."
+    },
+    "ro": {
+      "description": "Ciupercă saprotrofă de pajiște, de talie medie, care fructifică izolat sau în grupuri mici în Europa temperată, în părți din America de Nord și în Asia de Vest. Preferă habitatele deschise și însorite în locul pădurilor dese, apărând pe pășuni, fânețe, peluze, margini de drum, liziere înierbate și, ocazional, pe dune de nisip costiere stabilizate.",
+      "cap": "De 5–10 cm în diametru, atingând ocazional 12 cm; inițial ovoid, hemisferic sau campanulat, deschizându-se apoi larg convex și în final plat, cu un umbon central jos și bont și marginea ușor răsfrântă în jos. Suprafața este albă până la crem, cu centrul neted și intact, brun-deschis până la brun-ocru. Pe măsură ce pălăria se deschide, cuticula externă se fisurează și se desprinde în petice neregulate, fibroase sau stelate, brun-deschise până la galben-ocru, cu marginile ridicate, lăsând zona marginală albă în mare parte goală și fin fibriloasă.",
+      "hymenium": "Lamele late, dese, moi, libere față de picior și terminate aproape de acesta, uneori unite într-un colariu subțire. Albe până la crem când sunt proaspete, căpătând ocazional o ușoară nuanță rozalie sau brunie la bătrânețe, cu muchii fin flocoase. Bazidiile sunt tetrasporice, clavate, de 35–40 × 12–15 µm, fără catarame la bază; cheilocistidele sunt fusiforme, hialine și cu pereți subțiri, de până la circa 50 × 10 µm.",
+      "stipe": "De 5–12 cm înălțime, ocazional până la 14 cm, și 0,6–1,5 cm grosime, cilindric și ușor subțiat spre vârf dintr-o bază bulboasă vizibil îngroșată, de până la 2 cm lățime. Neted sau fin catifelat sub inel, alb până la crem-pal cu o ușoară tentă rozalie sau brunie, putându-se păta brun-deschis la atingere, lipsit de benzi închise în model de piele de șarpe. Plin și fibros la exemplarele tinere, devenind gol la maturitate. Poartă un inel simplu, atârnând, flocos, alb, cu o margine îngustă brunie, care adesea devine mobil sau alunecă în jos la exemplarele mature.",
+      "flesh": "Albă și moale sau vătuită în pălărie, mai tare și fibros-longitudinală în picior, rămânând neschimbată la tăiere sau devenind lent ușor brunie la baza piciorului. Mirosul este slab și plăcut, amintind uneori vag de Macrolepiota procera; gustul este blând și de nucă, asemănător alunelor.",
+      "sporePrint": "Albă până la crem-pal. Sporii sunt elipsoidali până la ovoizi, netezi, cu pereți groși, hialini, cu un por germinativ mic, dextrinoizi (se colorează brun-roșcat cu reactivul Melzer), de 11–18 × 7–10 µm.",
+      "habitat": "Saprotrofă pe sol în locuri înierbate deschise și însorite, în afara pădurilor închise, inclusiv pășuni permanente, fânețe, pajiști de stepă, peluze, margini de drum pe soluri nisipoase sau sărace în nutrienți, liziere înierbate și, ocazional, dune costiere acoperite cu iarbă. Fructifică izolat sau în grupuri mici din iulie până în noiembrie, prelungindu-se până în decembrie în regiunile sudice blânde.",
+      "uses": "Comestibilă și apreciată când este tânără, cu carnea pălăriei fragedă și cu gust blând de alune, preparată similar speciilor mai mari ale genului; piciorul tare și fibros se înlătură de obicei. Deoarece crește frecvent pe marginile drumurilor, unde solul poate acumula reziduuri de gaze de eșapament sau alți poluanți, este mai bine să se evite exemplarele recoltate de lângă șosele.",
+      "confusion": "Macrolepiota procera este considerabil mai mare, are un inel gros cu margine dublă și prezintă benzi pronunțate brun-închise în model de piele de șarpe pe picior. Macrolepiota mastoidea este de obicei mai înaltă, cu un umbon mai ascuțit, solzi fini brunii contrastanți pe picior și catarame la baza bazidiilor. Chlorophyllum rhacodes și Chlorophyllum brunneum sunt mai robuste, au carnea care se colorează roșu-portocaliu până la brun-roșcat la tăiere și pot provoca intoxicații gastrointestinale. Speciile mici și mortale din genul Lepiota, precum Lepiota brunneoincarnata și Lepiota cristata, au de obicei sub 5 cm în diametru, un inel nedistinct sau imobil și adesea un miros înțepător.",
+      "notes": "Declinul regional din unele părți ale Europei este legat de abandonarea și îmburuienarea pajiștilor nepășunate sau necosite, precum și de intensificarea agriculturii. Carnea dă o reacție roz-violetă cu fenolanilină și se colorează brun cu lactofenol, în timp ce reacțiile cu guaiacol și anilină sunt negative.",
+      "wikipedia": "https://ro.wikipedia.org/wiki/Macrolepiota_excoriata"
+    },
+    "ru": {
+      "description": "Сапротрофный луговой пластинчатый гриб средних размеров, плодоносящий одиночно или небольшими группами в умеренной зоне Европы, в отдельных районах Северной Америки и в Западной Азии. Предпочитает открытые солнечные местообитания густому лесу и встречается на пастбищах, лугах, газонах, обочинах дорог, травянистых лесных опушках и изредка на закрепленных прибрежных песчаных дюнах.",
+      "cap": "5–10 см в диаметре, иногда достигает 12 см; вначале яйцевидная, полушаровидная или колокольчатая, затем раскрывается до широковыпуклой и в конечном счете плоской с низким тупым бугорком в центре и слегка подогнутым краем. Поверхность белая до кремовой, с гладким неразрывным светло-коричневым или охристо-коричневым центром. По мере раскрытия шляпки верхняя кожица растрескивается и отслаивается неправильными светло-коричневыми до охристо-желтых волокнистыми или звездообразными чешуйками с приподнятыми краями, оставляя белую краевую зону в значительной степени обнаженной и тонковолокнистой.",
+      "hymenium": "Широкие, частые, мягкие пластинки, свободные от ножки и заканчивающиеся вблизи нее, иногда соединенные в тонкий коллариум. Белые до кремовых в свежем состоянии, с возрастом иногда приобретают слабый розоватый или коричневатый оттенок, с тонкохлопьевидными краями. Базидии четырехспоровые, булавовидные, 35–40 × 12–15 мкм, без пряжек у основания; хейлоцистиды веретеновидные, бесцветные, тонкостенные, размером примерно до 50 × 10 мкм.",
+      "stipe": "5–12 см высотой, иногда до 14 см, и 0,6–1,5 см толщиной, цилиндрическая, слегка сужающаяся кверху от заметно утолщенного клубневидного основания шириной до 2 см. Гладкая или тонкобархатистая ниже кольца, белая до бледно-кремовой со слабым розоватым или коричневатым оттенком, который при прикосновении может слегка буреть, без темного змеевидного рисунка. Плотная и волокнистая в молодости, с возрастом становится полой. Несет одиночное, свисающее, хлопьевидное белое кольцо с узкой коричневатой каймой, которое у зрелых плодовых тел часто становится подвижным или сползает вниз.",
+      "flesh": "Белая и мягкая или ватообразная в шляпке, более жесткая и продольно-волокнистая в ножке, не меняющая цвет на срезе или медленно приобретающая слабый коричневатый оттенок в основании ножки. Запах слабый и приятный, иногда слегка напоминающий Macrolepiota procera; вкус мягкий, ореховый, напоминающий лесной орех.",
+      "sporePrint": "Белый до бледно-кремового. Споры эллипсоидные до яйцевидных, гладкие, толстостенные, бесцветные, с небольшой порой прорастания, декстриноидные (окрашиваются в красновато-коричневый цвет в реактиве Мельцера), 11–18 × 7–10 мкм.",
+      "habitat": "Сапротроф на почве на открытых, хорошо освещенных солнцем травянистых участках вне сомкнутых лесов, включая постоянные пастбища, луга, степные травостои, газоны, обочины дорог на песчаных или бедных питательными веществами почвах, травянистые опушки лесов и изредка поросшие травой прибрежные дюны. Плодоносит одиночно или небольшими группами с июля по ноябрь, а в мягких южных регионах — до декабря.",
+      "uses": "Съедобный и высоко ценимый в молодом возрасте гриб с нежной мякотью шляпки и мягким ореховым вкусом, который готовят так же, как и более крупные виды зонтиков; жесткую волокнистую ножку обычно удаляют. Поскольку гриб нередко растет на обочинах дорог, где в почве могут накапливаться остатки выхлопных газов или другие загрязнители, плодовые тела у дорог лучше не собирать.",
+      "confusion": "Macrolepiota procera заметно крупнее, имеет толстое двуслойное кольцо с двойным краем и выраженный темно-коричневый змеевидный рисунок на ножке. Macrolepiota mastoidea обычно выше, с более заостренным бугорком, мелкими контрастными коричневатыми чешуйками на ножке и пряжками у основания базидий. Chlorophyllum rhacodes и Chlorophyllum brunneum более коренастые, их мякоть на срезе окрашивается в оранжево-красный или красновато-коричневый цвет, и они способны вызывать желудочно-кишечные отравления. Мелкие смертельно ядовитые виды Lepiota, такие как Lepiota brunneoincarnata и Lepiota cristata, обычно имеют шляпку менее 5 см в диаметре, невыраженное или неподвижное кольцо и нередко резкий запах.",
+      "notes": "Региональное сокращение численности в ряде районов Европы связано с забрасыванием и зарастанием невыпасаемых или некосимых лугов, а также с интенсификацией сельского хозяйства. Мякоть дает фиолетово-розовую реакцию с феноланилином и буреет от лактофенола, тогда как реакции с гваяколом и анилином отрицательны.",
+      "wikipedia": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B8%D0%B1-%D0%B7%D0%BE%D0%BD%D1%82%D0%B8%D0%BA_%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9"
+    },
+    "sk": {
+      "description": "Stredne veľká saprotrofná lúčna huba, ktorá plodí jednotlivo alebo v malých skupinách v miernom pásme Európy, v častiach Severnej Ameriky a v západnej Ázii. Uprednostňuje otvorené, slnečné stanovištia pred hustým lesom a objavuje sa na pasienkoch, lúkach, trávnikoch, okrajoch ciest, trávnatých okrajoch lesov a príležitostne aj na stabilizovaných pobrežných piesočných dunách.",
+      "cap": "Široký 5–10 cm, príležitostne až 12 cm; za mladi vajcovitý, polguľovitý alebo zvoncovitý, neskôr sa rozprestiera do široko klenutého až plochého tvaru s nízkym, tupým stredovým hrboľom a mierne podvinutým okrajom. Povrch je biely až krémový s hladkým, neporušeným bledohnedým až okrovohnedým stredom. Pri rozprestieraní klobúka vonkajšia pokožka praská a odlupuje sa do nepravidelných, bledohnedých až okrovožltých vláknitých alebo hviezdicovitých šupín so zdvihnutými okrajmi, pričom biela okrajová zóna zostáva prevažne holá a jemne vláknitá.",
+      "hymenium": "Lupene sú široké, husté, mäkké, voľné od hlúbika a končia sa tesne pri ňom, niekedy spojené tenkým koláriom. V čerstvom stave sú biele až krémové, v starobe niekedy získavajú slabý ružovkastý alebo hnedastý nádych, s jemne vločkatým ostrím. Bazídiá sú štvorvýtrusné, kyjakovité, 35–40 × 12–15 µm, bez praciek na báze; cheilocystidy sú vretenovité, hyalínne a tenkostenné, veľké až približne 50 × 10 µm.",
+      "stipe": "Vysoký 5–12 cm, príležitostne až 14 cm, a hrubý 0,6–1,5 cm, valcovitý a smerom nahor sa mierne zužujúci z nápadne zhrubnutej, hľuzovitej bázy širokej až 2 cm. Pod prsteňom je hladký alebo jemne zamatový, biely až bledokrémový so slabým ružovkastým alebo hnedastým nádychom, po otlačení môže slabo zhnednúť; bez tmavej hadej kresby. Za mladi je plný a vláknitý, v starobe dutý. Nesie jednoduchý, ovisnutý, vločkatý biely prsteň s úzkym hnedastým okrajom, ktorý býva u dospelých plodníc často posuvný alebo sa zosúva nadol.",
+      "flesh": "V klobúku biela a mäkká až vatovitá, v hlúbiku tuhšia a pozdĺžne vláknitá; na reze nemení farbu alebo v báze hlúbika pomaly slabo hnedne. Vôňa je slabá a príjemná, niekedy jemne pripomína Macrolepiota procera; chuť je mierna a oriešková, ako lieskový orech.",
+      "sporePrint": "Výtrusný prach je biely až bledokrémový. Výtrusy sú elipsoidné až vajcovité, hladké, hrubostenné, hyalínne, s malým klíčnym pórom, dextrinoidné (v Melzerovom činidle sa farbia červenohnedo), 11–18 × 7–10 µm.",
+      "habitat": "Saprotrofná na pôde na otvorených, slnečných trávnatých miestach mimo zapojeného lesa vrátane stálych pasienkov, lúk, stepných trávnikov, parkových trávnikov, okrajov ciest na piesočnatej alebo na živiny chudobnej pôde, trávnatých okrajov lesov a príležitostne trávnatých pobrežných dún. Plodí jednotlivo alebo v malých skupinách od júla do novembra, v miernych južných oblastiach až do decembra.",
+      "uses": "Jedlá a v mladosti cenená huba s jemnou, mierne orieškovou dužinou klobúka, ktorá sa pripravuje podobne ako väčšie druhy bedlí; tuhý, vláknitý hlúbik sa zvyčajne odstraňuje. Keďže často rastie na okrajoch ciest, kde sa v pôde môžu hromadiť splodiny z výfukov alebo iné znečisťujúce látky, plodniciam z okrajov ciest je lepšie sa vyhnúť.",
+      "confusion": "Macrolepiota procera je výrazne väčšia, má hrubý dvojokrajový prsteň a výraznú tmavohnedú hadiu kresbu na hlúbiku. Macrolepiota mastoidea je spravidla vyššia, s ostrejšie zahroteným hrboľom, jemnými kontrastnými hnedastými šupinkami na hlúbiku a prackami na báze bazídií. Chlorophyllum rhacodes a Chlorophyllum brunneum sú zavalitejšie, majú dužinu, ktorá na reze sfarbuje oranžovočerveno až červenohnedo, a môžu spôsobiť gastrointestinálne otravy. Malé, smrteľne jedovaté druhy rodu Lepiota, ako Lepiota brunneoincarnata a Lepiota cristata, majú klobúk zvyčajne užší ako 5 cm, nevýrazný alebo neposuvný prsteň a často štipľavý zápach.",
+      "notes": "Regionálny úbytok v častiach Európy súvisí s opúšťaním a zarastaním nepasených alebo nekosených lúk, ako aj s intenzifikáciou poľnohospodárstva. Dužina dáva s fenolanilínom fialovoružovú reakciu a s laktofenolom hnedne, zatiaľ čo reakcie s guajakolom a anilínom sú negatívne."
+    },
+    "sl": {
+      "description": "Srednje velika saprotrofna travniška lističarka, ki raste posamič ali v manjših skupinah po zmernem delu Evrope, delih Severne Amerike in zahodne Azije. Namesto strnjenih gozdov daje prednost odprtim, sončnim rastiščem, kjer se pojavlja na pašnikih, travnikih, tratah, obcestnih robovih, travnatih gozdnih obronkih in občasno na utrjenih obalnih peščenih sipinah.",
+      "cap": "Premer znaša 5–10 cm, občasno do 12 cm; sprva je jajčast, polkroglast ali zvonast, nato se razpre v široko izbočenega in nazadnje zravnanega z nizko, topo osrednjo grbo ter rahlo navzdol zavihanim robom. Površina je bela do kremasta z gladkim, nepoškodovanim bledo rjavim do okrasto rjavim osredjem. Ko se klobuk razpira, zunanja kožica razpoka in se lušči v nepravilne, bledo rjave do okrasto rumene vlaknate ali zvezdaste krpe z privihanimi robovi, pri čemer beli obrobni del ostane večinoma gol in drobno vlaknat.",
+      "hymenium": "Široki, gosti, mehki lističi so prosti in se končajo tik ob betu, včasih pa so združeni v tanek ovratnik (kolarij). Sveži so beli do kremasti, s starostjo občasno dobijo rahel rožnat ali rjavkast nadih, ostrinka pa je drobno kosmičasta. Bazidiji so štiritrosni, kijasti, veliki 35–40 × 12–15 µm, brez zaponk na bazi; heilocistide so vretenaste, brezbarvne in tankostenske, velike do približno 50 × 10 µm.",
+      "stipe": "Visok 5–12 cm, občasno do 14 cm, in debel 0,6–1,5 cm, valjast ter se rahlo oži navzgor od opazno odebeljenega, gomoljastega dna, širokega do 2 cm. Pod obročkom je gladek ali drobno žametast, bel do bledo kremast z rahlim rožnatim ali rjavkastim odtenkom, ki na dotik lahko bledo porjavi, brez temne kačaste progavosti. Mlad je poln in vlaknat, s starostjo pa postane votel. Ima enojen, viseč, kosmičast bel obroček z ozkim rjavkastim robom, ki pri zrelih trosnjakih pogosto postane premičen ali zdrsne navzdol.",
+      "flesh": "V klobuku je belo in mehko oziroma vatasto, v betu pa žilavejše in vzdolžno vlaknato; na prerezu ostane nespremenjeno ali v dnišču beta počasi rahlo porjavi. Vonj je šibek in prijeten, včasih rahlo spominja na Macrolepiota procera; okus je mil in oreškast, podoben lešnikom.",
+      "sporePrint": "Bel do bledo kremast. Trosi so elipsoidni do jajčasti, gladki, debelostenski, brezbarvni, z majhno kalilno poro, dekstrinoidni (v Melzerjevem reagentu se obarvajo rdečkasto rjavo), veliki 11–18 × 7–10 µm.",
+      "habitat": "Saprotrofna na tleh na odprtih, osončenih travnatih mestih zunaj strnjenega gozda, vključno s stalnimi pašniki, travniki, stepskimi travišči, tratami, obcestnimi robovi na peščenih ali s hranili revnih tleh, travnatimi gozdnimi robovi in občasno travnatimi obalnimi sipinami. Raste posamič ali v manjših skupinah od julija do novembra, v milih južnih območjih vse do decembra.",
+      "uses": "Užitna in cenjena, ko je mlada, z nežnim, milo oreškastim mesom klobuka, ki se pripravlja podobno kot pri večjih dežnikih; žilav, vlaknat bet se običajno zavrže. Ker pogosto raste na obcestnih robovih, kjer se v tleh lahko kopičijo ostanki izpušnih plinov ali druga onesnaževala, se nabiranju trosnjakov ob cestah raje izognemo.",
+      "confusion": "Macrolepiota procera je precej večja, ima debel obroček z dvojnim robom in izrazito temno rjavo kačasto progavost na betu. Macrolepiota mastoidea je običajno višja z ostreje zašiljeno grbo, drobnimi kontrastnimi rjavkastimi luskicami na betu in zaponkami na bazi bazidijev. Chlorophyllum rhacodes in Chlorophyllum brunneum sta bolj čokati, njuno meso na prerezu pordeči v oranžno rdečo do rdečkasto rjavo barvo in lahko povzročita prebavne zastrupitve. Majhne, smrtno strupene vrste iz rodu Lepiota, kot sta Lepiota brunneoincarnata in Lepiota cristata, imajo običajno manj kot 5 cm širok klobuk, neizrazit ali nepremičen obroček in pogosto oster vonj.",
+      "notes": "Regionalni upadi v delih Evrope so povezani z opuščanjem in zaraščanjem nepasenih ali nekošenih travnikov ter z intenzifikacijo kmetijstva. Meso daje s fenolanilinom vijoličasto rožnato reakcijo in z laktofenolom porjavi, medtem ko sta reakciji z gvajakolom in anilinom negativni."
+    },
+    "sr": {
+      "description": "Сапротрофна травњачка гљива листићарка средње величине која плодоноси појединачно или у мањим групама широм умерене Европе, делова Северне Америке и западне Азије. Предност даје отвореним, осунчаним стаништима уместо густих шума, а јавља се на пашњацима, ливадама, травњацима, ивицама путева, травнатим рубовима шума и повремено на стабилизованим обалским пешчаним динама.",
+      "cap": "Пречника 5–10 cm, повремено до 12 cm; у почетку јајолик, полулоптаст или звонаст, а затим се шири у широко испупчен и на крају раван, са ниским, тупим средишњим испупчењем и благо повијеним рубом. Површина је бела до крем са глатким, целовитим светлосмеђим до окер-смеђим средиштем. Како се шешир шири, спољашња кожица пуца и љушти се у неправилне, светлосмеђе до окер-жуте влакнасте или звездасте крпе са извијеним ивицама, остављајући белу рубну зону углавном голом и фино влакнастом.",
+      "hymenium": "Широки, густи, мекани листићи слободни су од дршке и завршавају се близу ње, понекад спојени у танки оковратник (коларијум). Свежи су бели до крем, а са старошћу повремено добијају благу ружичасту или смећкасту нијансу, са фино пахуљастим оштрицама. Базидије су четвороспорне, батинасте, величине 35–40 × 12–15 µm, без копчи на основи; хеилоцистиде су вретенасте, безбојне и танкозидне, до око 50 × 10 µm.",
+      "stipe": "Висине 5–12 cm, повремено до 14 cm, и дебљине 0,6–1,5 cm, ваљкаста и благо сужена према горе од приметно задебљане, гомољасте основе широке до 2 cm. Испод прстена глатка или фино баршунаста, бела до бледокрем са благим ружичастим или смећкастим тоном који на додир може добити светлосмеђе мрље, без тамних змијоликих пруга. Млада је пуна и влакнаста, а са старошћу постаје шупља. Носи једноструки, висећи, пахуљаст бели прстен са уским смећкастим рубом који код зрелих примерака често постаје покретан или склизне надоле.",
+      "flesh": "У шеширу бело и мекано или памучасто, у дршци жилавије и уздужно влакнасто; на пресеку остаје непромењено или у основи дршке споро постаје благо смећкасто. Мирис је слаб и пријатан, понекад благо подсећа на Macrolepiota procera; укус је благ и орашаст, попут лешника.",
+      "sporePrint": "Бео до бледокрем. Споре су елипсоидне до јајолике, глатке, дебелозидне, безбојне, са малом клијавом пором, декстриноидне (у Мелзеровом реагенсу боје се црвенкастосмеђе), величине 11–18 × 7–10 µm.",
+      "habitat": "Сапротрофна на тлу на отвореним, сунцу изложеним травнатим местима изван затворених шума, укључујући сталне пашњаке, ливаде, степске травњаке, травњаке, ивице путева на песковитом или хранљивим материјама сиромашном земљишту, травнате рубове шума и повремено травом обрасле обалске дине. Плодоноси појединачно или у мањим групама од јула до новембра, а у благим јужним крајевима и до децембра.",
+      "uses": "Јестива и цењена док је млада, са нежним, благо орашастим месом шешира које се припрема слично већим врстама рода; жилава, влакнаста дршка обично се одбацује. Пошто често расте поред путева где земљиште може акумулирати остатке издувних гасова или друге загађиваче, плодна тела са ивица путева најбоље је избегавати.",
+      "confusion": "Macrolepiota procera је знатно већа, има дебео прстен са двоструким рубом и изражене тамносмеђе змијолике пруге на дршци. Macrolepiota mastoidea је обично виша са оштрије зашиљеним испупчењем, финим контрастним смећкастим љуспицама на дршци и копчама у основи базидија. Chlorophyllum rhacodes и Chlorophyllum brunneum су здепастије, имају месо које на пресеку поприма наранџастоцрвену до црвенкастосмеђу боју и могу изазвати гастроинтестинална тровања. Ситне, смртно отровне врсте рода Lepiota, као што су Lepiota brunneoincarnata и Lepiota cristata, углавном имају пречник шешира мањи од 5 cm, неизразит или непокретан прстен и често оштар мирис.",
+      "notes": "Регионално опадање у деловима Европе повезано је са напуштањем и зарастањем непашених или некошених ливада, као и са интензивирањем пољопривреде. Месо са феноланилином даје љубичасторужичасту реакцију, а са лактофенолом постаје смеђе, док су реакције са гвајаколом и анилином негативне."
+    },
+    "sv": {
+      "description": "En medelstor saprotrof gräsmarksskivling som fruktificerar enstaka eller i små grupper i tempererade delar av Europa, delar av Nordamerika och västra Asien. Den föredrar öppna, soliga växtplatser framför tät skog och uppträder på betesmarker, ängar, gräsmattor, vägkanter, gräsbevuxna skogsbryn och ibland på stabiliserade kustdyner.",
+      "cap": "5–10 cm bred, ibland upp till 12 cm; till en början äggformad, halvklotformad eller klocklik innan den breder ut sig till brett välvd och slutligen plan med en låg, trubbig puckel i mitten och svagt nedåtböjd kant. Ytan är vit till gräddvit med ett slätt, sammanhängande ljusbrunt till ockrabrunt mittparti. När hatten breder ut sig spricker ytterhuden upp och fläks tillbaka i oregelbundna, ljusbruna till ockragula trådiga eller stjärnlika fjäll med uppböjda kanter, vilket lämnar den vita kantzonen i stort sett bar och fint trådig.",
+      "hymenium": "Breda, täta, mjuka skivor som är fria från foten och slutar nära den, ibland förenade i ett tunt kollarium. Vita till gräddvita som färska, får med åldern ibland en svag rosa eller brunaktig anstrykning, med fint flockiga eggar. Basidierna är fyrsporiga, klubblika, 35–40 × 12–15 µm och saknar söljor vid basen; keilocystiderna är spolformade, färglösa och tunnväggiga, upp till omkring 50 × 10 µm.",
+      "stipe": "5–12 cm hög, ibland upp till 14 cm, och 0,6–1,5 cm tjock, cylindrisk och svagt avsmalnande uppåt från en tydligt uppsvälld, knölformad bas som är upp till 2 cm bred. Slät eller fint sammetsluden nedanför ringen, vit till blekt gräddvit med en svag rosa eller brunaktig ton som kan brunfärgas svagt vid hantering, utan mörk ormskinnsvattrad mönstring. Fast och trådig som ung, blir ihålig med åldern. Bär en enkel, hängande, flockig vit ring med smal brunaktig kant som hos mogna exemplar ofta blir förskjutbar eller glider nedåt.",
+      "flesh": "Vitt och mjukt eller bomullsartat i hatten, segare och längstrådigt i foten, oföränderligt vid snitt eller långsamt svagt brunfärgat i fotbasen. Lukten är svag och behaglig och kan svagt påminna om Macrolepiota procera; smaken är mild och nötaktig, liknande hasselnöt.",
+      "sporePrint": "Vitt till blekt gräddvitt. Sporerna är ellipsoida till äggformade, släta, tjockväggiga, färglösa, med en liten groddpor, dextrinoida (färgas rödbruna i Melzers reagens), 11–18 × 7–10 µm.",
+      "habitat": "Saprotrof på mark på öppna, solexponerade gräsmarker utanför sluten skog, däribland permanenta betesmarker, ängar, stäppgräsmarker, gräsmattor, vägkanter på sandig eller näringsfattig jord, gräsbevuxna skogsbryn och ibland gräsklädda kustdyner. Fruktificerar enstaka eller i små grupper från juli till november, och in i december i milda sydliga regioner.",
+      "uses": "Ätlig och uppskattad som ung, med mört, milt nötaktigt hattkött som tillagas ungefär som större fjällskivlingar; den sega, trådiga foten kasseras vanligen. Eftersom den ofta växer i vägkanter där jorden kan ansamla avgasrester eller andra föroreningar bör fruktkroppar från vägkanter undvikas.",
+      "confusion": "Macrolepiota procera är betydligt större, har en tjock dubbelkantad ring och tydlig mörkbrun ormskinnsvattrad mönstring på foten. Macrolepiota mastoidea är typiskt högre med en skarpare spetsig puckel, fina kontrasterande brunaktiga fjäll på foten och söljor vid basidiernas bas. Chlorophyllum rhacodes och Chlorophyllum brunneum är kraftigare, har kött som färgas orangerött till rödbrunt i snitt och kan orsaka mag-tarmförgiftning. Små, dödligt giftiga arter av Lepiota som Lepiota brunneoincarnata och Lepiota cristata är vanligen under 5 cm breda med en otydlig eller inte förskjutbar ring och ofta en stickande lukt.",
+      "notes": "Regional tillbakagång i delar av Europa är kopplad till att obetade eller oslagna ängar överges och växer igen, liksom till intensifierat jordbruk. Köttet ger en violettrosa reaktion med fenolanilin och blir brunt med laktofenol, medan reaktioner med guajakol och anilin är negativa.",
+      "wikipedia": "https://sv.wikipedia.org/wiki/Fnasig_fj%C3%A4llskivling"
+    },
+    "tr": {
+      "description": "Ilıman Avrupa, Kuzey Amerika'nın bazı bölgeleri ve Batı Asya'da tek başına veya küçük gruplar halinde meyve veren, orta boylu saprotrof bir çayır mantarıdır. Sık ormanlar yerine açık ve güneşli yaşam alanlarını tercih eder; otlaklarda, çayırlarda, çimenliklerde, yol kenarlarında, otlu orman sınırlarında ve zaman zaman sabitlenmiş kıyı kumullarında görülür.",
+      "cap": "5–10 cm çapında, nadiren 12 cm'ye ulaşır; başlangıçta yumurtamsı, yarım küre veya çan biçiminde olup zamanla genişçe dışbükey ve sonunda ortasında alçak, küt bir tümsek ile hafifçe aşağı kıvrık kenarlı düz bir şekil alır. Yüzeyi beyazdan krem rengine kadar değişir ve ortası pürüzsüz, bütün halde açık kahverengiden aşıboyası kahverengiye çalan renktedir. Şapka açıldıkça dış kütikül çatlayıp geriye doğru soyularak kenarları yukarı kalkık, düzensiz, açık kahverengiden aşıboyası sarısına uzanan lifli veya yıldızımsı parçalara ayrılır; böylece beyaz kenar bölgesi büyük ölçüde çıplak ve ince lifli kalır.",
+      "hymenium": "Geniş, sık ve yumuşak lameller saptan serbesttir ve sapın hemen yakınında sonlanır; bazen ince bir kolaryum oluşturacak şekilde birleşir. Tazeyken beyazdan krem rengine dönüktür, yaşlandıkça zaman zaman hafif pembemsi veya kahverengimsi bir ton alır ve kenarları ince tüyümsektir. Bazidiyumlar dört sporlu, çomaksı, 35–40 × 12–15 µm boyutlarında olup tabanında kanca bağlantısı yoktur; keilosistitler iğ biçiminde, renksiz ve ince duvarlıdır, yaklaşık 50 × 10 µm'ye kadar ulaşır.",
+      "stipe": "5–12 cm boyunda, nadiren 14 cm'ye kadar, ve 0,6–1,5 cm kalınlığındadır; 2 cm genişliğe ulaşan belirgin biçimde şişkin, soğansı bir tabandan yukarı doğru hafifçe incelen silindirik yapıdadır. Yüzüğün altında pürüzsüz veya ince kadifemsidir; beyazdan soluk krem rengine kadar değişir, hafif pembemsi veya kahverengimsi bir ton taşır ve dokunulduğunda açık kahverengiye dönebilir; koyu yılan derisi deseninden yoksundur. Gençken içi dolu ve liflidir, yaşlandıkça içi boşalır. Dar kahverengimsi kenarlı, tek katlı, sarkık, tüyümsek beyaz bir yüzük taşır; olgun örneklerde bu yüzük sıkça hareketli hale gelir veya aşağı kayar.",
+      "flesh": "Şapkada beyaz ve yumuşak ya da pamuksu, sapta ise daha sert ve boyuna liflidir; kesildiğinde renk değiştirmez veya sap tabanında yavaşça hafif kahverengimsi bir ton alır. Kokusu hafif ve hoştur, bazen hafifçe Macrolepiota procera'yı andırır; tadı yumuşak ve fındığımsıdır.",
+      "sporePrint": "Beyazdan soluk krem rengine. Sporlar elipsoitten yumurtamsıya, pürüzsüz, kalın duvarlı, renksiz, küçük bir çimlenme poruna sahip ve dekstrinoiddir (Melzer reaktifinde kızılımsı kahverengiye boyanır), 11–18 × 7–10 µm.",
+      "habitat": "Kapalı ormanların dışındaki açık, güneş gören otlu alanlarda toprak üzerinde saprotrof olarak gelişir; buna kalıcı otlaklar, çayırlar, bozkır otlakları, çimenlikler, kumlu veya besince fakir topraklardaki yol kenarları, otlu orman kenarları ve zaman zaman otlarla kaplı kıyı kumulları dahildir. Temmuzdan kasıma kadar, ılıman güney bölgelerde ise aralığa uzanarak tek başına veya küçük gruplar halinde meyve verir.",
+      "uses": "Gençken yenilebilir ve beğenilen bir türdür; yumuşak, hafif fındıksı şapka etli kısmı daha büyük şemsiye mantarı türlerine benzer şekilde hazırlanır, sert ve lifli sap ise genellikle atılır. Egzoz kalıntılarının veya diğer kirleticilerin toprakta birikebileceği yol kenarlarında sıkça yetiştiği için yol kenarındaki meyve gövdelerinden kaçınmak en iyisidir.",
+      "confusion": "Macrolepiota procera belirgin biçimde daha büyüktür, kalın çift kenarlı bir yüzüğe sahiptir ve sapında göze çarpan koyu kahverengi yılan derisi bantları bulunur. Macrolepiota mastoidea genellikle daha uzun boyludur, daha sivri bir tümseğe, sap üzerinde ince kontrast oluşturan kahverengimsi pullara ve bazidiyumlarının tabanında kanca bağlantılarına sahiptir. Chlorophyllum rhacodes ve Chlorophyllum brunneum daha tıknazdır, kesildiğinde etli kısımları turuncu-kırmızıdan kızılımsı kahverengiye döner ve mide-bağırsak zehirlenmesine yol açabilir. Lepiota brunneoincarnata ve Lepiota cristata gibi küçük, ölümcül Lepiota türleri genellikle 5 cm'nin altında şapka çapına, belirsiz veya hareket etmeyen bir yüzüğe ve çoğu zaman keskin bir kokuya sahiptir.",
+      "notes": "Avrupa'nın bazı bölgelerindeki bölgesel azalmalar, otlatılmayan veya biçilmeyen çayırların terk edilip çalılaşması ve tarımın yoğunlaşmasıyla ilişkilendirilmektedir. Etli kısım fenolanilin ile menekşe-pembe tepkime verir ve laktofenol ile kahverengiye döner; guayakol ve anilin ile tepkimeleri ise negatiftir."
+    },
+    "uk": {
+      "description": "Сапротрофний лучний пластинчастий гриб середніх розмірів, що плодоносить поодинці або невеликими групами в помірній Європі, частинах Північної Америки та Західної Азії. Надає перевагу відкритим сонячним місцезростанням, а не густим лісам, трапляючись на пасовищах, луках, газонах, узбіччях доріг, трав'янистих узліссях і зрідка на закріплених прибережних піщаних дюнах.",
+      "cap": "5–10 см у діаметрі, іноді сягає 12 см; спочатку яйцеподібна, напівкуляста або дзвоникоподібна, згодом розпростирається до широкоопуклої та врешті-решт плоскої з низьким тупим горбиком у центрі та злегка підігнутим краєм. Поверхня біла до кремової, з гладеньким цілісним блідо-коричневим або вохристо-коричневим центром. У міру розкриття шапинки зовнішня шкірочка розтріскується й відшаровується неправильними блідо-коричневими до вохристо-жовтих волокнистими або зірчастими лусками з піднятими краями, залишаючи білу крайову зону переважно голою та дрібноволокнистою.",
+      "hymenium": "Широкі, густі, м'які пластинки, вільні від ніжки й закінчуються поблизу неї, іноді з'єднані в тонкий коларіум. У свіжому стані білі до кремових, із віком часом набувають слабкого рожевуватого або коричнюватого відтінку, з дрібнопластівчастими краями. Базидії чотириспорові, булавоподібні, 35–40 × 12–15 мкм, без пряжок біля основи; хейлоцистиди веретеноподібні, безбарвні й тонкостінні, приблизно до 50 × 10 мкм.",
+      "stipe": "5–12 см заввишки, іноді до 14 см, і 0,6–1,5 см завтовшки, циліндрична, злегка звужується догори від помітно потовщеної бульбоподібної основи завширшки до 2 см. Гладенька або дрібнооксамитова нижче кільця, біла до блідо-кремової зі слабким рожевуватим або коричнюватим відтінком, що при дотику може злегка буріти, без темного змієподібного малюнка. Щільна й волокниста в молодому віці, з віком стає порожнистою. Має одинарне, звисле, пластівчасте біле кільце з вузькою коричнюватою облямівкою, яке у зрілих плодових тіл часто стає рухомим або сповзає донизу.",
+      "flesh": "Білий і м'який або ватоподібний у шапинці, жорсткіший і поздовжньо-волокнистий у ніжці, не змінює кольору на зрізі або повільно набуває слабкого коричнюватого відтінку в основі ніжки. Запах слабкий і приємний, іноді ледь нагадує Macrolepiota procera; смак м'який, горіховий, подібний до ліщини.",
+      "sporePrint": "Білий до блідо-кремового. Спори еліпсоїдні до яйцеподібних, гладенькі, товстостінні, безбарвні, з невеликою порою проростання, декстриноїдні (забарвлюються в червонувато-коричневий колір у реактиві Мельцера), 11–18 × 7–10 мкм.",
+      "habitat": "Сапротроф на ґрунті на відкритих, освітлених сонцем трав'янистих ділянках поза зімкнутими лісами, зокрема на постійних пасовищах, луках, степових травостоях, газонах, узбіччях доріг на піщаних або бідних на поживні речовини ґрунтах, трав'янистих узліссях і зрідка на зарослих травою прибережних дюнах. Плодоносить поодинці або невеликими групами з липня до листопада, а в м'яких південних регіонах — до грудня.",
+      "uses": "Їстівний і високо цінований у молодому віці гриб із ніжним м'якушем шапинки та м'яким горіховим смаком, який готують подібно до більших видів; жорстку волокнисту ніжку зазвичай видаляють. Оскільки вид нерідко росте на узбіччях доріг, де в ґрунті можуть накопичуватися рештки вихлопних газів чи інші забруднювачі, плодових тіл уздовж доріг краще уникати.",
+      "confusion": "Macrolepiota procera значно більша, має товсте кільце з подвійним краєм і виразний темно-коричневий змієподібний малюнок на ніжці. Macrolepiota mastoidea зазвичай вища, з більш загостреним горбиком, дрібними контрастними коричнюватими лусочками на ніжці та пряжками біля основи базидій. Chlorophyllum rhacodes і Chlorophyllum brunneum кремезніші, мають м'якуш, що на зрізі набуває оранжево-червоного до червонувато-коричневого забарвлення, і можуть спричиняти шлунково-кишкові отруєння. Дрібні смертельно отруйні види Lepiota, такі як Lepiota brunneoincarnata та Lepiota cristata, зазвичай мають діаметр менше 5 см, невиразне або нерухоме кільце й часто різкий запах.",
+      "notes": "Регіональне скорочення чисельності в частинах Європи пов'язане із занедбанням і заростанням невипасаних або некошених лук, а також з інтенсифікацією сільського господарства. М'якуш дає фіолетово-рожеву реакцію з феноланіліном і буріє від лактофенолу, тоді як реакції з гваяколом та аніліном негативні."
+    },
+    "zh": {
+      "description": "一種中等體型的腐生性草地傘菌，單生或小群生於溫帶歐洲、北美洲部分地區與西亞。它偏好開闊且陽光充足的棲地而非密林，常見於牧場、草甸、草坪、路旁草坡、長草的林緣，偶爾也見於已穩定的海岸沙丘。",
+      "cap": "菌蓋寬5–10 cm，偶爾可達12 cm；初呈卵形、半球形或鐘形，後展開為寬凸面並最終平展，中央具低而鈍的突起，邊緣略向下彎。表面白色至奶油色，中央平滑、完整，呈淡褐色至赭褐色。隨著菌蓋展開，外層表皮裂開並向後剝落成不規則、邊緣上翹的淡褐色至赭黃色纖維狀或星狀鱗片，使白色邊緣區域大致裸露並呈細纖維狀。",
+      "hymenium": "菌褶寬闊、密集且柔軟，離生並止於近菌柄處，有時相連成細薄的領圈。新鮮時白色至奶油色，老熟時偶爾略帶粉紅或褐色調，褶緣呈細絮狀。擔子具四孢子，棒狀，35–40 × 12–15 µm，基部無扣子體；褶緣囊狀體紡錘形，無色透明、薄壁，最大約50 × 10 µm。",
+      "stipe": "菌柄長5–12 cm，偶爾可達14 cm，粗0.6–1.5 cm，圓柱形，自明顯膨大、寬可達2 cm的球莖狀基部向上略微漸細。菌環下方平滑或具細天鵝絨狀毛，白色至淡奶油色，略帶淡粉紅或淡褐色調，觸碰時可能轉為淡褐色，不具深色蛇皮狀橫紋。幼時實心且具纖維質，老熟時變中空。具單層、下垂、絮狀白色菌環，邊緣有細窄的褐色鑲邊，成熟標本上常可移動或向下滑落。",
+      "flesh": "菌肉在菌蓋中呈白色且柔軟如棉，在菌柄中較堅韌且具縱向纖維，切開後不變色或在菌柄基部緩慢微轉淡褐色。氣味淡而宜人，有時略似Macrolepiota procera；味道溫和並帶堅果味，類似榛果。",
+      "sporePrint": "孢子印白色至淡奶油色。孢子橢圓形至卵形，平滑、厚壁、無色透明，具小發芽孔，具類糊精反應（在梅氏試劑中染成紅褐色），大小11–18 × 7–10 µm。",
+      "habitat": "腐生於鬱閉林地之外開闊、日照充足的草地土壤中，包括永久牧場、草甸、草原、草坪、沙質或貧瘠土壤的路旁草坡、長草的林緣，以及偶爾長草的海岸沙丘。七月至十一月單生或成小群出菇，氣候溫和的南部地區可延續至十二月。",
+      "uses": "可食且幼嫩時頗受好評，細嫩、略帶堅果味的菌蓋菌肉烹調方式與較大型的大環柄菇相仿；堅韌且纖維質的菌柄通常棄去不食。由於常生長在路旁草坡，當地土壤可能累積廢氣殘留物或其他污染物，因此路旁的子實體最好避免採食。",
+      "confusion": "Macrolepiota procera體型明顯更大，具厚實的雙緣菌環，且菌柄上具有顯著的深褐色蛇皮狀橫紋。Macrolepiota mastoidea通常較高，中央突起更尖銳，菌柄具細小而對比分明的褐色鱗片，且擔子基部具扣子體。Chlorophyllum rhacodes與Chlorophyllum brunneum體態較粗壯，菌肉切開後轉為橘紅色至紅褐色，且可能引起胃腸道中毒。小型且劇毒致命的Lepiota屬物種（如Lepiota brunneoincarnata與Lepiota cristata）菌蓋直徑通常小於5 cm，菌環不明顯或不可移動，且常帶有刺鼻氣味。",
+      "notes": "歐洲部分地區的族群減少，與停止放牧或刈割的草甸荒廢及灌木叢生，以及農業集約化有關。菌肉遇苯酚苯胺呈紫粉紅色反應，遇乳酸苯酚轉為褐色，而對癒創木酚與苯胺則呈陰性反應。"
+    },
+    "zh-hans": {
+      "description": "一种中等体型的腐生性草地伞菌，单生或小群生于温带欧洲、北美洲部分地区与西亚。它偏好开阔且阳光充足的栖息地而非密林，常见于牧场、草甸、草坪、路旁草坡、长草的林缘，偶尔也见于已稳定的海岸沙丘。",
+      "cap": "菌盖宽5–10 cm，偶尔可达12 cm；初呈卵形、半球形或钟形，后展开为宽凸面并最终平展，中央具低而钝的突起，边缘略向下弯。表面白色至奶油色，中央平滑、完整，呈淡褐色至赭褐色。随着菌盖展开，外层表皮裂开并向后剥落成不规则、边缘上翘的淡褐色至赭黄色纤维状或星状鳞片，使白色边缘区域大致裸露并呈细纤维状。",
+      "hymenium": "菌褶宽阔、密集且柔软，离生并止于近菌柄处，有时相连成细薄的领圈。新鲜时白色至奶油色，老熟时偶尔略带粉红或褐色调，褶缘呈细絮状。担子具四孢子，棒状，35–40 × 12–15 µm，基部无锁状联合；褶缘囊状体纺锤形，无色透明、薄壁，最大约50 × 10 µm。",
+      "stipe": "菌柄长5–12 cm，偶尔可达14 cm，粗0.6–1.5 cm，圆柱形，自明显膨大、宽可达2 cm的球茎状基部向上略微渐细。菌环下方平滑或具细天鹅绒状毛，白色至淡奶油色，略带淡粉红或淡褐色调，触碰时可能转为淡褐色，不具深色蛇皮状横纹。幼时实心且具纤维质，老熟时变中空。具单层、下垂、絮状白色菌环，边缘有细窄的褐色镶边，成熟标本上常可移动或向下滑落。",
+      "flesh": "菌肉在菌盖中呈白色且柔软如棉，在菌柄中较坚韧且具纵向纤维，切开后不变色或在菌柄基部缓慢微转淡褐色。气味淡而宜人，有时略似Macrolepiota procera；味道温和并带坚果味，类似榛子。",
+      "sporePrint": "孢子印白色至淡奶油色。孢子椭圆形至卵形，平滑、厚壁、无色透明，具小发芽孔，具类糊精反应（在梅氏试剂中染成红褐色），大小11–18 × 7–10 µm。",
+      "habitat": "腐生于郁闭林地之外开阔、日照充足的草地土壤中，包括永久牧场、草甸、草原、草坪、沙质或贫瘠土壤的路旁草坡、长草的林缘，以及偶尔长草的海岸沙丘。七月至十一月单生或成小群出菇，气候温和的南部地区可延续至十二月。",
+      "uses": "可食且幼嫩时颇受好评，细嫩、略带坚果味的菌盖菌肉烹调方式与较大型的大环柄菇相仿；坚韧且纤维质的菌柄通常弃去不食。由于常生长在路旁草坡，当地土壤可能累积废气残留物或其他污染物，因此路旁的子实体最好避免采食。",
+      "confusion": "Macrolepiota procera体型明显更大，具厚实的双缘菌环，且菌柄上具有显著的深褐色蛇皮状横纹。Macrolepiota mastoidea通常较高，中央突起更尖锐，菌柄具细小而对比分明的褐色鳞片，且担子基部具锁状联合。Chlorophyllum rhacodes与Chlorophyllum brunneum体态较粗壮，菌肉切开后转为橘红色至红褐色，且可能引起胃肠道中毒。小型且剧毒致命的Lepiota属物种（如Lepiota brunneoincarnata与Lepiota cristata）菌盖直径通常小于5 cm，菌环不明显或不可移动，且常带有刺鼻气味。",
+      "notes": "欧洲部分地区的种群减少，与停止放牧或刈割的草甸荒废及灌木丛生，以及农业集约化有关。菌肉遇苯酚苯胺呈紫粉红色反应，遇乳酸苯酚转为褐色，而对愈创木酚与苯胺则呈阴性反应。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus excoriatus",
+      "author": "Schaeff.",
+      "year": 1774,
+      "rank": "species",
+      "type": "basionym",
+      "if": 463139
+    },
+    {
+      "name": "Agaricus vulneratus",
+      "author": "Batsch",
+      "year": 1783,
+      "rank": "species",
+      "type": "synonym",
+      "if": 495457
+    },
+    {
+      "name": "Lepiota excoriata",
+      "author": "(Schaeff.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "synonym",
+      "if": 120438
+    },
+    {
+      "name": "Lepiota lucandii",
+      "author": "Quél.",
+      "year": 1898,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Leucocoprinus excoriatus",
+      "author": "(Schaeff.) Pat.",
+      "year": 1900,
+      "rank": "species",
+      "type": "synonym",
+      "if": 357246
+    },
+    {
+      "name": "Lepiotophyllum excoriatum",
+      "author": "(Schaeff.) Locq.",
+      "year": 1942,
+      "rank": "species",
+      "type": "synonym",
+      "if": 287624
+    },
+    {
+      "name": "Leucoagaricus excoriatus",
+      "author": "(Schaeff.) Singer",
+      "year": 1948,
+      "rank": "species",
+      "type": "synonym",
+      "if": 287714
+    },
+    {
+      "name": "Macrolepiota heimii",
+      "author": "(Locq. ex Bon) Bon",
+      "year": 1981,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 337,
+  "citation": "Ukr. bot. Zh. 35(5): 516 (1978)"
 }
 ];

@@ -1425,5 +1425,8 @@ export const TAXA = {
   },
   Strobilurus: {
     rank: "genus"
+  },
+  Xerocomellus: {
+    rank: "genus"
   }
 };
