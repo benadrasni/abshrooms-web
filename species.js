@@ -339801,5 +339801,1794 @@ export const CATALOG = [
   "reserved": false,
   "id": 337,
   "citation": "Ukr. bot. Zh. 35(5): 516 (1978)"
+},
+{
+  "name": "Paxillus rubicundulus",
+  "author": "P.D. Orton",
+  "family": "Paxillaceae",
+  "genus": "Paxillus",
+  "order": "Boletales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Boletales",
+    "Paxillaceae",
+    "Paxillus"
+  ],
+  "summary": [
+    "Boletales",
+    "Paxillaceae",
+    "Paxillus"
+  ],
+  "edibility": "poisonous",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "yellow"
+  ],
+  "capFrom": 4.0,
+  "capTo": 10.0,
+  "stipeHeightFrom": 2.0,
+  "stipeHeightTo": 7.0,
+  "stipeThickFrom": 0.8,
+  "stipeThickTo": 1.5,
+  "fruitingFrom": 7,
+  "fruitingTo": 10,
+  "label": {
+    "cs": "čechratka olšová",
+    "de": "Erlen-Krempling",
+    "en": "alder rollrim",
+    "fi": "lepänpulkkosieni",
+    "fr": "paxille des aulnes",
+    "hu": "éger-cölöpgomba",
+    "ja": "アカゲヒダハタケ",
+    "lt": "alksnyninė meškutė",
+    "lv": "alkšņu mietene",
+    "nl": "Elzenkrulzoom",
+    "no": "orepluggsopp",
+    "pl": "krowiak olszowy",
+    "ru": "свинушка ольховая",
+    "sk": "čechračka jelšová",
+    "sl": "jelševa podvihanka",
+    "sv": "alpluggskivling"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=335673",
+      "https://api.gbif.org/v1/species/5239994",
+      "https://www.catalogueoflife.org/data/taxon/6TW3K",
+      "https://www.wikidata.org/wiki/Q1355452",
+      "https://www.inaturalist.org/taxa/496729",
+      "https://de.wikipedia.org/wiki/Erlen-Krempling",
+      "https://pl.wikipedia.org/wiki/Krowiak_olszowy",
+      "https://hu.wikipedia.org/wiki/%C3%89ger-c%C3%B6l%C3%B6pgomba",
+      "https://www.nahuby.sk/atlas-hub/Paxillus-rubicundulus/cechracka-jelsova/cechratka-olsova/ID20",
+      "https://botany.cz/cs/paxillus-rubicundulus/",
+      "https://www.myko.cz/myko-atlas/Paxillus-rubicundulus/",
+      "https://www.boletales.com/genera/paxillus/paxillus-rubicundulus/",
+      "https://pubmed.ncbi.nlm.nih.gov/27109368/",
+      "https://api.gbif.org/v1/species/5239994/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://api.gbif.org/v1/species/5239994/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1355452",
+      "https://botany.cz/cs/paxillus-rubicundulus/"
+    ],
+    "da": [],
+    "de": [
+      "https://de.wikipedia.org/wiki/Erlen-Krempling",
+      "https://api.gbif.org/v1/species/5239994/vernacularNames"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/5239994/vernacularNames"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/5239994/vernacularNames"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/%C3%89ger-c%C3%B6l%C3%B6pgomba",
+      "https://api.gbif.org/v1/species/5239994/vernacularNames"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/5239994/vernacularNames"
+    ],
+    "ko": [],
+    "lt": [
+      "https://api.gbif.org/v1/species/5239994/vernacularNames"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/5239994/vernacularNames"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/5239994/vernacularNames"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/5239994/vernacularNames"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Krowiak_olszowy",
+      "https://api.gbif.org/v1/species/5239994/vernacularNames"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B8%D0%BD%D1%83%D1%88%D0%BA%D0%B0_%D0%BE%D0%BB%D1%8C%D1%85%D0%BE%D0%B2%D0%B0%D1%8F"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Paxillus-rubicundulus/cechracka-jelsova/cechratka-olsova/ID20",
+      "https://api.gbif.org/v1/species/5239994/vernacularNames"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/5239994/vernacularNames"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Alpluggskivling",
+      "https://api.gbif.org/v1/species/5239994/vernacularNames"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "added": "2026-12-11",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus_1.webp",
+      "author": "Alexandr Stanislavschi",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/419707160/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus_2.webp",
+      "author": "szegedigombasz",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/234759813/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus_3.webp",
+      "author": "Jose Castro",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/517105870/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus_4.webp",
+      "author": "Jose Castro",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/441268212/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus_5.webp",
+      "author": "Alexandr Stanislavschi",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/419707263/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Paxillus_rubicundulus_adrian_supplied.jpeg (from Adrian's ~/Downloads/Paxillus rubicundulus.jpeg on the Mac, 884067 bytes), 1752×2336 RGB JPEG (3:4), SHA-256 f16eb1b7cff260768a15713948e8e27357e68d5ced40b42ca316494e2d685ff2, copied byte-for-byte, not regenerated or edited. It carries the cursive 'Gemini' mark at lower right. Because the source is 3:4 a centred 2:3 crop of 1556×2334 is taken (98 px off each side, 1 px off top and bottom). The artwork lies inside the kept area (ink extent x 158–1604, y 175–2202). The crop is enlarged uniformly (Lanczos) to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus_1.webp",
+      "author": "Alexandr Stanislavschi",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/419707160/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus_2.webp",
+      "author": "szegedigombasz",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/234759813/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus_3.webp",
+      "author": "Jose Castro",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/517105870/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus_4.webp",
+      "author": "Jose Castro",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/441268212/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Boletales/Paxillaceae/Paxillus_rubicundulus/Paxillus_rubicundulus_5.webp",
+      "author": "Alexandr Stanislavschi",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/419707263/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر متوسط الحجم من جنس Paxillus ينمو مع أشجار جار الماء فقط، قبعته صفراء مغرية إلى بنية ذهبية تغطيها قشور بنية أغمق، وصفائحه صفراوية نازلة على الساق تتحول إلى البني المحمر عند الضغط، وساقه قصيرة. ينمو على الأرض في غابات جار الماء الرطبة، غالباً في أواخر الصيف وفي الخريف، وهو سام.",
+      "cap": "يبلغ عرض القبعة ٤–١٠ سم، ونادراً حتى ١٢ سم، تكون محدبة أولاً ثم سرعان ما تصبح مسطحة، ثم يصبح وسطها منخفضاً إلى قمعي الشكل وحافتها متموجة. تكون الحافة ملتفة إلى الداخل في الصغر فقط ثم تصبح رقيقة ومستقيمة. يكون السطح لبادياً ناعماً في البداية ثم يتشقق سريعاً إلى قشور صغيرة ملتصقة بنية محمرة إلى بنية داكنة على أرضية صفراء مغرية إلى بنية ذهبية، فتبدو القبعات المسنة متقشرة أو لهبية. لونه أزهى من لون Paxillus involutus.",
+      "hymenium": "الصفائح متقاربة وضيقة، تنزل بعيداً على الساق وكثيراً ما تتفرع قرب الساق. لونها أصفر شاحب إلى أصفر ذهبي أو أصفر زيتوني، وتتحول ببطء إلى البني المحمر عند الضغط. تنفصل بسهولة عن لحم القبعة.",
+      "stipe": "يبلغ طول الساق ٢–٧ سم وسمكها ٠٫٨–١٫٥ سم، وهي قصيرة أسطوانية أو مستدقة نحو القاعدة وأحياناً غير مركزية. لونها أصفر فاتح وتصبح بنية محمرة مع العمر أو عند اللمس.",
+      "flesh": "اللحم أصفر شاحب وطري، ويتحول ببطء عند القطع إلى البني أو المحمر. ليس له رائحة أو طعم مميز.",
+      "sporePrint": "بصمة الأبواغ بلون الصدأ إلى البني المصفر. الأبواغ إهليلجية ملساء، نحو ٥٫٥–٩ × ٤–٥ ميكرومتر.",
+      "habitat": "ينمو على الأرض تحت أشجار جار الماء فقط، الرمادي منها والأسود، بوصفه شريكاً فطرياً جذرياً خارجياً لها، في مستنقعات جار الماء وعلى ضفاف الجداول والأنهار وفي أماكن رطبة أخرى، منفرداً أو في مجموعات صغيرة. في أوروبا يثمر أساساً من يوليو إلى أكتوبر، وأحياناً من يونيو وحتى نوفمبر، وذروته في سبتمبر. وهو منتشر لكنه أقل شيوعاً من Paxillus involutus.",
+      "uses": "سام ولا يؤكل نيئاً ولا مطبوخاً. مثل Paxillus involutus قد يسبب متلازمة Paxillus، وهي تفاعل مناعي يدمر خلايا الدم الحمراء وقد يكون مميتاً، والطهي لا يجعله آمناً. ويسبب أيضاً اضطرابات في المعدة والأمعاء إذا أُكل نيئاً أو غير مطهو جيداً.",
+      "confusion": "Paxillus involutus أكبر وأمتن، قبعته ملساء بنية باهتة وحافتها تبقى ملتفة بقوة مدة طويلة؛ ينمو مع أشجار كثيرة لا مع جار الماء وحده، وهو مميت. ينمو Tapinella atrotomentosa على جذوع الصنوبريات المقطوعة وله ساق سميكة مغطاة بمخمل بني داكن؛ وهو سام. ينمو Tapinella panuoides على خشب الصنوبريات، ويكاد يكون بلا ساق وقبعاته مروحية؛ وهو غير صالح للأكل. Hygrophoropsis aurantiaca برتقالي اللون، صفائحه برتقالية طرية متفرعة مراراً، وينمو في غابات الصنوبريات؛ ولا يُنصح بأكله.",
+      "notes": "أفضل دليل هو فطر Paxillus متقشر أصفر مغري إلى بني ذهبي، صفائحه صفراوية نازلة تصبح بنية محمرة عند الضغط، وساقه قصيرة، وينمو تحت جار الماء. وهو سام مثل Paxillus involutus، ولا يجوز أبداً جمع أي منهما للأكل.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Средно голяма киселка, която расте само с елши, с охрено-жълта до златисто-кафява шапка, покрита с по-тъмни кафяви люспи, жълтеникави низходящи пластинки, които при натиск покафеняват до червено-кафяво, и късо пънче. Расте по земята във влажни елшови гори, най-вече в края на лятото и през есента, и е отровна.",
+      "cap": "Шапката е 4–10 cm, рядко до 12 cm, отначало изпъкнала, скоро плоска, по-късно с вдлъбнат до фуниевиден център и вълнист ръб. Ръбът е подвит само при младите гъби и скоро става тънък и прав. Повърхността отначало е фино филцеста и скоро се напуква на дребни прилепнали червено-кафяви до тъмнокафяви люспи върху охрено-жълт до златисто-кафяв фон, така че старите шапки изглеждат люспести или пламъковидни. Тя е по-ярко оцветена от киселката.",
+      "hymenium": "Пластинките са гъсти, тесни, дълго низходящи по пънчето и близо до него често се разклоняват. Те са бледожълти до златисто- или маслиненожълти и при натиск бавно стават червено-кафяви. Лесно се отделят от месото на шапката.",
+      "stipe": "Пънчето е 2–7 cm дълго и 0,8–1,5 cm дебело, късо, цилиндрично или стеснено към основата, понякога ексцентрично. То е светложълто и с възрастта или при допир става червено-кафяво.",
+      "flesh": "Месото е бледожълто, меко и при разрязване бавно покафенява до червеникаво. Няма особен мирис или вкус.",
+      "sporePrint": "Споровият отпечатък е ръждив до жълто-кафяв. Спорите са елипсоидни и гладки, около 5,5–9 × 4–5 µm.",
+      "habitat": "Расте по земята само под елши, сива и черна елша, като техен микоризен партньор, в елшови блата, край потоци и реки и на други влажни места, единично или на малки групи. В Европа плододава главно от юли до октомври, понякога от юни и до ноември, с пик през септември. Разпространена е, но е по-рядка от киселката.",
+      "uses": "Отровна, не се яде нито сурова, нито сготвена. Като киселката може да предизвика паксилусов синдром – имунна реакция, която разрушава червените кръвни клетки и може да бъде смъртоносна, а готвенето не я прави безопасна. Сурова или недостатъчно сготвена причинява и стомашно-чревни смущения.",
+      "confusion": "Киселката (Paxillus involutus) е по-едра и набита, с гладка, по-матово кафява шапка и ръб, който дълго остава силно подвит; расте с много дървета, не само с елши, и е смъртоносно отровна. Кадифената киселка (Tapinella atrotomentosa) расте по пънове на иглолистни и има дебело пънче, покрито с тъмнокафяво кадифе; отровна е. Tapinella panuoides расте по дървесина на иглолистни, почти без пънче, с ветрилообразни шапки; не е ядлива. Лъжливият пачи крак (Hygrophoropsis aurantiaca) е оранжев, с меки, многократно разклонени оранжеви пластинки, и расте в иглолистни гори; не се препоръчва за консумация.",
+      "notes": "Най-добрият ориентир е люспеста, охрено-жълта до златисто-кафява киселка с низходящи жълтеникави пластинки, които при натиск стават червено-кафяви, късо пънче и място под елши. Тя е отровна като киселката и никоя от двете не бива никога да се бере за храна.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Středně velká čechratka, která roste jen s olšemi, s okrově žlutým až zlatohnědým kloboukem pokrytým tmavšími hnědými šupinkami, nažloutlými sbíhavými lupeny, které na otlačených místech hnědnou do červena, a krátkým třeněm. Roste na zemi ve vlhkých olšinách, většinou na konci léta a na podzim, a je jedovatá.",
+      "cap": "Klobouk je 4–10 cm široký, vzácně až 12 cm, zprvu vyklenutý, brzy plochý, později s vmáčklým až nálevkovitým středem a zvlněným okrajem. Okraj je podvinutý jen za mlada a brzy je tenký a rovný. Povrch je zprvu jemně plstnatý a brzy se rozpadá v drobné přitisklé červenohnědé až tmavě hnědé šupinky na okrově žlutém až zlatohnědém podkladu, takže starší klobouky vypadají šupinatě nebo plamínkovitě. Je jasněji zbarvený než čechratka podvinutá.",
+      "hymenium": "Lupeny jsou husté, úzké, daleko sbíhají na třeň a u třeně se často vidličnatě dělí. Jsou světle žluté až zlatožluté nebo olivově žluté a na otlačených místech pomalu červenohnědnou. Snadno se oddělují od dužniny klobouku.",
+      "stipe": "Třeň je 2–7 cm dlouhý a 0,8–1,5 cm tlustý, krátký, válcovitý nebo k bázi zúžený a někdy výstředný. Je světle žlutý a stářím nebo po dotyku červenohnědne.",
+      "flesh": "Dužnina je světle žlutá, měkká a na řezu pomalu hnědne až červená. Nemá výraznou vůni ani chuť.",
+      "sporePrint": "Výtrusný prach je rezavý až žlutohnědý. Výtrusy jsou elipsoidní a hladké, asi 5,5–9 × 4–5 µm.",
+      "habitat": "Roste na zemi jen pod olšemi, olší šedou i lepkavou, jako jejich mykorhizní partner, v olšinách, podél potoků a řek a na jiných vlhkých místech, jednotlivě nebo v malých skupinách. V Evropě plodí hlavně od července do října, někdy už od června a až do listopadu, s vrcholem v září. Je rozšířená, ale méně hojná než čechratka podvinutá.",
+      "uses": "Jedovatá, nejíst syrovou ani tepelně upravenou. Stejně jako čechratka podvinutá může vyvolat paxilový syndrom, imunitní reakci, která ničí červené krvinky a může skončit smrtí, a tepelná úprava ji bezpečnou neučiní. Syrová nebo nedostatečně tepelně upravená působí i zažívací potíže.",
+      "confusion": "Čechratka podvinutá (Paxillus involutus) je větší a robustnější, s hladkým, matněji hnědým kloboukem a okrajem, který zůstává dlouho silně podvinutý; roste s mnoha dřevinami, nejen s olšemi, a je smrtelně jedovatá. Čechratka černohuňatá (Tapinella atrotomentosa) roste na pařezech jehličnanů a má tlustý třeň pokrytý tmavě hnědým sametem; je jedovatá. Čechratka sklepní (Tapinella panuoides) roste na dřevě jehličnanů, nemá téměř žádný třeň a má vějířovité klobouky; je nejedlá. Lištička pomerančová (Hygrophoropsis aurantiaca) je oranžová, s měkkými, opakovaně vidličnatými oranžovými lupeny a roste v jehličnatých lesích; ke konzumaci se nedoporučuje.",
+      "notes": "Nejlepším vodítkem je šupinatá, okrově žlutá až zlatohnědá čechratka se sbíhavými nažloutlými lupeny, které na otlačených místech červenohnědnou, s krátkým třeněm a výskytem pod olšemi. Je jedovatá stejně jako čechratka podvinutá a ani jedna se nikdy nesmí sbírat k jídlu.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239994/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1355452",
+        "https://botany.cz/cs/paxillus-rubicundulus/"
+      ],
+      "label": "čechratka olšová"
+    },
+    "da": {
+      "description": "En mellemstor netbladhat, der kun vokser med el, med en okkergul til gyldenbrun hat dækket af mørkere brune skæl, gullige nedløbende lameller, der bliver rødbrune ved tryk, og en kort stok. Den vokser på jorden i fugtige ellesumpe, mest sidst på sommeren og om efteråret, og den er giftig.",
+      "cap": "Hatten er 4–10 cm bred, sjældent op til 12 cm, først hvælvet, snart flad, senere med nedsænket til tragtformet midte og bølget rand. Randen er kun indrullet hos unge frugtlegemer og bliver snart tynd og lige. Overfladen er først fint filtet og brydes snart op i små, tiltrykte, rødbrune til mørkebrune skæl på okkergul til gyldenbrun bund, så ældre hatte ser skællede eller flammede ud. Den er klarere farvet end almindelig netbladhat.",
+      "hymenium": "Lamellerne er tætstillede, smalle, løber langt ned ad stokken og er ofte gaffeldelte ved stokken. De er bleggule til guld- eller olivengule og bliver langsomt rødbrune ved tryk. De kan let løsnes fra hattekødet.",
+      "stipe": "Stokken er 2–7 cm lang og 0,8–1,5 cm tyk, kort, cylindrisk eller tilspidset mod basis og undertiden excentrisk. Den er lysegul og bliver rødbrun med alderen eller ved berøring.",
+      "flesh": "Kødet er bleggult, blødt og bliver langsomt brunligt til rødligt ved snit. Det har ingen særlig lugt eller smag.",
+      "sporePrint": "Sporefarven er rustfarvet til gulbrun. Sporerne er ellipsoide og glatte, ca. 5,5–9 × 4–5 µm.",
+      "habitat": "Den vokser på jorden udelukkende under el, både grå-el og rød-el, som deres mykorrhizapartner, i ellesumpe, langs bække og åer og på andre fugtige steder, enkeltvis eller i små grupper. I Europa sætter den mest frugtlegemer fra juli til oktober, undertiden fra juni og ind i november, med et højdepunkt i september. Den er udbredt, men mindre almindelig end almindelig netbladhat.",
+      "uses": "Giftig og må ikke spises, hverken rå eller tilberedt. Ligesom almindelig netbladhat kan den udløse Paxillus-syndromet, en immunreaktion der ødelægger de røde blodlegemer og kan være dødelig, og tilberedning gør den ikke sikker. Rå eller for lidt tilberedt giver den desuden mave-tarm-gener.",
+      "confusion": "Almindelig netbladhat (Paxillus involutus) er større og kraftigere, med en glat, mere mat brun hat og en rand, der længe forbliver kraftigt indrullet; den vokser med mange træarter, ikke kun el, og er dødeligt giftig. Sortfiltet viftesvamp (Tapinella atrotomentosa) vokser på nåletræsstubbe og har en tyk stok med mørkebrun fløjl; den er giftig. Tømmer-viftesvamp (Tapinella panuoides) vokser på nåletræ, har næsten ingen stok og vifteformede hatte; den er uspiselig. Almindelig orangekantarel (Hygrophoropsis aurantiaca) er orange, med bløde, gentagne gange gaffeldelte orange lameller, og vokser i nåleskov; den anbefales ikke som spise.",
+      "notes": "Det bedste kendetegn er en skællet, okkergul til gyldenbrun netbladhat med nedløbende gullige lameller, der bliver rødbrune ved tryk, en kort stok og en voksested under el. Den er giftig ligesom almindelig netbladhat, og ingen af dem må nogensinde samles til spise.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "de": {
+      "description": "Ein mittelgroßer Krempling, der nur mit Erlen wächst, mit ockergelbem bis goldbraunem, von dunkleren braunen Schuppen bedecktem Hut, gelblichen, herablaufenden Lamellen, die auf Druck rotbraun werden, und kurzem Stiel. Er wächst am Boden in feuchten Erlenwäldern, meist im Spätsommer und Herbst, und ist giftig.",
+      "cap": "Der Hut ist 4–10 cm breit, selten bis 12 cm, anfangs gewölbt, bald flach, später mit vertiefter bis trichterförmiger Mitte und welligem Rand. Der Rand ist nur jung eingerollt und wird bald dünn und gerade. Die Oberfläche ist anfangs feinfilzig und reißt bald in kleine, anliegende, rotbraune bis dunkelbraune Schuppen auf ockergelbem bis goldbraunem Grund auf, sodass ältere Hüte schuppig oder geflammt wirken. Er ist leuchtender gefärbt als der Kahle Krempling.",
+      "hymenium": "Die Lamellen stehen gedrängt, sind schmal, laufen weit am Stiel herab und gabeln sich oft in Stielnähe. Sie sind blassgelb bis gold- oder olivgelb und verfärben sich auf Druck langsam rotbraun. Sie lassen sich leicht vom Hutfleisch lösen.",
+      "stipe": "Der Stiel ist 2–7 cm lang und 0,8–1,5 cm dick, kurz, zylindrisch oder zur Basis verjüngt und manchmal exzentrisch. Er ist hellgelb und wird im Alter oder bei Berührung rotbraun.",
+      "flesh": "Das Fleisch ist blassgelb, weich und verfärbt sich im Schnitt langsam bräunlich bis rötlich. Geruch und Geschmack sind unauffällig.",
+      "sporePrint": "Das Sporenpulver ist rostfarben bis gelbbraun. Die Sporen sind ellipsoid und glatt, etwa 5,5–9 × 4–5 µm.",
+      "habitat": "Er wächst am Boden ausschließlich unter Erlen, Grau- wie Schwarz-Erle, als deren Mykorrhizapartner, in Erlenbrüchen, an Bächen und Flüssen und an anderen feuchten Stellen, einzeln oder in kleinen Gruppen. In Europa fruktifiziert er hauptsächlich von Juli bis Oktober, manchmal ab Juni und bis in den November, mit einem Höhepunkt im September. Er ist verbreitet, aber seltener als der Kahle Krempling.",
+      "uses": "Giftig und nicht zu essen, weder roh noch gekocht. Wie der Kahle Krempling kann er das Paxillus-Syndrom auslösen, eine Immunreaktion, die rote Blutkörperchen zerstört und tödlich enden kann, und Kochen macht ihn nicht sicher. Roh oder ungenügend gegart verursacht er außerdem Magen-Darm-Beschwerden.",
+      "confusion": "Der Kahle Krempling (Paxillus involutus) ist größer und gedrungener, mit glattem, matter braunem Hut und lange stark eingerolltem Rand; er wächst mit vielen Baumarten, nicht nur mit Erlen, und ist tödlich giftig. Der Samtfußkrempling (Tapinella atrotomentosa) wächst auf Nadelholzstümpfen und hat einen dicken, dunkelbraun samtigen Stiel; er ist giftig. Der Muschelkrempling (Tapinella panuoides) wächst auf Nadelholz, hat kaum einen Stiel und fächerförmige Hüte; er ist ungenießbar. Der Falsche Pfifferling (Hygrophoropsis aurantiaca) ist orange, mit weichen, mehrfach gegabelten orangen Lamellen, und wächst in Nadelwäldern; er wird nicht zum Verzehr empfohlen.",
+      "notes": "Am sichersten erkennt man ihn als schuppigen, ockergelben bis goldbraunen Krempling mit herablaufenden gelblichen, auf Druck rotbraun werdenden Lamellen, kurzem Stiel und Standort unter Erlen. Er ist giftig wie der Kahle Krempling, und keiner von beiden darf je für die Küche gesammelt werden.",
+      "names": [],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Erlen-Krempling",
+        "https://api.gbif.org/v1/species/5239994/vernacularNames"
+      ],
+      "label": "Erlen-Krempling"
+    },
+    "en": {
+      "description": "A medium-sized rollrim that grows only with alder, with an ochre-yellow to golden-brown cap covered in darker brown scales, yellowish decurrent gills that bruise red-brown, and a short stem. It grows on the ground in damp alder woods, mostly in late summer and autumn, and it is poisonous.",
+      "cap": "The cap is 4–10 cm across, rarely up to 12 cm, convex at first and soon flat, later with a depressed to funnel-shaped centre and a wavy margin. The margin is inrolled only when young and soon becomes thin and straight. The surface is finely felty at first and soon breaks into small, flattened, red-brown to dark brown scales on an ochre-yellow to golden-brown ground, so that older caps look scaly or flamed. It is brighter in colour than the brown roll-rim.",
+      "hymenium": "The gills are crowded, narrow and run far down the stem, and they often fork near the stem. They are pale yellow to golden or olive-yellow and turn slowly red-brown where they are pressed. They peel easily from the cap flesh.",
+      "stipe": "The stem is 2–7 cm long and 0.8–1.5 cm thick, short, cylindrical or narrowing towards the base, and sometimes set off-centre. It is pale yellow and becomes red-brown with age or where handled.",
+      "flesh": "The flesh is pale yellow, soft and slowly turns brownish to reddish when cut. It has no distinctive smell or taste.",
+      "sporePrint": "The spore print is rusty to yellow-brown. The spores are ellipsoid and smooth, about 5.5–9 × 4–5 µm.",
+      "habitat": "It grows on the ground only under alder, both grey alder and black alder, as an ectomycorrhizal partner, in alder carrs, along streams and rivers and in other damp places, singly or in small groups. In Europe it fruits mainly from July to October, sometimes from June and into November, with a peak in September. It is widespread but less common than the brown roll-rim.",
+      "uses": "Poisonous and not to be eaten, raw or cooked. Like the brown roll-rim it can cause the Paxillus syndrome, an immune reaction that destroys red blood cells and can be fatal, and cooking does not make it safe. It also causes stomach and gut upsets when raw or undercooked.",
+      "confusion": "Brown roll-rim (Paxillus involutus) is larger and stouter, with a smooth, duller brown cap and a margin that stays strongly inrolled for a long time; it grows with many trees, not only alder, and is deadly. Velvet Rollrim (Tapinella atrotomentosa) grows on conifer stumps and has a thick stem covered in dark brown velvet; it is poisonous. Oyster rollrim (Tapinella panuoides) grows on conifer wood, has almost no stem and fan-shaped caps; it is inedible. False chanterelle (Hygrophoropsis aurantiaca) is orange, with soft, repeatedly forked orange gills, and grows in conifer woods; it is not recommended for eating.",
+      "notes": "The best guide is a scaly, ochre-yellow to golden-brown rollrim with decurrent yellowish gills that bruise red-brown, a short stem and a place under alder. It is poisonous like the brown roll-rim, and neither should ever be collected for the table.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=335673",
+        "https://api.gbif.org/v1/species/5239994",
+        "https://www.catalogueoflife.org/data/taxon/6TW3K",
+        "https://www.wikidata.org/wiki/Q1355452",
+        "https://www.inaturalist.org/taxa/496729",
+        "https://de.wikipedia.org/wiki/Erlen-Krempling",
+        "https://pl.wikipedia.org/wiki/Krowiak_olszowy",
+        "https://hu.wikipedia.org/wiki/%C3%89ger-c%C3%B6l%C3%B6pgomba",
+        "https://www.nahuby.sk/atlas-hub/Paxillus-rubicundulus/cechracka-jelsova/cechratka-olsova/ID20",
+        "https://botany.cz/cs/paxillus-rubicundulus/",
+        "https://www.myko.cz/myko-atlas/Paxillus-rubicundulus/",
+        "https://www.boletales.com/genera/paxillus/paxillus-rubicundulus/",
+        "https://pubmed.ncbi.nlm.nih.gov/27109368/",
+        "https://api.gbif.org/v1/species/5239994/vernacularNames"
+      ],
+      "label": "alder rollrim"
+    },
+    "es": {
+      "description": "Un paxilo de tamaño mediano que crece solo con alisos, con un sombrero amarillo ocre a pardo dorado cubierto de escamas pardas más oscuras, láminas amarillentas decurrentes que se manchan de pardo rojizo al presionarlas y un pie corto. Crece en el suelo en alisedas húmedas, sobre todo a finales de verano y en otoño, y es tóxico.",
+      "cap": "El sombrero mide 4–10 cm, rara vez hasta 12 cm; primero es convexo, pronto plano y más tarde deprimido a embudado en el centro, con el margen ondulado. El margen solo está enrollado en los ejemplares jóvenes y pronto se vuelve fino y recto. La superficie es al principio finamente afieltrada y pronto se rompe en pequeñas escamas aplicadas, pardo rojizas a pardo oscuras, sobre un fondo amarillo ocre a pardo dorado, de modo que los sombreros viejos parecen escamosos o flameados. Es de color más vivo que el paxilo enrollado.",
+      "hymenium": "Las láminas son apretadas, estrechas, muy decurrentes y a menudo bifurcadas cerca del pie. Son amarillo pálido a amarillo dorado u oliváceo y se manchan lentamente de pardo rojizo al presionarlas. Se separan fácilmente de la carne del sombrero.",
+      "stipe": "El pie mide 2–7 cm de largo y 0,8–1,5 cm de grosor; es corto, cilíndrico o adelgazado hacia la base y a veces excéntrico. Es amarillo pálido y se vuelve pardo rojizo con la edad o al tocarlo.",
+      "flesh": "La carne es amarillo pálido, blanda y al cortarla se oscurece lentamente hasta pardusca o rojiza. No tiene olor ni sabor destacables.",
+      "sporePrint": "La esporada es herrumbre a pardo amarillenta. Las esporas son elipsoidales y lisas, de unas 5,5–9 × 4–5 µm.",
+      "habitat": "Crece en el suelo únicamente bajo alisos, tanto aliso gris como aliso común, como su pareja ectomicorrícica, en alisedas pantanosas, a orillas de arroyos y ríos y en otros lugares húmedos, solitario o en pequeños grupos. En Europa fructifica sobre todo de julio a octubre, a veces desde junio y hasta noviembre, con un máximo en septiembre. Está extendido pero es menos común que el paxilo enrollado.",
+      "uses": "Tóxico; no debe comerse ni crudo ni cocinado. Como el paxilo enrollado, puede causar el síndrome paxílico, una reacción inmunitaria que destruye los glóbulos rojos y puede ser mortal, y la cocción no lo hace seguro. Crudo o poco cocinado provoca además trastornos digestivos.",
+      "confusion": "El paxilo enrollado (Paxillus involutus) es más grande y robusto, con un sombrero liso de un pardo más apagado y un margen que permanece fuertemente enrollado mucho tiempo; crece con muchos árboles, no solo con alisos, y es mortal. Tapinella atrotomentosa crece sobre tocones de coníferas y tiene un pie grueso cubierto de terciopelo pardo oscuro; es tóxica. La falsa ostra de pino (Tapinella panuoides) crece sobre madera de coníferas, casi no tiene pie y sus sombreros tienen forma de abanico; no es comestible. El falso rebozuelo (Hygrophoropsis aurantiaca) es anaranjado, con láminas anaranjadas blandas y repetidamente bifurcadas, y crece en bosques de coníferas; no se recomienda para comer.",
+      "notes": "La mejor guía es un paxilo escamoso, amarillo ocre a pardo dorado, con láminas amarillentas decurrentes que se manchan de pardo rojizo al presionarlas, un pie corto y un lugar bajo alisos. Es tóxico como el paxilo enrollado, y ninguno de los dos debe recogerse nunca para comer.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Keskmise suurusega vahelik, mis kasvab ainult koos lepaga. Selle kübar on ookerkollane kuni kuldpruun ja kaetud tumedamate pruunide soomustega, eoslehed on kollakad, kaugele jalale laskuvad ja muutuvad vajutamisel punakaspruuniks ning jalg on lühike. See kasvab maas niisketes lepikutes, peamiselt hilissuvel ja sügisel, ning on mürgine.",
+      "cap": "Kübar on 4–10 cm lai, harva kuni 12 cm, alguses kumer, peagi lame, hiljem lohkja kuni lehtrja keskosa ja laineja servaga. Serv on sissekeerdunud ainult noorelt ning muutub peagi õhukeseks ja sirgeks. Pind on alguses peenelt viltjas ja lõheneb peagi väikesteks liibuvateks punakaspruunideks kuni tumepruunideks soomusteks ookerkollasel kuni kuldpruunil taustal, nii et vanemad kübarad näivad soomuselised või leekjad. See on erksamat värvi kui tavavahelik.",
+      "hymenium": "Eoslehed on tihedad, kitsad, laskuvad kaugele jalale ja hargnevad jala lähedal sageli. Need on kahvatukollased kuni kuld- või oliivikollased ja muutuvad vajutamisel aeglaselt punakaspruuniks. Need eralduvad kergesti kübara viljalihast.",
+      "stipe": "Jalg on 2–7 cm pikk ja 0,8–1,5 cm jäme, lühike, silindriline või aluse suunas ahenev ning mõnikord ekstsentriline. See on helekollane ja muutub vanemaks saades või puudutamisel punakaspruuniks.",
+      "flesh": "Viljaliha on kahvatukollane, pehme ja muutub lõikamisel aeglaselt pruunikaks kuni punakaks. Sellel pole iseloomulikku lõhna ega maitset.",
+      "sporePrint": "Eospulber on roostevärvi kuni kollakaspruun. Eosed on ellipsoidsed ja siledad, umbes 5,5–9 × 4–5 µm.",
+      "habitat": "See kasvab maas ainult lepa all, nii hall- kui ka sanglepa all, nende mükoriisapartnerina, lepikutes, ojade ja jõgede ääres ning muudes niisketes kohtades, üksikult või väikeste rühmadena. Euroopas viljub see peamiselt juulist oktoobrini, mõnikord juunist ja novembrini, tipuga septembris. See on laialt levinud, kuid harvem kui tavavahelik.",
+      "uses": "Mürgine ja ei kõlba süüa ei toorelt ega kuumtöödeldult. Nagu tavavahelik võib see põhjustada paxillus-sündroomi, immuunreaktsiooni, mis hävitab punaseid vereliblesid ja võib lõppeda surmaga, ning kuumtöötlemine ei muuda seda ohutuks. Toorelt või vähe kuumtöödeldult põhjustab see ka seedehäireid.",
+      "confusion": "Tavavahelik (Paxillus involutus) on suurem ja jässakam, sileda, tuhmima pruuni kübara ja kaua tugevalt sissekeerdunud servaga; see kasvab paljude puuliikidega, mitte ainult lepaga, ning on surmavalt mürgine. Mustjalg-vahelik (Tapinella atrotomentosa) kasvab okaspuukändudel ja tema jäme jalg on kaetud tumepruuni sametiga; see on mürgine. Lehvikvahelik (Tapinella panuoides) kasvab okaspuidul, tal pole peaaegu jalga ja kübarad on lehvikukujulised; see on söödamatu. Kuld-kukeseenik (Hygrophoropsis aurantiaca) on oranž, pehmete, korduvalt hargnevate oranžide eoslehtedega ja kasvab okasmetsades; seda ei soovitata süüa.",
+      "notes": "Parim tunnus on soomuseline, ookerkollane kuni kuldpruun vahelik, mille kollakad eoslehed laskuvad jalale ja muutuvad vajutamisel punakaspruuniks, lühike jalg ja kasvukoht lepa all. See on mürgine nagu tavavahelik ning kumbagi ei tohi kunagi toiduks korjata.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fa": {
+      "description": "قارچی میانه‌اندازه از سردهٔ Paxillus که فقط همراه درختان توسکا می‌روید، با کلاهک زرد اُخرایی تا قهوه‌ای طلایی پوشیده از فلس‌های قهوه‌ای تیره‌تر، تیغه‌های زردفام پایین‌رونده روی ساقه که با فشار قهوه‌ای مایل به قرمز می‌شوند، و ساقه‌ای کوتاه. روی زمین در جنگل‌های مرطوب توسکا، بیشتر در اواخر تابستان و پاییز، می‌روید و سمی است.",
+      "cap": "کلاهک ۴–۱۰ سانتی‌متر و به‌ندرت تا ۱۲ سانتی‌متر پهنا دارد؛ نخست برآمده، به‌زودی تخت و بعد در میانه فرورفته تا قیفی با لبه‌ای موج‌دار است. لبه فقط در جوانی به درون پیچیده است و به‌زودی نازک و صاف می‌شود. سطح ابتدا نمدی ریز است و به‌زودی به فلس‌های کوچک چسبیده قهوه‌ای مایل به قرمز تا قهوه‌ای تیره بر زمینهٔ زرد اُخرایی تا قهوه‌ای طلایی می‌شکند، از این رو کلاهک‌های مسن فلس‌دار یا شعله‌وار به نظر می‌رسند. رنگ آن از Paxillus involutus زنده‌تر است.",
+      "hymenium": "تیغه‌ها فشرده و باریک‌اند، تا دور روی ساقه پایین می‌روند و نزدیک ساقه اغلب دوشاخه می‌شوند. زرد کم‌رنگ تا زرد طلایی یا زرد زیتونی‌اند و با فشار به‌آرامی قهوه‌ای مایل به قرمز می‌شوند. به‌آسانی از گوشت کلاهک جدا می‌شوند.",
+      "stipe": "ساقه ۲–۷ سانتی‌متر درازا و ۰٫۸–۱٫۵ سانتی‌متر ستبرا دارد، کوتاه، استوانه‌ای یا به سوی پایه باریک‌شونده و گاهی خارج از مرکز است. زرد روشن است و با افزایش سن یا با لمس قهوه‌ای مایل به قرمز می‌شود.",
+      "flesh": "گوشت زرد کم‌رنگ و نرم است و در برش به‌آرامی قهوه‌ای تا سرخ‌فام می‌شود. بو یا مزهٔ ویژه‌ای ندارد.",
+      "sporePrint": "اثر هاگ زنگاری تا قهوه‌ای مایل به زرد است. هاگ‌ها بیضوی و صاف‌اند، حدود ۵٫۵–۹ × ۴–۵ میکرومتر.",
+      "habitat": "روی زمین تنها زیر درختان توسکا، چه توسکای خاکستری و چه توسکای سیاه، به‌عنوان همزیست قارچ‌ریشه‌ای بیرونی آن‌ها، در توسکازارهای باتلاقی، کنار جویبارها و رودها و دیگر جاهای مرطوب، تک یا در گروه‌های کوچک می‌روید. در اروپا بیشتر از ژوئیه تا اکتبر، گاهی از ژوئن تا نوامبر، با اوج در سپتامبر میوه می‌دهد. گسترده است اما از Paxillus involutus کمیاب‌تر است.",
+      "uses": "سمی است و نباید نه خام و نه پخته خورده شود. مانند Paxillus involutus می‌تواند سندرم پاکسیلوس را ایجاد کند، واکنشی ایمنی که گلبول‌های قرمز را نابود می‌کند و ممکن است کشنده باشد، و پختن آن را بی‌خطر نمی‌کند. خام یا نیم‌پز نیز ناراحتی‌های گوارشی ایجاد می‌کند.",
+      "confusion": "Paxillus involutus بزرگ‌تر و تنومندتر است، با کلاهکی صاف به رنگ قهوه‌ای کدرتر و لبه‌ای که مدت‌ها به‌شدت به درون پیچیده می‌ماند؛ با درختان بسیاری، نه فقط توسکا، می‌روید و کشنده است. Tapinella atrotomentosa روی کنده‌های سوزنی‌برگان می‌روید و ساقه‌ای ستبر با پوشش مخملی قهوه‌ای تیره دارد؛ سمی است. Tapinella panuoides روی چوب سوزنی‌برگان می‌روید، تقریباً بی‌ساقه است و کلاهک‌هایی بادبزنی دارد؛ خوراکی نیست. Hygrophoropsis aurantiaca نارنجی است، با تیغه‌های نارنجی نرم و بارها دوشاخه، و در جنگل‌های سوزنی‌برگ می‌روید؛ خوردن آن توصیه نمی‌شود.",
+      "notes": "بهترین راهنما یک Paxillus فلس‌دار زرد اُخرایی تا قهوه‌ای طلایی با تیغه‌های زردفام پایین‌رونده است که با فشار قهوه‌ای مایل به قرمز می‌شوند، با ساقهٔ کوتاه و رویشگاهی زیر توسکا. مانند Paxillus involutus سمی است و هیچ‌یک را هرگز نباید برای خوردن چید.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Keskikokoinen pulkkosieni, joka kasvaa vain lepän kanssa. Sen lakki on okrankeltainen tai kullanruskea ja tummempien ruskeiden suomujen peittämä, heltat ovat kellertävät, pitkälle jalkaan laskeutuvat ja muuttuvat painettaessa punaruskeiksi, ja jalka on lyhyt. Se kasvaa maassa kosteissa leppämetsissä, enimmäkseen loppukesällä ja syksyllä, ja se on myrkyllinen.",
+      "cap": "Lakki on 4–10 cm leveä, harvoin jopa 12 cm, aluksi kupera, pian tasainen ja myöhemmin keskeltä painunut tai suppilomainen ja reunaltaan aaltoileva. Reuna on sisäänkääntynyt vain nuorena ja muuttuu pian ohueksi ja suoraksi. Pinta on aluksi hienohuopainen ja rikkoutuu pian pieniksi, painuneiksi, punaruskeiksi tai tummanruskeiksi suomuiksi okrankeltaisella tai kullanruskealla pohjalla, joten vanhemmat lakit näyttävät suomuisilta tai liekehtiviltä. Se on värikkäämpi kuin pulkkosieni.",
+      "hymenium": "Heltat ovat tiheät, kapeat ja laskeutuvat pitkälle jalkaa pitkin, ja ne haarautuvat usein jalan lähellä. Ne ovat vaaleankeltaiset tai kullan- tai oliivinkeltaiset ja muuttuvat painettaessa hitaasti punaruskeiksi. Ne irtoavat helposti lakin lihasta.",
+      "stipe": "Jalka on 2–7 cm pitkä ja 0,8–1,5 cm paksu, lyhyt, lieriömäinen tai tyveä kohti kapeneva ja joskus epäkeskinen. Se on vaaleankeltainen ja muuttuu iän myötä tai kosketettaessa punaruskeaksi.",
+      "flesh": "Malto on vaaleankeltainen ja pehmeä, ja leikattaessa se ruskettuu hitaasti ruskehtavaksi tai punertavaksi. Sillä ei ole erityistä hajua eikä makua.",
+      "sporePrint": "Itiöpöly on ruosteenvärinen tai kellanruskea. Itiöt ovat ellipsoidisia ja sileitä, noin 5,5–9 × 4–5 µm.",
+      "habitat": "Se kasvaa maassa vain leppien alla, sekä harmaalepän että tervalepän, niiden sienijuurikumppanina, leppäkorvissa, purojen ja jokien varsilla ja muilla kosteilla paikoilla, yksittäin tai pieninä ryhminä. Euroopassa se tuottaa itiöemiä pääasiassa heinäkuusta lokakuuhun, joskus jo kesäkuusta ja marraskuulle asti, runsaimmin syyskuussa. Se on laajalle levinnyt mutta harvinaisempi kuin pulkkosieni.",
+      "uses": "Myrkyllinen, eikä sitä saa syödä raakana eikä kypsennettynä. Pulkkosienen tavoin se voi aiheuttaa paxillus-oireyhtymän, immuunireaktion, joka tuhoaa punasoluja ja voi johtaa kuolemaan, eikä kypsentäminen tee siitä turvallista. Raakana tai vajaasti kypsennettynä se aiheuttaa myös vatsa- ja suolisto-oireita.",
+      "confusion": "Pulkkosieni (Paxillus involutus) on suurempi ja tanakampi, sen lakki on sileä ja himmeämmän ruskea ja reuna pysyy pitkään voimakkaasti sisäänkääntyneenä; se kasvaa monien puulajien kanssa, ei vain lepän, ja on tappavan myrkyllinen. Samettijalka (Tapinella atrotomentosa) kasvaa havupuiden kannoilla, ja sen paksu jalka on tummanruskean sametin peittämä; se on myrkyllinen. Vinokaspulkkosieni (Tapinella panuoides) kasvaa havupuulla, sillä ei ole juuri jalkaa ja sen lakit ovat viuhkamaisia; se ei kelpaa ruoaksi. Valevahvero (Hygrophoropsis aurantiaca) on oranssi, sen pehmeät oranssit heltat haarautuvat toistuvasti, ja se kasvaa havumetsissä; sitä ei suositella syötäväksi.",
+      "notes": "Paras tuntomerkki on suomuinen, okrankeltainen tai kullanruskea pulkkosieni, jonka kellertävät heltat laskeutuvat jalkaan ja muuttuvat painettaessa punaruskeiksi, jalka on lyhyt ja kasvupaikka on lepän alla. Se on myrkyllinen kuten pulkkosienikin, eikä kumpaakaan saa koskaan kerätä ruoaksi.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239994/vernacularNames"
+      ],
+      "label": "lepänpulkkosieni"
+    },
+    "fr": {
+      "description": "Un paxille de taille moyenne qui pousse uniquement avec les aulnes, au chapeau jaune ocre à brun doré couvert de mèches brunes plus sombres, aux lames jaunâtres décurrentes qui brunissent en rouge au toucher et au pied court. Il pousse sur le sol dans les aulnaies humides, surtout en fin d'été et en automne, et il est toxique.",
+      "cap": "Le chapeau mesure 4–10 cm, rarement jusqu'à 12 cm ; d'abord convexe, il devient vite plat, puis déprimé à infundibuliforme au centre, avec une marge ondulée. La marge n'est enroulée que chez les jeunes exemplaires et devient vite mince et droite. La surface, d'abord finement feutrée, se rompt vite en petites mèches apprimées brun rouge à brun foncé sur un fond jaune ocre à brun doré, si bien que les chapeaux âgés paraissent squameux ou flammés. Il est de couleur plus vive que le paxille enroulé.",
+      "hymenium": "Les lames sont serrées, étroites, longuement décurrentes et souvent fourchues près du pied. Elles sont jaune pâle à jaune doré ou jaune olivâtre et brunissent lentement en brun rouge à la pression. Elles se détachent facilement de la chair du chapeau.",
+      "stipe": "Le pied mesure 2–7 cm de long et 0,8–1,5 cm d'épaisseur ; il est court, cylindrique ou atténué vers la base et parfois excentré. Il est jaune pâle et devient brun rouge avec l'âge ou au toucher.",
+      "flesh": "La chair est jaune pâle, molle, et brunit lentement jusqu'au rougeâtre à la coupe. Elle n'a ni odeur ni saveur particulières.",
+      "sporePrint": "La sporée est rouille à brun jaune. Les spores sont ellipsoïdes et lisses, d'environ 5,5–9 × 4–5 µm.",
+      "habitat": "Il pousse sur le sol uniquement sous les aulnes, aulne blanc comme aulne glutineux, dont il est le partenaire ectomycorhizien, dans les aulnaies marécageuses, au bord des ruisseaux et des rivières et dans d'autres lieux humides, isolé ou en petits groupes. En Europe, il fructifie surtout de juillet à octobre, parfois dès juin et jusqu'en novembre, avec un pic en septembre. Il est répandu mais moins commun que le paxille enroulé.",
+      "uses": "Toxique, à ne pas consommer, ni cru ni cuit. Comme le paxille enroulé, il peut provoquer le syndrome paxillien, une réaction immunitaire qui détruit les globules rouges et peut être mortelle, et la cuisson ne le rend pas sûr. Cru ou insuffisamment cuit, il cause aussi des troubles digestifs.",
+      "confusion": "Le paxille enroulé (Paxillus involutus) est plus grand et plus trapu, avec un chapeau lisse d'un brun plus terne et une marge qui reste longtemps fortement enroulée ; il pousse avec de nombreux arbres, pas seulement les aulnes, et il est mortel. Le paxille à pied noir (Tapinella atrotomentosa) pousse sur les souches de conifères et a un pied épais couvert d'un velours brun foncé ; il est toxique. Le paxille faux-panus (Tapinella panuoides) pousse sur le bois de conifères, n'a presque pas de pied et a des chapeaux en éventail ; il n'est pas comestible. La fausse chanterelle (Hygrophoropsis aurantiaca) est orange, avec des lames orange molles et plusieurs fois fourchues, et pousse dans les bois de conifères ; elle n'est pas recommandée pour la consommation.",
+      "notes": "Le meilleur repère est un paxille squameux, jaune ocre à brun doré, aux lames jaunâtres décurrentes qui brunissent en rouge à la pression, au pied court, poussant sous les aulnes. Il est toxique comme le paxille enroulé, et aucun des deux ne doit jamais être récolté pour la table.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239994/vernacularNames"
+      ],
+      "label": "paxille des aulnes"
+    },
+    "he": {
+      "description": "פטרייה בינונית מהסוג Paxillus הגדלה רק עם אלמון, בעלת כובע צהוב־אוקרה עד חום־זהוב המכוסה קשקשים חומים כהים יותר, למלות צהבהבות יורדות על הרגל המשחימות לאדום־חום בלחיצה, ורגל קצרה. היא גדלה על הקרקע ביערות אלמון לחים, בעיקר בסוף הקיץ ובסתיו, והיא רעילה.",
+      "cap": "הכובע ברוחב 4–10 ס\"מ, לעיתים רחוקות עד 12 ס\"מ, קמור תחילה, עד מהרה שטוח, ובהמשך שקוע עד משפכי במרכז ובעל שוליים גליים. השוליים מגולגלים פנימה רק בצעירותם והופכים עד מהרה דקים וישרים. פני השטח לבדיים דקים תחילה ומתבקעים עד מהרה לקשקשים קטנים צמודים, אדומים־חומים עד חומים כהים, על רקע צהוב־אוקרה עד חום־זהוב, כך שכובעים מבוגרים נראים קשקשיים או מלהבים. צבעו עז יותר מזה של Paxillus involutus.",
+      "hymenium": "הלמלות צפופות, צרות, יורדות הרחק על הרגל ולעיתים קרובות מתפצלות ליד הרגל. הן צהובות חיוורות עד צהובות־זהובות או צהובות־זיתיות ומשחימות לאט לאדום־חום בלחיצה. הן נפרדות בקלות מבשר הכובע.",
+      "stipe": "הרגל באורך 2–7 ס\"מ ובעובי 0.8–1.5 ס\"מ, קצרה, גלילית או מצרה כלפי הבסיס, ולעיתים אקסצנטרית. היא צהובה בהירה והופכת אדומה־חומה עם הגיל או במגע.",
+      "flesh": "הבשר צהוב חיוור, רך, ובחיתוך משחים לאט עד אדמדם. אין לו ריח או טעם מיוחדים.",
+      "sporePrint": "הדפס הנבגים בצבע חלודה עד חום־צהבהב. הנבגים אליפסואידיים וחלקים, כ־5.5–9 × 4–5 מיקרומטר.",
+      "habitat": "היא גדלה על הקרקע רק מתחת לעצי אלמון, הן אלמון אפור והן אלמון שחור, כשותפה אקטומיקוריזית שלהם, בביצות אלמון, לאורך נחלים ונהרות ובמקומות לחים אחרים, ביחידות או בקבוצות קטנות. באירופה היא מניבה בעיקר מיולי עד אוקטובר, לעיתים מיוני ועד נובמבר, עם שיא בספטמבר. היא נפוצה אך פחות שכיחה מ־Paxillus involutus.",
+      "uses": "רעילה ואין לאכול אותה, לא נאה ולא מבושלת. כמו Paxillus involutus היא עלולה לגרום לתסמונת Paxillus, תגובה חיסונית ההורסת תאי דם אדומים ועלולה להיות קטלנית, ובישול אינו הופך אותה לבטוחה. נאה או מבושלת חלקית היא גורמת גם להפרעות בקיבה ובמעיים.",
+      "confusion": "Paxillus involutus גדולה ומגושמת יותר, עם כובע חלק בחום עמום יותר ושוליים שנשארים מגולגלים חזק זמן רב; היא גדלה עם עצים רבים, לא רק עם אלמון, והיא קטלנית. Tapinella atrotomentosa גדלה על גדמי מחטניים ובעלת רגל עבה המכוסה קטיפה חומה כהה; היא רעילה. שרועית אפרכסית (Tapinella panuoides) גדלה על עץ מחטני, כמעט חסרת רגל ובעלת כובעים דמויי מניפה; אינה ראויה למאכל. Hygrophoropsis aurantiaca כתומה, בעלת למלות כתומות רכות המתפצלות שוב ושוב, וגדלה ביערות מחטניים; לא מומלץ לאכול אותה.",
+      "notes": "הסימן הטוב ביותר הוא פטריית Paxillus קשקשית, צהובה־אוקרה עד חומה־זהובה, עם למלות צהבהבות יורדות המאדימות־משחימות בלחיצה, רגל קצרה ומקום גידול מתחת לאלמון. היא רעילה כמו Paxillus involutus, ואסור לעולם לאסוף אף אחת מהן למאכל.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "Paxillus वंश का एक मध्यम आकार का कवक जो केवल एल्डर (भुर्ज-जाति के एलनस) पेड़ों के साथ उगता है; इसकी टोपी गेरुआ-पीली से सुनहरी-भूरी होती है और गहरे भूरे शल्कों से ढकी रहती है, गलफड़े पीलापन लिए और डंठल पर नीचे उतरते हैं तथा दबाने पर लाल-भूरे हो जाते हैं, और डंठल छोटा होता है। यह नम एल्डर वनों में भूमि पर, अधिकतर गर्मियों के अंत और शरद में उगता है, और विषैला है।",
+      "cap": "टोपी 4–10 सेमी चौड़ी, कभी-कभी 12 सेमी तक होती है; पहले उत्तल, जल्दी ही चपटी और बाद में बीच से धँसी से कीपाकार, लहरदार किनारे वाली। किनारा केवल कम उम्र में भीतर मुड़ा रहता है और जल्दी पतला व सीधा हो जाता है। सतह पहले बारीक रोएँदार होती है और जल्दी ही गेरुआ-पीली से सुनहरी-भूरी पृष्ठभूमि पर छोटे, चिपके, लाल-भूरे से गहरे भूरे शल्कों में फट जाती है, इसलिए पुरानी टोपियाँ शल्कदार या लपटदार दिखती हैं। इसका रंग Paxillus involutus से अधिक चटक है।",
+      "hymenium": "गलफड़े घने, संकरे, डंठल पर दूर तक नीचे उतरते हैं और डंठल के पास अक्सर द्विशाखित होते हैं। ये हल्के पीले से सुनहरे या जैतूनी पीले होते हैं और दबाने पर धीरे-धीरे लाल-भूरे हो जाते हैं। ये टोपी के गूदे से आसानी से अलग हो जाते हैं।",
+      "stipe": "डंठल 2–7 सेमी लंबा और 0.8–1.5 सेमी मोटा, छोटा, बेलनाकार या आधार की ओर पतला और कभी-कभी केंद्र से हटा होता है। यह हल्का पीला होता है और उम्र के साथ या छूने पर लाल-भूरा हो जाता है।",
+      "flesh": "गूदा हल्का पीला और नरम होता है तथा काटने पर धीरे-धीरे भूरा से लालिमा लिए हो जाता है। इसकी कोई विशेष गंध या स्वाद नहीं होता।",
+      "sporePrint": "बीजाणु छाप जंग जैसे रंग से पीली-भूरी होती है। बीजाणु दीर्घवृत्ताकार और चिकने, लगभग 5.5–9 × 4–5 µm होते हैं।",
+      "habitat": "यह भूमि पर केवल एल्डर पेड़ों के नीचे, धूसर एल्डर और काले एल्डर दोनों के साथ, उनके बाह्य-कवकमूल साथी के रूप में, एल्डर दलदलों में, नालों और नदियों के किनारे और अन्य नम स्थानों पर, अकेले या छोटे समूहों में उगता है। यूरोप में यह मुख्यतः जुलाई से अक्टूबर तक, कभी-कभी जून से नवंबर तक फलता है, और सितंबर में सबसे अधिक दिखता है। यह व्यापक है पर Paxillus involutus से कम आम है।",
+      "uses": "विषैला है; इसे न कच्चा खाएँ न पकाकर। Paxillus involutus की तरह यह Paxillus सिंड्रोम पैदा कर सकता है, एक प्रतिरक्षा प्रतिक्रिया जो लाल रक्त कणिकाओं को नष्ट करती है और घातक हो सकती है, और पकाने से यह सुरक्षित नहीं होता। कच्चा या अधपका खाने पर यह पेट और आँतों की गड़बड़ी भी करता है।",
+      "confusion": "Paxillus involutus बड़ा और अधिक गठीला होता है, इसकी टोपी चिकनी और फीकी भूरी होती है और किनारा लंबे समय तक कसकर भीतर मुड़ा रहता है; यह केवल एल्डर नहीं, अनेक पेड़ों के साथ उगता है और जानलेवा है। Tapinella atrotomentosa शंकुधारी पेड़ों के ठूँठों पर उगता है और इसका मोटा डंठल गहरे भूरे मखमल से ढका होता है; यह विषैला है। Tapinella panuoides शंकुधारी लकड़ी पर उगता है, लगभग डंठलहीन होता है और इसकी टोपियाँ पंखे जैसी होती हैं; यह खाने योग्य नहीं है। Hygrophoropsis aurantiaca नारंगी होता है, इसके नरम नारंगी गलफड़े बार-बार द्विशाखित होते हैं, और यह शंकुधारी वनों में उगता है; इसे खाने की सलाह नहीं दी जाती।",
+      "notes": "सबसे अच्छी पहचान है एक शल्कदार, गेरुआ-पीला से सुनहरा-भूरा Paxillus जिसके पीलापन लिए नीचे उतरते गलफड़े दबाने पर लाल-भूरे हो जाते हैं, डंठल छोटा हो और जो एल्डर के नीचे उगे। यह Paxillus involutus की तरह विषैला है, और इनमें से किसी को भी कभी खाने के लिए नहीं तोड़ना चाहिए।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Srednje velika uvijača koja raste samo s johama, s okerastožutim do zlatosmeđim šeširom prekrivenim tamnijim smeđim ljuskama, žućkastim silaznim listićima koji na pritisak posmeđe u crveno i kratkim stručkom. Raste na tlu u vlažnim johovim šumama, uglavnom krajem ljeta i u jesen, i otrovna je.",
+      "cap": "Šešir je širok 4–10 cm, rijetko do 12 cm, isprva izbočen, uskoro ravan, kasnije s udubljenim do ljevkastim središtem i valovitim rubom. Rub je podvijen samo u mladosti, a uskoro postaje tanak i ravan. Površina je isprva fino pustenasta i uskoro se raspada u sitne, prilegle, crvenosmeđe do tamnosmeđe ljuske na okerastožutoj do zlatosmeđoj podlozi, pa stariji šeširi izgledaju ljuskavo ili plamenasto. Jarkije je obojen od obične uvijače.",
+      "hymenium": "Listići su gusti, uski, daleko se spuštaju niz stručak i uz stručak se često račvaju. Blijedožuti su do zlatni ili maslinastožuti i na pritisak polako postaju crvenosmeđi. Lako se odvajaju od mesa šešira.",
+      "stipe": "Stručak je dug 2–7 cm i debeo 0,8–1,5 cm, kratak, valjkast ili prema dnu sužen, ponekad ekscentričan. Blijedožut je, a starenjem ili na dodir postaje crvenosmeđ.",
+      "flesh": "Meso je blijedožuto, mekano i na prerezu polako posmeđi do crvenkasto. Nema izrazit miris ni okus.",
+      "sporePrint": "Otisak spora je hrđast do žutosmeđ. Spore su elipsoidne i glatke, oko 5,5–9 × 4–5 µm.",
+      "habitat": "Raste na tlu samo pod johama, sivom i crnom johom, kao njihov mikorizni partner, u johovim šumama, uz potoke i rijeke i na drugim vlažnim mjestima, pojedinačno ili u malim skupinama. U Europi plodi uglavnom od srpnja do listopada, ponekad od lipnja i do studenoga, s vrhuncem u rujnu. Raširena je, ali rjeđa od obične uvijače.",
+      "uses": "Otrovna, ne jesti ni sirovu ni kuhanu. Kao i obična uvijača može izazvati paksilusni sindrom, imunosnu reakciju koja razara crvene krvne stanice i može biti smrtonosna, a kuhanje je ne čini sigurnom. Sirova ili nedovoljno kuhana uzrokuje i probavne tegobe.",
+      "confusion": "Obična uvijača (Paxillus involutus) je veća i zdepastija, s glatkim, mutnije smeđim šeširom i rubom koji dugo ostaje jako podvijen; raste s mnogim drvećem, ne samo s johama, i smrtno je otrovna. Tapinella atrotomentosa raste na panjevima četinjača i ima debeo stručak prekriven tamnosmeđim baršunom; otrovna je. Tapinella panuoides raste na drvu četinjača, gotovo nema stručka i ima lepezaste šešire; nejestiva je. Lažna lisičica (Hygrophoropsis aurantiaca) je narančasta, s mekim, višestruko račvastim narančastim listićima i raste u crnogoričnim šumama; ne preporučuje se za jelo.",
+      "notes": "Najbolji je putokaz ljuskava, okerastožuta do zlatosmeđa uvijača sa silaznim žućkastim listićima koji na pritisak postaju crvenosmeđi, kratkim stručkom i staništem pod johama. Otrovna je kao i obična uvijača i nijedna se nikada ne smije brati za jelo.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Közepes méretű cölöpgomba, amely csak égerrel él, okkersárga–aranybarna, sötétebb barna pikkelyekkel borított kalappal, sárgás, lefutó, nyomásra vörösbarnán foltosodó lemezekkel és rövid tönkkel. Nedves égerligetekben, a talajon terem, többnyire nyár végén és ősszel, és mérgező.",
+      "cap": "A kalap 4–10 cm széles, ritkán 12 cm-es, eleinte domború, hamar kiterül, később közepe bemélyed vagy tölcséres, széle hullámos. Széle csak fiatalon begöngyölt, hamar elvékonyodik és kiegyenesedik. Felszíne eleinte finoman nemezes, majd hamar apró, rásimuló, vörösbarna–sötétbarna pikkelyekre szakadozik okkersárga–aranybarna alapon, így az idősebb kalapok pikkelyesnek vagy lángoltnak tűnnek. Élénkebb színű, mint a begöngyöltszélű cölöpgomba.",
+      "hymenium": "Lemezei sűrűk, keskenyek, mélyen lefutók, a tönk közelében gyakran villásan elágazók. Halványsárgák–arany- vagy olívsárgák, nyomásra lassan vörösbarnán foltosodnak. Könnyen leválnak a kalap húsáról.",
+      "stipe": "Tönkje 2–7 cm hosszú és 0,8–1,5 cm vastag, rövid, hengeres vagy lefelé elvékonyodó, olykor excentrikus. Halványsárga, idősen vagy érintésre vörösbarnává válik.",
+      "flesh": "Húsa halványsárga, puha, vágásra lassan barnásan–vörösesen elszíneződik. Szaga és íze nem jellegzetes.",
+      "sporePrint": "Spórapora rozsdaszínű–sárgásbarna. Spórái ellipszoidok, simák, kb. 5,5–9 × 4–5 µm-esek.",
+      "habitat": "Csak éger alatt terem a talajon, mind a hamvas, mind a mézgás égerrel gyökérkapcsoltságban, égerlápokban, patakok és folyók mentén és más nedves helyeken, magányosan vagy kis csoportokban. Európában főleg júliustól októberig terem, néha már júniusban és novemberig is, szeptemberi csúccsal. Elterjedt, de ritkább, mint a begöngyöltszélű cölöpgomba.",
+      "uses": "Mérgező, sem nyersen, sem főzve nem fogyasztható. A begöngyöltszélű cölöpgombához hasonlóan Paxillus-szindrómát okozhat, egy olyan immunreakciót, amely elpusztítja a vörösvértesteket és halálos is lehet, és a főzés sem teszi biztonságossá. Nyersen vagy elégtelenül hőkezelve emésztőrendszeri panaszokat is okoz.",
+      "confusion": "A begöngyöltszélű cölöpgomba (Paxillus involutus) nagyobb és zömökebb, kalapja sima, fakóbb barna, széle sokáig erősen begöngyölt; sokféle fával él, nem csak égerrel, és halálosan mérgező. A bársonyostönkű cölöpgomba (Tapinella atrotomentosa) fenyőtuskókon nő, vastag tönkjét sötétbarna bársony borítja; mérgező. A nyeletlen cölöpgomba (Tapinella panuoides) fenyőfán nő, szinte tönk nélküli, kalapja legyező alakú; nem ehető. A narancsvörös álrókagomba (Hygrophoropsis aurantiaca) narancssárga, puha, többszörösen villás narancssárga lemezekkel, és fenyvesekben nő; fogyasztása nem ajánlott.",
+      "notes": "A legjobb támpont a pikkelyes, okkersárga–aranybarna cölöpgomba lefutó, sárgás, nyomásra vörösbarnává váló lemezekkel, rövid tönkkel és éger alatti termőhellyel. Ugyanolyan mérgező, mint a begöngyöltszélű cölöpgomba, és egyiket sem szabad soha étkezési célra gyűjteni.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/%C3%89ger-c%C3%B6l%C3%B6pgomba",
+        "https://api.gbif.org/v1/species/5239994/vernacularNames"
+      ],
+      "label": "éger-cölöpgomba"
+    },
+    "id": {
+      "description": "Jamur Paxillus berukuran sedang yang hanya tumbuh bersama pohon alder, dengan tudung kuning oker hingga cokelat keemasan yang tertutup sisik cokelat lebih gelap, bilah kekuningan yang menurun ke tangkai dan berubah cokelat kemerahan bila ditekan, serta tangkai pendek. Jamur ini tumbuh di tanah di hutan alder yang lembap, terutama pada akhir musim panas dan musim gugur, dan beracun.",
+      "cap": "Tudung berukuran 4–10 cm, jarang hingga 12 cm, mula-mula cembung, segera datar, kemudian bagian tengahnya cekung hingga berbentuk corong dengan tepi bergelombang. Tepinya menggulung ke dalam hanya saat muda dan segera menjadi tipis dan lurus. Permukaannya mula-mula berbulu halus seperti kempa lalu segera pecah menjadi sisik kecil yang menempel, cokelat kemerahan hingga cokelat tua, di atas dasar kuning oker hingga cokelat keemasan, sehingga tudung tua tampak bersisik atau berpola nyala. Warnanya lebih cerah daripada Paxillus involutus.",
+      "hymenium": "Bilahnya rapat, sempit, menurun jauh ke tangkai, dan sering bercabang dekat tangkai. Warnanya kuning pucat hingga kuning keemasan atau kuning zaitun dan perlahan menjadi cokelat kemerahan bila ditekan. Bilah mudah dilepaskan dari daging tudung.",
+      "stipe": "Tangkai panjangnya 2–7 cm dan tebalnya 0,8–1,5 cm, pendek, silindris atau menyempit ke pangkal, kadang tidak di tengah. Warnanya kuning muda dan menjadi cokelat kemerahan seiring umur atau bila disentuh.",
+      "flesh": "Dagingnya kuning pucat, lunak, dan bila dipotong perlahan berubah kecokelatan hingga kemerahan. Tidak berbau atau berasa khas.",
+      "sporePrint": "Cetak spora berwarna karat hingga cokelat kekuningan. Spora elipsoid dan halus, sekitar 5,5–9 × 4–5 µm.",
+      "habitat": "Tumbuh di tanah hanya di bawah pohon alder, baik alder abu-abu maupun alder hitam, sebagai mitra ektomikoriza, di rawa alder, di tepi sungai kecil dan sungai serta di tempat lembap lainnya, sendiri-sendiri atau berkelompok kecil. Di Eropa jamur ini berbuah terutama dari Juli sampai Oktober, kadang sejak Juni hingga November, dengan puncak pada September. Tersebar luas tetapi lebih jarang daripada Paxillus involutus.",
+      "uses": "Beracun dan tidak boleh dimakan, baik mentah maupun dimasak. Seperti Paxillus involutus, jamur ini dapat menyebabkan sindrom Paxillus, reaksi kekebalan yang menghancurkan sel darah merah dan dapat mematikan, dan memasak tidak membuatnya aman. Bila mentah atau kurang matang, jamur ini juga menimbulkan gangguan lambung dan usus.",
+      "confusion": "Paxillus involutus lebih besar dan kekar, dengan tudung licin berwarna cokelat lebih kusam dan tepi yang lama tetap menggulung kuat; jamur ini tumbuh bersama banyak jenis pohon, tidak hanya alder, dan mematikan. Tapinella atrotomentosa tumbuh pada tunggul pohon konifer dan memiliki tangkai tebal berlapis beludru cokelat tua; jamur ini beracun. Tapinella panuoides tumbuh pada kayu konifer, hampir tanpa tangkai, dengan tudung berbentuk kipas; tidak dapat dimakan. Hygrophoropsis aurantiaca berwarna jingga, dengan bilah jingga lunak yang bercabang berulang kali, dan tumbuh di hutan konifer; tidak dianjurkan untuk dimakan.",
+      "notes": "Petunjuk terbaik adalah Paxillus bersisik berwarna kuning oker hingga cokelat keemasan dengan bilah kekuningan yang menurun dan menjadi cokelat kemerahan bila ditekan, tangkai pendek, dan tempat tumbuh di bawah alder. Jamur ini beracun seperti Paxillus involutus, dan keduanya tidak boleh dipetik untuk dimakan.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un paxillo di media taglia che cresce solo con gli ontani, con cappello giallo ocra o bruno dorato coperto di squame brune più scure, lamelle giallastre decorrenti che al tocco si macchiano di bruno rossastro e un gambo corto. Cresce a terra negli ontaneti umidi, soprattutto a fine estate e in autunno, ed è velenoso.",
+      "cap": "Il cappello misura 4–10 cm, di rado fino a 12 cm; dapprima convesso, presto piano e poi depresso o imbutiforme al centro, con margine ondulato. Il margine è involuto solo negli esemplari giovani e presto diventa sottile e diritto. La superficie è dapprima finemente feltrata e presto si rompe in piccole squame appresse, bruno rossastre o bruno scure, su fondo giallo ocra o bruno dorato, così che i cappelli vecchi sembrano squamosi o fiammati. Ha colori più vivi del paxillo involuto.",
+      "hymenium": "Le lamelle sono fitte, strette, lungamente decorrenti e spesso forcate vicino al gambo. Sono giallo pallido, giallo oro o giallo olivastro e alla pressione si macchiano lentamente di bruno rossastro. Si staccano facilmente dalla carne del cappello.",
+      "stipe": "Il gambo è lungo 2–7 cm e spesso 0,8–1,5 cm, corto, cilindrico o assottigliato verso la base e talvolta eccentrico. È giallo chiaro e diventa bruno rossastro con l'età o al tocco.",
+      "flesh": "La carne è giallo pallido, molle e al taglio imbrunisce lentamente fino al rossastro. Non ha odore né sapore particolari.",
+      "sporePrint": "La sporata è color ruggine o bruno giallastra. Le spore sono ellissoidali e lisce, circa 5,5–9 × 4–5 µm.",
+      "habitat": "Cresce a terra soltanto sotto gli ontani, sia ontano bianco sia ontano nero, come loro partner ectomicorrizico, negli ontaneti paludosi, lungo ruscelli e fiumi e in altri luoghi umidi, isolato o in piccoli gruppi. In Europa fruttifica soprattutto da luglio a ottobre, a volte da giugno e fino a novembre, con un picco a settembre. È diffuso ma meno comune del paxillo involuto.",
+      "uses": "Velenoso, da non mangiare né crudo né cotto. Come il paxillo involuto può causare la sindrome paxillica, una reazione immunitaria che distrugge i globuli rossi e può essere mortale, e la cottura non lo rende sicuro. Crudo o poco cotto provoca anche disturbi gastrointestinali.",
+      "confusion": "Il paxillo involuto (Paxillus involutus) è più grande e tozzo, con cappello liscio di un bruno più spento e margine che resta a lungo fortemente involuto; cresce con molti alberi, non solo con gli ontani, ed è mortale. Tapinella atrotomentosa cresce su ceppaie di conifere e ha un gambo grosso coperto di velluto bruno scuro; è velenosa. Tapinella panuoides cresce su legno di conifere, quasi senza gambo e con cappelli a ventaglio; non è commestibile. Il falso gallinaccio (Hygrophoropsis aurantiaca) è arancione, con lamelle arancioni molli e ripetutamente forcate, e cresce nei boschi di conifere; non è consigliato per il consumo.",
+      "notes": "La guida migliore è un paxillo squamoso, giallo ocra o bruno dorato, con lamelle giallastre decorrenti che alla pressione diventano bruno rossastre, gambo corto e crescita sotto gli ontani. È velenoso come il paxillo involuto, e nessuno dei due va mai raccolto per la tavola.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "ハンノキ類とだけ共生する中型のヒダハタケの仲間で、黄土色から金褐色の傘は濃い褐色の鱗片に覆われ、ひだは黄色みを帯びて柄に長く垂生し、押すと赤褐色に変わり、柄は短い。湿ったハンノキ林の地上に、主に夏の終わりから秋に発生し、有毒である。",
+      "cap": "傘は径4–10 cm、まれに12 cmに達し、初め丸山形、まもなく平らになり、のちに中央がくぼんで漏斗形となり、縁は波打つ。縁は若いときだけ内側に巻き、まもなく薄くまっすぐになる。表面は初め細かいフェルト状で、まもなく黄土色から金褐色の地に、圧着した赤褐色から暗褐色の小さな鱗片に裂けるため、古い傘は鱗片状あるいは炎のような模様に見える。ヒダハタケより色が鮮やかである。",
+      "hymenium": "ひだは密で幅が狭く、柄に長く垂生し、柄の近くでしばしば二又に分かれる。淡黄色から金黄色またはオリーブ黄色で、押すとゆっくり赤褐色に変わる。傘の肉から容易にはがれる。",
+      "stipe": "柄は長さ2–7 cm、太さ0.8–1.5 cmと短く、円柱形または基部に向かって細まり、ときに偏心生する。淡黄色で、古くなったり触れたりすると赤褐色になる。",
+      "flesh": "肉は淡黄色で柔らかく、切るとゆっくり褐色から赤みを帯びる。特別なにおいや味はない。",
+      "sporePrint": "胞子紋はさび色から黄褐色。胞子は楕円形で平滑、約5.5–9 × 4–5 µm。",
+      "habitat": "ハンノキ類(ケヤマハンノキの仲間やヨーロッパハンノキ)の下の地上だけに外生菌根菌として発生し、ハンノキの湿地林、渓流や川沿い、その他の湿った場所に、単生または小さな群れで生える。ヨーロッパでは主に7月から10月、ときに6月から11月に発生し、9月が最盛期である。広く分布するが、ヒダハタケより少ない。",
+      "uses": "有毒で、生でも加熱しても食べてはならない。ヒダハタケと同じく、赤血球を破壊し死に至ることもある免疫反応であるパキシルス症候群を起こすおそれがあり、加熱しても安全にはならない。生や加熱不十分では胃腸障害も起こす。",
+      "confusion": "ヒダハタケ(Paxillus involutus)はより大きくずんぐりしており、傘は平滑でくすんだ褐色、縁は長く強く内側に巻く。ハンノキに限らず多くの樹木と共生し、死に至る毒がある。ニワタケ(Tapinella atrotomentosa)は針葉樹の切り株に生え、太い柄が暗褐色のビロード状の毛に覆われる。有毒である。イチョウタケ(Tapinella panuoides)は針葉樹の材に生え、柄はほとんどなく、傘は扇形である。食用にならない。ヒロハアンズタケ(Hygrophoropsis aurantiaca)は橙色で、柔らかい橙色のひだが繰り返し二又に分かれ、針葉樹林に生える。食用には勧められない。",
+      "notes": "見分けのよい手がかりは、黄土色から金褐色で鱗片のある傘、押すと赤褐色に変わる黄色みのある垂生ひだ、短い柄、そしてハンノキの下という生育場所の組み合わせである。ヒダハタケと同様に有毒で、どちらも決して食用に採ってはならない。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239994/vernacularNames"
+      ],
+      "label": "アカゲヒダハタケ"
+    },
+    "ko": {
+      "description": "오리나무와만 함께 자라는 중간 크기의 Paxillus 버섯으로, 황토빛 노란색에서 황금빛 갈색의 갓이 더 짙은 갈색 비늘로 덮여 있고, 노르스름한 주름살은 대 아래로 내려붙으며 누르면 적갈색으로 변하고, 대는 짧다. 습한 오리나무 숲의 땅 위에 주로 늦여름과 가을에 나며, 독버섯이다.",
+      "cap": "갓은 지름 4–10 cm, 드물게 12 cm까지 자라며, 처음에는 둥근 산 모양이다가 곧 편평해지고, 나중에는 가운데가 오목하거나 깔때기 모양이 되며 가장자리는 물결 모양이다. 가장자리는 어릴 때만 안쪽으로 말리고 곧 얇고 곧아진다. 표면은 처음에 미세한 펠트 모양이다가 곧 황토빛 노란색에서 황금빛 갈색 바탕 위에 눌어붙은 작은 적갈색에서 암갈색 비늘로 갈라져, 오래된 갓은 비늘 모양이나 불꽃 무늬처럼 보인다. 주름우단버섯보다 색이 선명하다.",
+      "hymenium": "주름살은 빽빽하고 좁으며 대를 따라 길게 내려붙고, 대 가까이에서 자주 두 갈래로 갈라진다. 연한 노란색에서 황금색 또는 올리브빛 노란색이며, 누르면 천천히 적갈색으로 변한다. 갓의 살에서 쉽게 떨어진다.",
+      "stipe": "대는 길이 2–7 cm, 굵기 0.8–1.5 cm로 짧고, 원통형이거나 아래쪽으로 가늘어지며 때로 한쪽으로 치우쳐 붙는다. 연한 노란색이며 오래되거나 만지면 적갈색이 된다.",
+      "flesh": "살은 연한 노란색이고 부드러우며, 자르면 천천히 갈색에서 붉은빛을 띠게 된다. 특별한 냄새나 맛은 없다.",
+      "sporePrint": "포자문은 녹슨 색에서 황갈색이다. 포자는 타원형이고 매끈하며 약 5.5–9 × 4–5 µm이다.",
+      "habitat": "회색오리나무와 검은오리나무를 비롯한 오리나무 아래의 땅 위에서만 외생균근 공생균으로 자라며, 오리나무 습지림, 개울과 강가, 그 밖의 습한 곳에 홀로 또는 작은 무리로 난다. 유럽에서는 주로 7월부터 10월까지, 때로 6월부터 11월까지 나며 9월에 가장 많다. 널리 분포하지만 주름우단버섯보다 드물다.",
+      "uses": "독버섯이므로 날것이든 익힌 것이든 먹어서는 안 된다. 주름우단버섯처럼 적혈구를 파괴하고 치명적일 수 있는 면역 반응인 팍실루스 증후군을 일으킬 수 있으며, 익혀도 안전해지지 않는다. 날것이나 덜 익힌 것은 위장 장애도 일으킨다.",
+      "confusion": "주름우단버섯(Paxillus involutus)은 더 크고 땅딸막하며, 갓이 매끈하고 더 칙칙한 갈색이고 가장자리가 오랫동안 강하게 안쪽으로 말려 있다. 오리나무뿐 아니라 여러 나무와 함께 자라며 치명적인 독이 있다. Tapinella atrotomentosa는 침엽수 그루터기에 나며 굵은 대가 암갈색 벨벳으로 덮여 있다. 독버섯이다. 은행잎버섯(Tapinella panuoides)은 침엽수 목재에 나며 대가 거의 없고 갓이 부채 모양이다. 먹을 수 없다. 우단버섯아재비(Hygrophoropsis aurantiaca)는 주황색이고, 부드러운 주황색 주름살이 여러 번 갈라지며, 침엽수림에 난다. 식용으로 권하지 않는다.",
+      "notes": "가장 좋은 단서는 비늘이 있는 황토빛 노란색에서 황금빛 갈색의 갓, 누르면 적갈색으로 변하는 노르스름한 내린주름살, 짧은 대, 그리고 오리나무 아래라는 서식지의 조합이다. 주름우단버섯처럼 독이 있으며, 어느 것도 절대 식용으로 채취해서는 안 된다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Vidutinio dydžio meškutė, auganti tik su alksniais, su ochriškai geltona iki auksiškai rudos kepurėle, padengta tamsesniais rudais žvyneliais, gelsvais nutekančiais lakšteliais, kurie paspausti parausvai paruduoja, ir trumpu kotu. Auga ant žemės drėgnuose alksnynuose, daugiausia vasaros pabaigoje ir rudenį, ir yra nuodinga.",
+      "cap": "Kepurėlė 4–10 cm skersmens, retai iki 12 cm, iš pradžių išgaubta, greitai plokščia, vėliau įdubusiu iki piltuviško vidurio ir banguotu kraštu. Kraštas įsuktas tik jaunų vaisiakūnių, greitai tampa plonas ir tiesus. Paviršius iš pradžių smulkiai veltinis, greitai suskyla į mažus prigludusius rausvai rudus iki tamsiai rudų žvynelius ochriškai geltoname iki auksiškai rudame fone, todėl senesnės kepurėlės atrodo žvynuotos arba liepsnotos. Ji ryškesnė nei pilkosios meškutės.",
+      "hymenium": "Lakšteliai tankūs, siauri, toli nuteka kotu ir prie koto dažnai šakojasi. Jie šviesiai geltoni iki auksiškai ar alyvuogiškai geltonų ir paspausti lėtai tampa rausvai rudi. Lengvai atsiskiria nuo kepurėlės minkštimo.",
+      "stipe": "Kotas 2–7 cm ilgio ir 0,8–1,5 cm storio, trumpas, cilindriškas arba žemyn siaurėjantis, kartais ekscentriškas. Jis šviesiai geltonas, senstant ar palietus tampa rausvai rudas.",
+      "flesh": "Minkštimas šviesiai geltonas, minkštas, perpjautas lėtai paruduoja iki rausvo. Ypatingo kvapo ar skonio neturi.",
+      "sporePrint": "Sporų milteliai rūdžių spalvos iki gelsvai rudų. Sporos elipsoidinės ir lygios, maždaug 5,5–9 × 4–5 µm.",
+      "habitat": "Auga ant žemės tik po alksniais, tiek baltalksniais, tiek juodalksniais, kaip jų mikorizinis partneris, alksnynuose, prie upelių ir upių bei kitose drėgnose vietose, pavieniui arba nedidelėmis grupėmis. Europoje vaisiakūnius daugiausia sudaro nuo liepos iki spalio, kartais nuo birželio ir iki lapkričio, gausiausiai rugsėjį. Paplitusi, bet retesnė nei pilkoji meškutė.",
+      "uses": "Nuodinga, negalima valgyti nei žalios, nei virtos. Kaip ir pilkoji meškutė, gali sukelti paksilinį sindromą – imuninę reakciją, kuri ardo raudonuosius kraujo kūnelius ir gali baigtis mirtimi, o virimas jos nepadaro saugios. Žalia ar nepakankamai termiškai apdorota ji taip pat sukelia virškinimo sutrikimus.",
+      "confusion": "Pilkoji meškutė (Paxillus involutus) yra didesnė ir kresnesnė, lygia, blankiau ruda kepurėle ir ilgai stipriai įsuktu kraštu; auga su daugeliu medžių, ne tik su alksniais, ir yra mirtinai nuodinga. Juodkotė meškutė (Tapinella atrotomentosa) auga ant spygliuočių kelmų ir turi storą kotą, padengtą tamsiai rudu aksomu; ji nuodinga. Vėduoklinė storalūpė (Tapinella panuoides) auga ant spygliuočių medienos, beveik neturi koto ir turi vėduoklės formos kepurėles; ji nevalgoma. Voveraitinė guotelė (Hygrophoropsis aurantiaca) yra oranžinė, minkštais, daug kartų išsišakojusiais oranžiniais lakšteliais, ir auga spygliuočių miškuose; jos valgyti nerekomenduojama.",
+      "notes": "Geriausias požymis – žvynuota, ochriškai geltona iki auksiškai rudos meškutė su nutekančiais gelsvais lakšteliais, kurie paspausti tampa rausvai rudi, trumpu kotu ir augimvieta po alksniais. Ji nuodinga kaip ir pilkoji meškutė, ir nė vienos niekada negalima rinkti maistui.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239994/vernacularNames"
+      ],
+      "label": "alksnyninė meškutė"
+    },
+    "lv": {
+      "description": "Vidēji liela mietene, kas aug tikai kopā ar alkšņiem, ar okerdzeltenu līdz zeltaini brūnu cepurīti, ko klāj tumšākas brūnas zvīņas, dzeltenīgām nolaidenām lapiņām, kas spiežot kļūst sarkanbrūnas, un īsu kātiņu. Tā aug uz zemes mitros alkšņu mežos, galvenokārt vasaras beigās un rudenī, un ir indīga.",
+      "cap": "Cepurīte ir 4–10 cm plata, reti līdz 12 cm, sākumā izliekta, drīz plakana, vēlāk ar iedobu līdz piltuvveida vidu un viļņotu malu. Mala ir ieritināta tikai jauniem augļķermeņiem un drīz kļūst plāna un taisna. Virsma sākumā ir smalki filcaina un drīz saplaisā sīkās, piegulošās, sarkanbrūnās līdz tumši brūnās zvīņās uz okerdzeltena līdz zeltaini brūna pamata, tāpēc vecākas cepurītes izskatās zvīņainas vai liesmainas. Tā ir spilgtāk krāsota nekā kailā mietene.",
+      "hymenium": "Lapiņas ir biezas, šauras, tālu nolaidenas un pie kātiņa bieži dakšveidīgi sazarotas. Tās ir gaiši dzeltenas līdz zeltaini vai olīvdzeltenas un spiežot lēni kļūst sarkanbrūnas. Tās viegli atdalās no cepurītes mīkstuma.",
+      "stipe": "Kātiņš ir 2–7 cm garš un 0,8–1,5 cm resns, īss, cilindrisks vai uz pamatni sašaurināts un dažreiz ekscentrisks. Tas ir gaiši dzeltens un ar vecumu vai pieskaroties kļūst sarkanbrūns.",
+      "flesh": "Mīkstums ir gaiši dzeltens, mīksts un griezumā lēni kļūst brūngans līdz sarkanīgs. Tam nav īpašas smaržas vai garšas.",
+      "sporePrint": "Sporu pulveris ir rūsas krāsā līdz dzeltenbrūns. Sporas ir elipsoidālas un gludas, aptuveni 5,5–9 × 4–5 µm.",
+      "habitat": "Tā aug uz zemes tikai zem alkšņiem, gan baltalkšņiem, gan melnalkšņiem, kā to mikorizas partneris, melnalkšņu purvos, gar strautiem un upēm un citās mitrās vietās, pa vienai vai nelielās grupās. Eiropā augļķermeņus veido galvenokārt no jūlija līdz oktobrim, dažreiz no jūnija un līdz novembrim, visvairāk septembrī. Tā ir plaši izplatīta, bet retāka nekā kailā mietene.",
+      "uses": "Indīga, nav ēdama ne svaiga, ne termiski apstrādāta. Tāpat kā kailā mietene, tā var izraisīt paksilusa sindromu – imūnreakciju, kas sagrauj sarkanās asins šūnas un var beigties ar nāvi, un termiska apstrāde to nepadara drošu. Svaiga vai nepietiekami apstrādāta tā izraisa arī gremošanas traucējumus.",
+      "confusion": "Kailā mietene (Paxillus involutus) ir lielāka un druknāka, ar gludu, blāvāk brūnu cepurīti un malu, kas ilgi paliek stipri ieritināta; tā aug ar daudzām koku sugām, ne tikai ar alkšņiem, un ir nāvējoši indīga. Samtainā mietene (Tapinella atrotomentosa) aug uz skujkoku celmiem, un tai ir resns kātiņš, ko klāj tumši brūns samts; tā ir indīga. Kamoleņu mietene (Tapinella panuoides) aug uz skujkoku koksnes, tai gandrīz nav kātiņa un cepurītes ir vēdekļveida; tā nav ēdama. Dzeltensarkanā negailene (Hygrophoropsis aurantiaca) ir oranža, ar mīkstām, atkārtoti dakšveidīgām oranžām lapiņām, un aug skujkoku mežos; to neiesaka ēst.",
+      "notes": "Labākā pazīme ir zvīņaina, okerdzeltena līdz zeltaini brūna mietene ar nolaidenām dzeltenīgām lapiņām, kas spiežot kļūst sarkanbrūnas, īsu kātiņu un augšanas vietu zem alkšņiem. Tā ir indīga tāpat kā kailā mietene, un nevienu no tām nekad nedrīkst lasīt ēšanai.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239994/vernacularNames"
+      ],
+      "label": "alkšņu mietene"
+    },
+    "nl": {
+      "description": "Een middelgrote krulzoom die alleen bij els groeit, met een okergele tot goudbruine hoed vol donkerdere bruine schubjes, geelachtige aflopende plaatjes die bij druk roodbruin verkleuren, en een korte steel. Hij groeit op de grond in vochtige elzenbossen, vooral in de nazomer en herfst, en is giftig.",
+      "cap": "De hoed is 4–10 cm breed, zelden tot 12 cm, eerst gewelfd, al snel vlak, later met een ingedeukt tot trechtervormig midden en een golvende rand. De rand is alleen bij jonge exemplaren ingerold en wordt al snel dun en recht. Het oppervlak is eerst fijn viltig en breekt al snel open in kleine, aanliggende, roodbruine tot donkerbruine schubjes op een okergele tot goudbruine ondergrond, zodat oudere hoeden geschubd of gevlamd lijken. Hij is feller gekleurd dan de Gewone krulzoom.",
+      "hymenium": "De plaatjes staan dicht, zijn smal, lopen ver af langs de steel en vertakken vaak bij de steel. Ze zijn bleekgeel tot goud- of olijfgeel en verkleuren bij druk langzaam roodbruin. Ze laten gemakkelijk los van het hoedvlees.",
+      "stipe": "De steel is 2–7 cm lang en 0,8–1,5 cm dik, kort, cilindrisch of naar de voet versmald en soms excentrisch. Hij is lichtgeel en wordt met de leeftijd of bij aanraking roodbruin.",
+      "flesh": "Het vlees is bleekgeel, zacht en verkleurt bij doorsnijden langzaam bruinachtig tot roodachtig. Geur en smaak zijn niet opvallend.",
+      "sporePrint": "De sporenprint is roestkleurig tot geelbruin. De sporen zijn ellipsoïde en glad, ongeveer 5,5–9 × 4–5 µm.",
+      "habitat": "Hij groeit op de grond uitsluitend onder els, grauwe en zwarte els, als hun mycorrhizapartner, in elzenbroekbossen, langs beken en rivieren en op andere vochtige plekken, alleen of in kleine groepen. In Europa vormt hij vooral vruchtlichamen van juli tot oktober, soms vanaf juni en tot in november, met een piek in september. Hij is wijdverbreid maar minder algemeen dan de Gewone krulzoom.",
+      "uses": "Giftig en niet eetbaar, rauw noch gekookt. Net als de Gewone krulzoom kan hij het paxillussyndroom veroorzaken, een immuunreactie die rode bloedcellen vernietigt en dodelijk kan zijn, en koken maakt hem niet veilig. Rauw of onvoldoende gekookt veroorzaakt hij ook maag- en darmklachten.",
+      "confusion": "De Gewone krulzoom (Paxillus involutus) is groter en gedrongener, met een gladde, doffer bruine hoed en een rand die lang sterk ingerold blijft; hij groeit bij veel boomsoorten, niet alleen bij els, en is dodelijk giftig. De Zwartvoetkrulzoom (Tapinella atrotomentosa) groeit op stronken van naaldbomen en heeft een dikke steel met donkerbruin fluweel; hij is giftig. De Ongesteelde krulzoom (Tapinella panuoides) groeit op naaldhout, heeft bijna geen steel en waaiervormige hoeden; hij is oneetbaar. De Valse hanenkam (Hygrophoropsis aurantiaca) is oranje, met zachte, herhaald gevorkte oranje plaatjes, en groeit in naaldbossen; hij wordt niet aanbevolen om te eten.",
+      "notes": "De beste aanwijzing is een geschubde, okergele tot goudbruine krulzoom met aflopende geelachtige plaatjes die bij druk roodbruin worden, een korte steel en een groeiplaats onder els. Hij is giftig net als de Gewone krulzoom, en geen van beide mag ooit voor consumptie worden verzameld.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239994/vernacularNames"
+      ],
+      "label": "Elzenkrulzoom"
+    },
+    "no": {
+      "description": "En middels stor pluggsopp som bare vokser sammen med or, med en okergul til gyllenbrun hatt dekket av mørkere brune skjell, gulaktige nedløpende skiver som blir rødbrune ved trykk, og en kort stilk. Den vokser på bakken i fuktige orskoger, mest på sensommeren og høsten, og den er giftig.",
+      "cap": "Hatten er 4–10 cm bred, sjelden opptil 12 cm, først hvelvet, snart flat, senere med nedsenket til traktformet midte og bølget kant. Kanten er innrullet bare hos unge fruktlegemer og blir snart tynn og rett. Overflaten er først fint filtet og sprekker snart opp i små, tiltrykte, rødbrune til mørkebrune skjell på okergul til gyllenbrun bunn, slik at eldre hatter ser skjellete eller flammete ut. Den har klarere farger enn pluggsopp.",
+      "hymenium": "Skivene står tett, er smale, løper langt ned på stilken og er ofte gaffeldelte ved stilken. De er blekgule til gull- eller olivengule og blir langsomt rødbrune ved trykk. De løsner lett fra hattekjøttet.",
+      "stipe": "Stilken er 2–7 cm lang og 0,8–1,5 cm tykk, kort, sylindrisk eller avsmalnende mot basis og noen ganger eksentrisk. Den er lysegul og blir rødbrun med alderen eller ved berøring.",
+      "flesh": "Kjøttet er blekgult, mykt og blir langsomt brunlig til rødlig i snitt. Det har ingen særlig lukt eller smak.",
+      "sporePrint": "Sporefargen er rustfarget til gulbrun. Sporene er ellipsoide og glatte, omtrent 5,5–9 × 4–5 µm.",
+      "habitat": "Den vokser på bakken bare under or, både gråor og svartor, som deres mykorrhizapartner, i orsumper, langs bekker og elver og på andre fuktige steder, enkeltvis eller i små grupper. I Europa danner den fruktlegemer mest fra juli til oktober, noen ganger fra juni og inn i november, med en topp i september. Den er utbredt, men mindre vanlig enn pluggsopp.",
+      "uses": "Giftig og skal ikke spises, verken rå eller tilberedt. Som pluggsopp kan den gi Paxillus-syndromet, en immunreaksjon som ødelegger røde blodceller og kan være dødelig, og tilberedning gjør den ikke trygg. Rå eller for lite tilberedt gir den også mage- og tarmplager.",
+      "confusion": "Pluggsopp (Paxillus involutus) er større og kraftigere, med glatt, mattere brun hatt og en kant som lenge forblir sterkt innrullet; den vokser med mange treslag, ikke bare or, og er dødelig giftig. Fløyelspluggsopp (Tapinella atrotomentosa) vokser på bartrestubber og har en tykk stilk med mørkebrun fløyel; den er giftig. Huspluggsopp (Tapinella panuoides) vokser på barved, har nesten ingen stilk og vifteformede hatter; den er uspiselig. Falsk kantarell (Hygrophoropsis aurantiaca) er oransje, med myke, gjentatt gaffeldelte oransje skiver, og vokser i barskog; den anbefales ikke som matsopp.",
+      "notes": "Det beste kjennetegnet er en skjellete, okergul til gyllenbrun pluggsopp med nedløpende gulaktige skiver som blir rødbrune ved trykk, en kort stilk og en voksested under or. Den er giftig som pluggsopp, og ingen av dem skal noen gang plukkes til mat.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239994/vernacularNames"
+      ],
+      "label": "orepluggsopp"
+    },
+    "pl": {
+      "description": "Średniej wielkości krowiak rosnący wyłącznie z olszami, o ochrowożółtym do złotobrązowego kapeluszu pokrytym ciemniejszymi brązowymi łuskami, żółtawych zbiegających blaszkach, które po uciśnięciu brązowieją na czerwono, i krótkim trzonie. Rośnie na ziemi w wilgotnych olsach, głównie późnym latem i jesienią, i jest trujący.",
+      "cap": "Kapelusz ma 4–10 cm średnicy, rzadko do 12 cm, początkowo wypukły, szybko płaski, później z wklęsłym do lejkowatego środkiem i falistym brzegiem. Brzeg jest podwinięty tylko u młodych owocników, potem cienki i prosty. Powierzchnia początkowo drobno filcowata, szybko rozpada się na drobne, przylegające, czerwonobrązowe do ciemnobrązowych łuski na ochrowożółtym do złotobrązowego tle, przez co starsze kapelusze wyglądają na łuskowate lub płomieniste. Jest jaśniej ubarwiony niż krowiak podwinięty.",
+      "hymenium": "Blaszki są gęste, wąskie, daleko zbiegają na trzon i przy trzonie często się rozwidlają. Są jasnożółte do złotych lub oliwkowożółtych, a po uciśnięciu powoli czerwonobrązowieją. Łatwo oddzielają się od miąższu kapelusza.",
+      "stipe": "Trzon ma 2–7 cm długości i 0,8–1,5 cm grubości, jest krótki, walcowaty lub zwężony ku podstawie, czasem osadzony mimośrodowo. Jest jasnożółty, z wiekiem lub po dotknięciu czerwonobrązowieje.",
+      "flesh": "Miąższ jest jasnożółty, miękki, po przekrojeniu powoli brązowieje do czerwonawego. Nie ma wyraźnego zapachu ani smaku.",
+      "sporePrint": "Wysyp zarodników jest rdzawy do żółtobrązowego. Zarodniki są elipsoidalne i gładkie, około 5,5–9 × 4–5 µm.",
+      "habitat": "Rośnie na ziemi wyłącznie pod olszami, olszą szarą i czarną, jako ich partner mikoryzowy, w olsach, nad potokami i rzekami oraz w innych wilgotnych miejscach, pojedynczo lub w małych grupach. W Europie owocnikuje głównie od lipca do października, czasem od czerwca i do listopada, ze szczytem we wrześniu. Jest szeroko rozprzestrzeniony, ale rzadszy niż krowiak podwinięty.",
+      "uses": "Trujący, nie należy go jeść ani na surowo, ani po ugotowaniu. Podobnie jak krowiak podwinięty może wywołać zespół paxillusowy, reakcję immunologiczną niszczącą czerwone krwinki, która może być śmiertelna, a obróbka termiczna nie czyni go bezpiecznym. Surowy lub niedogotowany wywołuje też dolegliwości żołądkowo-jelitowe.",
+      "confusion": "Krowiak podwinięty (Paxillus involutus) jest większy i bardziej krępy, z gładkim, matowobrązowym kapeluszem i brzegiem długo silnie podwiniętym; rośnie z wieloma drzewami, nie tylko z olszami, i jest śmiertelnie trujący. Ponurnik aksamitny (Tapinella atrotomentosa) rośnie na pniakach drzew iglastych i ma gruby trzon pokryty ciemnobrązowym aksamitem; jest trujący. Ponurnik bocznotrzonowy (Tapinella panuoides) rośnie na drewnie iglastym, prawie nie ma trzonu i ma wachlarzowate kapelusze; jest niejadalny. Lisówka pomarańczowa (Hygrophoropsis aurantiaca) jest pomarańczowa, z miękkimi, wielokrotnie rozwidlonymi pomarańczowymi blaszkami i rośnie w lasach iglastych; nie jest polecana do jedzenia.",
+      "notes": "Najlepszą wskazówką jest łuskowaty, ochrowożółty do złotobrązowego krowiak o zbiegających żółtawych blaszkach, które po uciśnięciu czerwonobrązowieją, z krótkim trzonem i stanowiskiem pod olszami. Jest trujący jak krowiak podwinięty i żadnego z nich nie wolno zbierać do jedzenia.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Krowiak_olszowy",
+        "https://api.gbif.org/v1/species/5239994/vernacularNames"
+      ],
+      "label": "krowiak olszowy"
+    },
+    "pt": {
+      "description": "Um paxilo de tamanho médio que cresce apenas com amieiros, com chapéu amarelo-ocre a castanho-dourado coberto de escamas castanhas mais escuras, lamelas amareladas decorrentes que ficam castanho-avermelhadas ao toque e um pé curto. Cresce no solo em amiais húmidos, sobretudo no fim do verão e no outono, e é tóxico.",
+      "cap": "O chapéu mede 4–10 cm, raramente até 12 cm; primeiro convexo, logo plano e mais tarde deprimido a afunilado no centro, com a margem ondulada. A margem só é enrolada nos exemplares jovens e cedo fica fina e direita. A superfície é a princípio finamente feltrada e cedo se rompe em pequenas escamas apressas, castanho-avermelhadas a castanho-escuras, sobre um fundo amarelo-ocre a castanho-dourado, de modo que os chapéus velhos parecem escamosos ou flamejados. Tem cor mais viva do que Paxillus involutus.",
+      "hymenium": "As lamelas são apertadas, estreitas, longamente decorrentes e muitas vezes bifurcadas junto ao pé. São amarelo-pálidas a amarelo-douradas ou amarelo-oliváceas e ficam lentamente castanho-avermelhadas quando pressionadas. Separam-se facilmente da carne do chapéu.",
+      "stipe": "O pé mede 2–7 cm de comprimento e 0,8–1,5 cm de espessura; é curto, cilíndrico ou afilado para a base e por vezes excêntrico. É amarelo-claro e fica castanho-avermelhado com a idade ou ao toque.",
+      "flesh": "A carne é amarelo-pálida, mole e, ao corte, escurece lentamente até acastanhada ou avermelhada. Não tem cheiro nem sabor marcantes.",
+      "sporePrint": "A esporada é ferrugínea a castanho-amarelada. Os esporos são elipsoides e lisos, com cerca de 5,5–9 × 4–5 µm.",
+      "habitat": "Cresce no solo apenas sob amieiros, tanto o amieiro-branco como o amieiro-comum, como seu parceiro ectomicorrízico, em amiais pantanosos, nas margens de ribeiros e rios e noutros locais húmidos, isolado ou em pequenos grupos. Na Europa frutifica sobretudo de julho a outubro, por vezes desde junho e até novembro, com um pico em setembro. Está difundido mas é menos comum do que Paxillus involutus.",
+      "uses": "Tóxico; não deve ser comido, nem cru nem cozinhado. Tal como Paxillus involutus, pode causar a síndrome paxílica, uma reação imunitária que destrói os glóbulos vermelhos e pode ser fatal, e a cozedura não o torna seguro. Cru ou mal cozinhado causa também perturbações digestivas.",
+      "confusion": "Paxillus involutus é maior e mais robusto, com chapéu liso de um castanho mais baço e uma margem que se mantém fortemente enrolada durante muito tempo; cresce com muitas árvores, não só com amieiros, e é mortal. Tapinella atrotomentosa cresce em cepos de coníferas e tem um pé grosso coberto de veludo castanho-escuro; é tóxica. Tapinella panuoides cresce em madeira de coníferas, quase não tem pé e tem chapéus em leque; não é comestível. A falsa-míscaro (Hygrophoropsis aurantiaca) é alaranjada, com lamelas alaranjadas moles e repetidamente bifurcadas, e cresce em bosques de coníferas; não é recomendada para consumo.",
+      "notes": "O melhor guia é um paxilo escamoso, amarelo-ocre a castanho-dourado, com lamelas amareladas decorrentes que ficam castanho-avermelhadas à pressão, pé curto e local sob amieiros. É tóxico como Paxillus involutus, e nenhum dos dois deve alguma vez ser apanhado para comer.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O specie de Paxillus de mărime mijlocie care crește numai cu aninii, cu pălărie galben-ocru până la brun-aurie acoperită de solzi bruni mai închiși, lamele gălbui decurente care se pătează brun-roșcat la apăsare și picior scurt. Crește pe sol în aninișuri umede, mai ales la sfârșitul verii și toamna, și este otrăvitoare.",
+      "cap": "Pălăria are 4–10 cm, rar până la 12 cm, la început convexă, curând plată, mai târziu adâncită până la pâlnioară în centru, cu marginea ondulată. Marginea este răsucită doar la exemplarele tinere și devine curând subțire și dreaptă. Suprafața este la început fin pâsloasă și se rupe curând în solzi mici, lipiți, brun-roșcați până la brun-închis, pe un fond galben-ocru până la brun-auriu, astfel încât pălăriile bătrâne par solzoase sau flamate. Este colorată mai viu decât buretele porcesc.",
+      "hymenium": "Lamelele sunt dese, înguste, mult decurente și adesea bifurcate lângă picior. Sunt galben-pal până la galben-auriu sau galben-măsliniu și se pătează încet brun-roșcat la apăsare. Se desprind ușor de carnea pălăriei.",
+      "stipe": "Piciorul are 2–7 cm lungime și 0,8–1,5 cm grosime, este scurt, cilindric sau îngustat spre bază și uneori excentric. Este galben-deschis și devine brun-roșcat cu vârsta sau la atingere.",
+      "flesh": "Carnea este galben-pală, moale și la tăiere se brunifică încet până la roșiatic. Nu are miros sau gust deosebit.",
+      "sporePrint": "Sporeea este ruginie până la brun-gălbuie. Sporii sunt elipsoidali și netezi, de circa 5,5–9 × 4–5 µm.",
+      "habitat": "Crește pe sol numai sub anini, atât anin alb, cât și anin negru, ca partener ectomicorizal, în aninișuri mlăștinoase, de-a lungul pâraielor și râurilor și în alte locuri umede, solitar sau în grupuri mici. În Europa fructifică mai ales din iulie până în octombrie, uneori din iunie și până în noiembrie, cu un maxim în septembrie. Este răspândită, dar mai puțin comună decât buretele porcesc.",
+      "uses": "Otrăvitoare, nu se mănâncă nici crudă, nici gătită. Ca și buretele porcesc, poate provoca sindromul paxilian, o reacție imună care distruge globulele roșii și poate fi mortală, iar gătitul nu o face sigură. Crudă sau insuficient gătită provoacă și tulburări digestive.",
+      "confusion": "Buretele porcesc (Paxillus involutus) este mai mare și mai îndesat, cu pălărie netedă, de un brun mai mat, și cu marginea care rămâne mult timp puternic răsucită; crește cu mulți arbori, nu doar cu aninii, și este mortal. Porceasca (Tapinella atrotomentosa) crește pe cioturi de conifere și are un picior gros acoperit cu catifea brun-închisă; este otrăvitoare. Tapinella panuoides crește pe lemn de conifere, aproape fără picior, cu pălării în formă de evantai; nu este comestibilă. Gălbiorul fals (Hygrophoropsis aurantiaca) este portocaliu, cu lamele portocalii moi, bifurcate repetat, și crește în păduri de conifere; nu este recomandat pentru consum.",
+      "notes": "Cel mai bun reper este un Paxillus solzos, galben-ocru până la brun-auriu, cu lamele gălbui decurente care se pătează brun-roșcat la apăsare, picior scurt și loc sub anini. Este otrăvitor ca și buretele porcesc, și niciunul nu trebuie cules vreodată pentru consum.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Свинушка средних размеров, растущая только с ольхой, с охристо-жёлтой до золотисто-коричневой шляпкой, покрытой более тёмными коричневыми чешуйками, желтоватыми низбегающими пластинками, которые при надавливании буреют до красно-коричневого, и короткой ножкой. Растёт на земле во влажных ольшаниках, в основном в конце лета и осенью, и ядовита.",
+      "cap": "Шляпка 4–10 см в диаметре, редко до 12 см, сначала выпуклая, вскоре плоская, позже с вдавленным до воронковидного центром и волнистым краем. Край подвёрнут только у молодых грибов и вскоре становится тонким и прямым. Поверхность сначала тонковойлочная, вскоре растрескивается на мелкие прижатые красно-коричневые до тёмно-коричневых чешуйки на охристо-жёлтом до золотисто-коричневого фоне, поэтому старые шляпки выглядят чешуйчатыми или пламевидными. Окраска ярче, чем у свинушки тонкой.",
+      "hymenium": "Пластинки частые, узкие, далеко низбегают на ножку и у ножки часто ветвятся. Они бледно-жёлтые до золотисто- или оливково-жёлтых и при надавливании медленно становятся красно-коричневыми. Легко отделяются от мякоти шляпки.",
+      "stipe": "Ножка 2–7 см длиной и 0,8–1,5 см толщиной, короткая, цилиндрическая или суженная к основанию, иногда эксцентрическая. Она светло-жёлтая, с возрастом или при прикосновении становится красно-коричневой.",
+      "flesh": "Мякоть бледно-жёлтая, мягкая, на срезе медленно буреет до красноватой. Особого запаха и вкуса нет.",
+      "sporePrint": "Споровый порошок ржавый до жёлто-коричневого. Споры эллипсоидные, гладкие, около 5,5–9 × 4–5 мкм.",
+      "habitat": "Растёт на земле только под ольхой, серой и чёрной, как её микоризный партнёр, в ольшаниках, по берегам ручьёв и рек и в других влажных местах, поодиночке или небольшими группами. В Европе плодоносит в основном с июля по октябрь, иногда с июня и до ноября, с пиком в сентябре. Распространена, но встречается реже, чем свинушка тонкая.",
+      "uses": "Ядовита, не употреблять ни в сыром, ни в приготовленном виде. Как и свинушка тонкая, может вызывать паксиллюсный синдром — иммунную реакцию, разрушающую эритроциты, которая может закончиться смертью, и тепловая обработка не делает её безопасной. В сыром или недоваренном виде вызывает также желудочно-кишечные расстройства.",
+      "confusion": "Свинушка тонкая (Paxillus involutus) крупнее и плотнее, с гладкой, более тускло-коричневой шляпкой и краем, который долго остаётся сильно подвёрнутым; растёт со многими деревьями, не только с ольхой, и смертельно ядовита. Свинушка толстая (Tapinella atrotomentosa) растёт на пнях хвойных и имеет толстую ножку, покрытую тёмно-коричневым бархатом; ядовита. Тапинелла панусовидная (Tapinella panuoides) растёт на древесине хвойных, почти без ножки, с веерообразными шляпками; несъедобна. Ложная лисичка (Hygrophoropsis aurantiaca) оранжевая, с мягкими, многократно ветвящимися оранжевыми пластинками, растёт в хвойных лесах; употреблять в пищу не рекомендуется.",
+      "notes": "Лучший ориентир — чешуйчатая охристо-жёлтая до золотисто-коричневой свинушка с низбегающими желтоватыми пластинками, которые при надавливании становятся красно-коричневыми, с короткой ножкой и местом роста под ольхой. Она ядовита, как и свинушка тонкая, и ни одну из них нельзя собирать в пищу.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B8%D0%BD%D1%83%D1%88%D0%BA%D0%B0_%D0%BE%D0%BB%D1%8C%D1%85%D0%BE%D0%B2%D0%B0%D1%8F"
+      ],
+      "label": "свинушка ольховая"
+    },
+    "sk": {
+      "description": "Stredne veľká čechračka, ktorá rastie len s jelšami, s okrovožltým až zlatohnedým klobúkom pokrytým tmavšími hnedými šupinkami, žltkastými zbiehavými lupeňmi, ktoré na otlačených miestach hnednú do červena, a krátkou hlúbikou. Rastie na zemi vo vlhkých jelšinách, väčšinou koncom leta a na jeseň, a je jedovatá.",
+      "cap": "Klobúk má priemer 4–10 cm, zriedka až 12 cm, najprv je vyklenutý, čoskoro plochý, neskôr s vhĺbeným až lievikovitým stredom a zvlneným okrajom. Okraj je podvinutý len v mladosti a čoskoro je tenký a rovný. Povrch je najprv jemne plstnatý a čoskoro sa rozpadá na drobné pritisnuté červenohnedé až tmavohnedé šupinky na okrovožltom až zlatohnedom podklade, takže staršie klobúky vyzerajú šupinato alebo plamienkovito. Je jasnejšie sfarbený ako čechračka podvinutá.",
+      "hymenium": "Lupene sú husté, úzke, ďaleko zbiehajú na hlúbik a pri hlúbiku sa často vidlicovito delia. Sú svetložlté až zlatožlté alebo olivovožlté a na otlačených miestach pomaly červenohnednú. Ľahko sa oddeľujú od dužiny klobúka.",
+      "stipe": "Hlúbik je 2–7 cm dlhý a 0,8–1,5 cm hrubý, krátky, valcovitý alebo k báze zúžený a niekedy výstredný. Je svetložltý a vekom alebo po dotyku červenohnedne.",
+      "flesh": "Dužina je svetložltá, mäkká a na reze pomaly hnedne až červenie. Nemá výraznú vôňu ani chuť.",
+      "sporePrint": "Výtrusný prach je hrdzavý až žltohnedý. Výtrusy sú elipsoidné a hladké, asi 5,5–9 × 4–5 µm.",
+      "habitat": "Rastie na zemi len pod jelšami, jelšou sivou aj lepkavou, ako ich mykorízny partner, v jelšinách, pozdĺž potokov a riek a na iných vlhkých miestach, jednotlivo alebo v malých skupinách. V Európe plodí hlavne od júla do októbra, niekedy už od júna a až do novembra, s vrcholom v septembri. Je rozšírená, ale menej hojná ako čechračka podvinutá.",
+      "uses": "Jedovatá, nejesť surovú ani tepelne upravenú. Podobne ako čechračka podvinutá môže vyvolať paxilový syndróm, imunitnú reakciu, ktorá ničí červené krvinky a môže skončiť smrťou, a tepelná úprava ju bezpečnou neurobí. Surová alebo nedostatočne tepelne upravená spôsobuje aj tráviace ťažkosti.",
+      "confusion": "Čechračka podvinutá (Paxillus involutus) je väčšia a mohutnejšia, s hladkým, matnejšie hnedým klobúkom a okrajom, ktorý zostáva dlho silno podvinutý; rastie s mnohými drevinami, nielen s jelšami, a je smrteľne jedovatá. Čechračka tmavohlúbiková (Tapinella atrotomentosa) rastie na pňoch ihličnanov a má hrubý hlúbik pokrytý tmavohnedým zamatom; je jedovatá. Čechračka lastúrovitá (Tapinella panuoides) rastie na dreve ihličnanov, nemá takmer žiadny hlúbik a má vejárovité klobúky; je nejedlá. Líška oranžová (Hygrophoropsis aurantiaca) je oranžová, s mäkkými, opakovane vidlicovitými oranžovými lupeňmi a rastie v ihličnatých lesoch; na jedenie sa neodporúča.",
+      "notes": "Najlepším vodidlom je šupinatá, okrovožltá až zlatohnedá čechračka so zbiehavými žltkastými lupeňmi, ktoré na otlačených miestach červenohnednú, s krátkym hlúbikom a výskytom pod jelšami. Je jedovatá rovnako ako čechračka podvinutá a ani jedna sa nikdy nesmie zbierať na jedenie.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Paxillus-rubicundulus/cechracka-jelsova/cechratka-olsova/ID20",
+        "https://api.gbif.org/v1/species/5239994/vernacularNames"
+      ],
+      "label": "čechračka jelšová"
+    },
+    "sl": {
+      "description": "Srednje velika podvihanka, ki raste samo z jelšami, z okrasto rumenim do zlato rjavim klobukom, pokritim s temnejšimi rjavimi luskami, rumenkastimi, po betu spuščajočimi lističi, ki na pritisk porjavijo v rdeče, in kratkim betom. Raste na tleh v vlažnih jelševjih, večinoma pozno poleti in jeseni, in je strupena.",
+      "cap": "Klobuk je širok 4–10 cm, redko do 12 cm, sprva izbočen, kmalu raven, pozneje z vdrtim do lijakastim središčem in valovitim robom. Rob je podvihan le v mladosti in kmalu postane tanek in raven. Površina je sprva drobno polstena in kmalu razpoka v drobne, prilegle, rdeče rjave do temno rjave luske na okrasto rumeni do zlato rjavi podlagi, zato so starejši klobuki luskasti ali plamenasti. Je živahneje obarvan kot navadna podvihanka.",
+      "hymenium": "Lističi so gosti, ozki, daleč se spuščajo po betu in se ob betu pogosto vilasto delijo. So bledo rumeni do zlati ali olivno rumeni in na pritisk počasi porjavijo v rdeče rjavo. Zlahka se ločijo od mesa klobuka.",
+      "stipe": "Bet je dolg 2–7 cm in debel 0,8–1,5 cm, kratek, valjast ali proti dnu zožen in včasih izsreden. Je bledo rumen in s starostjo ali ob dotiku postane rdeče rjav.",
+      "flesh": "Meso je bledo rumeno, mehko in na prerezu počasi porjavi do rdečkasto. Nima značilnega vonja ali okusa.",
+      "sporePrint": "Trosni prah je rjasto do rumeno rjav. Trosi so elipsoidni in gladki, približno 5,5–9 × 4–5 µm.",
+      "habitat": "Raste na tleh samo pod jelšami, sivo in črno jelšo, kot njihov mikorizni partner, v jelševjih, ob potokih in rekah ter na drugih vlažnih mestih, posamič ali v manjših skupinah. V Evropi plodi predvsem od julija do oktobra, včasih od junija in do novembra, z vrhom septembra. Je razširjena, a redkejša od navadne podvihanke.",
+      "uses": "Strupena, ni za jesti ne surova ne kuhana. Tako kot navadna podvihanka lahko povzroči paksilusni sindrom, imunski odziv, ki uničuje rdeče krvničke in je lahko smrten, in kuhanje je ne naredi varne. Surova ali premalo kuhana povzroča tudi prebavne težave.",
+      "confusion": "Navadna podvihanka (Paxillus involutus) je večja in bolj čokata, z gladkim, bolj motno rjavim klobukom in robom, ki dolgo ostane močno podvihan; raste z mnogimi drevesi, ne le z jelšami, in je smrtno strupena. Žametni podvihanec (Tapinella atrotomentosa) raste na štorih iglavcev in ima debel bet, pokrit s temno rjavim žametom; je strupen. Školjkasti podvihanec (Tapinella panuoides) raste na lesu iglavcev, skoraj nima beta in ima pahljačaste klobuke; je neužiten. Divji lisičkovec (Hygrophoropsis aurantiaca) je oranžen, z mehkimi, večkrat vilastimi oranžnimi lističi in raste v iglastih gozdovih; za uživanje ni priporočljiv.",
+      "notes": "Najboljše vodilo je luskasta, okrasto rumena do zlato rjava podvihanka s spuščajočimi rumenkastimi lističi, ki na pritisk postanejo rdeče rjavi, s kratkim betom in rastiščem pod jelšami. Strupena je kot navadna podvihanka in nobene se nikoli ne sme nabirati za jed.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239994/vernacularNames"
+      ],
+      "label": "jelševa podvihanka"
+    },
+    "sr": {
+      "description": "Средње велика увијача која расте само са јовама, са окерастожутим до златносмеђим шеширом прекривеним тамнијим смеђим љуспама, жућкастим силазним листићима који на притисак посмеђе у црвено и кратком дршком. Расте на тлу у влажним јовиним шумама, углавном крајем лета и у јесен, и отровна је.",
+      "cap": "Шешир је широк 4–10 cm, ретко до 12 cm, у почетку испупчен, убрзо раван, касније са удубљеним до левкастим средиштем и таласастим ободом. Обод је подвијен само у младости, а убрзо постаје танак и прав. Површина је у почетку фино пустенаста и убрзо се распада у ситне, прилегле, црвеносмеђе до тамносмеђе љуспе на окерастожутој до златносмеђој подлози, па старији шешири изгледају љускаво или пламенасто. Јарије је обојен од обичне увијаче.",
+      "hymenium": "Листићи су густи, уски, далеко се спуштају низ дршку и уз дршку се често рачвају. Бледожути су до златни или маслинастожути и на притисак полако постају црвеносмеђи. Лако се одвајају од меса шешира.",
+      "stipe": "Дршка је дуга 2–7 cm и дебела 0,8–1,5 cm, кратка, ваљкаста или према дну сужена, понекад ексцентрична. Бледожута је, а старењем или на додир постаје црвеносмеђа.",
+      "flesh": "Месо је бледожуто, меко и на пресеку полако посмеђи до црвенкасто. Нема изразит мирис ни укус.",
+      "sporePrint": "Отисак спора је рђаст до жутосмеђ. Споре су елипсоидне и глатке, око 5,5–9 × 4–5 µm.",
+      "habitat": "Расте на тлу само под јовама, сивом и црном јовом, као њихов микоризни партнер, у јовиним шумама, поред потока и река и на другим влажним местима, појединачно или у малим групама. У Европи плоди углавном од јула до октобра, понекад од јуна и до новембра, са врхунцем у септембру. Распрострањена је, али ређа од обичне увијаче.",
+      "uses": "Отровна, не јести ни сирову ни кувану. Као и обична увијача може изазвати паксилусни синдром, имунску реакцију која разара црвена крвна зрнца и може бити смртоносна, а кување је не чини безбедном. Сирова или недовољно кувана изазива и пробавне тегобе.",
+      "confusion": "Обична увијача (Paxillus involutus) је већа и здепастија, са глатким, мутније смеђим шеширом и ободом који дуго остаје јако подвијен; расте са многим дрвећем, не само са јовама, и смртно је отровна. Tapinella atrotomentosa расте на пањевима четинара и има дебелу дршку прекривену тамносмеђим сомотом; отровна је. Tapinella panuoides расте на дрвету четинара, готово нема дршку и има лепезасте шешире; нејестива је. Лажна лисичарка (Hygrophoropsis aurantiaca) је наранџаста, са меким, вишеструко рачвастим наранџастим листићима и расте у четинарским шумама; не препоручује се за јело.",
+      "notes": "Најбољи путоказ је љускава, окерастожута до златносмеђа увијача са силазним жућкастим листићима који на притисак постају црвеносмеђи, кратком дршком и стаништем под јовама. Отровна је као и обична увијача и ниједна се никада не сме брати за јело.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En medelstor pluggskivling som bara växer med al, med en ockragul till guldbrun hatt täckt av mörkare bruna fjäll, gulaktiga nedlöpande skivor som blir rödbruna vid tryck och en kort fot. Den växer på marken i fuktiga alskogar, mest på sensommaren och hösten, och den är giftig.",
+      "cap": "Hatten är 4–10 cm bred, sällan upp till 12 cm, först välvd, snart plan, senare med nedsänkt till trattformad mitt och vågig kant. Kanten är inrullad bara hos unga fruktkroppar och blir snart tunn och rak. Ytan är först fint filtad och spricker snart upp i små, tryckta, rödbruna till mörkbruna fjäll på ockragul till guldbrun botten, så att äldre hattar ser fjälliga eller flammiga ut. Den är klarare färgad än pluggskivling.",
+      "hymenium": "Skivorna sitter tätt, är smala, löper långt ned på foten och är ofta gaffelgrenade nära foten. De är blekgula till guld- eller olivgula och blir långsamt rödbruna vid tryck. De lossnar lätt från hattköttet.",
+      "stipe": "Foten är 2–7 cm lång och 0,8–1,5 cm tjock, kort, cylindrisk eller avsmalnande mot basen och ibland excentrisk. Den är ljusgul och blir rödbrun med åldern eller vid beröring.",
+      "flesh": "Köttet är blekgult, mjukt och blir långsamt brunaktigt till rödaktigt i snitt. Det har ingen särskild lukt eller smak.",
+      "sporePrint": "Sporavtrycket är rostfärgat till gulbrunt. Sporerna är ellipsoida och släta, omkring 5,5–9 × 4–5 µm.",
+      "habitat": "Den växer på marken enbart under al, både gråal och klibbal, som deras mykorrhizapartner, i alkärr, längs bäckar och åar och på andra fuktiga platser, ensam eller i små grupper. I Europa bildar den fruktkroppar främst från juli till oktober, ibland från juni och in i november, med en topp i september. Den är spridd men mindre vanlig än pluggskivling.",
+      "uses": "Giftig och ska inte ätas, varken rå eller tillagad. Liksom pluggskivling kan den orsaka Paxillus-syndromet, en immunreaktion som förstör röda blodkroppar och kan vara dödlig, och tillagning gör den inte säker. Rå eller otillräckligt tillagad ger den dessutom mag-tarmbesvär.",
+      "confusion": "Pluggskivling (Paxillus involutus) är större och kraftigare, med slät, mattare brun hatt och en kant som länge förblir kraftigt inrullad; den växer med många trädslag, inte bara al, och är dödligt giftig. Sammetsfotad pluggskivling (Tapinella atrotomentosa) växer på barrträdsstubbar och har en tjock fot med mörkbrun sammet; den är giftig. Källarkantarell (Tapinella panuoides) växer på barrved, har nästan ingen fot och solfjäderformade hattar; den är oätlig. Narrkantarell (Hygrophoropsis aurantiaca) är orange, med mjuka, upprepat gaffelgrenade orange skivor, och växer i barrskog; den rekommenderas inte som matsvamp.",
+      "notes": "Bästa kännetecknet är en fjällig, ockragul till guldbrun pluggskivling med nedlöpande gulaktiga skivor som blir rödbruna vid tryck, en kort fot och en växtplats under al. Den är giftig liksom pluggskivling, och ingen av dem får någonsin plockas för att ätas.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Alpluggskivling",
+        "https://api.gbif.org/v1/species/5239994/vernacularNames"
+      ],
+      "label": "alpluggskivling"
+    },
+    "tr": {
+      "description": "Yalnızca kızılağaçla birlikte yetişen, koyu kahverengi pullarla kaplı okra sarısı ile altın kahverengisi şapkalı, bastırınca kırmızımsı kahverengiye dönen sarımsı, sapa doğru inen lamelli ve kısa saplı orta boy bir Paxillus türü. Nemli kızılağaç ormanlarında toprakta, çoğunlukla yaz sonu ve sonbaharda yetişir ve zehirlidir.",
+      "cap": "Şapka 4–10 cm, nadiren 12 cm genişliğindedir; önce dışbükey, kısa sürede düz, daha sonra ortası çukur ile huni biçimli ve kenarı dalgalıdır. Kenar yalnızca gençken içe kıvrıktır ve kısa sürede ince ve düz olur. Yüzey önce ince keçemsidir, sonra okra sarısı ile altın kahverengisi zemin üzerinde küçük, yapışık, kırmızımsı kahverengi ile koyu kahverengi pullara ayrılır; bu yüzden yaşlı şapkalar pullu ya da alevli görünür. Zehirli pax mantarından daha canlı renklidir.",
+      "hymenium": "Lameller sık, dar, sap boyunca uzun inen ve sapa yakın yerde sıklıkla çatallanan yapıdadır. Soluk sarı ile altın sarısı ya da zeytuni sarı renktedir ve bastırınca yavaşça kırmızımsı kahverengiye döner. Şapka etinden kolayca ayrılır.",
+      "stipe": "Sap 2–7 cm uzunluğunda ve 0,8–1,5 cm kalınlığında, kısa, silindirik ya da tabana doğru incelen ve bazen merkez dışıdır. Açık sarıdır, yaşla ya da dokununca kırmızımsı kahverengi olur.",
+      "flesh": "Et soluk sarı ve yumuşaktır; kesilince yavaşça kahverengimsi ile kırmızımsıya döner. Belirgin bir kokusu ya da tadı yoktur.",
+      "sporePrint": "Spor izi pas rengi ile sarımsı kahverengidir. Sporlar elipsoit ve düzdür, yaklaşık 5,5–9 × 4–5 µm.",
+      "habitat": "Toprakta yalnızca kızılağaçların, hem gri hem kara kızılağacın altında, onların ektomikorizal ortağı olarak, kızılağaç bataklıklarında, dere ve nehir kıyılarında ve diğer nemli yerlerde, tek tek ya da küçük gruplar hâlinde yetişir. Avrupa'da başlıca temmuzdan ekime kadar, bazen hazirandan kasıma kadar meyve verir; en yoğun dönemi eylüldür. Yaygındır ama zehirli pax mantarından daha seyrektir.",
+      "uses": "Zehirlidir; ne çiğ ne pişmiş yenmemelidir. Zehirli pax mantarı gibi, kırmızı kan hücrelerini yok eden ve ölümcül olabilen bir bağışıklık tepkisi olan Paxillus sendromuna yol açabilir ve pişirmek onu güvenli kılmaz. Çiğ ya da az pişmiş hâlde mide-bağırsak rahatsızlıklarına da neden olur.",
+      "confusion": "Zehirli pax mantarı (Paxillus involutus) daha büyük ve tıknazdır; şapkası düz, daha mat kahverengidir ve kenarı uzun süre güçlü biçimde içe kıvrık kalır; yalnızca kızılağaçla değil birçok ağaçla yetişir ve ölümcül zehirlidir. Kadife Bacak (Tapinella atrotomentosa) iğne yapraklı ağaç kütüklerinde yetişir ve koyu kahverengi kadifeyle kaplı kalın bir sapı vardır; zehirlidir. Tapinella panuoides iğne yapraklı odun üzerinde yetişir, neredeyse sapsızdır ve şapkaları yelpaze biçimlidir; yenmez. Yalancı kazayağı (Hygrophoropsis aurantiaca) turuncudur, yumuşak ve tekrar tekrar çatallanan turuncu lamelleri vardır ve iğne yapraklı ormanlarda yetişir; yenmesi önerilmez.",
+      "notes": "En iyi ipucu, sapa inen ve bastırınca kırmızımsı kahverengiye dönen sarımsı lamelleri, kısa sapı olan ve kızılağaç altında yetişen pullu, okra sarısı ile altın kahverengisi bir Paxillus olmasıdır. Zehirli pax mantarı gibi zehirlidir ve ikisi de asla yemek için toplanmamalıdır.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Свинуха середнього розміру, що росте лише з вільхою, з вохристо-жовтим до золотисто-коричневого капелюшком, вкритим темнішими коричневими лусочками, жовтуватими низбіжними пластинками, які при натисканні буріють до червоно-коричневого, і короткою ніжкою. Росте на землі у вологих вільшняках, переважно наприкінці літа й восени, і є отруйною.",
+      "cap": "Капелюшок 4–10 см у діаметрі, рідко до 12 см, спершу опуклий, згодом плоский, пізніше з вдавленим до лійкоподібного центром і хвилястим краєм. Край підгорнутий лише в молодих грибів і згодом стає тонким і прямим. Поверхня спершу тонкоповстиста, згодом розтріскується на дрібні притиснуті червоно-коричневі до темно-коричневих лусочки на вохристо-жовтому до золотисто-коричневого тлі, тож старі капелюшки виглядають лускатими або полум'яними. Забарвлення яскравіше, ніж у свинухи тонкої.",
+      "hymenium": "Пластинки густі, вузькі, далеко низбігають на ніжку й біля ніжки часто розгалужуються. Вони блідо-жовті до золотисто- або оливково-жовтих і при натисканні повільно стають червоно-коричневими. Легко відокремлюються від м'якуша капелюшка.",
+      "stipe": "Ніжка 2–7 см завдовжки і 0,8–1,5 см завтовшки, коротка, циліндрична або звужена до основи, іноді ексцентрична. Вона світло-жовта, з віком або від дотику стає червоно-коричневою.",
+      "flesh": "М'якуш блідо-жовтий, м'який, на зрізі повільно буріє до червонуватого. Особливого запаху й смаку немає.",
+      "sporePrint": "Споровий порошок іржавий до жовто-коричневого. Спори еліпсоїдні, гладкі, близько 5,5–9 × 4–5 мкм.",
+      "habitat": "Росте на землі лише під вільхою, сірою й чорною, як її мікоризний партнер, у вільшняках, уздовж струмків і річок та в інших вологих місцях, поодинці або невеликими групами. У Європі плодоносить переважно з липня по жовтень, іноді з червня й до листопада, з піком у вересні. Поширена, але трапляється рідше, ніж свинуха тонка.",
+      "uses": "Отруйна, не вживати ні сирою, ні приготованою. Як і свинуха тонка, може спричинити паксилюсний синдром — імунну реакцію, що руйнує еритроцити й може закінчитися смертю, а термічна обробка не робить її безпечною. Сира чи недоварена спричиняє також шлунково-кишкові розлади.",
+      "confusion": "Свинуха тонка (Paxillus involutus) більша й щільніша, з гладким, тьмяніше-коричневим капелюшком і краєм, що довго лишається сильно підгорнутим; росте з багатьма деревами, не лише з вільхою, і смертельно отруйна. Свинуха чорна (Tapinella atrotomentosa) росте на пнях хвойних і має товсту ніжку, вкриту темно-коричневим оксамитом; отруйна. Свинуха підземна (Tapinella panuoides) росте на деревині хвойних, майже без ніжки, з віялоподібними капелюшками; неїстівна. Лисичка несправжня (Hygrophoropsis aurantiaca) помаранчева, з м'якими, багаторазово розгалуженими помаранчевими пластинками, росте в хвойних лісах; вживати в їжу не рекомендується.",
+      "notes": "Найкращий орієнтир — луската вохристо-жовта до золотисто-коричневої свинуха з низбіжними жовтуватими пластинками, які при натисканні стають червоно-коричневими, з короткою ніжкою й місцем зростання під вільхою. Вона отруйна, як і свинуха тонка, і жодну з них не можна збирати для їжі.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一種中等大小、只與赤楊共生的樁菇屬真菌，菌蓋赭黃色至金褐色，覆有較深的褐色鱗片，菌褶帶黃色、延生至菌柄，受壓後轉為紅褐色，菌柄短。生於潮濕赤楊林的地上，多見於夏末和秋季，有毒。",
+      "cap": "菌蓋寬4–10 cm，少數可達12 cm，初為凸鏡形，不久平展，後中央下凹至漏斗形，邊緣波狀。邊緣僅幼時內捲，不久變薄而平直。表面初為細絨氈狀，不久裂成細小、緊貼的紅褐色至暗褐色鱗片，散布於赭黃色至金褐色的底色上，因此較老的菌蓋看似鱗片狀或火焰狀。顏色比卷邊樁菇鮮明。",
+      "hymenium": "菌褶密、窄，長距離延生至菌柄，近菌柄處常分叉。淡黃色至金黃色或橄欖黃色，受壓後緩慢轉為紅褐色。容易與菌蓋菌肉分離。",
+      "stipe": "菌柄長2–7 cm、粗0.8–1.5 cm，短，圓柱形或向基部漸細，有時偏生。淡黃色，老後或觸摸後變為紅褐色。",
+      "flesh": "菌肉淡黃色、柔軟，切開後緩慢變為褐色至帶紅色。無特殊氣味或味道。",
+      "sporePrint": "孢子印鏽色至黃褐色。孢子橢圓形、光滑，約5.5–9 × 4–5 µm。",
+      "habitat": "只生於赤楊樹下的地上，包括灰赤楊和黑赤楊，與其形成外生菌根，見於赤楊沼澤林、溪流和河岸及其他潮濕處，單生或小群生。在歐洲主要於7月至10月出菇，有時自6月起至11月，以9月為高峰。分布廣泛，但比卷邊樁菇少見。",
+      "uses": "有毒，無論生食或煮熟都不可食用。與卷邊樁菇一樣，可能引起樁菇症候群，這是一種破壞紅血球、可能致命的免疫反應，烹煮並不能使其安全。生食或未煮熟時也會引起腸胃不適。",
+      "confusion": "卷邊樁菇（Paxillus involutus）較大而粗壯，菌蓋平滑、褐色較暗淡，邊緣長期強烈內捲；它與多種樹木共生，不限於赤楊，且有致命毒性。黑毛樁菇（Tapinella atrotomentosa）生於針葉樹樹樁上，粗壯的菌柄覆有暗褐色絨毛；有毒。Tapinella panuoides生於針葉樹木材上，幾乎無柄，菌蓋扇形；不可食用。假雞油菌（Hygrophoropsis aurantiaca）呈橙色，菌褶柔軟、橙色且多次分叉，生於針葉林中；不建議食用。",
+      "notes": "最好的辨識依據是：有鱗片、赭黃色至金褐色的樁菇，帶黃色的延生菌褶受壓變紅褐色，菌柄短，並生於赤楊樹下。它與卷邊樁菇一樣有毒，兩者都絕不可採來食用。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh-hans": {
+      "description": "一种中等大小、只与桤木共生的桩菇属真菌，菌盖赭黄色至金褐色，覆有较深的褐色鳞片，菌褶带黄色、延生至菌柄，受压后转为红褐色，菌柄短。生于潮湿桤木林的地上，多见于夏末和秋季，有毒。",
+      "cap": "菌盖宽4–10 cm，少数可达12 cm，初为凸镜形，不久平展，后中央下凹至漏斗形，边缘波状。边缘仅幼时内卷，不久变薄而平直。表面初为细绒毡状，不久裂成细小、紧贴的红褐色至暗褐色鳞片，散布于赭黄色至金褐色的底色上，因此较老的菌盖看似鳞片状或火焰状。颜色比Paxillus involutus鲜明。",
+      "hymenium": "菌褶密、窄，长距离延生至菌柄，近菌柄处常分叉。淡黄色至金黄色或橄榄黄色，受压后缓慢转为红褐色。容易与菌盖菌肉分离。",
+      "stipe": "菌柄长2–7 cm、粗0.8–1.5 cm，短，圆柱形或向基部渐细，有时偏生。淡黄色，老后或触摸后变为红褐色。",
+      "flesh": "菌肉淡黄色、柔软，切开后缓慢变为褐色至带红色。无特殊气味或味道。",
+      "sporePrint": "孢子印锈色至黄褐色。孢子椭圆形、光滑，约5.5–9 × 4–5 µm。",
+      "habitat": "只生于桤木树下的地上，包括灰桤木和黑桤木，与其形成外生菌根，见于桤木沼泽林、溪流和河岸及其他潮湿处，单生或小群生。在欧洲主要于7月至10月出菇，有时自6月起至11月，以9月为高峰。分布广泛，但比Paxillus involutus少见。",
+      "uses": "有毒，无论生食或煮熟都不可食用。与Paxillus involutus一样，可能引起桩菇综合征，这是一种破坏红细胞、可能致命的免疫反应，烹煮并不能使其安全。生食或未煮熟时也会引起肠胃不适。",
+      "confusion": "Paxillus involutus较大而粗壮，菌盖平滑、褐色较暗淡，边缘长期强烈内卷；它与多种树木共生，不限于桤木，且有致命毒性。Tapinella atrotomentosa生于针叶树树桩上，粗壮的菌柄覆有暗褐色绒毛；有毒。Tapinella panuoides生于针叶树木材上，几乎无柄，菌盖扇形；不可食用。Hygrophoropsis aurantiaca呈橙色，菌褶柔软、橙色且多次分叉，生于针叶林中；不建议食用。",
+      "notes": "最好的辨识依据是：有鳞片、赭黄色至金褐色的桩菇，带黄色的延生菌褶受压变红褐色，菌柄短，并生于桤木树下。它与Paxillus involutus一样有毒，两者都绝不可采来食用。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [],
+  "reserved": false,
+  "id": 338,
+  "citation": "Notes R. bot. Gdn Edinb. 29(1): 110 (1969)"
+},
+{
+  "name": "Suillus viscidus",
+  "author": "(L.) Roussel",
+  "family": "Suillaceae",
+  "genus": "Suillus",
+  "order": "Boletales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Boletales",
+    "Suillaceae",
+    "Suillus"
+  ],
+  "summary": [
+    "Boletales",
+    "Suillaceae",
+    "Suillus"
+  ],
+  "edibility": "edible",
+  "hymenium": "tubes",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "white",
+    "brown"
+  ],
+  "capFrom": 4.0,
+  "capTo": 12.0,
+  "stipeHeightFrom": 4.0,
+  "stipeHeightTo": 10.0,
+  "stipeThickFrom": 0.8,
+  "stipeThickTo": 2.5,
+  "fruitingFrom": 7,
+  "fruitingTo": 10,
+  "label": {
+    "cs": "klouzek slizký",
+    "de": "Grauer Lärchen-Röhrling",
+    "en": "sticky bolete",
+    "et": "lehisetatik",
+    "fi": "harmotatti",
+    "fr": "bolet gris des mélèzes",
+    "hu": "szürke gyűrűstinóru",
+    "lt": "pilkasis kazlėkas",
+    "lv": "lipīgā sviestbeka",
+    "nl": "Grauwe ringboleet",
+    "no": "grå lerkesopp",
+    "pl": "maślak lepki",
+    "ru": "маслёнок серый",
+    "sk": "masliak lepkavý",
+    "sv": "grå lärksopp",
+    "uk": "маслюк модриновий синіючий"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=324347",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=324347",
+      "https://api.gbif.org/v1/species/5239873",
+      "https://www.wikidata.org/wiki/Q1543795",
+      "https://www.inaturalist.org/taxa/363594",
+      "https://en.wikipedia.org/wiki/Suillus_viscidus",
+      "https://de.wikipedia.org/wiki/Grauer_L%C3%A4rchen-R%C3%B6hrling",
+      "https://www.nahuby.sk/atlas-hub/Suillus-viscidus/masliak-lepkavy/klouzek-slizky/ID271",
+      "https://www.myko.cz/myko-atlas/Suillus-viscidus/",
+      "https://sk.wikipedia.org/wiki/Masliak",
+      "https://api.gbif.org/v1/species/5239873/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Suillus-viscidus/",
+      "https://api.gbif.org/v1/species/5239873/vernacularNames"
+    ],
+    "da": [],
+    "de": [
+      "https://de.wikipedia.org/wiki/Grauer_L%C3%A4rchen-R%C3%B6hrling",
+      "https://api.gbif.org/v1/species/5239873/vernacularNames"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/Lehisetatik"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Harmotatti",
+      "https://api.gbif.org/v1/species/5239873/vernacularNames"
+    ],
+    "fr": [
+      "https://inpn.mnhn.fr/",
+      "https://api.gbif.org/v1/species/5239873/vernacularNames"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Sz%C3%BCrke_gy%C5%B1r%C5%B1stin%C3%B3ru"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "https://lt.wikipedia.org/wiki/Pilkasis_kazl%C4%97kas"
+    ],
+    "lv": [
+      "https://lv.wikipedia.org/wiki/Lip%C4%ABg%C4%81_sviestbeka"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/5239873/vernacularNames"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/5239873/vernacularNames"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Ma%C5%9Blak_lepki"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%BB%D1%91%D0%BD%D0%BE%D0%BA_%D1%81%D0%B5%D1%80%D1%8B%D0%B9"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Suillus-viscidus/masliak-lepkavy/klouzek-slizky/ID271",
+      "https://sk.wikipedia.org/wiki/Masliak"
+    ],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Gr%C3%A5_l%C3%A4rksopp",
+      "https://api.gbif.org/v1/species/5239873/vernacularNames"
+    ],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%BB%D1%8E%D0%BA_%D0%BC%D0%BE%D0%B4%D1%80%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D0%B9_%D1%81%D0%B8%D0%BD%D1%96%D1%8E%D1%87%D0%B8%D0%B9"
+    ],
+    "zh": [],
+    "zh-hans": []
+  },
+  "added": "2026-12-11",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus_1.webp",
+      "author": "James Fowler",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/728560795/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus_2.webp",
+      "author": "bigayon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/226345242/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus_3.webp",
+      "author": "Dr. Alan Inman",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/421610681/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus_4.webp",
+      "author": "Daniel Ghyselinck",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/749644372/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus_5.webp",
+      "author": "Bernd De Bosscher",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/755682132/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Suillus_viscidus_adrian_supplied.jpeg (from Adrian's ~/Downloads/Suillus viscidus.jpeg on the Mac, 760070 bytes), 1752×2336 RGB JPEG (3:4), SHA-256 14aced6ef75e8fcc08732e53b50266a5b22812288ff01c83641b04ee53f42cfd, copied byte-for-byte, not regenerated or edited. It carries the cursive 'Gemini' mark at lower right. Because the source is 3:4 a centred 2:3 crop of 1556×2334 is taken (98 px off each side, 1 px off top and bottom). The artwork lies inside the kept area (ink extent x 204–1594, y 188–2203). The crop is enlarged uniformly (Lanczos) to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus_1.webp",
+      "author": "James Fowler",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/728560795/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus_2.webp",
+      "author": "bigayon",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/226345242/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus_3.webp",
+      "author": "Dr. Alan Inman",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/421610681/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus_4.webp",
+      "author": "Daniel Ghyselinck",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/749644372/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Boletales/Suillaceae/Suillus_viscidus/Suillus_viscidus_5.webp",
+      "author": "Bernd De Bosscher",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/755682132/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر أنبوبي لزج متوسط الحجم ينمو فقط مع أشجار اللاريس، قبعته بيضاء رمادية إلى بنية رمادية أو رمادية زيتونية، ومسامه كبيرة زاوية رمادية، وساقه بيضاء مع حلقة لزجة. ينمو على الأرض تحت أشجار اللاريس، غالبًا من أواخر الصيف إلى الخريف، وهو صالح للأكل لكنه منخفض الجودة.",
+      "cap": "يبلغ عرض القبعة ٤–١٢ سم، ونادرًا حتى ١٣ سم، وتكون في البداية نصف كروية ثم محدبة وأخيرًا منبسطة، وغالبًا ما يكون لها نتوء منخفض عريض. سطحها لزج جدًا ولامع في الطقس الرطب، أبيض رمادي أو رمادي مصفر أو رمادي زيتوني أو بني رمادي، غالبًا مع خطوط أغمق، وتحمل القبعات الصغيرة بقايا غلاف بيضاء على الحافة. وتُقشَّر الجلدة اللزجة بسهولة.",
+      "hymenium": "يبلغ طول الأنابيب ٠٫٨–١٫٤ سم وتنزل قليلًا على الساق. المسام كبيرة وزاوية، أعرض من ١ مم، ومستطيلة باتجاه الساق. تكون في البداية رمادية مائلة إلى البياض، ثم رمادية إلى بنية رمادية، وعند الضغط عليها تتحول ببطء إلى الأخضر المزرق أو المخضر.",
+      "stipe": "يبلغ طول الساق ٤–١٠ سم وسمكها ٠٫٨–٢٫٥ سم، وهي أسطوانية أو هراوية. فوق الحلقة تكون فاتحة مع شبكة رمادية دقيقة، وتحتها بيضاء إلى مصفرة ولزجة. الحلقة غلاف رقيق أبيض لزج يصبح سريعًا بنيًا رماديًا وغالبًا لا يترك سوى منطقة دبقة.",
+      "flesh": "اللحم أبيض، يصبح رماديًا مع العمر ومصفرًا في قاعدة الساق، وعند قطعه يتحول ببطء إلى الأخضر المزرق أو المخضر، خاصة فوق الأنابيب. الرائحة خفيفة إلى فاكهية قليلًا، والطعم خفيف.",
+      "sporePrint": "بصمة الأبواغ بنية بلون الطين إلى بنية بلون التبغ. الأبواغ إهليلجية ضيقة إلى مغزلية وملساء، بحجم ٨–١٤ × ٣–٥٫٥ ميكرومتر تقريبًا.",
+      "habitat": "ينمو على الأرض فقط تحت أشجار اللاريس، ويكوّن معها جذورًا فطرية، في غابات اللاريس الجبلية والحدائق والمزارع، غالبًا بين العشب وخاصة في التربة الكلسية، منفردًا أو في مجموعات. في أوروبا يثمر غالبًا من يوليو إلى أكتوبر، وأحيانًا من يونيو وحتى نوفمبر، وذروته في أغسطس وسبتمبر. وهو منتشر حيثما ينمو اللاريس.",
+      "uses": "صالح للأكل لكنه منخفض الجودة. قشّر جلدة القبعة اللزجة، ويُفضّل ذلك في الغابة، واجمع فقط الثمار الفطرية الصغيرة والمتماسكة. يغمق اللحم عند الطهي، لذلك يناسب أكثر خلطات الفطر.",
+      "confusion": "ينمو Suillus grevillei أيضًا تحت اللاريس، لكن قبعته صفراء زاهية إلى برتقالية ومسامه صفراء؛ وهو صالح للأكل. وينمو Suillus tridentinus كذلك تحت اللاريس، وقبعته حمراء برتقالية ومسامه برتقالية؛ وهو صالح للأكل. أما Suillus luteus فينمو تحت الصنوبر، وقبعته بنية كستنائية ومسامه صغيرة صفراء وحلقته كبيرة بلون بنفسجي؛ وهو صالح للأكل. وينمو Suillus bovinus تحت الصنوبر، وليس له حلقة، ومسامه كبيرة مركبة صفراء زيتونية؛ وهو صالح للأكل.",
+      "notes": "أفضل دليل هو فطر أنبوبي لزج تحت اللاريس بقبعة رمادية فاتحة ومسام كبيرة زاوية رمادية وحلقة لزجة ولحم يخضرّ ببطء. قشّر جلدة القبعة قبل الطهي.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Средно голяма слузеста тръбеста гъба, която расте само с лиственица, със сивкавобяла до сивкавокафява или маслиненосива шапка, едри ъгловати сиви пори и белезникаво пънче със слузест пръстен. Расте на земята под лиственици, най-вече от края на лятото до есента; ядлива е, но с ниско качество.",
+      "cap": "Шапката е 4–12 cm, рядко до 13 cm, отначало полусферична, после изпъкнала и накрая разперена, често с нисък широк гърбец. Повърхността при влажно време е много слузеста и лъскава, сивкавобяла, жълтеникавосива, маслиненосива или сивкавокафява, често с по-тъмни ивици, а младите шапки имат по ръба бели остатъци от було. Слузестата кожица се бели лесно.",
+      "hymenium": "Тръбиците са дълги 0,8–1,4 cm и леко се спускат по пънчето. Порите са едри и ъгловати, по-широки от 1 mm, и издължени към пънчето. Отначало са белезникавосиви, после сиви до сивкавокафяви, а при натиск бавно стават синьозелени до зеленикави.",
+      "stipe": "Пънчето е дълго 4–10 cm и дебело 0,8–2,5 cm, цилиндрично или бухалковидно. Над пръстена е светло с фина сива мрежа, под него белезникаво до жълтеникаво и слузесто. Пръстенът е тънко, белезникаво, слузесто було, което скоро става сивкавокафяво и често оставя само лепкава зона.",
+      "flesh": "Месото е белезникаво, с възрастта сивкаво, в основата на пънчето жълтеникаво, а при разрязване бавно става синьозелено до зеленикаво, най-силно над тръбиците. Мирисът е мек до леко плодов, вкусът мек.",
+      "sporePrint": "Споровият отпечатък е глинесто- до тютюневокафяв. Спорите са тясно елипсовидни до вретеновидни и гладки, около 8–14 × 3–5,5 µm.",
+      "habitat": "Расте на земята само под лиственици, с които образува микориза, в планински лиственични гори, паркове и насаждения, често в тревата и предимно на варовити почви, поединично или на групи. В Европа плододава главно от юли до октомври, понякога от юни и до ноември, най-много през август и септември. Разпространена е навсякъде, където расте лиственица.",
+      "uses": "Ядлива, но с ниско качество. Обелете слузестата кожица на шапката, най-добре още в гората, и събирайте само млади, твърди плодни тела. Месото потъмнява при готвене, затова е най-подходяща за гъбени смеси.",
+      "confusion": "Елегантната масловка (Suillus grevillei) също расте под лиственици, но има яркожълта до оранжева шапка и жълти пори; ядлива е. Suillus tridentinus също расте под лиственици и има оранжевочервена шапка и оранжеви пори; ядлива е. Масловката (Suillus luteus) расте под борове и има кестеновокафява шапка, дребни жълти пори и голям пръстен с виолетов оттенък; ядлива е. Кравешката масловка (Suillus bovinus) расте под борове, няма пръстен и има едри, сложни, маслиненожълти пори; ядлива е.",
+      "notes": "Най-добрият признак е слузеста тръбеста гъба под лиственица със светлосива шапка, едри ъгловати сиви пори, слузест пръстен и месо, което бавно позеленява. Преди готвене обелете кожицата на шапката.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Středně velká slizká hřibovitá houba, která roste jen s modříny, s šedobílým až šedohnědým nebo olivově šedým kloboukem, velkými hranatými šedými póry a bělavým třeněm se slizkým prstenem. Roste na zemi pod modříny, většinou od konce léta do podzimu, a je jedlá, ale méně hodnotná.",
+      "cap": "Klobouk je 4–12 cm široký, vzácně až 13 cm, zprvu polokulovitý, pak vyklenutý a nakonec rozložený, často s nízkým širokým hrbolem. Povrch je za vlhka velmi slizký a lesklý, šedobílý, žlutavě šedý, olivově šedý nebo šedohnědý, často s tmavšími žilkami, a mladé klobouky mají na okraji bílé zbytky vela. Slizká pokožka se snadno stahuje.",
+      "hymenium": "Rourky jsou 0,8–1,4 cm dlouhé a mírně sbíhají na třeň. Póry jsou velké a hranaté, přes 1 mm široké, a k třeni protažené. Zprvu jsou bělavě šedé, pak šedé až šedohnědé a na otlačených místech pomalu modrozelenají až zelenají.",
+      "stipe": "Třeň je 4–10 cm dlouhý a 0,8–2,5 cm tlustý, válcovitý nebo kyjovitý. Nad prstenem je světlý s jemnou šedou síťkou, pod ním bělavý až nažloutlý a slizký. Prsten je tenký, bělavý, slizký závoj, který brzy šedohnědne a často zůstane jen lepkavý pásek.",
+      "flesh": "Dužnina je bělavá, ve stáří našedlá a v bázi třeně nažloutlá a na řezu pomalu modrozelená až zelenavá, nejvíc nad rourkami. Vůně je mírná až slabě ovocná, chuť mírná.",
+      "sporePrint": "Výtrusný prach je hlinitě až tabákově hnědý. Výtrusy jsou úzce elipsoidní až vřetenovité a hladké, asi 8–14 × 3–5,5 µm.",
+      "habitat": "Roste na zemi jen pod modříny jako jejich ektomykorhizní partner, v horských modřínových lesích, parcích a výsadbách, často v trávě a hlavně na vápnitých půdách, jednotlivě nebo ve skupinách. V Evropě plodí hlavně od července do října, výjimečně od června a do listopadu, nejvíc v srpnu a září. Je rozšířená všude, kde roste modřín.",
+      "uses": "Jedlá, ale méně hodnotný. Slizkou pokožku klobouku stáhněte, nejlépe už v lese, a sbírejte jen mladé, pevné plodnice. Dužnina při vaření tmavne, proto se hodí hlavně do směsí hub.",
+      "confusion": "Klouzek sličný (Suillus grevillei) roste také pod modříny, ale má jasně žlutý až oranžový klobouk a žluté póry; je jedlý. Klouzek tridentský (Suillus tridentinus) roste rovněž pod modříny a má oranžově červený klobouk a oranžové póry; je jedlý. Klouzek obecný (Suillus luteus) roste pod borovicemi a má kaštanově hnědý klobouk, drobné žluté póry a velký prsten s fialovým nádechem; je jedlý. Klouzek kravský (Suillus bovinus) roste pod borovicemi, nemá prsten a má velké, složené, olivově žluté póry; je jedlý.",
+      "notes": "Nejlepší vodítko je slizký hřib pod modříny se světle šedavým kloboukem, velkými hranatými šedými póry, slizkým prstenem a dužninou, která pomalu zelená. Před úpravou stáhněte pokožku klobouku.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Suillus-viscidus/",
+        "https://api.gbif.org/v1/species/5239873/vernacularNames"
+      ],
+      "label": "klouzek slizký"
+    },
+    "da": {
+      "description": "En mellemstor, slimet rørhat, der kun vokser sammen med lærk, med gråhvid til gråbrun eller olivengrå hat, store kantede grå porer og hvidlig stok med en slimet ring. Den vokser på jorden under lærk, mest fra sensommer til efterår, og er spiselig, men af ringe kvalitet.",
+      "cap": "Hatten er 4–12 cm bred, sjældent op til 13 cm, først halvkugleformet, så hvælvet og til sidst flad, ofte med en lav, bred puckel. Overfladen er i fugtigt vejr meget slimet og blank, gråhvid, gullig grå, olivengrå eller gråbrun, ofte med mørkere striber, og unge hatte har hvide slørrester i kanten. Den slimede hathud er let at trække af.",
+      "hymenium": "Rørene er 0,8–1,4 cm lange og løber lidt ned ad stokken. Porerne er store og kantede, over 1 mm brede og strakt ud mod stokken. De er først hvidliggrå, så grå til gråbrune og bliver langsomt blågrønne til grønlige ved tryk.",
+      "stipe": "Stokken er 4–10 cm lang og 0,8–2,5 cm tyk, cylindrisk eller køllet. Over ringen er den lys med et fint gråt net, under ringen hvidlig til gullig og slimet. Ringen er et tyndt, hvidligt, slimet slør, der snart bliver gråbrunt og ofte kun efterlader en klæbrig zone.",
+      "flesh": "Kødet er hvidligt, med alderen gråligt og gulligt i stokkens basis, og det bliver langsomt blågrønt til grønligt i snit, mest over rørene. Lugten er mild til svagt frugtagtig, smagen mild.",
+      "sporePrint": "Sporepulveret er lerbrunt til tobaksbrunt. Sporerne er smalt ellipsoide til spindelformede og glatte, cirka 8–14 × 3–5,5 µm.",
+      "habitat": "Den vokser på jorden kun under lærk som dens mykorrhizapartner, i lærkeskove i bjergene, parker og plantager, ofte i græs og mest på kalkrig jord, enkeltvis eller i grupper. I Europa sætter den frugtlegemer mest fra juli til oktober, undtagelsesvis fra juni og ind i november, flest i august og september. Den er udbredt overalt, hvor lærk vokser.",
+      "uses": "Spiselig, men af ringe kvalitet. Træk den slimede hathud af, helst allerede i skoven, og saml kun unge, faste frugtlegemer. Kødet mørkner ved tilberedning, så den passer bedst i blandede svamperetter.",
+      "confusion": "Lærke-rørhat (Suillus grevillei) vokser også under lærk, men har en klart gul til orange hat og gule porer; den er spiselig. Orangeporet slimrørhat (Suillus tridentinus) vokser ligeledes under lærk og har en orangerød hat og orange porer; den er spiselig. Brungul slimrørhat (Suillus luteus) vokser under fyr og har en kastanjebrun hat, små gule porer og en stor, violet tonet ring; den er spiselig. Grovporet slimrørhat (Suillus bovinus) vokser under fyr, har ingen ring og har store, sammensatte, olivengule porer; den er spiselig.",
+      "notes": "Det bedste kendetegn er en slimet rørhat under lærk med lysegrå hat, store kantede grå porer, en slimet ring og kød, der langsomt bliver grønligt. Træk hathuden af før tilberedning.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "de": {
+      "description": "Ein mittelgroßer, schmieriger Röhrling, der nur mit Lärchen wächst, mit grauweißem bis graubraunem oder olivgrauem Hut, großen, eckigen, grauen Poren und weißlichem Stiel mit schmierigem Ring. Er wächst am Boden unter Lärchen, meist vom Spätsommer bis in den Herbst, und ist essbar, aber minderwertig.",
+      "cap": "Der Hut ist 4–12 cm breit, selten bis 13 cm, zuerst halbkugelig, dann gewölbt und schließlich ausgebreitet, oft mit einem flachen, breiten Buckel. Die Oberfläche ist feucht sehr schleimig und glänzend, grauweiß, gelblich grau, olivgrau oder graubraun, oft mit dunkleren Fasern, und junge Hüte tragen am Rand weiße Velumreste. Die schleimige Huthaut lässt sich leicht abziehen.",
+      "hymenium": "Die Röhren sind 0,8–1,4 cm lang und laufen leicht am Stiel herab. Die Poren sind groß und eckig, über 1 mm weit und zum Stiel hin radial gestreckt. Sie sind zuerst weißlich grau, dann grau bis graubraun und verfärben sich bei Druck langsam blaugrün bis grünlich.",
+      "stipe": "Der Stiel ist 4–10 cm lang und 0,8–2,5 cm dick, zylindrisch oder keulig. Über dem Ring ist er hell mit feinem grauem Netz, darunter weißlich bis gelblich und schmierig. Der Ring ist ein dünnes, weißliches, schleimiges Velum, das bald graubraun wird und oft nur eine klebrige Zone hinterlässt.",
+      "flesh": "Das Fleisch ist weißlich, im Alter gräulich und in der Stielbasis gelblich und verfärbt sich im Schnitt langsam blaugrün bis grünlich, am stärksten über den Röhren. Der Geruch ist mild bis leicht fruchtig, der Geschmack mild.",
+      "sporePrint": "Das Sporenpulver ist lehm- bis tabakbraun. Die Sporen sind schmal ellipsoid bis spindelig und glatt, etwa 8–14 × 3–5,5 µm.",
+      "habitat": "Er wächst am Boden ausschließlich unter Lärchen als deren Mykorrhizapartner, in Lärchenwäldern der Gebirge, in Parks und Pflanzungen, oft im Gras und vor allem auf kalkreichen Böden, einzeln oder in Gruppen. In Europa fruktifiziert er vor allem von Juli bis Oktober, ausnahmsweise ab Juni und bis in den November, am meisten im August und September. Er ist überall verbreitet, wo Lärchen wachsen.",
+      "uses": "Essbar, aber minderwertig. Die schleimige Huthaut abziehen, am besten schon im Wald, und nur junge, feste Fruchtkörper sammeln. Das Fleisch dunkelt beim Garen nach, daher eignet er sich am besten für Mischpilzgerichte.",
+      "confusion": "Der Gold-Röhrling (Suillus grevillei) wächst ebenfalls unter Lärchen, hat aber einen leuchtend gelben bis orangen Hut und gelbe Poren; er ist essbar. Der Rostrote Lärchen-Röhrling (Suillus tridentinus) wächst auch unter Lärchen und hat einen orangeroten Hut und orange Poren; er ist essbar. Der Butter-Röhrling (Suillus luteus) wächst unter Kiefern und hat einen kastanienbraunen Hut, kleine gelbe Poren und einen großen, violett getönten Ring; er ist essbar. Der Kuh-Röhrling (Suillus bovinus) wächst unter Kiefern, hat keinen Ring und große, zusammengesetzte, olivgelbe Poren; er ist essbar.",
+      "notes": "Das beste Merkmal ist ein schmieriger Röhrling unter Lärchen mit hellgrauem Hut, großen eckigen grauen Poren, schleimigem Ring und Fleisch, das langsam grünlich wird. Vor der Zubereitung die Huthaut abziehen.",
+      "names": [],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Grauer_L%C3%A4rchen-R%C3%B6hrling",
+        "https://api.gbif.org/v1/species/5239873/vernacularNames"
+      ],
+      "label": "Grauer Lärchen-Röhrling"
+    },
+    "en": {
+      "description": "A medium-sized slimy bolete that grows only with larch, with a greyish-white to grey-brown or olive-grey cap, large angular grey pores and a whitish stem with a slimy ring. It grows on the ground under larch, mostly from late summer to autumn, and it is edible but of low quality.",
+      "cap": "The cap is 4–12 cm across, rarely up to 13 cm, hemispherical at first, then convex and finally flattened, often with a low broad hump. The surface is very slimy and shiny when wet, greyish-white, yellowish-grey, olive-grey or grey-brown, often with darker streaks, and young caps carry white veil remnants at the margin. The slimy skin peels off easily.",
+      "hymenium": "The tubes are 0.8–1.4 cm long and run slightly down the stem. The pores are large and angular, more than 1 mm wide, and stretched out towards the stem. They are whitish grey at first, then grey to grey-brown, and they slowly turn bluish-green to greenish where bruised.",
+      "stipe": "The stem is 4–10 cm long and 0.8–2.5 cm thick, cylindrical or club-shaped. Above the ring it is pale with a fine grey network; below it is whitish to yellowish and slimy. The ring is a thin, whitish, slimy veil that soon turns grey-brown and often leaves only a sticky band.",
+      "flesh": "The flesh is whitish, greyish with age and yellowish in the stem base, and it slowly turns bluish-green to greenish when cut, most above the tubes. The smell is mild to slightly fruity and the taste mild.",
+      "sporePrint": "The spore print is clay- to tobacco-brown. The spores are narrowly ellipsoid to spindle-shaped and smooth, about 8–14 × 3–5.5 µm.",
+      "habitat": "It grows on the ground only under larch, as an ectomycorrhizal partner, in mountain larch woods, parks and plantations, often in grass and mostly on lime-rich soils, singly or in groups. In Europe it fruits mainly from July to October, occasionally from June and into November, with a peak in August and September. It is widespread wherever larch grows.",
+      "uses": "Edible but of low quality. Peel off the slimy cap skin, ideally already in the forest, and use only young, firm fruitbodies. The flesh darkens when cooked, so it is best in mixed mushroom dishes.",
+      "confusion": "Larch bolete (Suillus grevillei) also grows under larch but has a bright yellow to orange cap and yellow pores; it is edible. Orange larch bolete (Suillus tridentinus) grows under larch too and has an orange-red cap and orange pores; it is edible. Slippery jack (Suillus luteus) grows under pine and has a chestnut-brown cap, small yellow pores and a large purple-tinged ring; it is edible. Bovine bolete (Suillus bovinus) grows under pine, has no ring and has large, compound, olive-yellow pores; it is edible.",
+      "notes": "The best guide is a slimy bolete under larch with a pale greyish cap, large angular grey pores, a slimy ring and flesh that slowly turns greenish. Peel the cap skin before cooking.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=324347",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=324347",
+        "https://api.gbif.org/v1/species/5239873",
+        "https://www.wikidata.org/wiki/Q1543795",
+        "https://www.inaturalist.org/taxa/363594",
+        "https://en.wikipedia.org/wiki/Suillus_viscidus",
+        "https://de.wikipedia.org/wiki/Grauer_L%C3%A4rchen-R%C3%B6hrling",
+        "https://www.nahuby.sk/atlas-hub/Suillus-viscidus/masliak-lepkavy/klouzek-slizky/ID271",
+        "https://www.myko.cz/myko-atlas/Suillus-viscidus/",
+        "https://sk.wikipedia.org/wiki/Masliak",
+        "https://api.gbif.org/v1/species/5239873/vernacularNames"
+      ],
+      "label": "sticky bolete"
+    },
+    "es": {
+      "description": "Un boleto viscoso de tamaño mediano que crece solo con alerces, con sombrero blanco grisáceo a pardo grisáceo o gris oliva, poros grandes, angulosos y grises, y pie blanquecino con un anillo viscoso. Crece en el suelo bajo alerces, sobre todo de finales de verano a otoño, y es comestible pero de baja calidad.",
+      "cap": "El sombrero mide 4–12 cm, raramente hasta 13 cm; primero es hemisférico, luego convexo y al final extendido, a menudo con un mamelón bajo y ancho. La superficie es muy viscosa y brillante con humedad, blanco grisácea, gris amarillenta, gris oliva o pardo grisácea, a menudo con fibrillas más oscuras, y los sombreros jóvenes llevan restos blancos de velo en el margen. La cutícula viscosa se pela con facilidad.",
+      "hymenium": "Los tubos miden 0,8–1,4 cm y son algo decurrentes. Los poros son grandes y angulosos, de más de 1 mm, y alargados hacia el pie. Primero son gris blanquecinos, luego grises a pardo grisáceos, y al presionarlos se vuelven lentamente verde azulados a verdosos.",
+      "stipe": "El pie mide 4–10 cm de largo y 0,8–2,5 cm de grosor, cilíndrico o en forma de maza. Por encima del anillo es pálido con un fino retículo gris; por debajo, blanquecino a amarillento y viscoso. El anillo es un velo fino, blanquecino y viscoso que pronto se vuelve pardo grisáceo y a menudo deja solo una zona pegajosa.",
+      "flesh": "La carne es blanquecina, grisácea con la edad y amarillenta en la base del pie, y al corte se vuelve lentamente verde azulada a verdosa, sobre todo encima de los tubos. El olor es suave a ligeramente afrutado y el sabor suave.",
+      "sporePrint": "La esporada es pardo arcilla a pardo tabaco. Las esporas son estrechamente elipsoides a fusiformes y lisas, de unos 8–14 × 3–5,5 µm.",
+      "habitat": "Crece en el suelo solo bajo alerces, con los que forma micorrizas, en alerzales de montaña, parques y plantaciones, a menudo entre hierba y sobre todo en suelos calizos, solitario o en grupos. En Europa fructifica sobre todo de julio a octubre, a veces desde junio y hasta noviembre, con un máximo en agosto y septiembre. Está extendido allí donde crece el alerce.",
+      "uses": "Comestible pero de baja calidad. Pele la cutícula viscosa del sombrero, mejor ya en el bosque, y recoja solo ejemplares jóvenes y firmes. La carne se oscurece al cocinarla, por lo que es mejor en mezclas de setas.",
+      "confusion": "El boleto elegante (Suillus grevillei) también crece bajo alerces, pero tiene el sombrero amarillo vivo a naranja y poros amarillos; es comestible. Suillus tridentinus crece igualmente bajo alerces y tiene el sombrero rojo anaranjado y poros naranjas; es comestible. El baboso (Suillus luteus) crece bajo pinos y tiene el sombrero pardo castaño, poros amarillos pequeños y un anillo grande con tono violáceo; es comestible. El boleto bovino (Suillus bovinus) crece bajo pinos, no tiene anillo y tiene poros grandes, compuestos y amarillo oliva; es comestible.",
+      "notes": "La mejor pista es un boleto viscoso bajo alerce con sombrero gris pálido, poros grandes, angulosos y grises, anillo viscoso y carne que verdea lentamente. Pele la cutícula antes de cocinarlo.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Keskmise suurusega limane torikseen, mis kasvab ainult koos lehisega. Kübar on hallikasvalge kuni hallikaspruun või oliivhall, poorid suured, nurgelised ja hallid ning valkjal jalal on limane rõngas. Kasvab maas lehiste all, peamiselt hilissuvest sügiseni, ja on söödav, kuid madala kvaliteediga.",
+      "cap": "Kübar on 4–12 cm lai, harva kuni 13 cm, algul poolkerajas, seejärel kumer ja lõpuks lame, sageli madala laia küüruga. Pind on niiskena väga limane ja läikiv, hallikasvalge, kollakashall, oliivhall või hallikaspruun, sageli tumedamate triipudega, ning noorte kübarate serval on valgeid loorijäänuseid. Limane kübaranahk tõmbub kergesti maha.",
+      "hymenium": "Torukesed on 0,8–1,4 cm pikad ja laskuvad veidi jalale. Poorid on suured ja nurgelised, üle 1 mm laiad ning jala poole välja venitatud. Algul on need valkjashallid, siis hallid kuni hallikaspruunid ja vajutamisel muutuvad aeglaselt sinakasroheliseks kuni rohekaks.",
+      "stipe": "Jalg on 4–10 cm pikk ja 0,8–2,5 cm jäme, silindriline või nuijas. Rõnga kohal on see hele peene halli võrgustikuga, all valkjas kuni kollakas ja limane. Rõngas on õhuke, valkjas, limane loor, mis muutub peagi hallikaspruuniks ja jätab sageli vaid kleepuva vööndi.",
+      "flesh": "Viljaliha on valkjas, vanana hallikas ja jala aluses kollakas ning muutub lõikamisel aeglaselt sinakasroheliseks kuni rohekaks, kõige rohkem torukeste kohal. Lõhn on mahe kuni nõrgalt puuviljane, maitse mahe.",
+      "sporePrint": "Eospulber on savipruun kuni tubakapruun. Eosed on kitsalt ellipsoidsed kuni värtnakujulised ja siledad, umbes 8–14 × 3–5,5 µm.",
+      "habitat": "Kasvab maas ainult lehiste all nende mükoriisapartnerina, mägede lehisemetsades, parkides ja istandikes, sageli rohus ja peamiselt lubjarikkal mullal, üksikult või rühmiti. Euroopas viljub peamiselt juulist oktoobrini, erandina juunist ja novembrini, kõige rohkem augustis ja septembris. Levinud kõikjal, kus kasvab lehis.",
+      "uses": "Söödav, kuid madala kvaliteediga. Tõmmake limane kübaranahk maha, eelistatult juba metsas, ja korjake ainult noori, tugevaid viljakehi. Viljaliha tumeneb küpsetamisel, seega sobib see kõige paremini segaseeneroogadesse.",
+      "confusion": "Kuldtatik (Suillus grevillei) kasvab samuti lehiste all, kuid tal on erekollane kuni oranž kübar ja kollased poorid; ta on söödav. Suillus tridentinus kasvab samuti lehiste all ning tal on oranžikaspunane kübar ja oranžid poorid; ta on söödav. Võitatik (Suillus luteus) kasvab männi all ning tal on kastanpruun kübar, väikesed kollased poorid ja suur violetja tooniga rõngas; ta on söödav. Lehmatatik (Suillus bovinus) kasvab männi all, rõngast tal pole ja poorid on suured, liitunud ja oliivkollased; ta on söödav.",
+      "notes": "Parim tunnus on limane torikseen lehise all: helehall kübar, suured nurgelised hallid poorid, limane rõngas ja aeglaselt roheliseks muutuv viljaliha. Enne valmistamist tõmmake kübaranahk maha.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Lehisetatik"
+      ],
+      "label": "lehisetatik"
+    },
+    "fa": {
+      "description": "قارچی لوله‌دار و لزج با اندازهٔ متوسط که فقط همراه با درختان لاریکس (Larix) می‌روید، با کلاهکی سفید مایل به خاکستری تا قهوه‌ای خاکستری یا خاکستری زیتونی، منافذ درشت، زاویه‌دار و خاکستری، و پایه‌ای سفیدفام با حلقه‌ای لزج. روی زمین زیر درختان Larix می‌روید، بیشتر از اواخر تابستان تا پاییز، و خوراکی است اما کیفیت پایینی دارد.",
+      "cap": "کلاهک ۴–۱۲ سانتی‌متر و به‌ندرت تا ۱۳ سانتی‌متر است، ابتدا نیم‌کروی، سپس محدب و سرانجام گسترده، اغلب با برآمدگی کوتاه و پهن. سطح آن در هوای مرطوب بسیار لزج و براق است، سفید خاکستری، خاکستری مایل به زرد، خاکستری زیتونی یا قهوه‌ای خاکستری، اغلب با رگه‌های تیره‌تر، و کلاهک‌های جوان در لبه بقایای سفید پوشش دارند. پوست لزج کلاهک به‌آسانی کنده می‌شود.",
+      "hymenium": "لوله‌ها ۰٫۸–۱٫۴ سانتی‌متر طول دارند و کمی روی پایه پایین می‌آیند. منافذ درشت و زاویه‌دار، پهن‌تر از ۱ میلی‌متر و به سمت پایه کشیده‌اند. ابتدا خاکستری مایل به سفید، سپس خاکستری تا قهوه‌ای خاکستری‌اند و با فشار به‌آرامی سبز مایل به آبی تا سبزفام می‌شوند.",
+      "stipe": "پایه ۴–۱۰ سانتی‌متر طول و ۰٫۸–۲٫۵ سانتی‌متر قطر دارد و استوانه‌ای یا گرزی است. بالای حلقه روشن با شبکهٔ خاکستری ظریف است و زیر آن سفیدفام تا زردفام و لزج. حلقه پوششی نازک، سفیدفام و لزج است که زود قهوه‌ای خاکستری می‌شود و اغلب فقط نواری چسبناک باقی می‌گذارد.",
+      "flesh": "گوشت سفیدفام است، با افزایش سن خاکستری‌فام و در پای پایه زردفام، و در برش به‌آرامی سبز مایل به آبی تا سبزفام می‌شود، بیشتر بالای لوله‌ها. بو ملایم تا کمی میوه‌ای و مزه ملایم است.",
+      "sporePrint": "اثر هاگ قهوه‌ای خاکی تا قهوه‌ای تنباکویی است. هاگ‌ها بیضوی باریک تا دوکی و صاف‌اند، حدود ۸–۱۴ × ۳–۵٫۵ میکرومتر.",
+      "habitat": "روی زمین فقط زیر درختان Larix می‌روید و با آن‌ها قارچ‌ریشه تشکیل می‌دهد، در جنگل‌های کوهستانی Larix، پارک‌ها و کشتزارهای جنگلی، اغلب در میان علف و بیشتر در خاک‌های آهکی، تکی یا گروهی. در اروپا بیشتر از ژوئیه تا اکتبر بار می‌دهد، گاهی از ژوئن و تا نوامبر، و اوج آن در اوت و سپتامبر است. هر جا Larix بروید گسترده است.",
+      "uses": "خوراکی اما با کیفیت پایین. پوست لزج کلاهک را ترجیحاً همان‌جا در جنگل بکنید و فقط قارچ‌های جوان و سفت را بچینید. گوشت آن هنگام پخت تیره می‌شود، بنابراین بیشتر برای مخلوط قارچ مناسب است.",
+      "confusion": "Suillus grevillei نیز زیر Larix می‌روید اما کلاهکی زرد روشن تا نارنجی و منافذ زرد دارد؛ خوراکی است. Suillus tridentinus هم زیر Larix می‌روید و کلاهکی قرمز نارنجی و منافذ نارنجی دارد؛ خوراکی است. Suillus luteus زیر کاج می‌روید و کلاهکی قهوه‌ای بلوطی، منافذ ریز زرد و حلقه‌ای بزرگ با ته‌رنگ بنفش دارد؛ خوراکی است. Suillus bovinus زیر کاج می‌روید، حلقه ندارد و منافذ درشت، مرکب و زرد زیتونی دارد؛ خوراکی است.",
+      "notes": "بهترین نشانه قارچ لوله‌دار لزجی زیر Larix است با کلاهک خاکستری روشن، منافذ درشت زاویه‌دار خاکستری، حلقهٔ لزج و گوشتی که به‌آرامی سبز می‌شود. پیش از پخت پوست کلاهک را بکنید.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Keskikokoinen, limainen tatti, joka kasvaa vain lehtikuusen kanssa. Sillä on harmaanvalkea tai harmaanruskea tai oliivinharmaa lakki, suuret kulmikkaat harmaat pillit ja vaalea jalka, jossa on limainen rengas. Se kasvaa maassa lehtikuusten alla, enimmäkseen loppukesästä syksyyn, ja on syötävä mutta laadultaan heikko.",
+      "cap": "Lakki on 4–12 cm leveä, harvoin jopa 13 cm, ensin puolipallomainen, sitten kupera ja lopulta laakea, usein matalasti ja leveästi kyhmyinen. Pinta on kosteana hyvin limainen ja kiiltävä, harmaanvalkea, kellanharmaa, oliivinharmaa tai harmaanruskea, usein tummempijuovainen, ja nuorten lakkien reunassa on valkoisia verhon jäänteitä. Limainen pintanahka irtoaa helposti.",
+      "hymenium": "Pillit ovat 0,8–1,4 cm pitkiä ja hieman jalalle laskeutuvia. Pillien suut ovat suuret ja kulmikkaat, yli 1 mm leveät ja jalkaa kohti venyneet. Ne ovat ensin valkeanharmaat, sitten harmaat tai harmaanruskeat, ja painettaessa ne muuttuvat hitaasti sinivihreiksi tai vihertäviksi.",
+      "stipe": "Jalka on 4–10 cm pitkä ja 0,8–2,5 cm paksu, lieriömäinen tai nuijamainen. Renkaan yläpuolella se on vaalea ja hienosti harmaaverkkoinen, alapuolella valkeahko tai kellertävä ja limainen. Rengas on ohut, valkeahko, limainen verho, joka muuttuu pian harmaanruskeaksi ja jättää usein vain tahmean vyöhykkeen.",
+      "flesh": "Malto on valkeahko, vanhana harmahtava ja jalan tyvessä kellertävä, ja leikattaessa se muuttuu hitaasti sinivihreäksi tai vihertäväksi, eniten pillien yläpuolelta. Haju on mieto tai hieman hedelmäinen, maku mieto.",
+      "sporePrint": "Itiöjauhe on savenruskea tai tupakanruskea. Itiöt ovat kapean ellipsoidisia tai sukkulamaisia ja sileitä, noin 8–14 × 3–5,5 µm.",
+      "habitat": "Harmotatti kasvaa maassa vain lehtikuusten alla niiden sienijuurikumppanina, vuoriston lehtikuusimetsissä, puistoissa ja istutuksissa, usein ruohikossa ja etenkin kalkkipitoisella maalla, yksittäin tai ryhminä. Euroopassa se tekee itiöemiä pääasiassa heinäkuusta lokakuuhun, poikkeuksellisesti jo kesäkuussa ja vielä marraskuussa, eniten elo- ja syyskuussa. Sitä tavataan kaikkialla, missä lehtikuusi kasvaa.",
+      "uses": "Syötävä mutta laadultaan heikko. Kuori limainen lakin pintanahka mieluiten jo metsässä ja kerää vain nuoria, kiinteitä itiöemiä. Malto tummuu kypsennettäessä, joten se sopii parhaiten sekasieniruokiin.",
+      "confusion": "Lehtikuusentatti (Suillus grevillei) kasvaa myös lehtikuusten alla, mutta sillä on kirkkaankeltainen tai oranssi lakki ja keltaiset pillit; se on syötävä. Suillus tridentinus kasvaa myös lehtikuusten alla, ja sillä on oranssinpunainen lakki ja oranssit pillit; se on syötävä. Voitatti (Suillus luteus) kasvaa männyn alla, ja sillä on kastanjanruskea lakki, pienet keltaiset pillit ja suuri, violetinsävyinen rengas; se on syötävä. Nummitatti (Suillus bovinus) kasvaa männyn alla, siltä puuttuu rengas ja sillä on suuret, yhdistyneet, oliivinkeltaiset pillit; se on syötävä.",
+      "notes": "Paras tuntomerkki on limainen tatti lehtikuusen alla: vaaleanharmaa lakki, suuret kulmikkaat harmaat pillit, limainen rengas ja hitaasti vihertyvä malto. Kuori lakin pintanahka ennen ruoanlaittoa.",
+      "names": [],
+      "sourceUrls": [
+        "https://fi.wikipedia.org/wiki/Harmotatti",
+        "https://api.gbif.org/v1/species/5239873/vernacularNames"
+      ],
+      "label": "harmotatti"
+    },
+    "fr": {
+      "description": "Un bolet visqueux de taille moyenne qui pousse uniquement avec les mélèzes, au chapeau blanc grisâtre à brun-gris ou gris olive, aux grands pores anguleux gris et au pied blanchâtre portant un anneau visqueux. Il pousse au sol sous les mélèzes, surtout de la fin de l'été à l'automne ; il est comestible mais de qualité médiocre.",
+      "cap": "Le chapeau mesure 4–12 cm, rarement jusqu'à 13 cm ; il est d'abord hémisphérique, puis convexe et enfin étalé, souvent avec un mamelon bas et large. La surface est très visqueuse et brillante par temps humide, blanc grisâtre, gris jaunâtre, gris olive ou brun-gris, souvent avec des fibrilles plus sombres, et les jeunes chapeaux portent des restes blancs de voile à la marge. La cuticule visqueuse se pèle facilement.",
+      "hymenium": "Les tubes mesurent 0,8–1,4 cm et sont légèrement décurrents. Les pores sont grands et anguleux, de plus de 1 mm, et étirés vers le pied. Ils sont d'abord gris blanchâtre, puis gris à brun-gris, et virent lentement au vert bleuâtre à verdâtre au toucher.",
+      "stipe": "Le pied mesure 4–10 cm de long et 0,8–2,5 cm d'épaisseur ; il est cylindrique ou en massue. Au-dessus de l'anneau il est pâle avec un fin réseau gris, en dessous blanchâtre à jaunâtre et visqueux. L'anneau est un voile mince, blanchâtre et visqueux qui devient vite brun-gris et ne laisse souvent qu'une zone collante.",
+      "flesh": "La chair est blanchâtre, grisâtre avec l'âge et jaunâtre à la base du pied ; à la coupe elle vire lentement au vert bleuâtre à verdâtre, surtout au-dessus des tubes. L'odeur est douce à légèrement fruitée, la saveur douce.",
+      "sporePrint": "La sporée est brun argile à brun tabac. Les spores sont étroitement ellipsoïdes à fusiformes et lisses, environ 8–14 × 3–5,5 µm.",
+      "habitat": "Il pousse au sol exclusivement sous les mélèzes, avec lesquels il forme des mycorhizes, dans les mélézins de montagne, les parcs et les plantations, souvent dans l'herbe et surtout sur sol calcaire, isolé ou en groupes. En Europe il fructifie surtout de juillet à octobre, parfois dès juin et jusqu'en novembre, avec un pic en août et septembre. Il est répandu partout où pousse le mélèze.",
+      "uses": "Comestible mais de qualité médiocre. Pelez la cuticule visqueuse du chapeau, de préférence déjà en forêt, et ne récoltez que des exemplaires jeunes et fermes. La chair noircit à la cuisson ; il convient surtout aux mélanges de champignons.",
+      "confusion": "Le bolet élégant (Suillus grevillei) pousse aussi sous les mélèzes mais a un chapeau jaune vif à orange et des pores jaunes ; il est comestible. Le bolet du Trentin (Suillus tridentinus) pousse également sous les mélèzes et a un chapeau rouge orangé et des pores orange ; il est comestible. Le bolet jaune (Suillus luteus) pousse sous les pins et a un chapeau brun châtain, de petits pores jaunes et un grand anneau teinté de violet ; il est comestible. Le Bolet des bouviers (Suillus bovinus) pousse sous les pins, n'a pas d'anneau et a de grands pores composés jaune olive ; il est comestible.",
+      "notes": "Le meilleur repère est un bolet visqueux sous mélèze au chapeau gris pâle, aux grands pores anguleux gris, à l'anneau visqueux et à la chair qui verdit lentement. Pelez la cuticule avant la cuisson.",
+      "names": [],
+      "sourceUrls": [
+        "https://inpn.mnhn.fr/",
+        "https://api.gbif.org/v1/species/5239873/vernacularNames"
+      ],
+      "label": "bolet gris des mélèzes"
+    },
+    "he": {
+      "description": "פטרייה צינורית רירית בגודל בינוני שגדלה רק עם לגש, עם כובע לבן-אפרפר עד חום-אפרפר או אפור-זיתי, נקבוביות גדולות, זוויתיות ואפורות, ורגל לבנבנה עם טבעת רירית. גדלה על הקרקע מתחת לעצי לגש, בעיקר מסוף הקיץ ועד הסתיו; אכילה אך באיכות נמוכה.",
+      "cap": "הכובע בקוטר 4–12 ס\"מ, לעיתים רחוקות עד 13 ס\"מ, בתחילה חצי-כדורי, אחר כך קמור ולבסוף שטוח, לעיתים קרובות עם גבנון נמוך ורחב. פני השטח ריריים ומבריקים מאוד במזג אוויר לח, לבנים-אפרפרים, אפורים-צהבהבים, אפורים-זיתיים או חומים-אפרפרים, לעיתים קרובות עם פסים כהים יותר, ובכובעים צעירים נראות בשוליים שאריות מעטה לבנות. העור הרירי מתקלף בקלות.",
+      "hymenium": "הצינוריות באורך 0.8–1.4 ס\"מ ויורדות מעט על הרגל. הנקבוביות גדולות וזוויתיות, רחבות מ-1 מ\"מ ומתארכות לכיוון הרגל. בתחילה הן אפורות-לבנבנות, אחר כך אפורות עד חומות-אפרפרות, ובלחיצה הן מוריקות לאט בגוון כחלחל.",
+      "stipe": "הרגל באורך 4–10 ס\"מ ובעובי 0.8–2.5 ס\"מ, גלילית או אלתית. מעל הטבעת היא בהירה עם רשת אפורה עדינה, ומתחתיה לבנבנה עד צהבהבה ורירית. הטבעת היא מעטה דק, לבנבן ורירי שהופך מהר לחום-אפרפר ולעיתים קרובות משאיר רק אזור דביק.",
+      "flesh": "הבשר לבנבן, אפרפר בזקנה וצהבהב בבסיס הרגל, ובחיתוך הוא מוריק לאט בגוון כחלחל, בעיקר מעל הצינוריות. הריח עדין עד פירותי קלות, והטעם עדין.",
+      "sporePrint": "אבקת הנבגים חומה בגוון חימר עד טבק. הנבגים אליפסואידיים צרים עד כישוריים וחלקים, כ-8–14 × 3–5.5 מיקרומטר.",
+      "habitat": "גדלה על הקרקע רק מתחת לעצי לגש, שעמם היא יוצרת מיקוריזה, ביערות לגש הרריים, בפארקים ובנטיעות, לעיתים קרובות בין עשב ובעיקר בקרקע גירנית, ביחידים או בקבוצות. באירופה היא מניבה בעיקר מיולי עד אוקטובר, לעיתים מיוני ועד נובמבר, ובשיא באוגוסט ובספטמבר. היא נפוצה בכל מקום שבו גדל לגש.",
+      "uses": "אכילה אך באיכות נמוכה. יש לקלף את עור הכובע הרירי, רצוי כבר ביער, ולאסוף רק פטריות צעירות ומוצקות. הבשר משחיר בבישול, ולכן היא מתאימה בעיקר לתערובות פטריות.",
+      "confusion": "Suillus grevillei גדלה גם היא מתחת ללגש, אך כובעה צהוב עז עד כתום והנקבוביות צהובות; אכילה. Suillus tridentinus גדלה אף היא מתחת ללגש, וכובעה אדום-כתום והנקבוביות כתומות; אכילה. Suillus luteus גדלה מתחת לאורנים, כובעה חום-ערמוני, הנקבוביות קטנות וצהובות והטבעת גדולה בגוון סגלגל; אכילה. Suillus bovinus גדלה מתחת לאורנים, אין לה טבעת והנקבוביות גדולות, מורכבות וצהובות-זיתיות; אכילה.",
+      "notes": "הסימן הטוב ביותר הוא פטרייה צינורית רירית מתחת ללגש, עם כובע אפור בהיר, נקבוביות גדולות, זוויתיות ואפורות, טבעת רירית ובשר שמוריק לאט. יש לקלף את עור הכובע לפני הבישול.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "मध्यम आकार का चिपचिपा, नलिकाओं वाला मशरूम जो केवल लार्च (Larix) के पेड़ों के साथ उगता है। इसकी टोपी धूसर-सफ़ेद से धूसर-भूरी या जैतूनी-धूसर होती है, छिद्र बड़े, कोणीय और धूसर होते हैं, और सफ़ेद-सा डंठल चिपचिपे छल्ले वाला होता है। यह लार्च के नीचे ज़मीन पर, ज़्यादातर गर्मियों के अंत से शरद ऋतु तक उगता है; खाने योग्य है, पर निम्न गुणवत्ता का।",
+      "cap": "टोपी 4–12 सेमी चौड़ी, कभी-कभी 13 सेमी तक होती है; पहले अर्धगोलाकार, फिर उत्तल और अंत में फैली हुई, अक्सर एक नीचे और चौड़े उभार के साथ। नम मौसम में सतह बहुत चिपचिपी और चमकदार होती है, धूसर-सफ़ेद, पीलापन लिए धूसर, जैतूनी-धूसर या धूसर-भूरी, अक्सर गहरी धारियों के साथ, और नई टोपियों के किनारे पर आवरण के सफ़ेद अवशेष रहते हैं। चिपचिपी त्वचा आसानी से उतर जाती है।",
+      "hymenium": "नलिकाएँ 0.8–1.4 सेमी लंबी होती हैं और डंठल पर थोड़ा नीचे उतरती हैं। छिद्र बड़े और कोणीय, 1 मिमी से चौड़े और डंठल की ओर खिंचे हुए होते हैं। पहले वे सफ़ेद-धूसर, फिर धूसर से धूसर-भूरे होते हैं, और दबाने पर धीरे-धीरे नीलापन लिए हरे या हरे-से हो जाते हैं।",
+      "stipe": "डंठल 4–10 सेमी लंबा और 0.8–2.5 सेमी मोटा, बेलनाकार या गदाकार होता है। छल्ले के ऊपर यह हल्के रंग का होता है जिस पर महीन धूसर जाल होता है, नीचे सफ़ेद-सा से पीला-सा और चिपचिपा। छल्ला पतला, सफ़ेद-सा, चिपचिपा आवरण है जो जल्दी धूसर-भूरा हो जाता है और अक्सर केवल एक चिपचिपी पट्टी छोड़ता है।",
+      "flesh": "गूदा सफ़ेद-सा, उम्र के साथ धूसर-सा और डंठल के आधार में पीला-सा होता है; काटने पर धीरे-धीरे नीलापन लिए हरा या हरा-सा हो जाता है, सबसे अधिक नलिकाओं के ऊपर। गंध हल्की से थोड़ी फल जैसी, स्वाद हल्का।",
+      "sporePrint": "बीजाणु छाप मिट्टी-भूरी से तंबाकू-भूरी होती है। बीजाणु संकरे दीर्घवृत्ताकार से तर्कुरूप और चिकने, लगभग 8–14 × 3–5.5 µm होते हैं।",
+      "habitat": "यह ज़मीन पर केवल लार्च के नीचे उगता है, जिसके साथ यह कवकमूल बनाता है, पहाड़ी लार्च वनों, उद्यानों और वृक्षारोपणों में, अक्सर घास में और मुख्यतः चूनेदार मिट्टी पर, अकेले या समूहों में। यूरोप में यह मुख्यतः जुलाई से अक्टूबर तक फलता है, कभी-कभी जून से नवंबर तक, और अगस्त-सितंबर में सबसे अधिक। जहाँ भी लार्च उगता है, यह वहाँ फैला हुआ है।",
+      "uses": "खाने योग्य, पर निम्न गुणवत्ता का। टोपी की चिपचिपी त्वचा, बेहतर हो कि जंगल में ही, उतार दें और केवल युवा, कड़े फलनकाय ही चुनें। पकाने पर गूदा गहरा हो जाता है, इसलिए यह मिले-जुले मशरूम व्यंजनों के लिए सबसे उपयुक्त है।",
+      "confusion": "Suillus grevillei भी लार्च के नीचे उगता है, पर उसकी टोपी चटक पीली से नारंगी और छिद्र पीले होते हैं; खाने योग्य है। Suillus tridentinus भी लार्च के नीचे उगता है और उसकी टोपी नारंगी-लाल और छिद्र नारंगी होते हैं; खाने योग्य है। Suillus luteus चीड़ के नीचे उगता है, उसकी टोपी शाहबलूती भूरी, छिद्र छोटे पीले और छल्ला बड़ा बैंगनी आभा वाला होता है; खाने योग्य है। Suillus bovinus चीड़ के नीचे उगता है, उसमें छल्ला नहीं होता और छिद्र बड़े, संयुक्त और जैतूनी-पीले होते हैं; खाने योग्य है।",
+      "notes": "सबसे अच्छी पहचान है लार्च के नीचे एक चिपचिपा नलिका-मशरूम, जिसकी टोपी हल्की धूसर, छिद्र बड़े कोणीय धूसर, छल्ला चिपचिपा और गूदा धीरे-धीरे हरा होता हो। पकाने से पहले टोपी की त्वचा उतार दें।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Srednje velika sluzava gljiva s cjevčicama koja raste samo uz ariš, sa sivobijelim do sivosmeđim ili maslinastosivim šeširom, velikim uglatim sivim porama i bjelkastim stručkom sa sluzavim vjenčićem. Raste na tlu pod arišima, uglavnom od kasnog ljeta do jeseni, i jestiva je, ali slabije kakvoće.",
+      "cap": "Šešir je širok 4–12 cm, rijetko do 13 cm, isprva polukuglast, zatim izbočen i naposljetku raširen, često s niskom, širokom grbom. Površina je po vlažnom vremenu vrlo sluzava i sjajna, sivobijela, žućkastosiva, maslinastosiva ili sivosmeđa, često s tamnijim prugama, a mladi šeširi na rubu imaju bijele ostatke ovoja. Sluzava kožica lako se guli.",
+      "hymenium": "Cjevčice su duge 0,8–1,4 cm i malo se spuštaju niz stručak. Pore su velike i uglate, šire od 1 mm, i izdužene prema stručku. Isprva su bjelkastosive, zatim sive do sivosmeđe, a na pritisnutim mjestima polako pozelene s plavkastim tonom.",
+      "stipe": "Stručak je dug 4–10 cm i debeo 0,8–2,5 cm, valjkast ili batinast. Iznad vjenčića je svijetao s finom sivom mrežicom, ispod bjelkast do žućkast i sluzav. Vjenčić je tanak, bjelkast, sluzav ovoj koji ubrzo posivi i posmeđi, a često ostane samo ljepljiva zona.",
+      "flesh": "Meso je bjelkasto, sa starošću sivkasto, a u dnu stručka žućkasto; na prerezu polako pozeleni s plavkastim tonom, najviše iznad cjevčica. Miris je blag do lagano voćni, okus blag.",
+      "sporePrint": "Otisak spora je glinasto do duhanski smeđ. Spore su usko elipsoidne do vretenaste i glatke, oko 8–14 × 3–5,5 µm.",
+      "habitat": "Raste na tlu samo pod arišima, s kojima tvori mikorizu, u planinskim arišovim šumama, parkovima i nasadima, često u travi i uglavnom na vapnenastim tlima, pojedinačno ili u skupinama. U Europi plodi uglavnom od srpnja do listopada, iznimno od lipnja i do studenoga, najviše u kolovozu i rujnu. Raširena je svuda gdje raste ariš.",
+      "uses": "Jestiva, ali slabije kakvoće. Sluzavu kožicu šešira oguliti, najbolje već u šumi, i brati samo mlada, čvrsta plodišta. Meso kuhanjem potamni, pa je najbolja u mješavinama gljiva.",
+      "confusion": "Suillus grevillei također raste pod arišima, ali ima jarko žut do narančast šešir i žute pore; jestiv je. Suillus tridentinus isto raste pod arišima i ima narančastocrven šešir i narančaste pore; jestiv je. Prstenasti sluzavac (Suillus luteus) raste pod borovima i ima kestenjastosmeđ šešir, sitne žute pore i velik vjenčić s ljubičastim odsjajem; jestiv je. Suillus bovinus raste pod borovima, nema vjenčić i ima velike, složene, maslinastožute pore; jestiv je.",
+      "notes": "Najbolji putokaz je sluzava gljiva s cjevčicama pod arišem sa svijetlo sivkastim šeširom, velikim uglatim sivim porama, sluzavim vjenčićem i mesom koje polako pozeleni. Prije pripreme oguliti kožicu šešira.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Közepes termetű, nyálkás tinóru, amely csak vörösfenyővel él együtt; kalapja szürkésfehér, szürkésbarna vagy olívszürke, pórusai nagyok, szögletesek és szürkék, fehéres tönkjén nyálkás gallér van. A talajon terem vörösfenyők alatt, főleg nyár végétől őszig; ehető, de gyenge minőségű.",
+      "cap": "A kalap 4–12 cm széles, ritkán 13 cm-ig, eleinte félgömb alakú, majd domború, végül kiterül, gyakran alacsony, széles púppal. Felszíne nedvesen nagyon nyálkás és fényes, szürkésfehér, sárgásszürke, olívszürke vagy szürkésbarna, gyakran sötétebb szálakkal, a fiatal kalapok szélén fehér burokmaradványok láthatók. A nyálkás kalapbőr könnyen lehúzható.",
+      "hymenium": "A csövek 0,8–1,4 cm hosszúak, kissé lefutók. A pórusok nagyok és szögletesek, 1 mm-nél szélesebbek, a tönk felé megnyúltak. Eleinte fehéresszürkék, majd szürkék vagy szürkésbarnák, nyomásra lassan kékeszöldre vagy zöldesre színeződnek.",
+      "stipe": "A tönk 4–10 cm hosszú és 0,8–2,5 cm vastag, hengeres vagy bunkós. A gallér fölött világos, finom szürke hálózattal, alatta fehéres vagy sárgás és nyálkás. A gallér vékony, fehéres, nyálkás burok, amely hamar szürkésbarnává válik, és gyakran csak ragacsos sávot hagy.",
+      "flesh": "A hús fehéres, idősen szürkés, a tönk tövében sárgás, vágásra lassan kékeszöldre vagy zöldesre színeződik, legjobban a csövek fölött. Szaga enyhe vagy kissé gyümölcsös, íze enyhe.",
+      "sporePrint": "A spórapor agyag- vagy dohánybarna. A spórák keskeny elliptikusak vagy orsó alakúak, simák, kb. 8–14 × 3–5,5 µm-esek.",
+      "habitat": "A szürke gyűrűstinóru a talajon terem, kizárólag vörösfenyők alatt, amelyekkel mikorrhizát képez, hegyvidéki vörösfenyvesekben, parkokban és telepítésekben, gyakran fűben és főleg meszes talajon, magányosan vagy csoportosan. Európában főleg júliustól októberig terem, kivételesen júniustól novemberig, legtöbbször augusztusban és szeptemberben. Mindenütt elterjedt, ahol vörösfenyő nő.",
+      "uses": "Ehető, de gyenge minőségű. A nyálkás kalapbőrt húzzuk le, lehetőleg már az erdőben, és csak fiatal, kemény terméstesteket gyűjtsünk. A hús főzéskor sötétedik, ezért leginkább vegyes gombaételekbe való.",
+      "confusion": "A sárga gyűrűstinóru (Suillus grevillei) szintén vörösfenyő alatt nő, de kalapja élénksárga vagy narancssárga, pórusai sárgák; ehető. A rozsdavörös fenyőtinóru (Suillus tridentinus) szintén vörösfenyő alatt nő, kalapja narancsvörös, pórusai narancssárgák; ehető. A barna gyűrűstinóru (Suillus luteus) erdeifenyő alatt nő, kalapja gesztenyebarna, pórusai aprók és sárgák, gallérja nagy, ibolyás árnyalatú; ehető. A tehéntinórunak (Suillus bovinus), amely erdeifenyő alatt nő, nincs gallérja, pórusai nagyok, összetettek, olívsárgák; ehető.",
+      "notes": "A legjobb ismertetőjel: nyálkás tinóru vörösfenyő alatt, világosszürke kalappal, nagy, szögletes, szürke pórusokkal, nyálkás gallérral és lassan zöldülő hússal. Elkészítés előtt húzzuk le a kalapbőrt.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Sz%C3%BCrke_gy%C5%B1r%C5%B1stin%C3%B3ru"
+      ],
+      "label": "szürke gyűrűstinóru"
+    },
+    "id": {
+      "description": "Jamur berpori yang berlendir dan berukuran sedang, yang hanya tumbuh bersama pohon larch (Larix), dengan tudung putih keabu-abuan hingga cokelat keabu-abuan atau abu-abu zaitun, pori besar bersudut berwarna abu-abu, dan tangkai keputihan dengan cincin berlendir. Tumbuh di tanah di bawah larch, terutama dari akhir musim panas hingga musim gugur; dapat dimakan tetapi bermutu rendah.",
+      "cap": "Tudung berdiameter 4–12 cm, jarang hingga 13 cm, mula-mula setengah bola, lalu cembung dan akhirnya mendatar, sering dengan tonjolan rendah dan lebar. Permukaannya sangat berlendir dan mengilap saat lembap, putih keabu-abuan, abu-abu kekuningan, abu-abu zaitun atau cokelat keabu-abuan, sering dengan guratan lebih gelap, dan tudung muda membawa sisa selubung putih di tepinya. Kulit tudung yang berlendir mudah dikelupas.",
+      "hymenium": "Tabung panjangnya 0,8–1,4 cm dan sedikit menurun pada tangkai. Pori besar dan bersudut, lebih lebar dari 1 mm, dan memanjang ke arah tangkai. Mula-mula putih keabu-abuan, lalu abu-abu hingga cokelat keabu-abuan, dan bila ditekan perlahan berubah hijau kebiruan hingga kehijauan.",
+      "stipe": "Tangkai panjangnya 4–10 cm dan tebalnya 0,8–2,5 cm, silindris atau berbentuk gada. Di atas cincin berwarna pucat dengan jala abu-abu halus, di bawahnya keputihan hingga kekuningan dan berlendir. Cincinnya berupa selubung tipis, keputihan dan berlendir yang segera menjadi cokelat keabu-abuan dan sering hanya meninggalkan zona lengket.",
+      "flesh": "Daging buahnya keputihan, keabu-abuan bila tua dan kekuningan di pangkal tangkai; bila dipotong perlahan menjadi hijau kebiruan hingga kehijauan, paling kuat di atas tabung. Baunya lembut hingga agak buah, rasanya lembut.",
+      "sporePrint": "Cetak spora berwarna cokelat tanah liat hingga cokelat tembakau. Sporanya elipsoid sempit hingga gelendong dan halus, sekitar 8–14 × 3–5,5 µm.",
+      "habitat": "Tumbuh di tanah hanya di bawah larch, yang menjadi mitra mikorizanya, di hutan larch pegunungan, taman dan perkebunan, sering di rerumputan dan terutama di tanah berkapur, soliter atau berkelompok. Di Eropa berbuah terutama dari Juli sampai Oktober, kadang sejak Juni hingga November, dengan puncak pada Agustus dan September. Tersebar luas di mana pun larch tumbuh.",
+      "uses": "Dapat dimakan tetapi bermutu rendah. Kelupas kulit tudung yang berlendir, sebaiknya sudah di hutan, dan kumpulkan hanya tubuh buah yang muda dan padat. Dagingnya menggelap saat dimasak, jadi paling cocok untuk campuran jamur.",
+      "confusion": "Suillus grevillei juga tumbuh di bawah larch, tetapi tudungnya kuning cerah hingga jingga dan porinya kuning; dapat dimakan. Suillus tridentinus juga tumbuh di bawah larch dan tudungnya merah jingga dengan pori jingga; dapat dimakan. Suillus luteus tumbuh di bawah pinus, tudungnya cokelat kastanye, porinya kecil kuning dan cincinnya besar bernuansa ungu; dapat dimakan. Suillus bovinus tumbuh di bawah pinus, tidak bercincin dan porinya besar, majemuk, kuning zaitun; dapat dimakan.",
+      "notes": "Petunjuk terbaik adalah jamur berpori berlendir di bawah larch dengan tudung abu-abu pucat, pori besar bersudut abu-abu, cincin berlendir, dan daging yang perlahan menghijau. Kelupas kulit tudung sebelum dimasak.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un boleto vischioso di taglia media che cresce solo con i larici, con cappello bianco grigiastro, bruno-grigio o grigio oliva, pori grandi, angolosi e grigi e gambo biancastro con un anello vischioso. Cresce a terra sotto i larici, soprattutto da fine estate all'autunno, ed è commestibile ma di scarso pregio.",
+      "cap": "Il cappello misura 4–12 cm, raramente fino a 13 cm; prima è emisferico, poi convesso e infine disteso, spesso con un umbone basso e largo. La superficie è molto vischiosa e lucida con l'umidità, bianco grigiastra, grigio giallastra, grigio oliva o bruno-grigia, spesso con fibrille più scure, e i cappelli giovani portano resti bianchi del velo al margine. La cuticola vischiosa si stacca facilmente.",
+      "hymenium": "I tubuli sono lunghi 0,8–1,4 cm e leggermente decorrenti. I pori sono grandi e angolosi, oltre 1 mm, e allungati verso il gambo. Prima sono grigio biancastri, poi grigi o bruno-grigi, e alla pressione virano lentamente al verde bluastro o verdastro.",
+      "stipe": "Il gambo è lungo 4–10 cm e spesso 0,8–2,5 cm, cilindrico o clavato. Sopra l'anello è chiaro con un fine reticolo grigio; sotto, biancastro o giallastro e vischioso. L'anello è un velo sottile, biancastro e vischioso che presto diventa bruno-grigio e spesso lascia solo una zona appiccicosa.",
+      "flesh": "La carne è biancastra, grigiastra con l'età e giallastra alla base del gambo, e al taglio vira lentamente al verde bluastro o verdastro, soprattutto sopra i tubuli. L'odore è mite o leggermente fruttato, il sapore mite.",
+      "sporePrint": "La sporata è bruno argilla o bruno tabacco. Le spore sono strettamente ellissoidi o fusiformi e lisce, circa 8–14 × 3–5,5 µm.",
+      "habitat": "Cresce a terra solo sotto i larici, con cui forma micorrize, nei lariceti di montagna, nei parchi e negli impianti, spesso nell'erba e soprattutto su suoli calcarei, isolato o a gruppi. In Europa fruttifica soprattutto da luglio a ottobre, talvolta da giugno e fino a novembre, con un picco in agosto e settembre. È diffuso ovunque cresca il larice.",
+      "uses": "Commestibile ma di scarso pregio. Togliere la cuticola vischiosa del cappello, meglio già nel bosco, e raccogliere solo esemplari giovani e sodi. La carne scurisce in cottura, quindi è adatto soprattutto ai misti di funghi.",
+      "confusion": "Suillus grevillei cresce anch'esso sotto i larici ma ha cappello giallo vivo o arancione e pori gialli; è commestibile. Suillus tridentinus cresce pure sotto i larici e ha cappello rosso arancio e pori arancioni; è commestibile. Il pinarolo (Suillus luteus) cresce sotto i pini e ha cappello bruno castano, pori gialli piccoli e un grande anello sfumato di viola; è commestibile. Suillus bovinus cresce sotto i pini, non ha anello e ha pori grandi, composti, giallo oliva; è commestibile.",
+      "notes": "L'indizio migliore è un boleto vischioso sotto larice con cappello grigio chiaro, pori grandi, angolosi e grigi, anello vischioso e carne che inverdisce lentamente. Togliere la cuticola prima della cottura.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "カラマツとだけ共生する中型のぬめりのあるイグチで、傘は灰白色から灰褐色またはオリーブ灰色、管孔は大きく角張った灰色、白っぽい柄にぬめりのあるつばがある。カラマツの下の地上に、主に晩夏から秋に発生する。食用になるが品質は低い。",
+      "cap": "傘は径4–12 cm、まれに13 cmに達し、はじめ半球形、のち饅頭形から平らに開き、しばしば低く幅広い突起がある。表面は湿ると強いぬめりと光沢があり、灰白色、黄灰色、オリーブ灰色または灰褐色で、しばしば暗色の筋があり、幼い傘の縁には白い被膜の名残がつく。ぬめりのある表皮は簡単にむける。",
+      "hymenium": "管孔は長さ0.8–1.4 cmで、柄にやや垂生する。孔口は大きく角張り、径1 mm以上で、柄に向かって放射状に伸びる。はじめ白っぽい灰色、のち灰色から灰褐色になり、押すとゆっくり青緑色から緑色を帯びる。",
+      "stipe": "柄は長さ4–10 cm、太さ0.8–2.5 cmで、円柱形またはこん棒形。つばより上は淡色で細かい灰色の網目があり、下は白っぽいから黄色っぽく、ぬめりがある。つばは薄く白っぽいぬめりのある被膜で、すぐに灰褐色になり、しばしば粘着性の帯だけが残る。",
+      "flesh": "肉は白っぽく、古くなると灰色を帯び、柄の基部では黄色っぽい。切るとゆっくり青緑色から緑色を帯び、とくに管孔の上で強い。においは温和からやや果実様、味は温和。",
+      "sporePrint": "胞子紋は粘土褐色からタバコ褐色。胞子は狭楕円形から紡錘形で平滑、約8–14 × 3–5.5 µm。",
+      "habitat": "カラマツの下の地上にだけ発生し、カラマツと外生菌根をつくる。山地のカラマツ林、公園、植林地に見られ、しばしば草地に、とくに石灰質の土壌に単生または群生する。ヨーロッパでは主に7月から10月に発生し、ときに6月から11月まで見られ、8月と9月が最盛期。カラマツが生える所なら広く分布する。",
+      "uses": "食用になるが品質は低い。ぬめりのある傘の表皮はできれば森の中でむき、若くて締まった子実体だけを採る。加熱すると肉が黒ずむので、雑きのこ料理に向く。",
+      "confusion": "ハナイグチ（Suillus grevillei）も同じくカラマツの下に生えるが、傘は鮮やかな黄色から橙色で管孔は黄色。食用。Suillus tridentinus もカラマツの下に生え、傘は橙赤色で管孔は橙色。食用。ヌメリイグチ（Suillus luteus）はマツの下に生え、傘は栗褐色、管孔は小さく黄色、つばは大きく紫色を帯びる。食用。アミタケ（Suillus bovinus）はマツの下に生え、つばがなく、管孔は大きく複合したオリーブ黄色。食用。",
+      "notes": "最もよい目印は、カラマツの下に生えるぬめりのあるイグチで、淡い灰色の傘、大きく角張った灰色の管孔、ぬめりのあるつば、ゆっくり緑色を帯びる肉をもつこと。調理の前に傘の表皮をむく。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ko": {
+      "description": "낙엽송과만 공생하는 중간 크기의 끈적한 그물버섯류로, 갓은 회백색에서 회갈색 또는 올리브회색이고, 구멍은 크고 각지며 회색이며, 흰빛 자루에 끈적한 턱받이가 있다. 낙엽송 아래 땅에서 주로 늦여름부터 가을까지 나며, 식용이지만 품질이 낮다.",
+      "cap": "갓은 지름 4–12 cm, 드물게 13 cm까지이며, 처음에는 반구형이다가 볼록해지고 마침내 편평해지며, 흔히 낮고 넓은 돌기가 있다. 표면은 습할 때 매우 끈적하고 광택이 나며, 회백색, 황회색, 올리브회색 또는 회갈색이고, 흔히 더 짙은 줄무늬가 있으며, 어린 갓의 가장자리에는 흰 외피 잔존물이 붙는다. 끈적한 갓 껍질은 쉽게 벗겨진다.",
+      "hymenium": "관공은 길이 0.8–1.4 cm이며 자루에 약간 내려붙는다. 구멍은 크고 각지며 지름 1 mm 이상이고 자루 쪽으로 길게 늘어난다. 처음에는 흰빛 회색이다가 회색에서 회갈색이 되며, 누르면 천천히 청록색에서 녹색빛으로 변한다.",
+      "stipe": "자루는 길이 4–10 cm, 굵기 0.8–2.5 cm이며 원통형 또는 곤봉형이다. 턱받이 위쪽은 연한 색에 가는 회색 그물무늬가 있고, 아래쪽은 흰빛에서 노란빛이며 끈적하다. 턱받이는 얇고 흰빛의 끈적한 막으로, 곧 회갈색이 되며 흔히 끈끈한 띠만 남는다.",
+      "flesh": "살은 흰빛이고, 늙으면 회색빛, 자루 밑동에서는 노란빛이며, 자르면 천천히 청록색에서 녹색빛으로 변하는데 관공 위쪽에서 가장 뚜렷하다. 냄새는 순하거나 약간 과일 향이 나고 맛은 순하다.",
+      "sporePrint": "포자문은 점토갈색에서 담배갈색이다. 포자는 좁은 타원형에서 방추형이며 매끈하고, 약 8–14 × 3–5.5 µm이다.",
+      "habitat": "낙엽송 아래 땅에서만 나며 낙엽송과 외생균근을 형성한다. 산지의 낙엽송 숲, 공원과 조림지에서, 흔히 풀밭에, 특히 석회질 토양에 홀로 또는 무리 지어 난다. 유럽에서는 주로 7월부터 10월까지 나고, 때로 6월부터 11월까지 보이며, 8월과 9월에 가장 많다. 낙엽송이 자라는 곳이면 널리 분포한다.",
+      "uses": "식용이지만 품질이 낮다. 끈적한 갓 껍질은 가능하면 숲에서 바로 벗기고, 어리고 단단한 자실체만 채취한다. 익히면 살이 검게 변하므로 여러 버섯을 섞은 요리에 가장 알맞다.",
+      "confusion": "Suillus grevillei 역시 낙엽송 아래에 나지만 갓이 선명한 노란색에서 주황색이고 구멍이 노랗다. 식용이다. Suillus tridentinus도 낙엽송 아래에 나며 갓이 주황빛 빨간색이고 구멍이 주황색이다. 식용이다. 비단그물버섯(Suillus luteus)은 소나무 아래에 나며 갓이 밤갈색이고 구멍이 작고 노라며 턱받이가 크고 보랏빛을 띤다. 식용이다. 황소비단그물버섯(Suillus bovinus)은 소나무 아래에 나며 턱받이가 없고 구멍이 크고 복합적이며 올리브노란색이다. 식용이다.",
+      "notes": "가장 좋은 단서는 낙엽송 아래에 나는 끈적한 그물버섯류로, 갓이 연한 회색이고 구멍이 크고 각진 회색이며, 턱받이가 끈적하고 살이 천천히 녹색빛으로 변하는 것이다. 조리 전에 갓 껍질을 벗긴다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Vidutinio dydžio gleivėtas baravykinis grybas, augantis tik su maumedžiais, su pilkšvai baltomis iki pilkšvai rudų ar alyvuogių pilkumo kepurėlėmis, didelėmis, kampuotomis pilkomis poromis ir balsvu kotu su gleivėtu žiedu. Auga ant žemės po maumedžiais, daugiausia nuo vasaros pabaigos iki rudens; valgomas, bet menkos vertės.",
+      "cap": "Kepurėlė 4–12 cm skersmens, retai iki 13 cm, iš pradžių pusrutulio formos, vėliau išgaubta ir galiausiai plokščia, dažnai su žemu, plačiu gumburu. Paviršius drėgnu oru labai gleivėtas ir blizgus, pilkšvai baltas, gelsvai pilkas, alyvuogių pilkumo ar pilkšvai rudas, dažnai su tamsesniais dryžiais, o jaunų kepurėlių pakraštyje būna baltų šydo liekanų. Gleivėta odelė lengvai nusilupa.",
+      "hymenium": "Vamzdeliai 0,8–1,4 cm ilgio, šiek tiek nubėgantys kotu. Poros didelės ir kampuotos, platesnės nei 1 mm, ištįsusios koto link. Iš pradžių jos balsvai pilkos, vėliau pilkos iki pilkšvai rudų, o paspaustos lėtai pažaliuoja melsvu atspalviu.",
+      "stipe": "Kotas 4–10 cm ilgio ir 0,8–2,5 cm storio, cilindriškas arba buožiškas. Virš žiedo jis šviesus, su smulkiu pilku tinkleliu, žemiau – balsvas iki gelsvo ir gleivėtas. Žiedas – plonas, balsvas, gleivėtas šydas, kuris greitai tampa pilkšvai rudas ir dažnai lieka tik lipni juosta.",
+      "flesh": "Trama balsva, senstant pilkšva, koto apačioje gelsva, perpjauta lėtai pažaliuoja melsvu atspalviu, labiausiai virš vamzdelių. Kvapas švelnus ar silpnai vaisių, skonis švelnus.",
+      "sporePrint": "Sporų milteliai molio rudumo iki tabako rudumo. Sporos siaurai elipsoidinės iki verpstiškų ir lygios, maždaug 8–14 × 3–5,5 µm.",
+      "habitat": "Pilkasis kazlėkas auga ant žemės tik po maumedžiais, su kuriais sudaro mikorizę, kalnų maumedynuose, parkuose ir želdiniuose, dažnai žolėje ir daugiausia kalkingame dirvožemyje, pavieniui ar grupėmis. Europoje vaisiakūnius augina daugiausia nuo liepos iki spalio, kartais nuo birželio ir iki lapkričio, daugiausia rugpjūtį ir rugsėjį. Paplitęs visur, kur auga maumedžiai.",
+      "uses": "Valgomas, bet menkos vertės. Gleivėtą kepurėlės odelę nulupkite, geriausia dar miške, ir rinkite tik jaunus, tvirtus vaisiakūnius. Verdant trama patamsėja, todėl labiausiai tinka grybų mišiniams.",
+      "confusion": "Grakštusis kazlėkas (Suillus grevillei) taip pat auga po maumedžiais, bet jo kepurėlė ryškiai geltona iki oranžinės, o poros geltonos; valgomas. Suillus tridentinus irgi auga po maumedžiais, jo kepurėlė oranžiškai raudona, poros oranžinės; valgomas. Tikrasis kazlėkas (Suillus luteus) auga po pušimis, jo kepurėlė kaštoninės rudos spalvos, poros smulkios, geltonos, o žiedas didelis, violetinio atspalvio; valgomas. Tamprusis kazlėkas (Suillus bovinus) auga po pušimis, žiedo neturi, o jo poros didelės, sudėtinės, alyvuogių geltonumo; valgomas.",
+      "notes": "Geriausias požymis – gleivėtas baravykinis grybas po maumedžiu su šviesiai pilka kepurėle, didelėmis kampuotomis pilkomis poromis, gleivėtu žiedu ir lėtai žaliuojančia trama. Prieš ruošdami nulupkite kepurėlės odelę.",
+      "names": [],
+      "sourceUrls": [
+        "https://lt.wikipedia.org/wiki/Pilkasis_kazl%C4%97kas"
+      ],
+      "label": "pilkasis kazlėkas"
+    },
+    "lv": {
+      "description": "Vidēji liela, gļotaina beka, kas aug tikai kopā ar lapeglēm; tai ir pelēcīgi balta līdz pelēcīgi brūna vai olīvpelēka cepurīte, lielas, stūrainas, pelēkas poras un bālgans kātiņš ar gļotainu gredzenu. Aug uz zemes zem lapeglēm, galvenokārt no vasaras beigām līdz rudenim; ēdama, bet zemas kvalitātes.",
+      "cap": "Cepurīte ir 4–12 cm plata, reti līdz 13 cm, sākumā puslodveida, vēlāk izliekta un beigās plakana, bieži ar zemu, platu pauguru. Virsma mitrā laikā ir ļoti gļotaina un spīdīga, pelēcīgi balta, dzeltenīgi pelēka, olīvpelēka vai pelēcīgi brūna, bieži ar tumšākām svītrām, un jaunām cepurītēm malā ir baltas plīvura atliekas. Gļotainā miziņa viegli nolobās.",
+      "hymenium": "Stobriņi ir 0,8–1,4 cm gari un nedaudz notek gar kātiņu. Poras ir lielas un stūrainas, platākas par 1 mm, un izstieptas kātiņa virzienā. Sākumā tās ir bālgani pelēkas, vēlāk pelēkas līdz pelēcīgi brūnas, un, tās piespiežot, lēni kļūst zilganzaļas līdz zaļganas.",
+      "stipe": "Kātiņš ir 4–10 cm garš un 0,8–2,5 cm resns, cilindrisks vai vālesveida. Virs gredzena tas ir gaišs ar smalku pelēku tīkliņu, zem tā bālgans līdz dzeltenīgs un gļotains. Gredzens ir plāns, bālgans, gļotains plīvurs, kas drīz kļūst pelēcīgi brūns un bieži atstāj tikai lipīgu joslu.",
+      "flesh": "Mīkstums ir bālgans, vecumā pelēcīgs, kātiņa pamatnē dzeltenīgs; griezumā tas lēni kļūst zilganzaļš līdz zaļgans, visvairāk virs stobriņiem. Smarža maiga līdz viegli augļaina, garša maiga.",
+      "sporePrint": "Sporu pulveris ir māla brūns līdz tabakas brūns. Sporas ir šauri elipsoīdas līdz vārpstveida un gludas, apmēram 8–14 × 3–5,5 µm.",
+      "habitat": "Lipīgā sviestbeka aug uz zemes tikai zem lapeglēm, ar kurām veido mikorizu, kalnu lapegļu mežos, parkos un stādījumos, bieži zālē un galvenokārt kaļķainās augsnēs, pa vienai vai grupās. Eiropā augļķermeņus veido galvenokārt no jūlija līdz oktobrim, dažkārt no jūnija un līdz novembrim, visvairāk augustā un septembrī. Tā ir izplatīta visur, kur aug lapegle.",
+      "uses": "Ēdama, bet zemas kvalitātes. Gļotaino cepurītes miziņu nolobiet, vislabāk jau mežā, un vāciet tikai jaunus, stingrus augļķermeņus. Gatavojot mīkstums satumst, tāpēc tā vislabāk der sēņu maisījumiem.",
+      "confusion": "Zeltainā sviestbeka (Suillus grevillei) arī aug zem lapeglēm, bet tai ir spilgti dzeltena līdz oranža cepurīte un dzeltenas poras; ēdama. Suillus tridentinus arī aug zem lapeglēm, tai ir oranžsarkana cepurīte un oranžas poras; ēdama. Parastā sviestbeka (Suillus luteus) aug zem priedēm, tai ir kastaņbrūna cepurīte, sīkas dzeltenas poras un liels, violeta toņa gredzens; ēdama. Govju sviestbeka (Suillus bovinus) aug zem priedēm, tai nav gredzena un ir lielas, saliktas, olīvdzeltenas poras; ēdama.",
+      "notes": "Labākā pazīme ir gļotaina beka zem lapegles ar gaiši pelēku cepurīti, lielām stūrainām pelēkām porām, gļotainu gredzenu un mīkstumu, kas lēni kļūst zaļgans. Pirms gatavošanas nolobiet cepurītes miziņu.",
+      "names": [],
+      "sourceUrls": [
+        "https://lv.wikipedia.org/wiki/Lip%C4%ABg%C4%81_sviestbeka"
+      ],
+      "label": "lipīgā sviestbeka"
+    },
+    "nl": {
+      "description": "Een middelgrote, slijmerige boleet die alleen bij lariks groeit, met een grijswitte tot grijsbruine of olijfgrijze hoed, grote hoekige grijze poriën en een witachtige steel met een slijmerige ring. Hij groeit op de grond onder lariks, meestal van de nazomer tot in de herfst, en is eetbaar maar van matige kwaliteit.",
+      "cap": "De hoed is 4–12 cm breed, zelden tot 13 cm, eerst halfbolvormig, dan gewelfd en ten slotte vlak, vaak met een lage, brede bult. Het oppervlak is bij vochtig weer zeer slijmerig en glanzend, grijswit, geelgrijs, olijfgrijs of grijsbruin, vaak met donkerdere strepen, en jonge hoeden dragen aan de rand witte velumresten. De slijmerige hoedhuid is gemakkelijk af te trekken.",
+      "hymenium": "De buisjes zijn 0,8–1,4 cm lang en lopen iets af langs de steel. De poriën zijn groot en hoekig, breder dan 1 mm, en naar de steel toe uitgerekt. Ze zijn eerst witachtig grijs, dan grijs tot grijsbruin en verkleuren bij aanraking langzaam blauwgroen tot groenig.",
+      "stipe": "De steel is 4–10 cm lang en 0,8–2,5 cm dik, cilindrisch of knotsvormig. Boven de ring is hij licht met een fijn grijs netwerk, eronder witachtig tot geelachtig en slijmerig. De ring is een dun, witachtig, slijmerig velum dat al snel grijsbruin wordt en vaak alleen een kleverige zone achterlaat.",
+      "flesh": "Het vlees is witachtig, met de leeftijd grijzig en in de steelvoet geelachtig, en verkleurt bij doorsnijden langzaam blauwgroen tot groenig, het sterkst boven de buisjes. De geur is mild tot licht fruitig, de smaak mild.",
+      "sporePrint": "De sporenprint is kleibruin tot tabaksbruin. De sporen zijn smal ellipsvormig tot spoelvormig en glad, ongeveer 8–14 × 3–5,5 µm.",
+      "habitat": "Hij groeit op de grond uitsluitend onder lariks, waarmee hij mycorrhiza vormt, in larikswouden in de bergen, parken en aanplantingen, vaak in gras en vooral op kalkrijke bodem, alleen of in groepen. In Europa vormt hij vooral vruchtlichamen van juli tot oktober, soms vanaf juni en tot in november, het meest in augustus en september. Hij komt overal voor waar lariks groeit.",
+      "uses": "Eetbaar maar van matige kwaliteit. Trek de slijmerige hoedhuid af, het liefst al in het bos, en verzamel alleen jonge, stevige exemplaren. Het vlees wordt bij het koken donker, dus hij past het best in gemengde paddenstoelengerechten.",
+      "confusion": "De gele ringboleet (Suillus grevillei) groeit ook onder lariks, maar heeft een felgele tot oranje hoed en gele poriën; hij is eetbaar. De roestrode ringboleet (Suillus tridentinus) groeit eveneens onder lariks en heeft een oranjerode hoed en oranje poriën; hij is eetbaar. De Bruine ringboleet (Suillus luteus) groeit onder den en heeft een kastanjebruine hoed, kleine gele poriën en een grote, paars getinte ring; hij is eetbaar. De koeienboleet (Suillus bovinus) groeit onder den, heeft geen ring en heeft grote, samengestelde, olijfgele poriën; hij is eetbaar.",
+      "notes": "Het beste kenmerk is een slijmerige boleet onder lariks met een lichtgrijze hoed, grote hoekige grijze poriën, een slijmerige ring en vlees dat langzaam groen wordt. Trek voor het bereiden de hoedhuid af.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239873/vernacularNames"
+      ],
+      "label": "Grauwe ringboleet"
+    },
+    "no": {
+      "description": "En middels stor, slimete rørsopp som bare vokser med lerk, med gråhvit til gråbrun eller olivengrå hatt, store kantete grå porer og hvitaktig stilk med en slimete ring. Den vokser på bakken under lerk, mest fra sensommeren til høsten, og er spiselig, men av lav kvalitet.",
+      "cap": "Hatten er 4–12 cm bred, sjelden opptil 13 cm, først halvkuleformet, så hvelvet og til slutt utbredt, ofte med en lav, bred pukkel. Overflaten er i fuktig vær svært slimete og blank, gråhvit, gulgrå, olivengrå eller gråbrun, ofte med mørkere striper, og unge hatter har hvite slørrester i kanten. Den slimete hattehuden er lett å trekke av.",
+      "hymenium": "Rørene er 0,8–1,4 cm lange og løper litt ned på stilken. Porene er store og kantete, over 1 mm brede og strukket ut mot stilken. De er først hvitgrå, så grå til gråbrune og blir langsomt blågrønne til grønnlige ved trykk.",
+      "stipe": "Stilken er 4–10 cm lang og 0,8–2,5 cm tykk, sylindrisk eller kølleformet. Over ringen er den lys med et fint grått nett, under ringen hvitaktig til gulaktig og slimete. Ringen er et tynt, hvitaktig, slimete slør som snart blir gråbrunt og ofte bare etterlater en klebrig sone.",
+      "flesh": "Kjøttet er hvitaktig, med alderen gråaktig og gulaktig i stilkbasen, og blir i snitt langsomt blågrønt til grønnlig, mest over rørene. Lukten er mild til svakt fruktig, smaken mild.",
+      "sporePrint": "Sporepulveret er leirbrunt til tobakksbrunt. Sporene er smalt ellipsoide til spoleformede og glatte, omtrent 8–14 × 3–5,5 µm.",
+      "habitat": "Den vokser på bakken bare under lerk som dens mykorrhizapartner, i lerkeskoger i fjellet, parker og plantefelt, ofte i gress og mest på kalkrik jord, enkeltvis eller i grupper. I Europa danner den fruktlegemer mest fra juli til oktober, unntaksvis fra juni og inn i november, flest i august og september. Den er utbredt overalt der lerk vokser.",
+      "uses": "Spiselig, men av lav kvalitet. Trekk av den slimete hattehuden, helst allerede i skogen, og plukk bare unge, faste fruktlegemer. Kjøttet mørkner ved tilberedning, så den passer best i blandede soppretter.",
+      "confusion": "Lerkesopp (Suillus grevillei) vokser også under lerk, men har en klart gul til oransje hatt og gule porer; den er spiselig. Suillus tridentinus vokser også under lerk og har en oransjerød hatt og oransje porer; den er spiselig. Smørsopp (Suillus luteus) vokser under furu og har en kastanjebrun hatt, små gule porer og en stor, fiolett tonet ring; den er spiselig. Seig kusopp (Suillus bovinus) vokser under furu, har ingen ring og har store, sammensatte, olivengule porer; den er spiselig.",
+      "notes": "Det beste kjennetegnet er en slimete rørsopp under lerk med lysegrå hatt, store kantete grå porer, en slimete ring og kjøtt som langsomt blir grønnlig. Trekk av hattehuden før tilberedning.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239873/vernacularNames"
+      ],
+      "label": "grå lerkesopp"
+    },
+    "pl": {
+      "description": "Średniej wielkości śluzowaty grzyb rurkowy, który rośnie tylko z modrzewiami, o szarobiałym do szarobrązowego lub oliwkowoszarego kapeluszu, dużych, kanciastych, szarych porach i białawym trzonie ze śluzowatym pierścieniem. Rośnie na ziemi pod modrzewiami, głównie od późnego lata do jesieni; jest jadalny, ale mało wartościowy.",
+      "cap": "Kapelusz ma 4–12 cm średnicy, rzadko do 13 cm, początkowo półkulisty, potem wypukły, w końcu płaski, często z niskim, szerokim garbem. Powierzchnia jest w wilgoci bardzo śluzowata i błyszcząca, szarobiała, żółtawoszara, oliwkowoszara lub szarobrązowa, często z ciemniejszymi smugami, a młode kapelusze mają na brzegu białe resztki osłony. Śluzowata skórka łatwo się ściąga.",
+      "hymenium": "Rurki mają 0,8–1,4 cm długości i lekko zbiegają na trzon. Pory są duże i kanciaste, szersze niż 1 mm, wydłużone w stronę trzonu. Początkowo są białawoszare, potem szare do szarobrązowych, a w miejscach uciśnięcia powoli zielenieją z niebieskawym odcieniem.",
+      "stipe": "Trzon ma 4–10 cm długości i 0,8–2,5 cm grubości, jest walcowaty lub maczugowaty. Nad pierścieniem jest jasny z delikatną szarą siateczką, poniżej białawy do żółtawego i śluzowaty. Pierścień to cienka, biaława, śluzowata osłona, która szybko szarobrązowieje i często zostaje z niej tylko lepka strefa.",
+      "flesh": "Miąższ jest białawy, z wiekiem szarawy, a u podstawy trzonu żółtawy; po przekrojeniu powoli zielenieje z niebieskawym odcieniem, najbardziej nad rurkami. Zapach łagodny do lekko owocowego, smak łagodny.",
+      "sporePrint": "Wysyp zarodników jest gliniasto- do tytoniowobrązowego. Zarodniki są wąsko elipsoidalne do wrzecionowatych, gładkie, około 8–14 × 3–5,5 µm.",
+      "habitat": "Rośnie na ziemi wyłącznie pod modrzewiami, z którymi tworzy mikoryzę, w górskich lasach modrzewiowych, parkach i nasadzeniach, często w trawie i głównie na glebach wapiennych, pojedynczo lub w grupach. W Europie owocuje głównie od lipca do października, wyjątkowo od czerwca i do listopada, najobficiej w sierpniu i wrześniu. Jest szeroko rozprzestrzeniony wszędzie tam, gdzie rośnie modrzew.",
+      "uses": "Jadalny, ale mało wartościowy. Śluzowatą skórkę kapelusza należy ściągnąć, najlepiej już w lesie, i zbierać tylko młode, jędrne owocniki. Miąższ ciemnieje podczas gotowania, dlatego najlepiej nadaje się do mieszanek grzybów.",
+      "confusion": "Maślak żółty (Suillus grevillei) też rośnie pod modrzewiami, ale ma jaskrawożółty do pomarańczowego kapelusz i żółte pory; jest jadalny. Maślak trydencki (Suillus tridentinus) również rośnie pod modrzewiami i ma pomarańczowoczerwony kapelusz i pomarańczowe pory; jest jadalny. Maślak zwyczajny (Suillus luteus) rośnie pod sosnami i ma kasztanowobrązowy kapelusz, drobne żółte pory i duży pierścień z fioletowym odcieniem; jest jadalny. Maślak sitarz (Suillus bovinus) rośnie pod sosnami, nie ma pierścienia i ma duże, złożone, oliwkowożółte pory; jest jadalny.",
+      "notes": "Najlepszą wskazówką jest śluzowaty grzyb rurkowy pod modrzewiem z jasnoszarawym kapeluszem, dużymi kanciastymi szarymi porami, śluzowatym pierścieniem i miąższem, który powoli zielenieje. Przed przyrządzeniem ściągnij skórkę z kapelusza.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Ma%C5%9Blak_lepki"
+      ],
+      "label": "maślak lepki"
+    },
+    "pt": {
+      "description": "Um boleto viscoso de tamanho médio que cresce apenas com lariços, com chapéu branco-acinzentado a castanho-acinzentado ou cinzento-azeitona, poros grandes, angulosos e cinzentos, e pé esbranquiçado com um anel viscoso. Cresce no solo sob lariços, sobretudo do fim do verão ao outono, e é comestível mas de baixa qualidade.",
+      "cap": "O chapéu mede 4–12 cm, raramente até 13 cm; primeiro é hemisférico, depois convexo e por fim aplanado, muitas vezes com uma umbonação baixa e larga. A superfície é muito viscosa e brilhante com humidade, branco-acinzentada, cinzento-amarelada, cinzento-azeitona ou castanho-acinzentada, muitas vezes com fibrilas mais escuras, e os chapéus jovens têm restos brancos de véu na margem. A cutícula viscosa descola-se facilmente.",
+      "hymenium": "Os tubos medem 0,8–1,4 cm e são ligeiramente decorrentes. Os poros são grandes e angulosos, com mais de 1 mm, e alongados em direção ao pé. Primeiro são cinzento-esbranquiçados, depois cinzentos a castanho-acinzentados, e ao serem pressionados ficam lentamente verde-azulados a esverdeados.",
+      "stipe": "O pé mede 4–10 cm de comprimento e 0,8–2,5 cm de espessura, cilíndrico ou em forma de clava. Acima do anel é claro com um fino retículo cinzento; abaixo, esbranquiçado a amarelado e viscoso. O anel é um véu fino, esbranquiçado e viscoso que depressa fica castanho-acinzentado e muitas vezes deixa apenas uma zona pegajosa.",
+      "flesh": "A carne é esbranquiçada, acinzentada com a idade e amarelada na base do pé, e ao corte fica lentamente verde-azulada a esverdeada, sobretudo acima dos tubos. O cheiro é suave a ligeiramente frutado e o sabor suave.",
+      "sporePrint": "A esporada é castanho-argila a castanho-tabaco. Os esporos são estreitamente elipsoides a fusiformes e lisos, com cerca de 8–14 × 3–5,5 µm.",
+      "habitat": "Cresce no solo apenas sob lariços, com os quais forma micorrizas, em lariçais de montanha, parques e plantações, muitas vezes na erva e sobretudo em solos calcários, isolado ou em grupos. Na Europa frutifica sobretudo de julho a outubro, por vezes desde junho e até novembro, com um máximo em agosto e setembro. Está difundido onde quer que cresça o lariço.",
+      "uses": "Comestível mas de baixa qualidade. Retire a cutícula viscosa do chapéu, de preferência ainda na floresta, e apanhe só exemplares jovens e firmes. A carne escurece ao cozinhar, por isso é melhor em misturas de cogumelos.",
+      "confusion": "Suillus grevillei também cresce sob lariços, mas tem chapéu amarelo-vivo a laranja e poros amarelos; é comestível. Suillus tridentinus cresce igualmente sob lariços e tem chapéu vermelho-alaranjado e poros laranja; é comestível. Suillus luteus cresce sob pinheiros e tem chapéu castanho-escuro, poros amarelos pequenos e um anel grande com tom violáceo; é comestível. Suillus bovinus cresce sob pinheiros, não tem anel e tem poros grandes, compostos e amarelo-azeitona; é comestível.",
+      "notes": "A melhor pista é um boleto viscoso sob lariço com chapéu cinzento-claro, poros grandes, angulosos e cinzentos, anel viscoso e carne que esverdeia lentamente. Retire a cutícula antes de cozinhar.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă cu tuburi, vâscoasă, de mărime mijlocie, care crește numai cu larice, cu pălărie alb-cenușie până la brun-cenușie sau cenușiu-măslinie, pori mari, colțuroși și cenușii și picior albicios cu un inel vâscos. Crește pe sol sub larice, mai ales de la sfârșitul verii până toamna, și este comestibilă, dar de calitate slabă.",
+      "cap": "Pălăria are 4–12 cm, rar până la 13 cm; la început este semisferică, apoi convexă și în cele din urmă întinsă, adesea cu un umbo jos și lat. Suprafața este pe vreme umedă foarte vâscoasă și lucioasă, alb-cenușie, cenușiu-gălbuie, cenușiu-măslinie sau brun-cenușie, adesea cu fibrile mai închise, iar pălăriile tinere au pe margine resturi albe de văl. Cuticula vâscoasă se jupoaie ușor.",
+      "hymenium": "Tuburile au 0,8–1,4 cm și sunt ușor decurente. Porii sunt mari și colțuroși, de peste 1 mm, și alungiți spre picior. La început sunt alb-cenușii, apoi cenușii până la brun-cenușii, iar la apăsare devin încet verde-albăstrui până la verzui.",
+      "stipe": "Piciorul are 4–10 cm lungime și 0,8–2,5 cm grosime, este cilindric sau măciucat. Deasupra inelului este deschis la culoare, cu o rețea cenușie fină; dedesubt este albicios până la gălbui și vâscos. Inelul este un văl subțire, albicios și vâscos, care devine curând brun-cenușiu și adesea lasă doar o zonă lipicioasă.",
+      "flesh": "Carnea este albicioasă, cenușie la bătrânețe și gălbuie la baza piciorului; în secțiune devine încet verde-albăstruie până la verzuie, mai ales deasupra tuburilor. Mirosul este plăcut până la ușor fructat, gustul blând.",
+      "sporePrint": "Sporeea este brun ca argila până la brun ca tutunul. Sporii sunt îngust elipsoidali până la fusiformi și netezi, de circa 8–14 × 3–5,5 µm.",
+      "habitat": "Crește pe sol numai sub larice, cu care formează micoriză, în lariceti montane, parcuri și plantații, adesea în iarbă și mai ales pe soluri calcaroase, solitar sau în grupuri. În Europa fructifică mai ales din iulie până în octombrie, uneori din iunie și până în noiembrie, cu un maxim în august și septembrie. Este răspândită oriunde crește laricele.",
+      "uses": "Comestibilă, dar de calitate slabă. Jupuiți cuticula vâscoasă a pălăriei, de preferință încă în pădure, și culegeți numai exemplare tinere și ferme. Carnea se închide la culoare la gătit, așa că se potrivește mai ales în amestecuri de ciuperci.",
+      "confusion": "Untoasa cu inel (Suillus grevillei) crește tot sub larice, dar are pălăria galben-viu până la portocalie și pori galbeni; este comestibilă. Suillus tridentinus crește de asemenea sub larice și are pălăria roșu-portocalie și pori portocalii; este comestibilă. Turta vacii (Suillus luteus) crește sub pini și are pălăria brun-castanie, pori galbeni mici și un inel mare cu nuanță violetă; este comestibilă. Suillus bovinus crește sub pini, nu are inel și are pori mari, compuși, galben-măslinii; este comestibilă.",
+      "notes": "Cel mai bun indiciu este o ciupercă cu tuburi, vâscoasă, sub larice, cu pălărie cenușiu-deschisă, pori mari, colțuroși și cenușii, inel vâscos și carne care se înverzește încet. Jupuiți cuticula înainte de gătit.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Средний по размеру слизистый трубчатый гриб, растущий только с лиственницей, с серовато-белой до серовато-коричневой или оливково-серой шляпкой, крупными угловатыми серыми порами и беловатой ножкой со слизистым кольцом. Растёт на земле под лиственницами, в основном с конца лета до осени; съедобен, но невысокого качества.",
+      "cap": "Шляпка 4–12 см в диаметре, редко до 13 см, сначала полушаровидная, затем выпуклая и в конце распростёртая, часто с низким широким бугорком. Поверхность во влажную погоду очень слизистая и блестящая, серовато-белая, желтовато-серая, оливково-серая или серовато-коричневая, часто с более тёмными прожилками; у молодых шляпок по краю видны белые остатки покрывала. Слизистая кожица легко снимается.",
+      "hymenium": "Трубочки длиной 0,8–1,4 см, слегка нисходящие на ножку. Поры крупные и угловатые, шире 1 мм, вытянутые к ножке. Сначала они беловато-серые, затем серые до серовато-коричневых, а при надавливании медленно становятся сине-зелёными до зеленоватых.",
+      "stipe": "Ножка длиной 4–10 см и толщиной 0,8–2,5 см, цилиндрическая или булавовидная. Выше кольца она светлая с тонкой серой сеточкой, ниже — беловатая до желтоватой и слизистая. Кольцо — тонкое беловатое слизистое покрывало, которое вскоре становится серовато-коричневым и часто оставляет лишь липкую зону.",
+      "flesh": "Мякоть беловатая, с возрастом сероватая, в основании ножки желтоватая, на срезе медленно становится сине-зелёной до зеленоватой, сильнее всего над трубочками. Запах мягкий до слабо фруктового, вкус мягкий.",
+      "sporePrint": "Споровый порошок глинисто- до табачно-коричневого. Споры узкоэллипсоидные до веретеновидных, гладкие, около 8–14 × 3–5,5 мкм.",
+      "habitat": "Маслёнок серый растёт на земле только под лиственницами, с которыми образует микоризу, в горных лиственничных лесах, парках и посадках, часто в траве и преимущественно на известковых почвах, поодиночке или группами. В Европе плодоносит в основном с июля по октябрь, иногда с июня и до ноября, больше всего в августе и сентябре. Распространён везде, где растёт лиственница.",
+      "uses": "Съедобен, но невысокого качества. Слизистую кожицу шляпки снимите, лучше ещё в лесу, и собирайте только молодые плотные плодовые тела. При варке мякоть темнеет, поэтому он лучше всего подходит для грибных ассорти.",
+      "confusion": "Маслёнок лиственничный (Suillus grevillei) тоже растёт под лиственницами, но у него ярко-жёлтая до оранжевой шляпка и жёлтые поры; съедобен. Маслёнок тридентский (Suillus tridentinus) также растёт под лиственницами, у него оранжево-красная шляпка и оранжевые поры; съедобен. Маслёнок обыкновенный (Suillus luteus) растёт под соснами, у него каштаново-коричневая шляпка, мелкие жёлтые поры и крупное кольцо с фиолетовым оттенком; съедобен. Козляк (Suillus bovinus) растёт под соснами, кольца не имеет, а поры у него крупные, сложные, оливково-жёлтые; съедобен.",
+      "notes": "Лучший признак — слизистый трубчатый гриб под лиственницей со светло-серой шляпкой, крупными угловатыми серыми порами, слизистым кольцом и мякотью, медленно зеленеющей на срезе. Перед приготовлением снимите кожицу шляпки.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%BB%D1%91%D0%BD%D0%BE%D0%BA_%D1%81%D0%B5%D1%80%D1%8B%D0%B9"
+      ],
+      "label": "маслёнок серый"
+    },
+    "sk": {
+      "description": "Stredne veľká slizká hríbovitá huba, ktorá rastie len so smrekovcami, so sivobielym až sivohnedým alebo olivovosivým klobúkom, veľkými hranatými sivými pórmi a belavým hlúbikom so slizkým prsteňom. Rastie na zemi pod smrekovcami, väčšinou od konca leta do jesene, a je jedlá, ale menej hodnotná.",
+      "cap": "Klobúk má 4–12 cm, zriedka až 13 cm, najprv je pologuľovitý, potom vypuklý a nakoniec rozložený, často s nízkym širokým hrbolom. Povrch je za vlhka veľmi slizký a lesklý, sivobiely, žltkastosivý, olivovosivý alebo sivohnedý, často s tmavšími žilkami, a mladé klobúky majú na okraji biele zvyšky závoja. Slizká pokožka sa ľahko sťahuje.",
+      "hymenium": "Rúrky sú 0,8–1,4 cm dlhé a mierne zbiehajú na hlúbik. Póry sú veľké a hranaté, viac ako 1 mm široké, a k hlúbiku pretiahnuté. Najprv sú belavosivé, potom sivé až sivohnedé a na otlačených miestach pomaly modrozelenejú až zelenejú.",
+      "stipe": "Hlúbik je 4–10 cm dlhý a 0,8–2,5 cm hrubý, valcovitý alebo kyjakovitý. Nad prsteňom je svetlý s jemnou sivou sieťkou, pod ním belavý až žltkastý a slizký. Prsteň je tenký, belavý, slizký závoj, ktorý čoskoro sivohnedne a často zostane len lepkavý pásik.",
+      "flesh": "Dužina je belavá, v starobe sivastá a v báze hlúbika žltkastá a na reze pomaly modrozelená až zelenkastá, najviac nad rúrkami. Vôňa je mierna až slabo ovocná, chuť mierna.",
+      "sporePrint": "Výtrusný prach je hlinitohnedý až tabakovohnedý. Výtrusy sú úzko elipsoidné až vretenovité a hladké, asi 8–14 × 3–5,5 µm.",
+      "habitat": "Rastie na zemi len pod smrekovcami ako ich ektomykorízny partner, v horských smrekovcových lesoch, parkoch a výsadbách, často v tráve a najmä na vápenatých pôdach, jednotlivo alebo v skupinách. V Európe plodí hlavne od júla do októbra, výnimočne od júna a do novembra, najviac v auguste a septembri. Je rozšírená všade, kde rastie smrekovec.",
+      "uses": "Jedlá, ale menej hodnotný. Slizkú pokožku klobúka stiahnite, najlepšie už v lese, a zbierajte len mladé, pevné plodnice. Dužina pri varení tmavne, preto sa hodí najmä do zmesi húb.",
+      "confusion": "Masliak smrekovcový (Suillus grevillei) rastie tiež pod smrekovcami, ale má jasne žltý až oranžový klobúk a žlté póry; je jedlý. Masliak tridentský (Suillus tridentinus) rastie takisto pod smrekovcami a má oranžovočervený klobúk a oranžové póry; je jedlý. Masliak obyčajný (Suillus luteus) rastie pod borovicami a má gaštanovohnedý klobúk, drobné žlté póry a veľký prsteň s fialovým nádychom; je jedlý. Masliak kravský (Suillus bovinus) rastie pod borovicami, nemá prsteň a má veľké, zložené, olivovožlté póry; je jedlý.",
+      "notes": "Najlepšie vodítko je slizký hríb pod smrekovcami so svetlo sivastým klobúkom, veľkými hranatými sivými pórmi, slizkým prsteňom a dužinou, ktorá pomaly zelenie. Pred úpravou stiahnite pokožku klobúka.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Suillus-viscidus/masliak-lepkavy/klouzek-slizky/ID271",
+        "https://sk.wikipedia.org/wiki/Masliak"
+      ],
+      "label": "masliak lepkavý"
+    },
+    "sl": {
+      "description": "Srednje velika sluzasta goba s cevkami, ki raste samo z macesni, s sivobelim do sivorjavim ali olivno sivim klobukom, velikimi oglatimi sivimi luknjicami in belkastim betom s sluzastim obročkom. Raste na tleh pod macesni, večinoma od poznega poletja do jeseni, in je užitna, vendar manj kakovostna.",
+      "cap": "Klobuk meri 4–12 cm, redko do 13 cm, sprva je polkroglast, nato izbočen in na koncu razprostrt, pogosto z nizko, široko grbo. Površina je v vlažnem zelo sluzasta in svetleča, sivobela, rumenkasto siva, olivno siva ali sivorjava, pogosto s temnejšimi progami, mladi klobuki pa imajo na robu bele ostanke zastiralca. Sluzasta kožica se zlahka lupi.",
+      "hymenium": "Cevke so dolge 0,8–1,4 cm in rahlo tečejo po betu. Luknjice so velike in oglate, širše od 1 mm, ter proti betu podolgovate. Sprva so belkasto sive, nato sive do sivorjave, kjer jih pritisnemo, pa počasi pozelenijo z modrikastim odtenkom.",
+      "stipe": "Bet je dolg 4–10 cm in debel 0,8–2,5 cm, valjast ali kijast. Nad obročkom je svetel s fino sivo mrežico, pod njim belkast do rumenkast in sluzast. Obroček je tanek, belkast, sluzast zastiralec, ki kmalu posivi in porjavi, pogosto pa ostane le lepljiv pas.",
+      "flesh": "Meso je belkasto, s starostjo sivkasto, v dnu beta rumenkasto, na prerezu pa počasi pozeleni z modrikastim odtenkom, najbolj nad cevkami. Vonj je blag do rahlo sadni, okus blag.",
+      "sporePrint": "Trosni prah je glinasto do tobačno rjav. Trosi so ozko elipsoidni do vretenasti in gladki, približno 8–14 × 3–5,5 µm.",
+      "habitat": "Raste na tleh samo pod macesni, s katerimi tvori mikorizo, v gorskih macesnovih gozdovih, parkih in nasadih, pogosto v travi in predvsem na apnenčastih tleh, posamič ali v skupinah. V Evropi plodi predvsem od julija do oktobra, izjemoma od junija in do novembra, največ avgusta in septembra. Razširjena je povsod, kjer raste macesen.",
+      "uses": "Užitna, vendar manj kakovostna. Sluzasto kožico klobuka olupite, najbolje že v gozdu, in nabirajte le mlade, čvrste trosnjake. Meso med kuhanjem potemni, zato je najboljša v mešanicah gob.",
+      "confusion": "Macesnova lupljivka (Suillus grevillei) prav tako raste pod macesni, vendar ima živo rumen do oranžen klobuk in rumene luknjice; je užitna. Tridentinska lupljivka (Suillus tridentinus) tudi raste pod macesni in ima oranžno rdeč klobuk in oranžne luknjice; je užitna. Maslena lupljivka (Suillus luteus) raste pod borovci in ima kostanjevo rjav klobuk, drobne rumene luknjice in velik obroček z vijoličastim nadihom; je užitna. Prožna lupljivka (Suillus bovinus) raste pod borovci, nima obročka in ima velike, sestavljene, olivno rumene luknjice; je užitna.",
+      "notes": "Najboljše vodilo je sluzasta goba s cevkami pod macesnom s svetlo sivkastim klobukom, velikimi oglatimi sivimi luknjicami, sluzastim obročkom in mesom, ki počasi pozeleni. Pred pripravo olupite kožico klobuka.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sr": {
+      "description": "Средње велика слузава гљива са цевчицама која расте само уз ариш, са сивобелим до сивосмеђим или маслинастосивим шеширом, великим угластим сивим порама и беличастом дршком са слузавим прстеном. Расте на тлу испод ариша, углавном од касног лета до јесени, и јестива је, али слабијег квалитета.",
+      "cap": "Шешир је широк 4–12 cm, ретко до 13 cm, најпре полулоптаст, затим испупчен и најзад раширен, често са ниском, широком грбом. Површина је по влажном времену веома слузава и сјајна, сивобела, жућкастосива, маслинастосива или сивосмеђа, често са тамнијим пругама, а млади шешири на ивици имају беле остатке овоја. Слузава кожица се лако љушти.",
+      "hymenium": "Цевчице су дуге 0,8–1,4 cm и благо силазе низ дршку. Поре су велике и угласте, шире од 1 mm, и издужене према дршци. Најпре су беличастосиве, затим сиве до сивосмеђе, а на притиснутим местима полако позелене са плавичастим тоном.",
+      "stipe": "Дршка је дуга 4–10 cm и дебела 0,8–2,5 cm, ваљкаста или батинаста. Изнад прстена је светла са фином сивом мрежицом, испод беличаста до жућкаста и слузава. Прстен је танак, беличаст, слузав овој који убрзо посиви и посмеђи, а често остане само лепљива зона.",
+      "flesh": "Месо је беличасто, са старошћу сивкасто, а у дну дршке жућкасто; на пресеку полако позелени са плавичастим тоном, највише изнад цевчица. Мирис је благ до благо воћни, укус благ.",
+      "sporePrint": "Отисак спора је глинасто до дуванско смеђ. Споре су уско елипсоидне до вретенасте и глатке, око 8–14 × 3–5,5 µm.",
+      "habitat": "Расте на тлу само испод ариша, са којим гради микоризу, у планинским аришевим шумама, парковима и засадима, често у трави и углавном на кречњачким земљиштима, појединачно или у групама. У Европи плоди углавном од јула до октобра, изузетно од јуна и до новембра, највише у августу и септембру. Распрострањена је свуда где расте ариш.",
+      "uses": "Јестива, али слабијег квалитета. Слузаву кожицу шешира огулити, најбоље још у шуми, и брати само млада, чврста плодишта. Месо при кувању потамни, па је најбоља у мешавинама гљива.",
+      "confusion": "Аришевац (Suillus grevillei) такође расте испод ариша, али има јарко жут до наранџаст шешир и жуте поре; јестив је. Suillus tridentinus исто расте испод ариша и има наранџастоцрвен шешир и наранџасте поре; јестив је. Осинац (Suillus luteus) расте испод бора и има кестењастосмеђ шешир, ситне жуте поре и велик прстен са љубичастим одсјајем; јестив је. Suillus bovinus расте испод бора, нема прстен и има велике, сложене, маслинастожуте поре; јестив је.",
+      "notes": "Најбољи путоказ је слузава гљива са цевчицама испод ариша са светло сивкастим шеширом, великим угластим сивим порама, слузавим прстеном и месом које полако позелени. Пре припреме огулити кожицу шешира.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En medelstor, slemmig sopp med rör som bara växer med lärk, med gråvit till gråbrun eller olivgrå hatt, stora kantiga grå porer och vitaktig fot med en slemmig ring. Den växer på marken under lärk, mest från sensommaren till hösten, och är ätlig men av låg kvalitet.",
+      "cap": "Hatten är 4–12 cm bred, sällan upp till 13 cm, först halvklotformad, sedan välvd och till sist utbredd, ofta med en låg, bred puckel. Ytan är i fuktigt väder mycket slemmig och glänsande, gråvit, gulgrå, olivgrå eller gråbrun, ofta med mörkare strimmor, och unga hattar har vita hyllerester i kanten. Den slemmiga hatthuden går lätt att dra av.",
+      "hymenium": "Rören är 0,8–1,4 cm långa och löper något ned på foten. Porerna är stora och kantiga, över 1 mm breda och utdragna mot foten. De är först vitgrå, sedan grå till gråbruna och blir långsamt blågröna till grönaktiga vid tryck.",
+      "stipe": "Foten är 4–10 cm lång och 0,8–2,5 cm tjock, cylindrisk eller klubbformad. Ovanför ringen är den ljus med ett fint grått nät, nedanför vitaktig till gulaktig och slemmig. Ringen är ett tunt, vitaktigt, slemmigt hylle som snart blir gråbrunt och ofta bara lämnar en klibbig zon.",
+      "flesh": "Köttet är vitaktigt, med åldern gråaktigt och gulaktigt i fotbasen, och blir i snitt långsamt blågrönt till grönaktigt, mest ovanför rören. Lukten är mild till svagt fruktig, smaken mild.",
+      "sporePrint": "Sporpulvret är lerbrunt till tobaksbrunt. Sporerna är smalt ellipsoida till spolformade och släta, omkring 8–14 × 3–5,5 µm.",
+      "habitat": "Den växer på marken endast under lärk som dess mykorrhizapartner, i lärkskogar i bergen, parker och planteringar, ofta i gräs och mest på kalkrik mark, ensam eller i grupper. I Europa bildar den fruktkroppar mest från juli till oktober, undantagsvis från juni och in i november, flest i augusti och september. Den är spridd överallt där lärk växer.",
+      "uses": "Ätlig men av låg kvalitet. Dra av den slemmiga hatthuden, helst redan i skogen, och plocka bara unga, fasta fruktkroppar. Köttet mörknar vid tillagning, så den passar bäst i blandade svamprätter.",
+      "confusion": "Lärksopp (Suillus grevillei) växer också under lärk men har en klart gul till orange hatt och gula porer; den är ätlig. Orangeporig lärksopp (Suillus tridentinus) växer likaså under lärk och har en orangeröd hatt och orange porer; den är ätlig. Smörsopp (Suillus luteus) växer under tall och har en kastanjebrun hatt, små gula porer och en stor, violett tonad ring; den är ätlig. Örsopp (Suillus bovinus) växer under tall, saknar ring och har stora, sammansatta, olivgula porer; den är ätlig.",
+      "notes": "Det bästa kännetecknet är en slemmig rörsopp under lärk med ljusgrå hatt, stora kantiga grå porer, en slemmig ring och kött som långsamt blir grönaktigt. Dra av hatthuden före tillagning.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Gr%C3%A5_l%C3%A4rksopp",
+        "https://api.gbif.org/v1/species/5239873/vernacularNames"
+      ],
+      "label": "grå lärksopp"
+    },
+    "tr": {
+      "description": "Yalnızca melez ağaçlarıyla (Larix) birlikte yetişen, orta boy, sümüksü, borulu bir mantar; şapkası grimsi beyazdan grimsi kahverengiye veya zeytin grisine, gözenekleri büyük, köşeli ve gri, beyazımsı sapında sümüksü bir halka vardır. Toprakta melez ağaçlarının altında, çoğunlukla yaz sonundan sonbahara kadar çıkar; yenebilir ama kalitesi düşüktür.",
+      "cap": "Şapka 4–12 cm, nadiren 13 cm'ye kadar; önce yarım küre, sonra dışbükey ve sonunda yayvan, çoğu zaman alçak ve geniş bir tümsekli. Yüzeyi nemliyken çok sümüksü ve parlak, grimsi beyaz, sarımsı gri, zeytin grisi veya grimsi kahverengi, çoğu zaman daha koyu çizgili; genç şapkaların kenarında beyaz örtü kalıntıları bulunur. Sümüksü şapka derisi kolayca soyulur.",
+      "hymenium": "Borucuklar 0,8–1,4 cm uzunluğundadır ve sap üzerine hafifçe iner. Gözenekler büyük ve köşelidir, 1 mm'den geniştir ve sapa doğru uzamıştır. Önce beyazımsı gri, sonra griden grimsi kahverengiye döner; bastırılınca yavaşça mavimsi yeşile veya yeşilimsiye dönüşür.",
+      "stipe": "Sap 4–10 cm uzunluğunda ve 0,8–2,5 cm kalınlığında, silindirik veya topuz biçimlidir. Halkanın üstünde açık renkli ve ince gri ağ desenli, altında beyazımsıdan sarımsıya ve sümüksüdür. Halka ince, beyazımsı, sümüksü bir örtüdür; kısa sürede grimsi kahverengiye döner ve çoğu zaman yalnızca yapışkan bir bant bırakır.",
+      "flesh": "Eti beyazımsı, yaşlandıkça grimsi, sapın dibinde sarımsıdır; kesilince yavaşça mavimsi yeşile veya yeşilimsiye döner, en çok borucukların üstünde. Kokusu hafif ila hafifçe meyvemsi, tadı hafiftir.",
+      "sporePrint": "Spor izi kil kahverengisinden tütün kahverengisine kadardır. Sporlar dar elipsoitten iğ biçimine kadar ve düzdür, yaklaşık 8–14 × 3–5,5 µm.",
+      "habitat": "Toprakta yalnızca melez ağaçlarının altında, onlarla mikoriza oluşturarak, dağlardaki melez ormanlarında, parklarda ve dikim alanlarında, çoğu zaman çimenlerin arasında ve özellikle kireçli topraklarda, tek tek veya gruplar halinde yetişir. Avrupa'da başlıca temmuzdan ekime kadar, bazen hazirandan kasıma kadar meyve verir; en çok ağustos ve eylülde görülür. melezin yetiştiği her yerde yaygındır.",
+      "uses": "Yenebilir ama kalitesi düşüktür. Sümüksü şapka derisini, tercihen daha ormandayken soyun ve yalnızca genç, sıkı mantarları toplayın. Eti pişirilince koyulaşır, bu yüzden en iyi karışık mantar yemeklerinde kullanılır.",
+      "confusion": "Suillus grevillei de melez altında yetişir, ancak şapkası parlak sarıdan turuncuya ve gözenekleri sarıdır; yenebilir. Suillus tridentinus da melez altında yetişir; şapkası turuncu kırmızı, gözenekleri turuncudur; yenebilir. Kaypak mantarı (Suillus luteus) çam altında yetişir; şapkası kestane kahverengisi, gözenekleri küçük ve sarı, halkası büyük ve mor tonludur; yenebilir. Suillus bovinus çam altında yetişir, halkası yoktur ve gözenekleri büyük, bileşik ve zeytin sarısıdır; yenebilir.",
+      "notes": "En iyi ipucu, melez altında açık gri şapkalı, büyük köşeli gri gözenekli, sümüksü halkalı ve eti yavaşça yeşillenen sümüksü bir borulu mantardır. Pişirmeden önce şapka derisini soyun.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Середній за розміром слизький трубчастий гриб, що росте лише з модриною, із сірувато-білим до сірувато-коричневого або оливково-сірого капелюшком, великими кутастими сірими порами та білуватою ніжкою зі слизьким кільцем. Росте на землі під модринами, переважно від кінця літа до осені; їстівний, але невисокої якості.",
+      "cap": "Капелюшок 4–12 см у діаметрі, рідко до 13 см, спочатку напівкулястий, потім опуклий і зрештою розпростертий, часто з низьким широким горбком. Поверхня у вологу погоду дуже слизька й блискуча, сірувато-біла, жовтувато-сіра, оливково-сіра або сірувато-коричнева, часто з темнішими прожилками; молоді капелюшки мають по краю білі рештки покривала. Слизька шкірка легко знімається.",
+      "hymenium": "Трубочки завдовжки 0,8–1,4 см, трохи спускаються на ніжку. Пори великі й кутасті, ширші за 1 мм, витягнуті до ніжки. Спочатку вони білувато-сірі, потім сірі до сірувато-коричневих, а при натисканні повільно стають синьо-зеленими до зеленуватих.",
+      "stipe": "Ніжка завдовжки 4–10 см і завтовшки 0,8–2,5 см, циліндрична або булавоподібна. Над кільцем вона світла з тонкою сірою сіточкою, нижче — білувата до жовтуватої та слизька. Кільце — тонке білувате слизьке покривало, яке невдовзі стає сірувато-коричневим і часто залишає лише липку зону.",
+      "flesh": "М'якуш білуватий, з віком сіруватий, в основі ніжки жовтуватий, на зрізі повільно стає синьо-зеленим до зеленуватого, найсильніше над трубочками. Запах м'який до злегка фруктового, смак м'який.",
+      "sporePrint": "Спорова маса глинисто- до тютюново-коричневої. Спори вузькоеліпсоїдні до веретеноподібних, гладкі, близько 8–14 × 3–5,5 мкм.",
+      "habitat": "Маслюк модриновий синіючий росте на землі лише під модринами, з якими утворює мікоризу, у гірських модринових лісах, парках і насадженнях, часто в траві й переважно на вапнякових ґрунтах, поодинці або групами. У Європі плодоносить переважно з липня до жовтня, іноді з червня й до листопада, найбільше в серпні та вересні. Поширений скрізь, де росте модрина.",
+      "uses": "Їстівний, але невисокої якості. Слизьку шкірку капелюшка зніміть, краще ще в лісі, і збирайте лише молоді щільні плодові тіла. Під час варіння м'якуш темніє, тому він найкраще підходить для грибних сумішей.",
+      "confusion": "Маслюк модриновий (Suillus grevillei) теж росте під модринами, але має яскраво-жовтий до помаранчевого капелюшок і жовті пори; їстівний. Маслюк рудо-червоний (Suillus tridentinus) так само росте під модринами, має оранжево-червоний капелюшок і помаранчеві пори; їстівний. Маслюк звичайний (Suillus luteus) росте під соснами, має каштаново-коричневий капелюшок, дрібні жовті пори й велике кільце з фіолетовим відтінком; їстівний. Козляк (Suillus bovinus) росте під соснами, кільця не має, а пори в нього великі, складні, оливково-жовті; їстівний.",
+      "notes": "Найкраща ознака — слизький трубчастий гриб під модриною зі світло-сірим капелюшком, великими кутастими сірими порами, слизьким кільцем і м'якушем, що повільно зеленіє на зрізі. Перед приготуванням зніміть шкірку капелюшка.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%BB%D1%8E%D0%BA_%D0%BC%D0%BE%D0%B4%D1%80%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D0%B9_%D1%81%D0%B8%D0%BD%D1%96%D1%8E%D1%87%D0%B8%D0%B9"
+      ],
+      "label": "маслюк модриновий синіючий"
+    },
+    "zh": {
+      "description": "一種只與落葉松共生的中型黏滑牛肝菌，菌蓋灰白色至灰褐色或橄欖灰色，菌孔大、多角形、灰色，菌柄近白色並有黏滑的菌環。生於落葉松下的地上，多在夏末至秋季出現；可食，但品質不高。",
+      "cap": "菌蓋直徑4–12 cm，少數可達13 cm，初為半球形，後呈凸鏡形，最後平展，常有低而寬的凸起。表面濕時非常黏滑而有光澤，灰白色、黃灰色、橄欖灰色或灰褐色，常有較深色的條紋，幼時菌蓋邊緣有白色菌幕殘餘。黏滑的表皮容易剝下。",
+      "hymenium": "菌管長0.8–1.4 cm，稍延生。菌孔大而呈多角形，寬逾1 mm，向菌柄方向輻射狀延長。初為近白的灰色，後為灰色至灰褐色，受壓處慢慢變為藍綠色至帶綠色。",
+      "stipe": "菌柄長4–10 cm，粗0.8–2.5 cm，圓柱形或棒形。菌環以上色淺，有細緻的灰色網紋；以下近白色至帶黃色，黏滑。菌環為薄而近白的黏滑菌幕，很快變為灰褐色，常只留下一圈黏性環帶。",
+      "flesh": "菌肉近白色，老後帶灰色，柄基帶黃色，切開後慢慢變為藍綠色至帶綠色，以菌管上方最明顯。氣味溫和至略帶果香，味道溫和。",
+      "sporePrint": "孢子印為黏土褐色至菸草褐色。孢子窄橢圓形至梭形，光滑，約8–14 × 3–5.5 µm。",
+      "habitat": "只生於落葉松下的地上，與落葉松形成外生菌根，見於山地落葉松林、公園及人工林，常在草叢中，尤其是在石灰質土壤上，單生或群生。在歐洲主要於7月至10月出現，偶爾6月起至11月，8月和9月最多。凡有落葉松生長之處都有分布。",
+      "uses": "可食，但品質不高。黏滑的菌蓋表皮最好在林中就剝去，只採幼嫩結實的子實體。菌肉烹煮後變暗，最適合做雜菌料理。",
+      "confusion": "厚环乳牛肝菌（Suillus grevillei）同樣生於落葉松下，但菌蓋鮮黃色至橙色，菌孔黃色；可食。Suillus tridentinus也生於落葉松下，菌蓋橙紅色，菌孔橙色；可食。褐環乳牛肝菌（Suillus luteus）生於松樹下，菌蓋栗褐色，菌孔小而黃，菌環大而帶紫色；可食。黏盖乳牛肝菌（Suillus bovinus）生於松樹下，沒有菌環，菌孔大、複式、橄欖黃色；可食。",
+      "notes": "最好的辨識依據是落葉松下的黏滑牛肝菌：菌蓋淺灰色，菌孔大而多角形、灰色，菌環黏滑，菌肉慢慢變綠。烹調前先剝去菌蓋表皮。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh-hans": {
+      "description": "一种只与落叶松共生的中型黏滑牛肝菌，菌盖灰白色至灰褐色或橄榄灰色，菌孔大、多角形、灰色，菌柄近白色并有黏滑的菌环。生于落叶松下的地上，多在夏末至秋季出现；可食，但品质不高。",
+      "cap": "菌盖直径4–12 cm，少数可达13 cm，初为半球形，后呈凸镜形，最后平展，常有低而宽的凸起。表面湿时非常黏滑而有光泽，灰白色、黄灰色、橄榄灰色或灰褐色，常有较深色的条纹，幼时菌盖边缘有白色菌幕残余。黏滑的表皮容易剥下。",
+      "hymenium": "菌管长0.8–1.4 cm，稍延生。菌孔大而呈多角形，宽逾1 mm，向菌柄方向辐射状延长。初为近白的灰色，后为灰色至灰褐色，受压处慢慢变为蓝绿色至带绿色。",
+      "stipe": "菌柄长4–10 cm，粗0.8–2.5 cm，圆柱形或棒形。菌环以上色浅，有细致的灰色网纹；以下近白色至带黄色，黏滑。菌环为薄而近白的黏滑菌幕，很快变为灰褐色，常只留下一圈黏性环带。",
+      "flesh": "菌肉近白色，老后带灰色，柄基带黄色，切开后慢慢变为蓝绿色至带绿色，以菌管上方最明显。气味温和至略带果香，味道温和。",
+      "sporePrint": "孢子印为黏土褐色至烟草褐色。孢子窄椭圆形至梭形，光滑，约8–14 × 3–5.5 µm。",
+      "habitat": "只生于落叶松下的地上，与落叶松形成外生菌根，见于山地落叶松林、公园及人工林，常在草丛中，尤其是在石灰质土壤上，单生或群生。在欧洲主要于7月至10月出现，偶尔6月起至11月，8月和9月最多。凡有落叶松生长之处都有分布。",
+      "uses": "可食，但品质不高。黏滑的菌盖表皮最好在林中就剥去，只采幼嫩结实的子实体。菌肉烹煮后变暗，最适合做杂菌料理。",
+      "confusion": "厚环乳牛肝菌（Suillus grevillei）同样生于落叶松下，但菌盖鲜黄色至橙色，菌孔黄色；可食。Suillus tridentinus也生于落叶松下，菌盖橙红色，菌孔橙色；可食。Suillus luteus生于松树下，菌盖栗褐色，菌孔小而黄，菌环大而带紫色；可食。Suillus bovinus生于松树下，没有菌环，菌孔大、复式、橄榄黄色；可食。",
+      "notes": "最好的辨识依据是落叶松下的黏滑牛肝菌：菌盖浅灰色，菌孔大而多角形、灰色，菌环黏滑，菌肉慢慢变绿。烹调前先剥去菌盖表皮。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Boletus viscidus",
+      "author": "L.",
+      "year": 1753,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Strobilomyces viscidus",
+      "author": "(L.) P. Karst.",
+      "year": 1882,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Viscipellis viscida",
+      "author": "(L.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Ixocomus viscidus",
+      "author": "(L.) Quél.",
+      "year": 1888,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Boletopsis viscida",
+      "author": "(L.) Henn.",
+      "year": 1898,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Solenia viscida",
+      "author": "(L.) Kuntze",
+      "year": 1898,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Fuscoboletinus viscidus",
+      "author": "(L.) Grund & K.A. Harrison",
+      "year": 1976,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Boletus laricinus",
+      "author": "Berk.",
+      "year": 1836,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Suillus laricinus",
+      "author": "(Berk.) Kuntze",
+      "year": 1898,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Fuscoboletinus laricinus",
+      "author": "(Berk.) Bessette, Roody & A.R. Bessette",
+      "year": 2000,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Boletus sordidus",
+      "author": "Schwalb",
+      "year": 1891,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Boletopsis sordida",
+      "author": "Beck",
+      "year": 1923,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Suillus aeruginascens",
+      "author": "Secr. ex Snell",
+      "year": 1944,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Fuscoboletinus aeruginascens",
+      "author": "(Secr. ex Snell) Pomerl. & A.H. Sm.",
+      "year": 1962,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 339,
+  "citation": "Fl. Calvados: 34 (1796)"
 }
 ];
