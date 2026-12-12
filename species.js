@@ -344377,5 +344377,1849 @@ export const CATALOG = [
   "reserved": false,
   "id": 342,
   "citation": "Karstenia 42(2): 46 (2002)"
+},
+{
+  "name": "Infundibulicybe squamulosa",
+  "author": "(Pers.) Harmaja",
+  "family": "Omphalinaceae",
+  "genus": "Infundibulicybe",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Omphalinaceae",
+    "Infundibulicybe"
+  ],
+  "summary": [
+    "Agaricales",
+    "Omphalinaceae",
+    "Infundibulicybe"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "red"
+  ],
+  "capFrom": 3.0,
+  "capTo": 8.0,
+  "stipeHeightFrom": 3.0,
+  "stipeHeightTo": 8.0,
+  "stipeThickFrom": 0.4,
+  "stipeThickTo": 0.8,
+  "fruitingFrom": 6,
+  "fruitingTo": 10,
+  "label": {
+    "cs": "strmělka šupinkatá",
+    "da": "småskællet tragthat",
+    "de": "Feinschuppiger Trichterling",
+    "en": "scaly funnel",
+    "et": "soomuslehtrik",
+    "fi": "suomumalikka",
+    "fr": "clitocybe squamuleux",
+    "he": "משפכנית קשקשית",
+    "hu": "pikkelyes tölcsérgomba",
+    "lt": "žvynelinė tauriabudė",
+    "lv": "zvīņainā piltuvene",
+    "nl": "fijnschubbige trechterzwam",
+    "no": "skjelltraktsopp",
+    "pl": "lejkówka łuseczkowata",
+    "ru": "говорушка чешуйчатая",
+    "sk": "strmuľka tmavošupinkatá",
+    "sl": "luskata livka",
+    "sv": "småfjällig trattskivling"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=487934",
+      "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=487934",
+      "https://api.gbif.org/v1/species/2531188",
+      "https://www.wikidata.org/wiki/Q3150902",
+      "https://www.inaturalist.org/taxa/1348159",
+      "https://www.nahuby.sk/atlas-hub/Infundibulicybe-squamulosa/strmulka-tmavosupinkata/strmelka-supinkata/ID1131",
+      "https://www.123pilzsuche.de/daten/details/FeinschuppigerTrichterling.htm",
+      "https://www.mushroomexpert.com/clitocybe_squamulosa.html",
+      "https://www.britmycolsoc.org.uk/resources/english-names"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Infundibulicybe-squamulosa/strmulka-tmavosupinkata/strmelka-supinkata/ID1131",
+      "https://api.gbif.org/v1/species/2531188/vernacularNames",
+      "https://www.wikidata.org/wiki/Q3150902"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/2531188/vernacularNames"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/2531188/vernacularNames",
+      "https://www.123pilzsuche.de/daten/details/FeinschuppigerTrichterling.htm"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/Soomuslehtrik",
+      "https://www.wikidata.org/wiki/Q3150902"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/2531188/vernacularNames",
+      "https://www.wikidata.org/wiki/Q3150902"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/2531188/vernacularNames"
+    ],
+    "he": [
+      "https://api.gbif.org/v1/species/2531188/vernacularNames"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Pikkelyes_t%C3%B6lcs%C3%A9rgomba",
+      "https://api.gbif.org/v1/species/2531188/vernacularNames"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "https://api.gbif.org/v1/species/2531188/vernacularNames"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/2531188/vernacularNames"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/2531188/vernacularNames",
+      "https://www.wikidata.org/wiki/Q3150902"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/2531188/vernacularNames"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Lejk%C3%B3wka_%C5%82useczkowata",
+      "https://www.wikidata.org/wiki/Q3150902"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%B2%D0%BE%D1%80%D1%83%D1%88%D0%BA%D0%B0"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Infundibulicybe-squamulosa/strmulka-tmavosupinkata/strmelka-supinkata/ID1131",
+      "https://api.gbif.org/v1/species/2531188/vernacularNames"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/2531188/vernacularNames",
+      "https://www.gobe.si/"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Sm%C3%A5fj%C3%A4llig_trattskivling",
+      "https://api.gbif.org/v1/species/2531188/vernacularNames"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "added": "2026-12-12",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa_1.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/612796797/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa_2.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/540388154/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa_3.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/540388222/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa_4.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/540388260/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa_5.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/540388327/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Infundibulicybe_squamulosa_adrian_supplied.jpeg (from Adrian's ~/Downloads/'Infundibulicybe squamulosa.jpeg' on the Mac, 737184 bytes, plain single spaces in the name), 1752×2336 RGB JPEG (3:4), SHA-256 10734111f47f80366b04e4053c52d1992746e1e6d10c8cfb7c876d6fa6cc9a24, copied byte-for-byte, not regenerated or edited. It carries a cursive 'Gemini' mark at lower right (source x ≈ 1440–1520, y ≈ 1830–1870), wholly inside the standard centred 2:3 crop of 1556×2334 (x 98–1654, y 1–2335); all figures (x ≈ 160–1580) are inside the kept area. The crop is enlarged uniformly to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py (sha 5e6204c8) with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa_1.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/612796797/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa_2.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/540388154/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa_3.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/540388222/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa_4.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/540388260/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Omphalinaceae/Infundibulicybe_squamulosa/Infundibulicybe_squamulosa_5.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/540388327/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر قمعي متوسط الحجم من غابات الصنوبريات، له قبعة جافة بنية بلون البندق إلى القرفة، حرشفية دقيقة في الوسط، وصفائح بيضاء مائلة نازلة على الساق، وساق نحيلة بلون القبعة. ينمو بين الطحالب وفرشة الإبر، غالبًا من يونيو إلى أكتوبر. يُعدّ هنا غير صالح للأكل.",
+      "cap": "يبلغ قطر القبعة ٣–٨ سم، ونادرًا حتى ١٠ سم، تكون محدبة أولًا بحافة ملتفة إلى الداخل، ثم سرعان ما تنخفض وتصبح في النهاية قمعية عميقة، وأحيانًا مع نتوء صغير في الوسط. لونها بني لحمي أو بني بندقي أو بني برتقالي أو قرفي، وغالبًا أغمق نحو الوسط. السطح جاف ولبّادي، حرشفي دقيق في الوسط، وتصبح الحافة متموجة مع التقدم في العمر.",
+      "hymenium": "الصفائح متقاربة وضيقة ونازلة بعيدًا على الساق، بيضاء مائلة إلى الكريمي، وأحيانًا بمسحة وردية خفيفة، وبينها صفائح قصيرة كثيرة.",
+      "stipe": "يبلغ طول الساق ٣–٨ سم وسمكها ٠٫٤–٠٫٨ سم، أسطوانية، وغالبًا متسعة قليلًا عند القاعدة، بلون القبعة أو أفتح قليلًا، ليفية، وعند قاعدتها غزل فطري أبيض.",
+      "flesh": "اللحم رقيق، أبيض مائل إلى البني الباهت، ذو رائحة ضعيفة لطيفة أو دقيقية، وطعم معتدل.",
+      "sporePrint": "بصمة الأبواغ بيضاء. الأبواغ دمعية الشكل، ملساء، نحو ٥٫٥–٩٫٥ × ٣٫٥–٥ ميكرومتر.",
+      "habitat": "مفكك لفرشة الغابة ينمو على الأرض تحت الصنوبريات، ولا سيما التنوب والصنوبر، بين الطحالب والإبر، منفردًا أو في مجموعات صغيرة. منتشر في أوروبا لكنه أقل شيوعًا من الفطور القمعية القريبة منه. تظهر أجسامه الثمرية غالبًا من يونيو إلى أكتوبر.",
+      "uses": "لا يُنصح بأكله. تذكر بعض المصادر أنه صالح للأكل وبعضها لا، ويسهل الخلط بينه وبين فطور قمعية بنية أخرى، لذلك يُعدّ هنا غير صالح للأكل.",
+      "confusion": "Infundibulicybe gibba أفتح لونًا، بيج وردي إلى مغرّي وأملس، وينمو غالبًا تحت الأشجار عريضة الأوراق. Infundibulicybe geotropa أكبر بكثير وله نتوء واضح في الوسط. Paralepista flaccida برتقالي صدئ، بصمة أبواغه كريمية وردية باهتة، وينمو غالبًا في حلقات. Ampulloclitocybe clavipes بني رمادي، قاعدة ساقه منتفخة كالهراوة، وهو سام عند تناوله مع الكحول.",
+      "notes": "أفضل علامات التعرف الميدانية هي وسط القبعة الأغمق والحرشفي الدقيق والنمو تحت الصنوبريات. تُلوّن قطرة من هيدروكسيد البوتاسيوم (KOH) سطح القبعة بالبني الداكن.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Фуниевидна гъба със среден размер от иглолистните гори, със суха, лешниково до канеленокафява шапка, фино люспеста в центъра, белезникави низходящи пластинки и стройно пънче с цвета на шапката. Расте в мъх и иглена постеля, главно от юни до октомври. Тук се приема за негодна за ядене.",
+      "cap": "Шапката е 3–8 cm, рядко до 10 cm, отначало изпъкнала с подвит ръб, скоро вдлъбната и накрая дълбоко фуниевидна, понякога с малка гърбица в центъра. Тя е месестокафява, лешникова, оранжевокафява или канелена, към центъра често по-тъмна. Повърхността е суха и плъстеста, в центъра фино люспеста; ръбът с възрастта става вълнист.",
+      "hymenium": "Пластинките са гъсти, тесни и дълбоко низходящи, белезникави до кремави, понякога със слаб розов оттенък, с многобройни къси пластинки.",
+      "stipe": "Пънчето е дълго 3–8 cm и дебело 0,4–0,8 cm, цилиндрично, в основата често леко разширено, с цвета на шапката или малко по-светло, влакнесто, в основата с бял мицел.",
+      "flesh": "Месото е тънко, белезникаво до бледокафеникаво, със слаб приятен или брашнест мирис и мек вкус.",
+      "sporePrint": "Споровият отпечатък е бял. Спорите са сълзовидни, гладки, около 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Сапротроф на постелята; расте на земята под иглолистни дървета, особено смърч и бор, в мъх и иглички, единично или на малки групи. Разпространена в Европа, но по-рядка от сродните фуниевидни гъби. Плодни тела образува главно от юни до октомври.",
+      "uses": "Не се препоръчва за консумация. Някои източници я сочат като ядлива, други не, а лесно се бърка с други кафяви фуниевидни гъби, затова тук се приема за негодна за ядене.",
+      "confusion": "Фуниевидната орешарка (Infundibulicybe gibba) е по-светла, розовеещо до охреносиво бежова и гладка и расте главно под широколистни дървета. Infundibulicybe geotropa е много по-голяма и има ясна гърбица в центъра. Paralepista flaccida е оранжево-ръждива, има бледо розово-кремав споров отпечатък и често расте в кръгове. Ampulloclitocybe clavipes е сивокафява, с бухалковидно удебелена основа на пънчето и е отровна в съчетание с алкохол.",
+      "notes": "Най-добрите полеви белези са фино люспестият, по-тъмен център на шапката и растежът под иглолистни дървета. Капка калиева основа (KOH) оцветява кожицата на шапката тъмнокафява.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Středně velká lievkovitá houba jehličnatých lesů se suchým, oříškově až skořicově hnědým kloboukem, který je ve středu jemně šupinkatý, s bělavými sbíhavými lupeny a štíhlým třeněm barvy klobouku. Roste v mechu a jehličí, hlavně od června do října. Zde je vedena jako nejedlá.",
+      "cap": "Klobouk má 3–8 cm, vzácně až 10 cm, nejprve je sklenutý s podvinutým okrajem, brzy vmáčklý a nakonec hluboce nálevkovitý, někdy s malým hrbolkem uprostřed. Je masově hnědý, oříškový, oranžově hnědý nebo skořicový, ke středu často tmavší. Povrch je suchý a plstnatý, ve středu jemně šupinkatý; okraj se stářím zvlňuje.",
+      "hymenium": "Lupeny jsou husté, úzké a dlouze sbíhavé, bělavé až krémové, někdy se slabým růžovým nádechem, s četnými lupénky.",
+      "stipe": "Třeň je 3–8 cm dlouhý a 0,4–0,8 cm silný, válcovitý, na bázi často mírně rozšířený, barvy klobouku nebo o něco světlejší, vláknitý, na bázi s bílým myceliem.",
+      "flesh": "Dužnina je tenká, bělavá až světle nahnědlá, se slabou příjemnou nebo moučnou vůní a mírnou chutí.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou slzovité, hladké, asi 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Saprotrof rozkládající opad; roste na zemi pod jehličnany, zejména smrky a borovicemi, v mechu a jehličí, jednotlivě nebo v malých skupinách. V Evropě je rozšířená, ale vzácnější než příbuzné strmělky. Plodnice tvoří hlavně od června do října.",
+      "uses": "Ke konzumaci se nedoporučuje. Některé zdroje ji uvádějí jako jedlou, jiné ne, a snadno se zamění s jinými hnědými nálevkovitými houbami, proto je zde vedena jako nejedlá.",
+      "confusion": "Strmělka nálevkovitá (Infundibulicybe gibba) je světlejší, růžově až okrově hnědavá a hladká a roste hlavně pod listnáči. Strmělka veliká (Infundibulicybe geotropa) je mnohem větší a má zřetelný hrbol uprostřed. Paralepista flaccida je oranžově rezavá, má světle růžovokrémový výtrusný prach a často roste v kruzích. Strmělka kyjonohá (Ampulloclitocybe clavipes) je šedohnědá s kyjovitě ztlustlou bází třeně a je jedovatá ve spojení s alkoholem.",
+      "notes": "Nejlepšími znaky v terénu jsou jemně šupinkatý, tmavší střed klobouku a výskyt pod jehličnany. Kapka hydroxidu draselného (KOH) zbarví pokožku klobouku tmavě hnědě.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Infundibulicybe-squamulosa/strmulka-tmavosupinkata/strmelka-supinkata/ID1131",
+        "https://api.gbif.org/v1/species/2531188/vernacularNames",
+        "https://www.wikidata.org/wiki/Q3150902"
+      ],
+      "label": "strmělka šupinkatá"
+    },
+    "da": {
+      "description": "En mellemstor tragthat fra nåleskove med en tør, hassel- til kanelbrun hat, der er fint skællet i midten, hvidlige nedløbende lameller og en slank stok i hattens farve. Den vokser i mos og nålestrøelse, især fra juni til oktober. Den regnes her som uspiselig.",
+      "cap": "Hatten er 3–8 cm bred, sjældent op til 10 cm, først hvælvet med indrullet rand, snart fordybet og til sidst dybt tragtformet, undertiden med en lille pukkel i midten. Den er kødbrun, hasselbrun, orangebrun eller kanelfarvet, ofte mørkere mod midten. Overfladen er tør og filtet, fint skællet i midten; randen bliver bølget med alderen.",
+      "hymenium": "Lamellerne er tætte, smalle og langt nedløbende, hvidlige til cremefarvede, undertiden med et svagt rosa skær, med mange mellemlameller.",
+      "stipe": "Stokken er 3–8 cm lang og 0,4–0,8 cm tyk, cylindrisk, ofte let udvidet ved basis, i hattens farve eller lidt lysere, trævlet, med hvidt mycelium ved basis.",
+      "flesh": "Kødet er tyndt, hvidligt til lyst brunligt, med svag behagelig eller melagtig lugt og mild smag.",
+      "sporePrint": "Sporepulveret er hvidt. Sporerne er tåreformede, glatte, ca. 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "En førnenedbryder, der vokser på jorden under nåletræer, især gran og fyr, i mos og nålestrøelse, enkeltvis eller i små grupper. Udbredt i Europa, men mindre almindelig end de beslægtede tragthatte. Frugtlegemer ses især fra juni til oktober.",
+      "uses": "Den anbefales ikke til spisning. Nogle kilder angiver den som spiselig, andre ikke, og den forveksles let med andre brune tragtsvampe; derfor regnes den her som uspiselig.",
+      "confusion": "Almindelig tragthat (Infundibulicybe gibba) er lysere, rosa- til okkerbeige og glat og vokser mest under løvtræer. Infundibulicybe geotropa er meget større og har en tydelig pukkel i midten. Paralepista flaccida er orange-rustfarvet, har lyst rosacreme sporepulver og vokser ofte i ringe. Ampulloclitocybe clavipes er gråbrun med kølleformet opsvulmet stokbasis og er giftig sammen med alkohol.",
+      "notes": "De bedste feltkendetegn er den fint skællede, mørkere hatmidte og voksestedet under nåletræer. En dråbe kaliumhydroxid (KOH) farver hathuden mørkebrun.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2531188/vernacularNames"
+      ],
+      "label": "småskællet tragthat"
+    },
+    "de": {
+      "description": "Ein mittelgroßer Trichterling der Nadelwälder mit trockenem, hasel- bis zimtbraunem, in der Mitte fein schuppigem Hut, weißlichen herablaufenden Lamellen und schlankem, hutfarbenem Stiel. Er wächst in Moos und Nadelstreu, hauptsächlich von Juni bis Oktober. Er wird hier als ungenießbar geführt.",
+      "cap": "Der Hut ist 3–8 cm breit, selten bis 10 cm, zunächst gewölbt mit eingerolltem Rand, bald vertieft und schließlich tief trichterförmig, manchmal mit kleinem Buckel in der Mitte. Er ist fleischbraun, haselbraun, orangebraun oder zimtfarben, zur Mitte hin oft dunkler. Die Oberfläche ist trocken und filzig, in der Mitte fein schuppig; der Rand wird im Alter wellig.",
+      "hymenium": "Die Lamellen sind gedrängt, schmal und weit herablaufend, weißlich bis cremefarben, manchmal mit schwachem rosa Hauch, mit vielen Zwischenlamellen.",
+      "stipe": "Der Stiel ist 3–8 cm lang und 0,4–0,8 cm dick, zylindrisch, an der Basis oft leicht verbreitert, hutfarben oder etwas heller, faserig, an der Basis mit weißem Myzel.",
+      "flesh": "Das Fleisch ist dünn, weißlich bis blass bräunlich, mit schwachem, angenehmem oder mehlartigem Geruch und mildem Geschmack.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind tränenförmig, glatt, etwa 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Ein Streuzersetzer, der auf dem Boden unter Nadelbäumen, besonders Fichten und Kiefern, in Moos und Nadelstreu wächst, einzeln oder in kleinen Gruppen. In Europa weit verbreitet, aber seltener als die verwandten Trichterlinge. Fruchtkörper erscheinen hauptsächlich von Juni bis Oktober.",
+      "uses": "Er wird nicht zum Verzehr empfohlen. Manche Quellen nennen ihn essbar, andere nicht, und er ist leicht mit anderen braunen Trichterpilzen zu verwechseln; deshalb wird er hier als ungenießbar geführt.",
+      "confusion": "Der Ockerbraune Trichterling (Infundibulicybe gibba) ist heller, rosalich bis ockerbräunlich und glatt und wächst vor allem unter Laubbäumen. Der Mönchskopf (Infundibulicybe geotropa) ist viel größer und hat einen deutlichen Buckel. Der Fuchsige Rötelritterling (Paralepista flaccida) ist orange-fuchsig, hat blass rosacremefarbenes Sporenpulver und wächst oft in Ringen. Der Keulenfüßige Trichterling (Ampulloclitocybe clavipes) ist graubraun mit keulig verdickter Stielbasis und ist in Verbindung mit Alkohol giftig.",
+      "notes": "Die besten Feldmerkmale sind die fein schuppige, dunklere Hutmitte und der Standort unter Nadelbäumen. Ein Tropfen Kalilauge (KOH) färbt die Huthaut dunkelbraun.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2531188/vernacularNames",
+        "https://www.123pilzsuche.de/daten/details/FeinschuppigerTrichterling.htm"
+      ],
+      "label": "Feinschuppiger Trichterling"
+    },
+    "en": {
+      "description": "A medium-sized funnel mushroom of conifer woods with a dry, hazel- to cinnamon-brown cap that is finely scaly at the centre, whitish decurrent gills and a slender cap-coloured stem. It grows in moss and needle litter, mainly from June to October. It is treated here as inedible.",
+      "cap": "The cap is 3–8 cm across, rarely up to 10 cm, at first convex with an inrolled margin, soon depressed and finally deeply funnel-shaped, sometimes with a small central bump. It is flesh-brown, hazel, orange-brown or cinnamon, often darker towards the centre. The surface is dry and felty, finely scaly at the centre, and the margin becomes wavy with age.",
+      "hymenium": "The gills are crowded, narrow and deeply decurrent, whitish to cream, sometimes with a faint pinkish tint, with many shorter gills between them.",
+      "stipe": "The stem is 3–8 cm long and 0.4–0.8 cm thick, cylindrical, often slightly widened at the base, coloured like the cap or a little paler, fibrous, and has white mycelium at the base.",
+      "flesh": "The flesh is thin, whitish to pale brownish, with a faint pleasant or flour-like smell and a mild taste.",
+      "sporePrint": "The spore print is white. The spores are tear-shaped, smooth, about 5.5–9.5 × 3.5–5 µm.",
+      "habitat": "A litter-decomposing species found on the ground under conifers, especially spruce and pine, in moss and needle litter, singly or in small groups. It is widespread in Europe but less common than the related funnel caps. It fruits mainly from June to October.",
+      "uses": "It is not recommended for eating. Some sources list it as edible, others do not, and it is easily confused with other brown funnel mushrooms, so it is treated as inedible here.",
+      "confusion": "The common funnel (Infundibulicybe gibba) is paler, pinkish to ochre-tan and smooth, and grows mainly under broadleaved trees. The trooping funnel (Infundibulicybe geotropa) is much larger and has a distinct central bump. The tawny funnel cap (Paralepista flaccida) is orange-tawny, has a pale pinkish-cream spore print and often grows in rings. The club foot (Ampulloclitocybe clavipes) is greyish brown with a swollen, club-shaped stem base and is poisonous with alcohol.",
+      "notes": "The finely scaly, dark centre of the cap and the conifer habitat are the best field characters. A drop of potassium hydroxide (KOH) turns the cap surface dark brown.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=487934",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=487934",
+        "https://api.gbif.org/v1/species/2531188",
+        "https://www.wikidata.org/wiki/Q3150902",
+        "https://www.inaturalist.org/taxa/1348159",
+        "https://www.nahuby.sk/atlas-hub/Infundibulicybe-squamulosa/strmulka-tmavosupinkata/strmelka-supinkata/ID1131",
+        "https://www.123pilzsuche.de/daten/details/FeinschuppigerTrichterling.htm",
+        "https://www.mushroomexpert.com/clitocybe_squamulosa.html",
+        "https://www.britmycolsoc.org.uk/resources/english-names"
+      ],
+      "label": "scaly funnel"
+    },
+    "es": {
+      "description": "Un clitocibe embudado de tamaño medio de los bosques de coníferas, con sombrero seco, de pardo avellana a canela, finamente escamoso en el centro, láminas blanquecinas decurrentes y pie esbelto del color del sombrero. Crece entre musgo y acículas, sobre todo de junio a octubre. Aquí se considera no comestible.",
+      "cap": "El sombrero mide 3–8 cm, raramente hasta 10 cm; primero convexo con el margen enrollado, pronto deprimido y finalmente profundamente embudado, a veces con un pequeño mamelón central. Es pardo carne, avellana, pardo anaranjado o canela, a menudo más oscuro hacia el centro. La superficie es seca y afieltrada, finamente escamosa en el centro; el margen se vuelve ondulado con la edad.",
+      "hymenium": "Las láminas son apretadas, estrechas y largamente decurrentes, blanquecinas a crema, a veces con un débil tono rosado, con numerosas laminillas.",
+      "stipe": "El pie mide 3–8 cm de largo y 0,4–0,8 cm de grosor; es cilíndrico, a menudo algo ensanchado en la base, del color del sombrero o algo más pálido, fibroso, con micelio blanco en la base.",
+      "flesh": "La carne es delgada, blanquecina a parduzca pálida, con olor débil, agradable o harinoso, y sabor suave.",
+      "sporePrint": "La esporada es blanca. Las esporas son lacrimoides, lisas, de unos 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Saprótrofo de la hojarasca que crece en el suelo bajo coníferas, sobre todo píceas y pinos, entre musgo y acículas, solitario o en pequeños grupos. Extendido por Europa, pero menos común que los clitocibes afines. Fructifica sobre todo de junio a octubre.",
+      "uses": "No se recomienda su consumo. Algunas fuentes lo citan como comestible y otras no, y se confunde fácilmente con otras setas pardas en forma de embudo, por lo que aquí se considera no comestible.",
+      "confusion": "El clitocibe embudado (Infundibulicybe gibba) es más pálido, beige rosado a ocre, liso, y crece sobre todo bajo frondosas. La cabeza de fraile (Infundibulicybe geotropa) es mucho mayor y tiene un mamelón marcado. Paralepista flaccida es de color rojizo anaranjado, tiene esporada crema rosada pálida y suele crecer en corros. El clitocibe de pie en forma de clava (Ampulloclitocybe clavipes) es pardo grisáceo, con la base del pie engrosada en maza, y es tóxico con alcohol.",
+      "notes": "Los mejores caracteres de campo son el centro del sombrero más oscuro y finamente escamoso y el hábitat bajo coníferas. Una gota de hidróxido de potasio (KOH) tiñe la cutícula del sombrero de pardo oscuro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Keskmise suurusega lehtrik okasmetsadest, millel on kuiv, sarapuu- kuni kaneelpruun, keskelt peenelt soomuseline kübar, valkjad alanevad eoslehed ja sale kübaravärvi jalg. Kasvab samblas ja okkavarises, peamiselt juunist oktoobrini. Siin loetakse seda mittesöödavaks.",
+      "cap": "Kübar on 3–8 cm lai, harva kuni 10 cm, algul kumer sissepööratud servaga, peagi lohkus ja lõpuks sügavalt lehtrikujuline, mõnikord keskel väikese küüruga. See on lihapruun, sarapuupruun, oranžikaspruun või kaneelikarva, keskelt sageli tumedam. Pind on kuiv ja viltjas, keskelt peenelt soomuseline; serv muutub vanemaks saades lainjaks.",
+      "hymenium": "Eoslehed on tihedad, kitsad ja kaugele alanevad, valkjad kuni kreemjad, mõnikord nõrga roosaka varjundiga, nende vahel palju lühikesi eoslehti.",
+      "stipe": "Jalg on 3–8 cm pikk ja 0,4–0,8 cm jäme, silindriline, alusel sageli veidi laienev, kübara värvi või veidi heledam, kiuline, alusel valge seeneniidistikuga.",
+      "flesh": "Viljaliha on õhuke, valkjas kuni kahvatult pruunikas, nõrga meeldiva või jahuse lõhna ja mahe maitsega.",
+      "sporePrint": "Eospulber on valge. Eosed on pisarakujulised, siledad, umbes 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Varise lagundaja, mis kasvab maapinnal okaspuude, eriti kuuse ja männi all, samblas ja okkavarises, üksikult või väikeste rühmadena. Euroopas laialt levinud, kuid harvem kui sugulasliigid. Viljakehi leidub peamiselt juunist oktoobrini.",
+      "uses": "Söömiseks seda ei soovitata. Mõned allikad märgivad seda söödavaks, teised mitte, ja seda on kerge segi ajada teiste pruunide lehtrikutega, seepärast loetakse seda siin mittesöödavaks.",
+      "confusion": "Tavalehtrik (Infundibulicybe gibba) on heledam, roosaka kuni ookerja beeži värvusega ja sile ning kasvab peamiselt lehtpuude all. Infundibulicybe geotropa on palju suurem ja selle kübara keskel on selge küür. Paralepista flaccida on oranžikasroostepruun, selle eospulber on kahvatu roosakaskreemjas ja see kasvab sageli nõiaringidena. Ampulloclitocybe clavipes on hallikaspruun, nuiakujuliselt jämenenud jalaalusega ja alkoholiga koos mürgine.",
+      "notes": "Parimad välitunnused on kübara peenelt soomuseline, tumedam keskosa ja kasvukoht okaspuude all. Tilk kaaliumhüdroksiidi (KOH) värvib kübaranaha tumepruuniks.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Soomuslehtrik",
+        "https://www.wikidata.org/wiki/Q3150902"
+      ],
+      "label": "soomuslehtrik"
+    },
+    "fa": {
+      "description": "قارچی قیفی‌شکل و میان‌اندازه از جنگل‌های سوزنی‌برگ، با کلاهکی خشک به رنگ قهوه‌ای فندقی تا دارچینی که در مرکز ریزفلس‌دار است، تیغه‌های سفیدفام پایین‌رونده و پایه‌ای باریک به رنگ کلاهک. در میان خزه و لاشبرگ سوزنی، بیشتر از ژوئن تا اکتبر می‌روید. در اینجا غیرخوراکی به شمار می‌آید.",
+      "cap": "کلاهک ۳–۸ سانتی‌متر، به‌ندرت تا ۱۰ سانتی‌متر، نخست برآمده با لبهٔ به درون پیچیده، به‌زودی فرورفته و سرانجام عمیقاً قیفی‌شکل، گاهی با برجستگی کوچکی در مرکز است. رنگ آن قهوه‌ای گوشتی، فندقی، قهوه‌ای نارنجی یا دارچینی و به سوی مرکز اغلب تیره‌تر است. سطح خشک و نمدی، در مرکز ریزفلس‌دار است و لبه با افزایش سن موج‌دار می‌شود.",
+      "hymenium": "تیغه‌ها فشرده، باریک و به‌طور گسترده پایین‌رونده، سفیدفام تا کرم، گاهی با ته‌رنگ صورتی کم‌رنگ، و میان آن‌ها تیغه‌های کوتاه فراوان است.",
+      "stipe": "پایه ۳–۸ سانتی‌متر طول و ۰٫۴–۰٫۸ سانتی‌متر ضخامت دارد، استوانه‌ای، در قاعده اغلب کمی پهن‌شده، به رنگ کلاهک یا کمی روشن‌تر، رشته‌ای و در قاعده با میسلیوم سفید است.",
+      "flesh": "گوشت نازک، سفیدفام تا قهوه‌ای کم‌رنگ، با بوی ضعیف، دلپذیر یا آردی، و مزهٔ ملایم است.",
+      "sporePrint": "اثر هاگ سفید است. هاگ‌ها اشکی‌شکل، صاف و حدود ۵٫۵–۹٫۵ × ۳٫۵–۵ میکرومتر هستند.",
+      "habitat": "گونه‌ای تجزیه‌کنندهٔ لاشبرگ که روی زمین زیر درختان سوزنی‌برگ، به‌ویژه نوئل و کاج، در میان خزه و سوزن‌ها، به‌صورت تکی یا در گروه‌های کوچک می‌روید. در اروپا گسترده است، اما از قارچ‌های قیفی خویشاوند کمیاب‌تر است. اندام‌های بارده بیشتر از ژوئن تا اکتبر دیده می‌شوند.",
+      "uses": "خوردن آن توصیه نمی‌شود. برخی منابع آن را خوراکی و برخی غیرخوراکی می‌دانند و به‌آسانی با دیگر قارچ‌های قیفی قهوه‌ای اشتباه گرفته می‌شود، از این رو در اینجا غیرخوراکی به شمار می‌آید.",
+      "confusion": "Infundibulicybe gibba روشن‌تر، بژ صورتی تا اُخرایی و صاف است و بیشتر زیر درختان پهن‌برگ می‌روید. Infundibulicybe geotropa بسیار بزرگ‌تر است و برجستگی آشکاری در مرکز دارد. Paralepista flaccida نارنجی زنگاری است، اثر هاگ کرم صورتی کم‌رنگ دارد و اغلب به‌صورت حلقه می‌روید. Ampulloclitocybe clavipes قهوه‌ای خاکستری است، قاعدهٔ پایه‌اش گرزی‌شکل متورم است و همراه با الکل سمی است.",
+      "notes": "بهترین نشانه‌های میدانی، مرکز تیره‌تر و ریزفلس‌دار کلاهک و رویش زیر درختان سوزنی‌برگ است. یک قطره پتاسیم هیدروکسید (KOH) سطح کلاهک را قهوه‌ای تیره می‌کند.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Keskikokoinen havumetsien malikka, jolla on kuiva, hasselpähkinän- tai kanelinruskea, keskeltä hienosti suomuinen lakki, vaaleat johteiset heltat ja hoikka, lakin värinen jalka. Se kasvaa sammalessa ja neulaskarikkeessa, pääasiassa kesäkuusta lokakuuhun. Tässä se luetaan syötäväksi kelpaamattomaksi.",
+      "cap": "Lakki on 3–8 cm leveä, harvoin jopa 10 cm, aluksi kupera ja reunaltaan sisäänkääntynyt, pian painunut ja lopulta syvästi suppilomainen, joskus keskellä pieni kyhmy. Se on lihanruskea, hasselpähkinänruskea, oranssinruskea tai kanelinvärinen, keskeltä usein tummempi. Pinta on kuiva ja huopainen, keskeltä hienosti suomuinen; reuna aaltoilee vanhemmiten.",
+      "hymenium": "Heltat ovat tiheät, kapeat ja pitkälle johteiset, valkeahkot tai kermanväriset, joskus heikosti punertavat, ja niiden välissä on paljon lyhyitä heltoja.",
+      "stipe": "Jalka on 3–8 cm pitkä ja 0,4–0,8 cm paksu, lieriömäinen, tyveltä usein hieman levenevä, lakin värinen tai hieman vaaleampi, kuituinen, ja sen tyvessä on valkoista rihmastoa.",
+      "flesh": "Malto on ohut, valkeahko tai vaalean ruskehtava, haju heikko ja miellyttävä tai jauhomainen ja maku mieto.",
+      "sporePrint": "Itiöpöly on valkoinen. Itiöt ovat kyynelmäisiä, sileitä, noin 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Karikkeenlahottaja, joka kasvaa maassa havupuiden, erityisesti kuusen ja männyn, alla sammalessa ja neulaskarikkeessa, yksittäin tai pieninä ryhminä. Levinnyt laajalti Eurooppaan, mutta harvinaisempi kuin sukulaismalikat. Itiöemiä esiintyy pääasiassa kesäkuusta lokakuuhun.",
+      "uses": "Sitä ei suositella syötäväksi. Jotkin lähteet mainitsevat sen syötävänä, toiset eivät, ja se sekoittuu helposti muihin ruskeisiin suppilosieniin, joten se luetaan tässä syötäväksi kelpaamattomaksi.",
+      "confusion": "Suppilomalikka (Infundibulicybe gibba) on vaaleampi, punertavan tai okran beige ja sileä, ja se kasvaa enimmäkseen lehtipuiden alla. Infundibulicybe geotropa on paljon suurempi, ja sen lakin keskellä on selvä kyhmy. Paralepista flaccida on oranssinruosteinen, sen itiöpöly on vaalean punertavan kermanvärinen, ja se kasvaa usein noidankehinä. Ampulloclitocybe clavipes on harmaanruskea, sen jalan tyvi on nuijamaisesti paksuuntunut, ja se on myrkyllinen alkoholin kanssa.",
+      "notes": "Parhaat maastotuntomerkit ovat lakin hienosti suomuinen, tummempi keskusta ja kasvupaikka havupuiden alla. Tippa kaliumhydroksidia (KOH) värjää lakin pinnan tummanruskeaksi.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2531188/vernacularNames",
+        "https://www.wikidata.org/wiki/Q3150902"
+      ],
+      "label": "suomumalikka"
+    },
+    "fr": {
+      "description": "Un clitocybe en entonnoir de taille moyenne des forêts de conifères, au chapeau sec, brun noisette à cannelle, finement squamuleux au centre, aux lames blanchâtres décurrentes et au pied élancé de la couleur du chapeau. Il pousse dans la mousse et la litière d'aiguilles, surtout de juin à octobre. Il est considéré ici comme non comestible.",
+      "cap": "Le chapeau mesure 3–8 cm, rarement jusqu'à 10 cm ; d'abord convexe à marge enroulée, il devient vite déprimé puis profondément infundibuliforme, parfois avec un petit mamelon central. Il est brun chair, noisette, brun orangé ou cannelle, souvent plus foncé vers le centre. La surface est sèche et feutrée, finement squamuleuse au centre ; la marge devient ondulée avec l'âge.",
+      "hymenium": "Les lames sont serrées, étroites et longuement décurrentes, blanchâtres à crème, parfois avec une faible teinte rosée, avec de nombreuses lamellules.",
+      "stipe": "Le pied mesure 3–8 cm de long et 0,4–0,8 cm d'épaisseur ; il est cylindrique, souvent un peu élargi à la base, concolore au chapeau ou un peu plus pâle, fibrilleux, avec un mycélium blanc à la base.",
+      "flesh": "La chair est mince, blanchâtre à brunâtre pâle, à odeur faible, agréable ou farineuse, et à saveur douce.",
+      "sporePrint": "La sporée est blanche. Les spores sont lacrymoïdes, lisses, d'environ 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Saprotrophe de la litière, il pousse au sol sous les conifères, surtout épicéas et pins, dans la mousse et les aiguilles, isolé ou en petits groupes. Répandu en Europe, mais moins commun que les clitocybes apparentés. Il fructifie surtout de juin à octobre.",
+      "uses": "Sa consommation n'est pas recommandée. Certaines sources le disent comestible, d'autres non, et il se confond facilement avec d'autres clitocybes bruns en entonnoir ; il est donc considéré ici comme non comestible.",
+      "confusion": "Le clitocybe en entonnoir (Infundibulicybe gibba) est plus pâle, beige rosé à ocre, lisse, et pousse surtout sous les feuillus. La tête-de-moine (Infundibulicybe geotropa) est beaucoup plus grande et porte un mamelon net. Le clitocybe inversé (Paralepista flaccida) est roux orangé, a une sporée crème rosé pâle et pousse souvent en cercles. Le clitocybe à pied en massue (Ampulloclitocybe clavipes) est brun grisâtre, à base du pied renflée en massue, et toxique avec l'alcool.",
+      "notes": "Les meilleurs caractères de terrain sont le centre du chapeau plus foncé et finement squamuleux et la croissance sous les conifères. Une goutte d'hydroxyde de potassium (KOH) colore le revêtement du chapeau en brun foncé.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2531188/vernacularNames"
+      ],
+      "label": "clitocybe squamuleux"
+    },
+    "he": {
+      "description": "פטרייה משפכית בגודל בינוני מיערות מחטניים, עם כובע יבש בגוון חום־אגוזי עד קינמון, קשקשי דק במרכזו, למלים לבנבנים יורדים ורגל דקה בצבע הכובע. גדלה בטחב ובשכבת מחטים, בעיקר מיוני עד אוקטובר. כאן היא נחשבת לבלתי אכילה.",
+      "cap": "הכובע בקוטר 3–8 ס״מ, לעיתים רחוקות עד 10 ס״מ, בתחילה קמור עם שוליים מגולגלים פנימה, עד מהרה שקוע ולבסוף משפכי עמוק, לעיתים עם בליטה קטנה במרכז. צבעו חום־בשר, חום־אגוזי, חום־כתמתם או קינמון, ולרוב כהה יותר לכיוון המרכז. פני השטח יבשים ולבדיים, קשקשיים דק במרכז; השוליים נעשים גליים עם הגיל.",
+      "hymenium": "הלמלים צפופים, צרים ויורדים הרבה לאורך הרגל, לבנבנים עד שמנתיים, לעיתים עם גוון ורדרד קלוש, ויש ביניהם למלים קצרים רבים.",
+      "stipe": "הרגל באורך 3–8 ס״מ ובעובי 0.4–0.8 ס״מ, גלילית, לעיתים קרובות מתרחבת מעט בבסיס, בצבע הכובע או מעט בהירה ממנו, סיבית, ובבסיסה תפטיר לבן.",
+      "flesh": "הבשר דק, לבנבן עד חום־בהיר, בעל ריח חלש, נעים או קמחי, וטעם עדין.",
+      "sporePrint": "הדפס הנבגים לבן. הנבגים דמויי דמעה, חלקים, כ־5.5–9.5 × 3.5–5 מיקרומטר.",
+      "habitat": "מפרקת של שכבת הרקבובית, הגדלה על הקרקע מתחת למחטניים, במיוחד אשוחית ואורן, בטחב ובמחטים, בודדת או בקבוצות קטנות. נפוצה באירופה, אך נדירה יותר מהמשפכניות הקרובות. גופי הפרי מופיעים בעיקר מיוני עד אוקטובר.",
+      "uses": "אין להמליץ על אכילתה. יש מקורות המציינים אותה כאכילה ויש שלא, והיא מתבלבלת בקלות עם פטריות משפך חומות אחרות, ולכן כאן היא נחשבת לבלתי אכילה.",
+      "confusion": "Infundibulicybe gibba בהירה יותר, בז׳ ורדרד עד אוכרה וחלקה, וגדלה בעיקר מתחת לעצים רחבי עלים. משפכנית גדולה (Infundibulicybe geotropa) גדולה בהרבה ובעלת בליטה בולטת במרכז. משפכנית טבורית (Paralepista flaccida) כתומה־חלודה, הדפס הנבגים שלה שמנת־ורדרד בהיר והיא גדלה לעיתים קרובות במעגלים. משפכנית אלתית (Ampulloclitocybe clavipes) חומה־אפרפרה, בסיס הרגל שלה מעובה כאלה והיא רעילה בשילוב עם אלכוהול.",
+      "notes": "סימני השדה הטובים ביותר הם מרכז הכובע הכהה והקשקשי הדק והגידול מתחת למחטניים. טיפה של אשלגן הידרוקסידי (KOH) צובעת את עור הכובע בחום כהה.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2531188/vernacularNames"
+      ],
+      "label": "משפכנית קשקשית"
+    },
+    "hi": {
+      "description": "शंकुधारी वनों का मध्यम आकार का कीप-आकार का मशरूम, जिसकी टोपी सूखी, हेज़ल-भूरी से दालचीनी-भूरी और बीच में बारीक शल्कों वाली होती है, गलफड़े सफ़ेद-से और डंठल की ओर नीचे उतरते हुए होते हैं, और डंठल पतला व टोपी के रंग का होता है। यह काई और सुइयों के कूड़े में, मुख्यतः जून से अक्टूबर तक उगता है। यहाँ इसे अखाद्य माना गया है।",
+      "cap": "टोपी 3–8 सेमी, कभी-कभी 10 सेमी तक चौड़ी होती है; पहले उत्तल और भीतर मुड़े किनारे वाली, जल्द ही दबी हुई और अंत में गहरी कीप-आकार की, कभी-कभी बीच में छोटे उभार के साथ। इसका रंग मांस-भूरा, हेज़ल, नारंगी-भूरा या दालचीनी होता है, बीच की ओर अक्सर गहरा। सतह सूखी और नमदे जैसी, बीच में बारीक शल्कों वाली होती है; उम्र के साथ किनारा लहरदार हो जाता है।",
+      "hymenium": "गलफड़े घने, संकरे और डंठल पर दूर तक उतरते हुए, सफ़ेद-से से क्रीम रंग के, कभी-कभी हल्की गुलाबी झलक वाले होते हैं, और उनके बीच कई छोटे गलफड़े होते हैं।",
+      "stipe": "डंठल 3–8 सेमी लंबा और 0.4–0.8 सेमी मोटा, बेलनाकार, आधार पर अक्सर थोड़ा चौड़ा, टोपी के रंग का या थोड़ा हल्का, रेशेदार होता है और आधार पर सफ़ेद कवकजाल होता है।",
+      "flesh": "गूदा पतला, सफ़ेद-सा से हल्का भूरा, हल्की सुखद या आटे जैसी गंध और हल्के स्वाद वाला होता है।",
+      "sporePrint": "बीजाणु छाप सफ़ेद होती है। बीजाणु आँसू के आकार के, चिकने, लगभग 5.5–9.5 × 3.5–5 µm होते हैं।",
+      "habitat": "पत्तियों के कूड़े को विघटित करने वाली प्रजाति, जो शंकुधारी पेड़ों, विशेषकर स्प्रूस और चीड़, के नीचे काई और सुइयों में ज़मीन पर अकेले या छोटे समूहों में उगती है। यूरोप में व्यापक रूप से फैली है, पर संबंधित कीप-मशरूमों से कम आम है। फलन मुख्यतः जून से अक्टूबर तक होता है।",
+      "uses": "इसे खाने की सलाह नहीं दी जाती। कुछ स्रोत इसे खाद्य बताते हैं, कुछ नहीं, और यह अन्य भूरे कीप-मशरूमों से आसानी से भ्रमित होता है, इसलिए यहाँ इसे अखाद्य माना गया है।",
+      "confusion": "Infundibulicybe gibba अधिक हल्का, गुलाबी से गेरुआ-बेज और चिकना होता है, और मुख्यतः चौड़ी पत्ती वाले पेड़ों के नीचे उगता है। Infundibulicybe geotropa बहुत बड़ा होता है और उसके बीच में स्पष्ट उभार होता है। Paralepista flaccida नारंगी-ज़ंग रंग का होता है, उसकी बीजाणु छाप हल्की गुलाबी-क्रीम होती है और यह अक्सर घेरों में उगता है। Ampulloclitocybe clavipes भूरा-धूसर होता है, उसके डंठल का आधार गदा जैसा फूला होता है और यह शराब के साथ विषैला होता है।",
+      "notes": "सबसे अच्छे क्षेत्रीय लक्षण टोपी का बारीक शल्कों वाला, गहरा मध्य भाग और शंकुधारी पेड़ों के नीचे उगना हैं। पोटैशियम हाइड्रॉक्साइड (KOH) की एक बूँद टोपी की सतह को गहरा भूरा कर देती है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Srednje velika ljevkasta gljiva crnogoričnih šuma sa suhim, lješnjakasto do cimetasto smeđim šeširom koji je u sredini sitno ljuskav, s bjelkastim silaznim listićima i vitkim stručkom boje šešira. Raste u mahovini i iglicama, uglavnom od lipnja do listopada. Ovdje se smatra nejestivom.",
+      "cap": "Šešir je širok 3–8 cm, rijetko do 10 cm, isprva ispupčen s podvijenim rubom, ubrzo udubljen i na kraju duboko ljevkast, ponekad s malom grbicom u sredini. Mesnato smeđ, lješnjakast, narančasto smeđ ili cimetast, prema sredini često tamniji. Površina je suha i pustenasta, u sredini sitno ljuskava; rub sa starošću postaje valovit.",
+      "hymenium": "Listići su gusti, uski i duboko silazni, bjelkasti do krem, ponekad s blagim ružičastim odsjajem, s mnogo kraćih listića između njih.",
+      "stipe": "Stručak je dug 3–8 cm i debeo 0,4–0,8 cm, valjkast, pri dnu često blago proširen, boje šešira ili malo svjetliji, vlaknast, pri dnu s bijelim micelijem.",
+      "flesh": "Meso je tanko, bjelkasto do svijetlo smećkasto, slabog ugodnog ili brašnastog mirisa i blagog okusa.",
+      "sporePrint": "Otisak spora je bijel. Spore su suzaste, glatke, oko 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Saprotrof koji razgrađuje listinac; raste na tlu pod četinjačama, osobito smrekom i borom, u mahovini i iglicama, pojedinačno ili u malim skupinama. U Europi je raširena, ali rjeđa od srodnih ljevkastih gljiva. Plodna tijela razvija uglavnom od lipnja do listopada.",
+      "uses": "Ne preporučuje se za jelo. Neki izvori navode da je jestiva, drugi ne, a lako se zamijeni s drugim smeđim ljevkastim gljivama, pa se ovdje smatra nejestivom.",
+      "confusion": "Infundibulicybe gibba je svjetlija, ružičasto do okerasto smećkasta i glatka te raste uglavnom pod listopadnim drvećem. Infundibulicybe geotropa je mnogo veća i ima izraženu grbicu u sredini. Paralepista flaccida je narančasto hrđasta, ima svijetli ružičastokrem otisak spora i često raste u krugovima. Ampulloclitocybe clavipes je sivosmeđa s batićasto zadebljanim dnom stručka i otrovna je u kombinaciji s alkoholom.",
+      "notes": "Najbolja terenska obilježja su sitno ljuskava, tamnija sredina šešira i stanište pod četinjačama. Kap kalijeva hidroksida (KOH) oboji kožicu šešira tamnosmeđe.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Közepes termetű, tölcsér alakú gomba fenyvesekből, száraz, mogyoró- vagy fahéjbarna, közepén finoman pikkelyes kalappal, fehéres, lefutó lemezekkel és karcsú, kalapszínű tönkkel. Mohában és tűavarban nő, főleg júniustól októberig. Itt nem ehetőként szerepel.",
+      "cap": "A kalap 3–8 cm, ritkán 10 cm széles, eleinte domború, begöngyölt szélű, hamar bemélyedő, végül mélyen tölcsér alakú, néha közepén kis púppal. Hússzínű-barna, mogyoróbarna, narancsbarna vagy fahéjszínű, közepe felé gyakran sötétebb. Felülete száraz, nemezes, közepén finoman pikkelyes; széle idővel hullámossá válik.",
+      "hymenium": "A lemezek sűrűk, keskenyek, mélyen lefutók, fehéresek vagy krémszínűek, néha halvány rózsás árnyalattal, sok féllemezzel.",
+      "stipe": "A tönk 3–8 cm hosszú és 0,4–0,8 cm vastag, hengeres, tövénél gyakran kissé kiszélesedő, a kalappal egyszínű vagy kissé világosabb, szálas, tövén fehér micéliummal.",
+      "flesh": "A hús vékony, fehéres vagy halványbarnás, illata gyenge, kellemes vagy lisztszagú, íze enyhe.",
+      "sporePrint": "A spórapor fehér. A spórák könnycsepp alakúak, simák, kb. 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Avarlebontó faj, amely a talajon nő tűlevelűek, főleg lucfenyő és erdeifenyő alatt, mohában és tűavarban, egyesével vagy kis csoportokban. Európában elterjedt, de ritkább, mint a rokon tölcsérgombák. Termőtestei főleg júniustól októberig jelennek meg.",
+      "uses": "Fogyasztása nem ajánlott. Egyes források ehetőnek tartják, mások nem, és könnyen összetéveszthető más barna tölcsérgombákkal, ezért itt nem ehetőként szerepel.",
+      "confusion": "Az Infundibulicybe gibba világosabb, rózsás vagy okkeres bézs és sima, főleg lombos fák alatt nő. Az Infundibulicybe geotropa sokkal nagyobb, és közepén feltűnő púp van. A Paralepista flaccida narancsos rozsdaszínű, spórapora halvány rózsás krémszínű, és gyakran boszorkánykörben nő. Az Ampulloclitocybe clavipes szürkésbarna, tönkje töve bunkósan megvastagodott, és alkohollal együtt fogyasztva mérgező.",
+      "notes": "A legjobb terepi bélyegek a kalap finoman pikkelyes, sötétebb közepe és a tűlevelűek alatti termőhely. Egy csepp kálium-hidroxid (KOH) a kalapbőrt sötétbarnára színezi.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Pikkelyes_t%C3%B6lcs%C3%A9rgomba",
+        "https://api.gbif.org/v1/species/2531188/vernacularNames"
+      ],
+      "label": "pikkelyes tölcsérgomba"
+    },
+    "id": {
+      "description": "Jamur berbentuk corong berukuran sedang dari hutan konifer, dengan tudung kering berwarna cokelat hazel hingga kayu manis yang bersisik halus di bagian tengah, bilah keputihan yang menurun ke tangkai, dan tangkai ramping sewarna tudung. Tumbuh di antara lumut dan serasah daun jarum, terutama dari Juni hingga Oktober. Di sini dianggap tidak dapat dimakan.",
+      "cap": "Tudung berukuran 3–8 cm, jarang hingga 10 cm, mula-mula cembung dengan tepi tergulung ke dalam, segera cekung dan akhirnya berbentuk corong dalam, kadang dengan tonjolan kecil di tengah. Warnanya cokelat daging, hazel, cokelat jingga atau kayu manis, sering lebih gelap ke arah tengah. Permukaannya kering dan seperti kain kempa, bersisik halus di tengah; tepinya menjadi bergelombang seiring umur.",
+      "hymenium": "Bilah rapat, sempit dan jauh menurun ke tangkai, keputihan hingga krem, kadang dengan semburat merah muda samar, dengan banyak bilah pendek di antaranya.",
+      "stipe": "Tangkai panjangnya 3–8 cm dan tebalnya 0,4–0,8 cm, silindris, sering sedikit melebar di pangkal, sewarna tudung atau sedikit lebih pucat, berserat, dengan miselium putih di pangkal.",
+      "flesh": "Daging tipis, keputihan hingga kecokelatan pucat, berbau lemah, menyenangkan atau seperti tepung, dan berasa lembut.",
+      "sporePrint": "Cetak spora berwarna putih. Spora berbentuk tetesan air mata, halus, sekitar 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Pengurai serasah yang tumbuh di tanah di bawah pohon konifer, terutama spruce dan pinus, di antara lumut dan daun jarum, soliter atau dalam kelompok kecil. Tersebar luas di Eropa tetapi lebih jarang daripada jamur corong kerabatnya. Tubuh buah muncul terutama dari Juni hingga Oktober.",
+      "uses": "Tidak dianjurkan untuk dimakan. Sebagian sumber menyebutnya dapat dimakan, sebagian lagi tidak, dan jamur ini mudah tertukar dengan jamur corong cokelat lainnya, sehingga di sini dianggap tidak dapat dimakan.",
+      "confusion": "Infundibulicybe gibba lebih pucat, krem kemerahmudaan hingga oker dan licin, serta tumbuh terutama di bawah pohon berdaun lebar. Infundibulicybe geotropa jauh lebih besar dan memiliki tonjolan jelas di tengah. Paralepista flaccida berwarna jingga karat, cetak sporanya krem kemerahmudaan pucat dan sering tumbuh membentuk lingkaran. Ampulloclitocybe clavipes cokelat keabu-abuan, pangkal tangkainya menggembung seperti gada, dan beracun bila dikonsumsi bersama alkohol.",
+      "notes": "Ciri lapangan terbaik adalah bagian tengah tudung yang lebih gelap dan bersisik halus serta tempat tumbuh di bawah konifer. Setetes kalium hidroksida (KOH) mewarnai permukaan tudung menjadi cokelat tua.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un fungo imbutiforme di media taglia dei boschi di conifere, con cappello asciutto, da bruno nocciola a cannella, finemente squamuloso al centro, lamelle biancastre decorrenti e gambo slanciato dello stesso colore del cappello. Cresce tra muschio e aghi, soprattutto da giugno a ottobre. Qui è considerato non commestibile.",
+      "cap": "Il cappello misura 3–8 cm, raramente fino a 10 cm; dapprima convesso con margine involuto, presto depresso e infine profondamente imbutiforme, talvolta con un piccolo umbone centrale. È bruno carnicino, nocciola, bruno-arancio o cannella, spesso più scuro verso il centro. La superficie è asciutta e feltrata, finemente squamulosa al centro; il margine diventa ondulato con l'età.",
+      "hymenium": "Le lamelle sono fitte, strette e lungamente decorrenti, biancastre o crema, talvolta con una lieve sfumatura rosata, con numerose lamellule.",
+      "stipe": "Il gambo è lungo 3–8 cm e spesso 0,4–0,8 cm, cilindrico, spesso un po' allargato alla base, concolore al cappello o un po' più chiaro, fibroso, con micelio bianco alla base.",
+      "flesh": "La carne è sottile, biancastra o brunastra chiara, con odore debole, gradevole o farinoso, e sapore dolce.",
+      "sporePrint": "La sporata è bianca. Le spore sono lacrimiformi, lisce, di circa 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Saprotrofo della lettiera che cresce a terra sotto conifere, soprattutto abeti rossi e pini, tra muschio e aghi, isolato o in piccoli gruppi. Diffuso in Europa ma meno comune dei funghi imbutiformi affini. Fruttifica soprattutto da giugno a ottobre.",
+      "uses": "Il consumo non è consigliato. Alcune fonti lo indicano come commestibile, altre no, e si confonde facilmente con altri funghi bruni a imbuto; per questo qui è considerato non commestibile.",
+      "confusion": "L'imbutino (Infundibulicybe gibba) è più chiaro, beige rosato o ocra, liscio, e cresce soprattutto sotto latifoglie. Il sementino (Infundibulicybe geotropa) è molto più grande e ha un umbone evidente. Paralepista flaccida è rossiccio-arancio, ha sporata crema-rosata chiara e cresce spesso in cerchi. Ampulloclitocybe clavipes è bruno-grigiastro, con la base del gambo ingrossata a clava, ed è tossico con l'alcol.",
+      "notes": "I migliori caratteri di campo sono il centro del cappello più scuro e finemente squamuloso e l'habitat sotto conifere. Una goccia di idrossido di potassio (KOH) colora la cuticola del cappello di bruno scuro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "針葉樹林に生える中型の漏斗形のきのこで、乾いたはしばみ色〜シナモン褐色の傘は中央が細かい鱗片に覆われ、ひだは白っぽく垂生し、柄は細く傘と同色。コケや針葉の落葉層に、主に6月から10月に発生する。ここでは食不適として扱う。",
+      "cap": "傘は径3–8 cm、まれに10 cmに達し、初め縁が内側に巻いた饅頭形、まもなく中央がくぼみ、最後には深い漏斗形になり、ときに中央に小さな突起がある。色は肉褐色、はしばみ色、橙褐色またはシナモン色で、中央ほど濃いことが多い。表面は乾いてフェルト状、中央は細かい鱗片状で、縁は古くなると波打つ。",
+      "hymenium": "ひだは密で幅狭く、柄に長く垂生し、白っぽい〜クリーム色で、ときにかすかに淡紅色を帯び、多数の小ひだを交える。",
+      "stipe": "柄は長さ3–8 cm、太さ0.4–0.8 cm、円柱形で基部はしばしばやや太まり、傘と同色かやや淡色、繊維状で、基部に白い菌糸をつける。",
+      "flesh": "肉は薄く、白っぽい〜淡褐色で、においは弱く快い、または粉のようで、味は温和。",
+      "sporePrint": "胞子紋は白色。胞子は涙滴形、平滑、約5.5–9.5 × 3.5–5 µm。",
+      "habitat": "落葉分解菌で、針葉樹、特にトウヒやマツの下の地上に、コケや針葉の間から単生または小群生する。ヨーロッパに広く分布するが、近縁の漏斗形きのこより少ない。子実体は主に6月から10月に見られる。",
+      "uses": "食用には勧められない。食用とする資料もそうでない資料もあり、ほかの褐色の漏斗形きのこと混同しやすいため、ここでは食不適として扱う。",
+      "confusion": "カヤタケ（Infundibulicybe gibba）はより淡く、淡紅色〜黄土色がかったベージュで平滑、主に広葉樹の下に生える。オオイヌシメジ（Infundibulicybe geotropa）ははるかに大きく、中央に明瞭な突起がある。Paralepista flaccida は橙色〜さび色で、胞子紋は淡い紅色がかったクリーム色、しばしば菌輪をつくる。ホテイシメジ（Ampulloclitocybe clavipes）は灰褐色で柄の基部が棍棒状に膨らみ、飲酒と一緒に食べると中毒する。",
+      "notes": "野外での最良の識別点は、傘中央の細かい鱗片状でより濃い部分と、針葉樹下に生えることである。水酸化カリウム（KOH）を一滴たらすと傘表面は暗褐色に変わる。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ko": {
+      "description": "침엽수림에 나는 중간 크기의 깔때기 모양 버섯으로, 마른 개암색~계피색 갈색 갓은 가운데가 잘게 비늘져 있고, 주름살은 흰빛이며 대에 내려 붙고, 대는 가늘고 갓과 같은 색이다. 이끼와 침엽 낙엽층에서 주로 6월부터 10월까지 난다. 여기서는 식용 부적합으로 본다.",
+      "cap": "갓은 지름 3–8 cm, 드물게 10 cm까지이며, 처음에는 가장자리가 안쪽으로 말린 둥근 산 모양이다가 곧 가운데가 오목해지고 마지막에는 깊은 깔때기 모양이 되며, 때로 가운데에 작은 돌기가 있다. 색은 살빛 갈색, 개암색, 주황빛 갈색 또는 계피색이며 가운데 쪽이 흔히 더 진하다. 표면은 마르고 펠트 같으며 가운데가 잘게 비늘져 있고, 가장자리는 오래되면 물결 모양이 된다.",
+      "hymenium": "주름살은 빽빽하고 좁으며 대에 길게 내려 붙고, 흰빛~크림색이며 때로 희미한 분홍빛을 띠고, 사이에 짧은 주름살이 많다.",
+      "stipe": "대는 길이 3–8 cm, 굵기 0.4–0.8 cm로 원통형이며 밑동이 흔히 약간 굵어지고, 갓과 같은 색이거나 약간 연하며 섬유질이고, 밑동에 흰 균사가 있다.",
+      "flesh": "살은 얇고 흰빛~연한 갈색이며, 냄새는 약하고 좋거나 밀가루 같고, 맛은 순하다.",
+      "sporePrint": "포자문은 흰색이다. 포자는 눈물방울 모양이고 매끈하며 약 5.5–9.5 × 3.5–5 µm이다.",
+      "habitat": "낙엽 분해균으로, 침엽수 특히 가문비나무와 소나무 아래의 땅 위, 이끼와 솔잎 사이에 홀로 또는 작은 무리로 난다. 유럽에 널리 분포하지만 가까운 깔때기버섯류보다 드물다. 자실체는 주로 6월부터 10월까지 보인다.",
+      "uses": "먹는 것을 권하지 않는다. 식용이라는 자료도 있고 아닌 자료도 있으며, 다른 갈색 깔때기버섯과 쉽게 혼동되므로 여기서는 식용 부적합으로 본다.",
+      "confusion": "Infundibulicybe gibba는 더 연하고 분홍빛~황토빛 베이지색이며 매끈하고, 주로 활엽수 아래에 난다. Infundibulicybe geotropa는 훨씬 크고 가운데에 뚜렷한 돌기가 있다. Paralepista flaccida는 주황빛 녹슨 색이며 포자문이 연한 분홍빛 크림색이고 흔히 균환을 이룬다. Ampulloclitocybe clavipes는 회갈색이고 대 밑동이 곤봉 모양으로 부풀며 술과 함께 먹으면 독이 된다.",
+      "notes": "가장 좋은 야외 식별 형질은 잘게 비늘진 더 진한 갓 가운데와 침엽수 아래에 나는 점이다. 수산화칼륨(KOH) 한 방울을 떨어뜨리면 갓 표면이 짙은 갈색으로 변한다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Vidutinio dydžio piltuvo formos grybas iš spygliuočių miškų, su sausa, riešutų iki cinamono rudumo kepure, kurios centras smulkiai žvynuotas, balsvais nubėgančiais lakšteliais ir lieknu kepurės spalvos kotu. Auga samanose ir spyglių paklotėje, daugiausia nuo birželio iki spalio. Čia laikomas nevalgomu.",
+      "cap": "Kepurė 3–8 cm, retai iki 10 cm skersmens, iš pradžių išgaubta užlenktu kraštu, greitai įdubusi ir galiausiai giliai piltuvo formos, kartais su mažu gumbeliu centre. Ji mėsiškai ruda, riešutinė, oranžiškai ruda arba cinamoninė, link centro dažnai tamsesnė. Paviršius sausas ir veltiniškas, centre smulkiai žvynuotas; kraštas su amžiumi tampa banguotas.",
+      "hymenium": "Lakšteliai tankūs, siauri ir toli nubėgantys, balsvi iki kreminių, kartais su silpnu rausvu atspalviu, su daugybe trumpesnių lakštelių.",
+      "stipe": "Kotas 3–8 cm ilgio ir 0,4–0,8 cm storio, cilindriškas, prie pagrindo dažnai šiek tiek platėjantis, kepurės spalvos arba kiek šviesesnis, pluoštiškas, prie pagrindo su balta grybiena.",
+      "flesh": "Trama plona, balsva iki šviesiai rusvos, silpno malonaus arba miltinio kvapo ir švelnaus skonio.",
+      "sporePrint": "Sporų milteliai balti. Sporos ašaros formos, lygios, apie 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Paklotės skaidytojas, augantis ant žemės po spygliuočiais, ypač eglėmis ir pušimis, samanose ir spygliuose, pavieniui arba nedidelėmis grupėmis. Paplitęs Europoje, bet retesnis už giminingus piltuvinius grybus. Vaisiakūniai auga daugiausia nuo birželio iki spalio.",
+      "uses": "Valgyti nerekomenduojama. Kai kurie šaltiniai jį nurodo kaip valgomą, kiti ne, be to, jį lengva supainioti su kitais rudais piltuvo formos grybais, todėl čia jis laikomas nevalgomu.",
+      "confusion": "Dauburinė taurena (Infundibulicybe gibba) šviesesnė, rausvai ar ochriškai smėlinė ir lygi, auga daugiausia po lapuočiais. Stambioji taurena (Infundibulicybe geotropa) daug didesnė ir turi ryškų gumburą centre. Rausvarudė stirnabudė (Paralepista flaccida) oranžiškai rūdžių spalvos, jos sporų milteliai šviesiai rausvai kreminiai, dažnai auga raganų ratais. Drūtgalė tauriabudė (Ampulloclitocybe clavipes) pilkšvai ruda, koto pagrindas buožiškai sustorėjęs, su alkoholiu nuodinga.",
+      "notes": "Geriausi lauko požymiai yra smulkiai žvynuotas, tamsesnis kepurės centras ir augimvietė po spygliuočiais. Kalio hidroksido (KOH) lašas nudažo kepurės odelę tamsiai rudai.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2531188/vernacularNames"
+      ],
+      "label": "žvynelinė tauriabudė"
+    },
+    "lv": {
+      "description": "Vidēja lieluma piltuvveida sēne no skujkoku mežiem ar sausu, lazdu riekstu līdz kanēļbrūnu cepurīti, kas centrā ir smalki zvīņaina, bālganām nolaidenām lapiņām un slaidu cepurītes krāsas kātiņu. Aug sūnās un skuju nobirās, galvenokārt no jūnija līdz oktobrim. Šeit to uzskata par neēdamu.",
+      "cap": "Cepurīte ir 3–8 cm plata, reti līdz 10 cm, sākumā izliekta ar ieliektu malu, drīz iegrimusi un beigās dziļi piltuvveida, dažreiz ar nelielu pauguriņu centrā. Tā ir miesas brūna, lazdu riekstu brūna, oranžbrūna vai kanēļkrāsas, centrā bieži tumšāka. Virsma ir sausa un filcaina, centrā smalki zvīņaina; mala ar vecumu kļūst viļņaina.",
+      "hymenium": "Lapiņas ir biezas, šauras un tālu nolaidenas, bālganas līdz krēmkrāsas, dažreiz ar vāju sārtu nokrāsu, ar daudzām īsākām lapiņām starp tām.",
+      "stipe": "Kātiņš ir 3–8 cm garš un 0,4–0,8 cm resns, cilindrisks, pie pamatnes bieži nedaudz paplašināts, cepurītes krāsā vai nedaudz gaišāks, šķiedrains, pie pamatnes ar baltu micēliju.",
+      "flesh": "Mīkstums ir plāns, bālgans līdz gaiši brūngans, ar vāju patīkamu vai miltu smaržu un maigu garšu.",
+      "sporePrint": "Sporu pulveris ir balts. Sporas ir asaras formas, gludas, apmēram 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Nobiru noārdītājs, kas aug uz zemes zem skujkokiem, īpaši eglēm un priedēm, sūnās un skujās, pa vienai vai nelielās grupās. Izplatīta Eiropā, bet retāka nekā radniecīgās piltuvenes. Augļķermeņi veidojas galvenokārt no jūnija līdz oktobrim.",
+      "uses": "Ēšanai to neiesaka. Daži avoti to min kā ēdamu, citi ne, un to viegli sajaukt ar citām brūnām piltuvveida sēnēm, tāpēc šeit to uzskata par neēdamu.",
+      "confusion": "Infundibulicybe gibba ir gaišāka, sārti līdz okera bēša un gluda, aug galvenokārt zem lapu kokiem. Infundibulicybe geotropa ir daudz lielāka, un tai centrā ir izteikts paugurs. Paralepista flaccida ir oranžīgi rūsgana, tai ir gaiši sārti krēmīgs sporu pulveris, un tā bieži aug riņķos. Ampulloclitocybe clavipes ir pelēkbrūna ar vālesveidīgi sabiezinātu kātiņa pamatni un ir indīga kopā ar alkoholu.",
+      "notes": "Labākās lauka pazīmes ir smalki zvīņainais, tumšākais cepurītes centrs un augšana zem skujkokiem. Kālija hidroksīda (KOH) piliens iekrāso cepurītes virsmu tumši brūnu.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2531188/vernacularNames"
+      ],
+      "label": "zvīņainā piltuvene"
+    },
+    "nl": {
+      "description": "Een middelgrote trechterzwam van naaldbossen met een droge, hazel- tot kaneelbruine hoed die in het midden fijn geschubd is, witachtige aflopende plaatjes en een slanke steel in de kleur van de hoed. Hij groeit in mos en naaldstrooisel, vooral van juni tot oktober. Hij wordt hier als oneetbaar beschouwd.",
+      "cap": "De hoed is 3–8 cm breed, zelden tot 10 cm, eerst gewelfd met een ingerolde rand, al snel ingedeukt en ten slotte diep trechtervormig, soms met een kleine bult in het midden. Hij is vleesbruin, hazelbruin, oranjebruin of kaneelkleurig, naar het midden vaak donkerder. Het oppervlak is droog en vilterig, in het midden fijn geschubd; de rand wordt met de leeftijd golvend.",
+      "hymenium": "De plaatjes staan dicht, zijn smal en ver aflopend, witachtig tot crème, soms met een zwakke roze tint, met veel lamellulen.",
+      "stipe": "De steel is 3–8 cm lang en 0,4–0,8 cm dik, cilindrisch, aan de voet vaak iets verbreed, in de kleur van de hoed of iets lichter, vezelig, met wit mycelium aan de voet.",
+      "flesh": "Het vlees is dun, witachtig tot lichtbruinig, met een zwakke aangename of meelachtige geur en een zachte smaak.",
+      "sporePrint": "De sporenprint is wit. De sporen zijn traanvormig, glad, ongeveer 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Een strooiselafbreker die op de grond onder naaldbomen groeit, vooral onder spar en den, in mos en naaldstrooisel, alleen of in kleine groepjes. In Europa wijdverbreid, maar minder algemeen dan de verwante trechterzwammen. Vruchtlichamen verschijnen vooral van juni tot oktober.",
+      "uses": "Hij wordt niet aanbevolen voor consumptie. Sommige bronnen noemen hem eetbaar, andere niet, en hij is gemakkelijk te verwarren met andere bruine trechterzwammen; daarom wordt hij hier als oneetbaar beschouwd.",
+      "confusion": "De gewone trechterzwam (Infundibulicybe gibba) is lichter, roze- tot okerbeige en glad en groeit vooral onder loofbomen. De reuzentrechterzwam (Infundibulicybe geotropa) is veel groter en heeft een duidelijke bult in het midden. Paralepista flaccida is oranje-roestkleurig, heeft een bleek roze-crème sporenprint en groeit vaak in heksenkringen. De knotsvoettrechterzwam (Ampulloclitocybe clavipes) is grijsbruin met een knotsvormig verdikte steelvoet en is giftig in combinatie met alcohol.",
+      "notes": "De beste veldkenmerken zijn het fijn geschubde, donkerdere hoedmidden en de groeiplaats onder naaldbomen. Een druppel kaliloog (KOH) kleurt de hoedhuid donkerbruin.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2531188/vernacularNames",
+        "https://www.wikidata.org/wiki/Q3150902"
+      ],
+      "label": "fijnschubbige trechterzwam"
+    },
+    "no": {
+      "description": "En middels stor traktsopp i barskog med tørr, hassel- til kanelbrun hatt som er fint skjellet i midten, hvitaktige nedløpende skiver og en slank stilk i hattens farge. Den vokser i mose og barstrø, særlig fra juni til oktober. Den regnes her som uspiselig.",
+      "cap": "Hatten er 3–8 cm bred, sjelden opptil 10 cm, først hvelvet med innrullet kant, snart nedsenket og til slutt dypt traktformet, noen ganger med en liten pukkel i midten. Den er kjøttbrun, hasselbrun, oransjebrun eller kanelfarget, ofte mørkere mot midten. Overflaten er tørr og filtet, fint skjellet i midten; kanten blir bølget med alderen.",
+      "hymenium": "Skivene er tette, smale og langt nedløpende, hvitaktige til kremfargede, noen ganger med et svakt rosa skjær, med mange mellomskiver.",
+      "stipe": "Stilken er 3–8 cm lang og 0,4–0,8 cm tykk, sylindrisk, ofte litt utvidet ved basis, i hattens farge eller litt lysere, trådete, med hvitt mycel ved basis.",
+      "flesh": "Kjøttet er tynt, hvitaktig til lyst brunlig, med svak behagelig eller melaktig lukt og mild smak.",
+      "sporePrint": "Sporepulveret er hvitt. Sporene er dråpeformede, glatte, ca. 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "En strønedbryter som vokser på bakken under bartrær, særlig gran og furu, i mose og barstrø, enkeltvis eller i små grupper. Utbredt i Europa, men mindre vanlig enn de beslektede traktsoppene. Fruktlegemer kommer særlig fra juni til oktober.",
+      "uses": "Den anbefales ikke som matsopp. Noen kilder oppgir den som spiselig, andre ikke, og den forveksles lett med andre brune traktsopper; derfor regnes den her som uspiselig.",
+      "confusion": "Infundibulicybe gibba er lysere, rosa- til okerbeige og glatt og vokser mest under løvtrær. Infundibulicybe geotropa er mye større og har en tydelig pukkel i midten. Paralepista flaccida er oransje-rustfarget, har lyst rosakremfarget sporepulver og vokser ofte i ringer. Ampulloclitocybe clavipes er gråbrun med kølleformet oppsvulmet stilkbasis og er giftig sammen med alkohol.",
+      "notes": "De beste feltkjennetegnene er den fint skjellete, mørkere hattmidten og voksestedet under bartrær. En dråpe kaliumhydroksid (KOH) farger hatthuden mørkebrun.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2531188/vernacularNames"
+      ],
+      "label": "skjelltraktsopp"
+    },
+    "pl": {
+      "description": "Średniej wielkości lejkowaty grzyb lasów iglastych o suchym, orzechowo- do cynamonowobrązowego kapeluszu, drobno łuseczkowatym na środku, z białawymi zbiegającymi blaszkami i smukłym trzonem w kolorze kapelusza. Rośnie w mchu i ściółce igliwia, głównie od czerwca do października. Traktowany tu jako niejadalny.",
+      "cap": "Kapelusz ma 3–8 cm, rzadko do 10 cm, początkowo wypukły z podwiniętym brzegiem, wkrótce wklęsły, a w końcu głęboko lejkowaty, czasem z małym garbkiem na środku. Jest cielistobrązowy, orzechowy, pomarańczowobrązowy lub cynamonowy, ku środkowi często ciemniejszy. Powierzchnia sucha i filcowata, na środku drobno łuseczkowata; brzeg z wiekiem staje się falisty.",
+      "hymenium": "Blaszki gęste, wąskie, długo zbiegające, białawe do kremowych, czasem z lekkim różowawym odcieniem, z licznymi międzyblaszkami.",
+      "stipe": "Trzon ma 3–8 cm długości i 0,4–0,8 cm grubości, walcowaty, u podstawy często lekko rozszerzony, w kolorze kapelusza lub nieco jaśniejszy, włóknisty, u podstawy z białą grzybnią.",
+      "flesh": "Miąższ cienki, białawy do jasnobrązowawego, o słabym przyjemnym lub mącznym zapachu i łagodnym smaku.",
+      "sporePrint": "Wysyp zarodników biały. Zarodniki łezkowate, gładkie, ok. 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Saprotrof rozkładający ściółkę; rośnie na ziemi pod drzewami iglastymi, zwłaszcza świerkami i sosnami, w mchu i igliwiu, pojedynczo lub w małych grupach. W Europie szeroko rozpowszechniony, ale rzadszy niż pokrewne lejkówki. Owocniki wytwarza głównie od czerwca do października.",
+      "uses": "Nie zaleca się go do jedzenia. Niektóre źródła podają go jako jadalny, inne nie, a łatwo go pomylić z innymi brązowymi lejkowatymi grzybami, dlatego traktowany jest tu jako niejadalny.",
+      "confusion": "Lejkówka żółtobrązowa (Infundibulicybe gibba) jest jaśniejsza, różowawo- do ochrowobeżowej i gładka, rośnie głównie pod drzewami liściastymi. Lejkówka okazała (Infundibulicybe geotropa) jest znacznie większa i ma wyraźny garb na środku. Gąsówka rudawa (Paralepista flaccida) jest pomarańczoworuda, ma jasny różowokremowy wysyp zarodników i często rośnie w kręgach. Białolejkówka buławotrzonowa (Ampulloclitocybe clavipes) jest szarobrązowa, ma buławkowato zgrubiałą podstawę trzonu i jest trująca w połączeniu z alkoholem.",
+      "notes": "Najlepsze cechy terenowe to drobno łuseczkowaty, ciemniejszy środek kapelusza i występowanie pod drzewami iglastymi. Kropla wodorotlenku potasu (KOH) barwi skórkę kapelusza na ciemnobrązowo.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Lejk%C3%B3wka_%C5%82useczkowata",
+        "https://www.wikidata.org/wiki/Q3150902"
+      ],
+      "label": "lejkówka łuseczkowata"
+    },
+    "pt": {
+      "description": "Um cogumelo em funil de tamanho médio das florestas de coníferas, com chapéu seco, castanho-avelã a canela, finamente escamoso no centro, lâminas esbranquiçadas decorrentes e pé esguio da cor do chapéu. Cresce entre musgo e caruma, sobretudo de junho a outubro. Aqui é considerado não comestível.",
+      "cap": "O chapéu mede 3–8 cm, raramente até 10 cm; primeiro convexo com a margem enrolada, cedo deprimido e por fim profundamente afunilado, por vezes com uma pequena saliência central. É castanho-carne, avelã, castanho-alaranjado ou canela, muitas vezes mais escuro no centro. A superfície é seca e feltrada, finamente escamosa no centro; a margem torna-se ondulada com a idade.",
+      "hymenium": "As lâminas são apertadas, estreitas e longamente decorrentes, esbranquiçadas a creme, por vezes com um leve tom rosado, com numerosas lamélulas.",
+      "stipe": "O pé mede 3–8 cm de comprimento e 0,4–0,8 cm de espessura; é cilíndrico, muitas vezes um pouco alargado na base, da cor do chapéu ou um pouco mais claro, fibroso, com micélio branco na base.",
+      "flesh": "A carne é fina, esbranquiçada a acastanhada pálida, com cheiro fraco, agradável ou farinhento, e sabor suave.",
+      "sporePrint": "A esporada é branca. Os esporos são lacrimiformes, lisos, com cerca de 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Sapróbio da manta morta que cresce no solo sob coníferas, sobretudo abetos e pinheiros, entre musgo e caruma, isolado ou em pequenos grupos. Disperso pela Europa, mas menos comum do que os cogumelos em funil aparentados. Frutifica sobretudo de junho a outubro.",
+      "uses": "Não se recomenda o seu consumo. Algumas fontes indicam-no como comestível, outras não, e confunde-se facilmente com outros cogumelos castanhos em funil, por isso é aqui considerado não comestível.",
+      "confusion": "Infundibulicybe gibba é mais pálido, bege-rosado a ocráceo, liso, e cresce sobretudo sob folhosas. Infundibulicybe geotropa é muito maior e tem uma saliência central nítida. Paralepista flaccida é ruivo-alaranjado, tem esporada creme-rosada pálida e cresce muitas vezes em círculos. Ampulloclitocybe clavipes é castanho-acinzentado, com a base do pé inchada em forma de clava, e é tóxico com álcool.",
+      "notes": "Os melhores caracteres de campo são o centro do chapéu mais escuro e finamente escamoso e o habitat sob coníferas. Uma gota de hidróxido de potássio (KOH) cora a cutícula do chapéu de castanho-escuro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă în formă de pâlnie, de mărime medie, din pădurile de conifere, cu pălărie uscată, brun-alunie până la scorțișorie, fin solzoasă în centru, lamele albicioase decurente și picior zvelt de culoarea pălăriei. Crește în mușchi și în litiera de ace, mai ales din iunie până în octombrie. Aici este considerată necomestibilă.",
+      "cap": "Pălăria are 3–8 cm, rar până la 10 cm; la început convexă cu marginea răsucită, curând adâncită și în final profund infundibuliformă, uneori cu un mic umbo central. Este brun-carnee, alunie, brun-portocalie sau scorțișorie, adesea mai închisă spre centru. Suprafața este uscată și pâsloasă, fin solzoasă în centru; marginea devine ondulată cu vârsta.",
+      "hymenium": "Lamelele sunt dese, înguste și lung decurente, albicioase până la crem, uneori cu o slabă nuanță rozalie, cu numeroase lamelule.",
+      "stipe": "Piciorul are 3–8 cm lungime și 0,4–0,8 cm grosime, cilindric, adesea puțin lățit la bază, de culoarea pălăriei sau puțin mai deschis, fibros, cu miceliu alb la bază.",
+      "flesh": "Carnea este subțire, albicioasă până la brun-pal, cu miros slab, plăcut sau de făină, și gust dulce.",
+      "sporePrint": "Sporeea este albă. Sporii sunt lacrimiformi, netezi, de circa 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Saprotrof al litierei, crește pe sol sub conifere, mai ales molizi și pini, în mușchi și ace, solitar sau în grupuri mici. Răspândită în Europa, dar mai puțin comună decât ciupercile înrudite în formă de pâlnie. Fructifică mai ales din iunie până în octombrie.",
+      "uses": "Nu este recomandată pentru consum. Unele surse o dau drept comestibilă, altele nu, și se confundă ușor cu alte ciuperci brune în formă de pâlnie, de aceea aici este considerată necomestibilă.",
+      "confusion": "Infundibulicybe gibba este mai deschisă, bej-rozalie până la ocru, netedă, și crește mai ales sub foioase. Infundibulicybe geotropa este mult mai mare și are un umbo evident. Paralepista flaccida este roșcat-portocalie, are sporee crem-rozalie pală și crește adesea în cercuri. Ampulloclitocybe clavipes este brun-cenușie, cu baza piciorului îngroșată în formă de măciucă, și este toxică împreună cu alcoolul.",
+      "notes": "Cele mai bune caractere de teren sunt centrul pălăriei mai închis și fin solzos și habitatul sub conifere. O picătură de hidroxid de potasiu (KOH) colorează cuticula pălăriei în brun închis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Воронковидный гриб средних размеров из хвойных лесов с сухой, орехово- или коричнево-бурой шляпкой, тонкочешуйчатой в центре, беловатыми нисходящими пластинками и стройной ножкой цвета шляпки. Растёт во мху и хвойном опаде, в основном с июня по октябрь. Здесь считается несъедобным.",
+      "cap": "Шляпка 3–8 см, редко до 10 см, сначала выпуклая с подвёрнутым краем, вскоре вдавленная и наконец глубоко воронковидная, иногда с небольшим бугорком в центре. Она телесно-бурая, ореховая, оранжево-бурая или коричная, к центру часто темнее. Поверхность сухая, войлочная, в центре тонкочешуйчатая; край с возрастом становится волнистым.",
+      "hymenium": "Пластинки частые, узкие, далеко нисходящие, беловатые до кремовых, иногда со слабым розоватым оттенком, с многочисленными пластиночками.",
+      "stipe": "Ножка 3–8 см длиной и 0,4–0,8 см толщиной, цилиндрическая, у основания часто немного расширенная, цвета шляпки или чуть светлее, волокнистая, у основания с белым мицелием.",
+      "flesh": "Мякоть тонкая, беловатая до бледно-буроватой, со слабым приятным или мучнистым запахом и мягким вкусом.",
+      "sporePrint": "Споровый порошок белый. Споры слезовидные, гладкие, около 5,5–9,5 × 3,5–5 мкм.",
+      "habitat": "Сапротроф подстилки; растёт на земле под хвойными деревьями, особенно елями и соснами, во мху и хвое, одиночно или небольшими группами. Распространён в Европе, но реже родственных говорушек. Плодовые тела образует в основном с июня по октябрь.",
+      "uses": "Употреблять в пищу не рекомендуется. Одни источники называют его съедобным, другие нет, к тому же его легко спутать с другими бурыми воронковидными грибами, поэтому здесь он считается несъедобным.",
+      "confusion": "Говорушка ворончатая (Infundibulicybe gibba) светлее, розовато- или охристо-бежевая и гладкая, растёт в основном под лиственными деревьями. Говорушка подогнутая (Infundibulicybe geotropa) гораздо крупнее и имеет заметный бугорок в центре. Говорушка перевёрнутая (Paralepista flaccida) оранжево-рыжая, с бледным розовато-кремовым споровым порошком и часто растёт кольцами. Говорушка булавоногая (Ampulloclitocybe clavipes) серо-бурая, с булавовидно утолщённым основанием ножки, ядовита в сочетании с алкоголем.",
+      "notes": "Лучшие полевые признаки — тонкочешуйчатый, более тёмный центр шляпки и рост под хвойными деревьями. Капля гидроксида калия (KOH) окрашивает кожицу шляпки в тёмно-бурый цвет.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%B2%D0%BE%D1%80%D1%83%D1%88%D0%BA%D0%B0"
+      ],
+      "label": "говорушка чешуйчатая"
+    },
+    "sk": {
+      "description": "Stredne veľká lievikovitá huba ihličnatých lesov so suchým, orieškovo až škoricovo hnedým klobúkom, ktorý je v strede jemne šupinkatý, s belavými zbiehavými lupeňmi a štíhlym hlúbikom farby klobúka. Rastie v machu a ihličí, najmä od júna do októbra. Tu je vedená ako nejedlá.",
+      "cap": "Klobúk má 3–8 cm, zriedka až 10 cm, najprv je klenutý s podvinutým okrajom, čoskoro vhĺbený a napokon hlboko lievikovitý, niekedy s malým hrbolčekom v strede. Je mäsovo hnedý, orieškový, oranžovohnedý alebo škoricový, k stredu často tmavší. Povrch je suchý a plstnatý, v strede jemne šupinkatý; okraj sa vekom zvlňuje.",
+      "hymenium": "Lupene sú husté, úzke a dlho zbiehavé, belavé až krémové, niekedy so slabým ružovým nádychom, s početnými lupienkami.",
+      "stipe": "Hlúbik je 3–8 cm dlhý a 0,4–0,8 cm hrubý, valcovitý, na báze často mierne rozšírený, farby klobúka alebo o niečo svetlejší, vláknitý, na báze s bielym myceliom.",
+      "flesh": "Dužina je tenká, belavá až svetlo hnedastá, so slabou príjemnou alebo múčnou vôňou a miernou chuťou.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú slzovité, hladké, asi 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Saprotrof rozkladajúci opad; rastie na zemi pod ihličnanmi, najmä smrekmi a borovicami, v machu a ihličí, jednotlivo alebo v malých skupinách. V Európe je rozšírená, ale zriedkavejšia ako príbuzné strmuľky. Plodnice tvorí najmä od júna do októbra.",
+      "uses": "Na konzumáciu sa neodporúča. Niektoré zdroje ju uvádzajú ako jedlú, iné nie, a ľahko sa zamení s inými hnedými lievikovitými hubami, preto je tu vedená ako nejedlá.",
+      "confusion": "Strmuľka lievikovitá (Infundibulicybe gibba) je svetlejšia, ružovkasto až okrovo hnedastá a hladká a rastie najmä pod listnáčmi. Strmuľka veľká (Infundibulicybe geotropa) je oveľa väčšia a má zreteľný hrbolček v strede. Pôvabnica prehnutá (Paralepista flaccida) je oranžovo hrdzavá, má svetlo ružovokrémový výtrusný prach a často rastie v kruhoch. Strmuľka kyjakovitá (Ampulloclitocybe clavipes) je sivohnedá s kyjakovito zhrubnutou bázou hlúbika a je jedovatá v spojení s alkoholom.",
+      "notes": "Najlepšími znakmi v teréne sú jemne šupinkatý, tmavší stred klobúka a výskyt pod ihličnanmi. Kvapka hydroxidu draselného (KOH) sfarbí pokožku klobúka tmavohnedo.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Infundibulicybe-squamulosa/strmulka-tmavosupinkata/strmelka-supinkata/ID1131",
+        "https://api.gbif.org/v1/species/2531188/vernacularNames"
+      ],
+      "label": "strmuľka tmavošupinkatá"
+    },
+    "sl": {
+      "description": "Srednje velika lijakasta goba iglastih gozdov s suhim, lešnikovo do cimetasto rjavim klobukom, ki je na sredini drobno luskast, z belkastimi dolgo priraslimi listi in vitkim betom barve klobuka. Raste v mahu in iglicah, predvsem od junija do oktobra. Tu jo obravnavamo kot neužitno.",
+      "cap": "Klobuk meri 3–8 cm, redko do 10 cm, sprva je izbočen z zavihanim robom, kmalu vdrt in nazadnje globoko lijakast, včasih z majhno grbico na sredini. Je mesnato rjav, lešnikov, oranžno rjav ali cimetast, proti sredini pogosto temnejši. Površina je suha in polstena, na sredini drobno luskasta; rob s starostjo postane valovit.",
+      "hymenium": "Listi so gosti, ozki in dolgo pritekajoči po betu, belkasti do kremasti, včasih z rahlim rožnatim nadihom, z mnogimi vmesnimi lističi.",
+      "stipe": "Bet je dolg 3–8 cm in debel 0,4–0,8 cm, valjast, ob dnu pogosto rahlo razširjen, barve klobuka ali nekoliko svetlejši, vlaknat, ob dnu z belim micelijem.",
+      "flesh": "Meso je tanko, belkasto do svetlo rjavkasto, s šibkim prijetnim ali moknatim vonjem in blagim okusom.",
+      "sporePrint": "Trosni prah je bel. Trosi so solzasti, gladki, približno 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Gniloživka, ki razkraja opad; raste na tleh pod iglavci, zlasti smrekami in borovci, v mahu in iglicah, posamič ali v manjših skupinah. V Evropi je razširjena, a redkejša od sorodnih livk. Plodiča razvija predvsem od junija do oktobra.",
+      "uses": "Za uživanje je ne priporočamo. Nekateri viri jo navajajo kot užitno, drugi ne, poleg tega jo zlahka zamenjamo z drugimi rjavimi lijakastimi gobami, zato jo tu obravnavamo kot neužitno.",
+      "confusion": "Infundibulicybe gibba je svetlejša, rožnato do okrasto rjavkasta in gladka ter raste predvsem pod listavci. Infundibulicybe geotropa je precej večja in ima izrazito grbico na sredini. Paralepista flaccida je oranžno rjasta, ima svetel rožnato kremast trosni prah in pogosto raste v krogih. Ampulloclitocybe clavipes je sivorjava, ima kijasto odebeljeno dno beta in je strupena v kombinaciji z alkoholom.",
+      "notes": "Najboljša terenska znaka sta drobno luskasta, temnejša sredina klobuka in rastišče pod iglavci. Kapljica kalijevega hidroksida (KOH) obarva kožico klobuka temno rjavo.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2531188/vernacularNames",
+        "https://www.gobe.si/"
+      ],
+      "label": "luskata livka"
+    },
+    "sr": {
+      "description": "Средње велика левкаста гљива четинарских шума са сувим, лешникасто до циметасто смеђим шеширом који је у средини ситно љуспаст, са беличастим силазним листићима и витком дршком боје шешира. Расте у маховини и иглицама, углавном од јуна до октобра. Овде се сматра нејестивом.",
+      "cap": "Шешир је широк 3–8 cm, ретко до 10 cm, у почетку испупчен са подвијеним ободом, убрзо удубљен и на крају дубоко левкаст, понекад са малом грбицом у средини. Месно смеђ, лешникаст, наранџасто смеђ или циметаст, према средини често тамнији. Површина је сува и пустенаста, у средини ситно љуспаста; обод са старошћу постаје таласаст.",
+      "hymenium": "Листићи су густи, уски и дубоко силазни, беличасти до крем, понекад са благим ружичастим тоном, са много краћих листића између њих.",
+      "stipe": "Дршка је дуга 3–8 cm и дебела 0,4–0,8 cm, ваљкаста, при дну често благо проширена, боје шешира или мало светлија, влакнаста, при дну са белим мицелијумом.",
+      "flesh": "Месо је танко, беличасто до светло смеђкасто, слабог пријатног или брашнастог мириса и благог укуса.",
+      "sporePrint": "Отисак спора је бео. Споре су сузасте, глатке, око 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "Сапротроф који разграђује стељу; расте на земљи испод четинара, нарочито смрче и бора, у маховини и иглицама, појединачно или у малим групама. У Европи је распрострањена, али ређа од сродних левкастих гљива. Плодна тела образује углавном од јуна до октобра.",
+      "uses": "Не препоручује се за јело. Неки извори наводе да је јестива, други не, а лако се меша са другим смеђим левкастим гљивама, па се овде сматра нејестивом.",
+      "confusion": "Infundibulicybe gibba је светлија, ружичасто до окерасто смеђкаста и глатка и расте углавном испод листопадног дрвећа. Infundibulicybe geotropa је много већа и има изражену грбицу у средини. Paralepista flaccida је наранџасто рђаста, има светао ружичасто-крем отисак спора и често расте у круговима. Ampulloclitocybe clavipes је сивосмеђа са батинасто задебљалим дном дршке и отровна је у комбинацији са алкохолом.",
+      "notes": "Најбоља теренска обележја су ситно љуспаста, тамнија средина шешира и станиште испод четинара. Кап калијум-хидроксида (KOH) обоји кожицу шешира тамносмеђе.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En medelstor trattskivling i barrskog med torr, hassel- till kanelbrun hatt som är fint fjällig i mitten, vitaktiga nedlöpande skivor och en smal fot i hattens färg. Den växer i mossa och barrförna, främst från juni till oktober. Den räknas här som oätlig.",
+      "cap": "Hatten är 3–8 cm bred, sällan upp till 10 cm, först välvd med inrullad kant, snart nedtryckt och till sist djupt trattformad, ibland med en liten puckel i mitten. Den är köttbrun, hasselbrun, orangebrun eller kanelfärgad, ofta mörkare mot mitten. Ytan är torr och filtig, fint fjällig i mitten; kanten blir vågig med åldern.",
+      "hymenium": "Skivorna är täta, smala och långt nedlöpande, vitaktiga till gräddvita, ibland med en svag rosa ton, med många mellanskivor.",
+      "stipe": "Foten är 3–8 cm lång och 0,4–0,8 cm tjock, cylindrisk, ofta något vidgad vid basen, i hattens färg eller lite ljusare, trådig, med vitt mycel vid basen.",
+      "flesh": "Köttet är tunt, vitaktigt till ljust brunaktigt, med svag behaglig eller mjölaktig lukt och mild smak.",
+      "sporePrint": "Sporpulvret är vitt. Sporerna är droppformade, släta, cirka 5,5–9,5 × 3,5–5 µm.",
+      "habitat": "En förnanedbrytare som växer på marken under barrträd, särskilt gran och tall, i mossa och barrförna, ensam eller i små grupper. Utbredd i Europa men mindre vanlig än de besläktade trattskivlingarna. Fruktkroppar bildas främst från juni till oktober.",
+      "uses": "Den rekommenderas inte som matsvamp. Vissa källor anger den som ätlig, andra inte, och den förväxlas lätt med andra bruna trattsvampar; därför räknas den här som oätlig.",
+      "confusion": "Infundibulicybe gibba är ljusare, rosa- till ockrabeige och slät och växer mest under lövträd. Infundibulicybe geotropa är mycket större och har en tydlig puckel i mitten. Paralepista flaccida är orange-rostfärgad, har ljust rosakrämfärgat sporpulver och växer ofta i ringar. Ampulloclitocybe clavipes är gråbrun med klubbformigt uppsvälld fotbas och är giftig i kombination med alkohol.",
+      "notes": "De bästa fältkännetecknen är den fint fjälliga, mörkare hattmitten och växtplatsen under barrträd. En droppe kaliumhydroxid (KOH) färgar hatthuden mörkbrun.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Sm%C3%A5fj%C3%A4llig_trattskivling",
+        "https://api.gbif.org/v1/species/2531188/vernacularNames"
+      ],
+      "label": "småfjällig trattskivling"
+    },
+    "tr": {
+      "description": "İğne yapraklı ormanlarda yetişen, orta boylu, huni biçimli bir mantar; kuru, fındık kahverenginden tarçın rengine kadar değişen, ortası ince pullu bir şapkası, beyazımsı, sapa doğru inen lamelleri ve şapka renginde ince bir sapı vardır. Yosun ve iğne yaprak döküntüsü arasında, çoğunlukla hazirandan ekime kadar yetişir. Burada yenmez kabul edilir.",
+      "cap": "Şapka 3–8 cm, nadiren 10 cm'ye kadar; önce kenarı içe kıvrık dışbükey, kısa sürede çukurlaşır ve sonunda derin huni biçimini alır, bazen ortasında küçük bir tümsek bulunur. Et kahverengisi, fındık kahverengisi, turuncu kahverengi ya da tarçın rengidir, ortaya doğru genellikle daha koyudur. Yüzeyi kuru ve keçemsi, ortası ince pulludur; kenar yaşla dalgalı hâle gelir.",
+      "hymenium": "Lameller sık, dar ve sapa doğru uzun inen yapıda, beyazımsı ile krem arası, bazen hafif pembemsi tonlu olup aralarında çok sayıda kısa lamel bulunur.",
+      "stipe": "Sap 3–8 cm uzunluğunda ve 0,4–0,8 cm kalınlığında, silindirik, tabanda çoğu zaman biraz genişlemiş, şapka renginde ya da biraz daha açık, lifli olup tabanında beyaz miselyum bulunur.",
+      "flesh": "Etli kısım ince, beyazımsı ile soluk kahverengimsi arası; kokusu zayıf, hoş ya da un kokulu, tadı yumuşaktır.",
+      "sporePrint": "Spor izi beyazdır. Sporlar gözyaşı biçiminde, düz, yaklaşık 5,5–9,5 × 3,5–5 µm'dir.",
+      "habitat": "Döküntü ayrıştırıcı bir tür olup iğne yapraklı ağaçların, özellikle ladin ve çamların altında, yosun ve iğne yapraklar arasında, tek tek ya da küçük gruplar hâlinde toprakta yetişir. Avrupa'da yaygındır, ancak akraba huni mantarlarından daha seyrektir. Meyve gövdeleri çoğunlukla hazirandan ekime kadar görülür.",
+      "uses": "Yenmesi önerilmez. Bazı kaynaklar yenebilir, bazıları yenmez olarak gösterir ve diğer kahverengi huni mantarlarıyla kolayca karıştırılır; bu nedenle burada yenmez kabul edilir.",
+      "confusion": "Infundibulicybe gibba daha açık, pembemsi ile okr bej arası ve pürüzsüzdür, çoğunlukla geniş yapraklı ağaçların altında yetişir. Infundibulicybe geotropa çok daha büyüktür ve ortasında belirgin bir tümsek vardır. Paralepista flaccida turuncu-pas rengindedir, spor izi soluk pembemsi kremdir ve sıklıkla halkalar hâlinde yetişir. Ampulloclitocybe clavipes gri kahverengidir, sap tabanı topuz gibi şişkindir ve alkolle birlikte zehirlidir.",
+      "notes": "En iyi arazi özellikleri şapkanın ince pullu, daha koyu ortası ve iğne yapraklı ağaçlar altındaki yetişme yeridir. Bir damla potasyum hidroksit (KOH) şapka yüzeyini koyu kahverengiye boyar.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Лійкоподібний гриб середнього розміру з хвойних лісів із сухою, горіхово- або коричнево-бурою шапкою, дрібнолускатою в центрі, білуватими низбіжними пластинками і стрункою ніжкою кольору шапки. Росте в моху та хвойній підстилці, переважно з червня по жовтень. Тут вважається неїстівним.",
+      "cap": "Шапка 3–8 см, рідко до 10 см, спочатку опукла з підгорнутим краєм, згодом вдавлена і зрештою глибоко лійкоподібна, іноді з невеликим горбиком у центрі. Вона тілесно-бура, горіхова, оранжево-бура або коричнева, до центру часто темніша. Поверхня суха, повстиста, у центрі дрібнолуската; край з віком стає хвилястим.",
+      "hymenium": "Пластинки часті, вузькі, далеко низбіжні, білуваті до кремових, іноді зі слабким рожевуватим відтінком, з численними пластиночками.",
+      "stipe": "Ніжка 3–8 см завдовжки і 0,4–0,8 см завтовшки, циліндрична, біля основи часто трохи розширена, кольору шапки або трохи світліша, волокниста, біля основи з білим міцелієм.",
+      "flesh": "М'якуш тонкий, білуватий до блідо-буруватого, зі слабким приємним або борошнистим запахом і м'яким смаком.",
+      "sporePrint": "Споровий порошок білий. Спори сльозоподібні, гладкі, близько 5,5–9,5 × 3,5–5 мкм.",
+      "habitat": "Сапротроф підстилки; росте на землі під хвойними деревами, особливо ялинами та соснами, у моху та хвої, поодиноко або невеликими групами. Поширений у Європі, але рідший за споріднені лійкоподібні гриби. Плодові тіла утворює переважно з червня по жовтень.",
+      "uses": "Вживати в їжу не рекомендується. Одні джерела називають його їстівним, інші ні, до того ж його легко сплутати з іншими бурими лійкоподібними грибами, тому тут він вважається неїстівним.",
+      "confusion": "Infundibulicybe gibba світліша, рожевувато- або вохристо-бежева і гладка, росте переважно під листяними деревами. Infundibulicybe geotropa значно більша і має помітний горбик у центрі. Paralepista flaccida оранжево-руда, має блідий рожевувато-кремовий споровий порошок і часто росте кільцями. Ampulloclitocybe clavipes сіро-бура, з булавоподібно потовщеною основою ніжки, отруйна в поєднанні з алкоголем.",
+      "notes": "Найкращі польові ознаки — дрібнолускатий, темніший центр шапки та ріст під хвойними деревами. Крапля гідроксиду калію (KOH) забарвлює шкірку шапки в темно-бурий колір.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一種生於針葉林的中型漏斗狀蘑菇，菌蓋乾燥，榛褐色至肉桂褐色，中央具細小鱗片，菌褶白色而延生，菌柄細長、與菌蓋同色。生於苔蘚和針葉落葉層中，主要在6月至10月出現。此處視為不可食用。",
+      "cap": "菌蓋直徑3–8 cm，少數可達10 cm，初為凸鏡形、邊緣內捲，不久中央下凹，最後呈深漏斗形，有時中央具小突起。顏色為肉褐色、榛褐色、橙褐色或肉桂色，中央通常較深。表面乾燥、呈氈狀，中央具細小鱗片；邊緣隨年齡變為波狀。",
+      "hymenium": "菌褶密，窄，長延生，白色至奶油色，有時略帶淡粉紅色，其間有許多小菌褶。",
+      "stipe": "菌柄長3–8 cm，粗0.4–0.8 cm，圓柱形，基部常稍膨大，與菌蓋同色或稍淡，纖維質，基部有白色菌絲。",
+      "flesh": "菌肉薄，白色至淡褐色，氣味微弱、宜人或似麵粉味，味道溫和。",
+      "sporePrint": "孢子印白色。孢子淚滴形，光滑，約5.5–9.5 × 3.5–5 µm。",
+      "habitat": "落葉分解菌，生於針葉樹（尤其是雲杉和松樹）下的地上，苔蘚和針葉之間，單生或小群生。廣泛分布於歐洲，但比近緣的漏斗狀蘑菇少見。子實體主要在6月至10月出現。",
+      "uses": "不建議食用。有些資料記載可食，有些則否，且容易與其他褐色漏斗狀蘑菇混淆，因此此處視為不可食用。",
+      "confusion": "Infundibulicybe gibba 顏色較淡，為粉紅至赭色的米黃色，表面光滑，主要生於闊葉樹下。Infundibulicybe geotropa 大得多，中央有明顯突起。Paralepista flaccida 呈橙鏽色，孢子印為淡粉紅奶油色，常形成蘑菇圈。Ampulloclitocybe clavipes 灰褐色，菌柄基部膨大成棍棒狀，與酒精同食會中毒。",
+      "notes": "最佳的野外鑑別特徵是菌蓋中央顏色較深並具細小鱗片，以及生於針葉樹下。滴一滴氫氧化鉀（KOH）會使菌蓋表面變成暗褐色。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh-hans": {
+      "description": "一种生于针叶林的中型漏斗状蘑菇，菌盖干燥，榛褐色至肉桂褐色，中央具细小鳞片，菌褶白色而延生，菌柄细长、与菌盖同色。生于苔藓和针叶落叶层中，主要在6月至10月出现。此处视为不可食用。",
+      "cap": "菌盖直径3–8 cm，少数可达10 cm，初为凸镜形、边缘内卷，不久中央下凹，最后呈深漏斗形，有时中央具小突起。颜色为肉褐色、榛褐色、橙褐色或肉桂色，中央通常较深。表面干燥、呈毡状，中央具细小鳞片；边缘随年龄变为波状。",
+      "hymenium": "菌褶密，窄，长延生，白色至奶油色，有时略带淡粉红色，其间有许多小菌褶。",
+      "stipe": "菌柄长3–8 cm，粗0.4–0.8 cm，圆柱形，基部常稍膨大，与菌盖同色或稍淡，纤维质，基部有白色菌丝。",
+      "flesh": "菌肉薄，白色至淡褐色，气味微弱、宜人或似面粉味，味道温和。",
+      "sporePrint": "孢子印白色。孢子泪滴形，光滑，约5.5–9.5 × 3.5–5 µm。",
+      "habitat": "落叶分解菌，生于针叶树（尤其是云杉和松树）下的地上，苔藓和针叶之间，单生或小群生。广泛分布于欧洲，但比近缘的漏斗状蘑菇少见。子实体主要在6月至10月出现。",
+      "uses": "不建议食用。有些资料记载可食，有些则否，且容易与其他褐色漏斗状蘑菇混淆，因此此处视为不可食用。",
+      "confusion": "Infundibulicybe gibba 颜色较淡，为粉红至赭色的米黄色，表面光滑，主要生于阔叶树下。Infundibulicybe geotropa 大得多，中央有明显突起。Paralepista flaccida 呈橙锈色，孢子印为淡粉红奶油色，常形成蘑菇圈。Ampulloclitocybe clavipes 灰褐色，菌柄基部膨大成棍棒状，与酒精同食会中毒。",
+      "notes": "最佳的野外鉴别特征是菌盖中央颜色较深并具细小鳞片，以及生于针叶树下。滴一滴氢氧化钾（KOH）会使菌盖表面变成暗褐色。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus squamulosus",
+      "author": "Pers.",
+      "year": 1801,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Omphalia squamulosa",
+      "author": "(Pers.) Zaw.",
+      "year": 1835,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Clitocybe squamulosa",
+      "author": "(Pers.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Clitocybe sinopicoides",
+      "author": "Peck",
+      "year": 1912,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Clitocybe subsquamata",
+      "author": "Murrill",
+      "year": 1915,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Infundibulicybe sinopicoides",
+      "author": "(Peck) Harmaja",
+      "year": 2003,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 343,
+  "citation": "Ann. Bot. Fenn. 40(3): 217 (2003)"
+},
+{
+  "name": "Lentinus substrictus",
+  "author": "(Bolton) Zmitr. & Kovalenko",
+  "family": "Polyporaceae",
+  "genus": "Lentinus",
+  "order": "Polyporales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Polyporales",
+    "Polyporaceae",
+    "Lentinus"
+  ],
+  "summary": [
+    "Polyporales",
+    "Polyporaceae",
+    "Lentinus"
+  ],
+  "edibility": "inedible",
+  "hymenium": "tubes",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "yellow",
+    "brown"
+  ],
+  "capFrom": 2.0,
+  "capTo": 8.0,
+  "stipeHeightFrom": 2.0,
+  "stipeHeightTo": 6.0,
+  "stipeThickFrom": 0.2,
+  "stipeThickTo": 0.6,
+  "fruitingFrom": 4,
+  "fruitingTo": 9,
+  "label": {
+    "cs": "choroš brvitý",
+    "da": "forårs-stilkporesvamp",
+    "de": "Mai-Stielporling",
+    "en": "fringed polypore",
+    "fi": "kevätkääpä",
+    "fr": "polypore cilié",
+    "hu": "tavaszi likacsosgomba",
+    "ja": "エゾノアミスギタケ",
+    "lt": "vasarinė skylėtbudė",
+    "lv": "skropstainā kātiņpiepe",
+    "nl": "vroege houtzwam",
+    "no": "finporet vinterstilkkjuke",
+    "pl": "twardziak orzęsiony",
+    "ru": "трутовик майский",
+    "sk": "trúdnik strapkatý",
+    "sl": "ščetinasta strnjenka",
+    "sv": "sommarticka",
+    "uk": "трутовик травневий"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=812111",
+      "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=812111",
+      "https://api.gbif.org/v1/species/9445944",
+      "https://www.wikidata.org/wiki/Q96932901",
+      "https://www.inaturalist.org/taxa/1079910",
+      "https://www.nahuby.sk/atlas-hub/ID760",
+      "https://www.first-nature.com/fungi/polyporus-ciliatus.php",
+      "https://www.123pilzsuche.de/daten/details/Maiporling.htm",
+      "https://de.wikipedia.org/wiki/Mai-Stielporling",
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://cs.wikipedia.org/wiki/Choro%C5%A1_brvit%C3%BD",
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Mai-Stielporling",
+      "https://www.wikidata.org/wiki/Q96932901"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Kev%C3%A4tk%C3%A4%C3%A4p%C3%A4",
+      "https://api.gbif.org/v1/species/9445944/vernacularNames",
+      "https://www.wikidata.org/wiki/Q96932901"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Tavaszi_likacsosgomba",
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "ko": [],
+    "lt": [
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Vroege_houtzwam",
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/ID760",
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "sl": [
+      "https://sl.wikipedia.org/wiki/%C5%A0%C4%8Detinasta_strnjenka",
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Sommarticka",
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "tr": [],
+    "uk": [
+      "https://api.gbif.org/v1/species/9445944/vernacularNames"
+    ],
+    "zh": [],
+    "zh-hans": []
+  },
+  "added": "2026-12-12",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus_1.webp",
+      "author": "Jason Grant",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/510354120/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus_2.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/368839466/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus_3.webp",
+      "author": "katifungi",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/711631258/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus_4.webp",
+      "author": "Екатерина Войнова",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/76815538/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus_5.webp",
+      "author": "Maciej Boenisch",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/665978508/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Lentinus_substrictus_adrian_supplied.jpeg (from Adrian's ~/Downloads/'Lentinus substrictus.jpeg' on the Mac, 614692 bytes, plain single space in the name), 1752×2336 RGB JPEG (3:4), SHA-256 6973dff4edb3747c906a6fc36dd65e61d34e86f64b4b9685639c4586d5bdd686, copied byte-for-byte, not regenerated or edited. It carries a cursive 'Gemini' mark at lower right (source x ≈ 1385–1500, y ≈ 2120–2175), wholly inside the standard centred 2:3 crop of 1556×2334 (x 98–1654, y 1–2335); all figures (x ≈ 190–1580) are inside the kept area. The crop is enlarged uniformly to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py (sha 5e6204c8) with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus_1.webp",
+      "author": "Jason Grant",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/510354120/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus_2.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/368839466/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus_3.webp",
+      "author": "katifungi",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/711631258/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus_4.webp",
+      "author": "Екатерина Войнова",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/76815538/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_substrictus/Lentinus_substrictus_5.webp",
+      "author": "Maciej Boenisch",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/665978508/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر مسامي صغير قاسٍ ذو ساق ينمو على الأغصان المتساقطة للأشجار عريضة الأوراق، له قبعة رقيقة بنية مصفرة إلى بنية رمادية تكون حافتها مهدبة بشعيرات دقيقة في الأفراد الصغيرة، ومسام بيضاء دقيقة جدًا، وساق مركزية. يثمر أساسًا من أواخر الربيع حتى الصيف. غير صالح للأكل.",
+      "cap": "يبلغ قطر القبعة ٢–٨ سم وسمكها ١–٥ مم فقط، محدبة أولًا ثم مسطحة إلى منخفضة قليلًا في الوسط. لونها أصفر مغرّي أو بني مصفر أو بني رمادي أو بني زيتوني، مخملية ناعمة إلى ملساء، وأحيانًا ذات أحزمة باهتة؛ والحافة الرقيقة مهدبة بشعيرات قصيرة في الأفراد الصغيرة.",
+      "hymenium": "يتكون السطح السفلي من مسام دقيقة جدًا مستديرة بيضاء إلى كريمية، نحو ٥–٦ في كل مم، يصعب رؤيتها بالعين المجردة. عمق الأنابيب ١–٣ مم فقط وتنحدر قليلًا على الساق.",
+      "stipe": "طول الساق ٢–٦ سم وسمكها ٠٫٢–٠٫٦ سم، مركزية، بنية مغرّية إلى بنية رمادية، لبادية دقيقة، وكثيرًا ما تحمل نقشًا شبكيًا أو مبقعًا أغمق، ومنتفخة قليلًا عند القاعدة.",
+      "flesh": "اللحم أبيض رقيق قاسٍ وجلدي، ذو رائحة وطعم معتدلين.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ أسطوانية إلى منحنية قليلًا، ملساء، نحو ٥–٦ × ١٫٥–٢٫٥ ميكرومتر.",
+      "habitat": "نوع محلل للخشب ينمو منفردًا أو في مجموعات صغيرة على الأغصان المتساقطة والخشب الميت للأشجار عريضة الأوراق، خاصة الزان والبتولا، وكذلك الجار والبلوط، غالبًا في الأماكن الرطبة. ينتشر في أوروبا ويثمر أساسًا من أبريل إلى سبتمبر، وأكثر ما يكون في مايو ويونيو.",
+      "uses": "غير صالح للأكل: الأجسام الثمرية رقيقة وقاسية وجلدية.",
+      "confusion": "يشبهه Lentinus brumalis كثيرًا، لكن مسامه أكبر وزاوية تُرى بالعين المجردة (٢–٣ في كل مم)، وقبعته بنية أغمق بلا حافة مهدبة، ويثمر أساسًا من الخريف إلى الربيع. أما Lentinus tigrinus فله صفائح بدل المسام وقبعة بيضاء مع حراشف داكنة. وCerioporus squamosus أكبر بكثير، بقبعة كريمية مغطاة بحراشف بنية عريضة ومسام كبيرة زاوية. وNeolentinus lepideus له صفائح وقبعة فاتحة حرشفية وينمو عادة على خشب المخروطيات.",
+      "notes": "المسام الدقيقة جدًا والحافة المهدبة للقبعة الصغيرة والظهور من الربيع إلى الصيف هي أفضل الصفات لتمييزه عن Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Малка, жилава гъба с пънче и пори, която расте по паднали клони на широколистни дървета, с тънка жълтокафява до сивокафява шапка, чийто ръб при младите плодни тела е ресничест от фини власинки, много дребни белезникави пори и централно пънче. Плододава главно от късна пролет до лятото. Негодна за консумация.",
+      "cap": "Шапката е 2–8 cm в диаметър и само 1–5 mm дебела, отначало изпъкнала, после плоска до леко вдлъбната в центъра. Тя е охреножълта, жълтокафява, сивокафява или маслиненокафява, фино кадифена до гладка, понякога слабо зонирана; тънкият ръб при младите плодни тела е с къси реснички.",
+      "hymenium": "Долната страна е от много дребни, кръгли, белезникави до кремави пори, около 5–6 на mm, трудно видими с просто око. Тръбиците са дълбоки само 1–3 mm и леко се спускат по пънчето.",
+      "stipe": "Пънчето е дълго 2–6 cm и дебело 0,2–0,6 cm, централно, охренокафяво до сивокафяво, фино плъстено, често с по-тъмен мрежест или петнист рисунък, в основата леко задебелено.",
+      "flesh": "Месото е бяло, тънко, жилаво и кожесто, с мек мирис и вкус.",
+      "sporePrint": "Споровият отпечатък е бял. Спорите са цилиндрични до леко извити, гладки, около 5–6 × 1,5–2,5 µm.",
+      "habitat": "Дървоунищожаващ вид, който расте единично или на малки групи по паднали клони и мъртва дървесина на широколистни, особено бук и бреза, също елша и дъб, често на влажни места. Разпространен е в Европа и плододава главно от април до септември, най-често през май и юни.",
+      "uses": "Не е ядлива: плодните тела са тънки, жилави и кожести.",
+      "confusion": "Lentinus brumalis е много сходен, но има по-големи, ъгловати пори, видими с просто око (2–3 на mm), по-тъмна кафява шапка без ресничест ръб и плододава главно от есента до пролетта. Lentinus tigrinus има ламели вместо пори и белезникава шапка с тъмни люспици. Cerioporus squamosus е много по-голям, с кремава шапка, покрита с широки кафяви люспи, и едри ъгловати пори. Neolentinus lepideus има ламели и светла люспеста шапка и обикновено расте по иглолистна дървесина.",
+      "notes": "Много дребните пори, ресничестият ръб на младата шапка и появата от пролетта до лятото са най-добрите белези за отличаването му от Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Malý, houževnatý choroš s třeněm, rostoucí na spadlých větvích listnáčů, s tenkým žlutohnědým až šedohnědým kloboukem, jehož okraj je v mládí obrvený jemnými chloupky, s velmi jemnými bělavými póry a středovým třeněm. Plodnice tvoří hlavně od pozdního jara do léta. Je nejedlý.",
+      "cap": "Klobouk má 2–8 cm a je jen 1–5 mm tlustý, nejprve sklenutý, pak plochý až ve středu mírně vmáčklý. Je okrově žlutý, žlutohnědý, šedohnědý nebo olivově hnědý, jemně sametový až hladký, někdy slabě pásovaný; tenký okraj je v mládí obrvený krátkými chloupky.",
+      "hymenium": "Spodní stranu tvoří velmi jemné, okrouhlé, bělavé až krémové póry, asi 5–6 na mm, pouhým okem těžko viditelné. Rourky jsou hluboké jen 1–3 mm a mírně sbíhají na třeň.",
+      "stipe": "Třeň je 2–6 cm dlouhý a 0,2–0,6 cm silný, středový, okrově hnědý až šedohnědý, jemně plstnatý, často s tmavší síťovitou nebo skvrnitou kresbou, na bázi mírně ztluštělý.",
+      "flesh": "Dužnina je bílá, tenká, houževnatá a kožovitá, s mírnou vůní a chutí.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou válcovité až mírně zahnuté, hladké, asi 5–6 × 1,5–2,5 µm.",
+      "habitat": "Dřevokazná houba, která roste jednotlivě nebo v malých skupinách na spadlých větvích a mrtvém dřevě listnáčů, zejména buku a břízy, také olše a dubu, často na vlhkých místech. V Evropě je rozšířená a plodnice tvoří hlavně od dubna do září, nejčastěji v květnu a červnu.",
+      "uses": "Není jedlý: plodnice jsou tenké, houževnaté a kožovité.",
+      "confusion": "Lentinus brumalis je velmi podobný, ale má větší, hranaté póry viditelné pouhým okem (2–3 na mm), tmavší hnědý klobouk bez obrveného okraje a roste hlavně od podzimu do jara. Lentinus tigrinus má místo pórů lupeny a bělavý klobouk s tmavými šupinkami. Cerioporus squamosus je mnohem větší, s krémovým kloboukem pokrytým širokými hnědými šupinami a velkými hranatými póry. Neolentinus lepideus má lupeny a světlý šupinatý klobouk a roste obvykle na dřevě jehličnanů.",
+      "notes": "Velmi jemné póry, obrvený okraj mladého klobouku a jarní až letní výskyt jsou nejlepší znaky k odlišení od Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://cs.wikipedia.org/wiki/Choro%C5%A1_brvit%C3%BD",
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "choroš brvitý"
+    },
+    "da": {
+      "description": "En lille, sej poresvamp med stok, der vokser på nedfaldne grene af løvtræer, med en tynd gulbrun til gråbrun hat, hvis rand hos unge frugtlegemer er fint frynset af hår, meget fine hvidlige porer og en central stok. Den danner frugtlegemer især fra sent forår til sommer. Den er uspiselig.",
+      "cap": "Hatten er 2–8 cm bred og kun 1–5 mm tyk, først hvælvet, siden flad til let fordybet i midten. Den er okkergul, gulbrun, gråbrun eller olivenbrun, fint fløjlsagtig til glat, undertiden svagt zoneret; den tynde rand er hos unge frugtlegemer frynset af korte hår.",
+      "hymenium": "Undersiden består af meget fine, runde, hvidlige til cremefarvede porer, ca. 5–6 pr. mm, svære at se med det blotte øje. Rørene er kun 1–3 mm dybe og løber lidt ned ad stokken.",
+      "stipe": "Stokken er 2–6 cm lang og 0,2–0,6 cm tyk, central, okkerbrun til gråbrun, fint filtet, ofte med et mørkere netagtigt eller marmoreret mønster og let fortykket ved basis.",
+      "flesh": "Kødet er hvidt, tyndt, sejt og læderagtigt, med mild lugt og smag.",
+      "sporePrint": "Sporepulveret er hvidt. Sporerne er cylindriske til let krumme, glatte, ca. 5–6 × 1,5–2,5 µm.",
+      "habitat": "En vednedbrydende art, der vokser enkeltvis eller i små grupper på nedfaldne grene og dødt ved af løvtræer, især bøg og birk, også el og eg, ofte på fugtige steder. Den er udbredt i Europa og danner frugtlegemer især fra april til september, oftest i maj og juni.",
+      "uses": "Den er ikke spiselig: frugtlegemerne er tynde, seje og læderagtige.",
+      "confusion": "Lentinus brumalis ligner meget, men har større, kantede porer, der kan ses med det blotte øje (2–3 pr. mm), en mørkere brun hat uden frynset rand og vokser især fra efterår til forår. Lentinus tigrinus har lameller i stedet for porer og en hvidlig hat med mørke skæl. Cerioporus squamosus er meget større, med en cremefarvet hat dækket af brede brune skæl og store kantede porer. Neolentinus lepideus har lameller og en lys, skællet hat og vokser oftest på nåletræ.",
+      "notes": "De meget fine porer, den frynsede rand på unge hatte og forekomsten fra forår til sommer er de bedste kendetegn til at skelne den fra Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "forårs-stilkporesvamp"
+    },
+    "de": {
+      "description": "Ein kleiner, zäher, gestielter Porling auf abgefallenen Laubholzästen, mit dünnem, gelbbraunem bis graubraunem Hut, dessen Rand in der Jugend fein bewimpert ist, sehr feinen weißlichen Poren und zentralem Stiel. Er fruktifiziert vor allem vom späten Frühjahr bis in den Sommer. Er ist ungenießbar.",
+      "cap": "Der Hut ist 2–8 cm breit und nur 1–5 mm dick, zuerst gewölbt, dann flach bis in der Mitte leicht vertieft. Er ist ockergelb, gelbbraun, graubraun oder olivbraun, fein samtig bis glatt, manchmal schwach gezont; der dünne Rand ist in der Jugend mit kurzen Härchen bewimpert.",
+      "hymenium": "Die Unterseite besteht aus sehr feinen, runden, weißlichen bis cremefarbenen Poren, etwa 5–6 pro mm, mit bloßem Auge kaum erkennbar. Die Röhren sind nur 1–3 mm tief und laufen leicht am Stiel herab.",
+      "stipe": "Der Stiel ist 2–6 cm lang und 0,2–0,6 cm dick, zentral, ockerbraun bis graubraun, fein filzig, oft mit dunklerer netzartiger oder genatterter Zeichnung und an der Basis leicht verdickt.",
+      "flesh": "Das Fleisch ist weiß, dünn, zäh und lederartig, mit mildem Geruch und Geschmack.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind zylindrisch bis leicht gebogen, glatt, etwa 5–6 × 1,5–2,5 µm.",
+      "habitat": "Ein Holzzersetzer, der einzeln oder in kleinen Gruppen auf abgefallenen Ästen und totem Holz von Laubbäumen wächst, besonders Buche und Birke, auch Erle und Eiche, oft an feuchten Stellen. Er ist in Europa verbreitet und fruktifiziert vor allem von April bis September, am häufigsten im Mai und Juni.",
+      "uses": "Er ist nicht essbar: Die Fruchtkörper sind dünn, zäh und lederartig.",
+      "confusion": "Lentinus brumalis ist sehr ähnlich, hat aber größere, eckige, mit bloßem Auge sichtbare Poren (2–3 pro mm), einen dunkleren braunen Hut ohne bewimperten Rand und erscheint vor allem vom Herbst bis zum Frühjahr. Lentinus tigrinus hat Lamellen statt Poren und einen weißlichen Hut mit dunklen Schüppchen. Cerioporus squamosus ist viel größer, mit cremefarbenem Hut voller breiter brauner Schuppen und großen eckigen Poren. Neolentinus lepideus hat Lamellen und einen hellen, schuppigen Hut und wächst meist auf Nadelholz.",
+      "notes": "Die sehr feinen Poren, der bewimperte Rand junger Hüte und das Erscheinen vom Frühjahr bis zum Sommer sind die besten Merkmale zur Abgrenzung von Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Mai-Stielporling",
+        "https://www.wikidata.org/wiki/Q96932901"
+      ],
+      "label": "Mai-Stielporling"
+    },
+    "en": {
+      "description": "A small, tough, stalked polypore of fallen hardwood branches, with a thin yellow-brown to grey-brown cap whose margin is fringed with fine hairs when young, very fine whitish pores and a central stem. It fruits mainly from late spring into summer. It is inedible.",
+      "cap": "The cap is 2–8 cm across and only 1–5 mm thick, convex at first, then flat to slightly depressed at the centre. It is ochre-yellow, yellow-brown, grey-brown or olive-brown, finely velvety to smooth, sometimes faintly zoned, and the thin margin is fringed with short hairs when young.",
+      "hymenium": "The underside consists of very fine, round, whitish to cream pores, about 5–6 per mm, hard to see with the naked eye. The tubes are only 1–3 mm deep and run slightly down the stem.",
+      "stipe": "The stem is 2–6 cm long and 0.2–0.6 cm thick, central, ochre-brown to grey-brown, finely felted, often with a darker net-like or mottled pattern, and slightly thickened at the base.",
+      "flesh": "The flesh is white, thin, tough and leathery, with a mild smell and taste.",
+      "sporePrint": "The spore print is white. The spores are cylindrical to slightly curved, smooth, about 5–6 × 1.5–2.5 µm.",
+      "habitat": "A wood-decaying species that grows singly or in small groups on fallen branches and dead wood of broadleaved trees, especially beech and birch, also alder and oak, often in damp places. It is widespread in Europe and fruits mainly from April to September, most often in May and June.",
+      "uses": "It is not edible: the fruitbodies are thin, tough and leathery.",
+      "confusion": "Lentinus brumalis is very similar but has larger, angular pores visible to the naked eye (2–3 per mm), a darker brown cap without a fringed margin, and fruits mainly from autumn to spring. Lentinus tigrinus has gills instead of pores and a whitish cap with dark scales. Cerioporus squamosus is much larger, with a cream cap covered in broad brown scales and large angular pores. Neolentinus lepideus has gills and a pale scaly cap and usually grows on conifer wood.",
+      "notes": "The very fine pores, the fringe of hairs on the young cap margin and the spring-to-summer season are the best characters for separating it from Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=812111",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=812111",
+        "https://api.gbif.org/v1/species/9445944",
+        "https://www.wikidata.org/wiki/Q96932901",
+        "https://www.inaturalist.org/taxa/1079910",
+        "https://www.nahuby.sk/atlas-hub/ID760",
+        "https://www.first-nature.com/fungi/polyporus-ciliatus.php",
+        "https://www.123pilzsuche.de/daten/details/Maiporling.htm",
+        "https://de.wikipedia.org/wiki/Mai-Stielporling",
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "fringed polypore"
+    },
+    "es": {
+      "description": "Un pequeño políporo coriáceo y con pie que crece en ramas caídas de frondosas, con un sombrero delgado de pardo amarillento a pardo grisáceo cuyo margen está ciliado con finos pelos en los ejemplares jóvenes, poros blanquecinos muy finos y pie central. Fructifica sobre todo desde finales de primavera hasta el verano. No es comestible.",
+      "cap": "El sombrero mide 2–8 cm y solo 1–5 mm de grosor, primero convexo, luego plano a ligeramente deprimido en el centro. Es amarillo ocre, pardo amarillento, pardo grisáceo o pardo oliváceo, finamente aterciopelado a liso, a veces débilmente zonado; el margen delgado está ciliado con pelos cortos en los ejemplares jóvenes.",
+      "hymenium": "La cara inferior está formada por poros muy finos, redondos, blanquecinos a crema, unos 5–6 por mm, difíciles de ver a simple vista. Los tubos miden solo 1–3 mm y son ligeramente decurrentes sobre el pie.",
+      "stipe": "El pie mide 2–6 cm de largo y 0,2–0,6 cm de grosor, central, pardo ocre a pardo grisáceo, finamente afieltrado, a menudo con un dibujo reticulado o jaspeado más oscuro, y ligeramente engrosado en la base.",
+      "flesh": "La carne es blanca, delgada, tenaz y coriácea, de olor y sabor suaves.",
+      "sporePrint": "La esporada es blanca. Las esporas son cilíndricas a ligeramente curvadas, lisas, de unos 5–6 × 1,5–2,5 µm.",
+      "habitat": "Especie que descompone la madera; crece aislada o en pequeños grupos sobre ramas caídas y madera muerta de frondosas, sobre todo haya y abedul, también aliso y roble, a menudo en lugares húmedos. Está extendida por Europa y fructifica sobre todo de abril a septiembre, con más frecuencia en mayo y junio.",
+      "uses": "No es comestible: los carpóforos son delgados, tenaces y coriáceos.",
+      "confusion": "Lentinus brumalis es muy parecido, pero tiene poros más grandes y angulosos, visibles a simple vista (2–3 por mm), un sombrero pardo más oscuro sin margen ciliado, y fructifica sobre todo de otoño a primavera. Lentinus tigrinus tiene láminas en lugar de poros y un sombrero blanquecino con escamas oscuras. Cerioporus squamosus es mucho mayor, con un sombrero crema cubierto de anchas escamas pardas y poros grandes y angulosos. Neolentinus lepideus tiene láminas y un sombrero pálido escamoso, y suele crecer sobre madera de coníferas.",
+      "notes": "Los poros muy finos, el margen ciliado de los sombreros jóvenes y la aparición de primavera a verano son los mejores caracteres para separarlo de Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Väike, sitke, jalaga torik langenud lehtpuuokstel, õhukese kollakaspruuni kuni hallikaspruuni kübaraga, mille serv on noorena peente ripsmekarvadega, väga peente valkjate pooride ja keskse jalaga. Viljakehi moodustab peamiselt hiliskevadest suveni. See on söömiskõlbmatu.",
+      "cap": "Kübar on 2–8 cm lai ja ainult 1–5 mm paks, algul kumer, hiljem lame kuni keskelt veidi lohkus. See on ookerkollane, kollakaspruun, hallikaspruun või oliivpruun, peenelt sametjas kuni sile, mõnikord nõrgalt vöödiline; õhuke serv on noorena lühikeste ripsmekarvadega.",
+      "hymenium": "Alakülg koosneb väga peentest, ümaratest, valkjatest kuni kreemjatest pooridest, umbes 5–6 millimeetril, mida on palja silmaga raske näha. Torukesed on ainult 1–3 mm sügavad ja laskuvad veidi jalale.",
+      "stipe": "Jalg on 2–6 cm pikk ja 0,2–0,6 cm jäme, keskne, ookerpruun kuni hallikaspruun, peenelt viltjas, sageli tumedama võrkja või laigulise mustriga ja alusel veidi jämenenud.",
+      "flesh": "Viljaliha on valge, õhuke, sitke ja nahkjas, mahe lõhna ja maitsega.",
+      "sporePrint": "Eoslima on valge. Eosed on silindrilised kuni veidi kõverad, siledad, umbes 5–6 × 1,5–2,5 µm.",
+      "habitat": "Puitu lagundav liik, mis kasvab üksikult või väikeste rühmadena lehtpuude langenud okstel ja surnud puidul, eriti pöögil ja kasel, ka lepal ja tammel, sageli niisketes kohtades. See on Euroopas laialt levinud ja moodustab viljakehi peamiselt aprillist septembrini, kõige sagedamini mais ja juunis.",
+      "uses": "See ei ole söödav: viljakehad on õhukesed, sitked ja nahkjad.",
+      "confusion": "Lentinus brumalis on väga sarnane, kuid sellel on suuremad, nurgelised, palja silmaga nähtavad poorid (2–3 millimeetril), tumedam pruun kübar ilma ripsmelise servata ja see kasvab peamiselt sügisest kevadeni. Lentinus tigrinus on pooride asemel eoslehtedega ja sellel on valkjas tumedate soomustega kübar. Cerioporus squamosus on palju suurem, kreemja kübaraga, mida katavad laiad pruunid soomused, ja suurte nurgeliste pooridega. Neolentinus lepideus on eoslehtedega ja heleda soomuselise kübaraga ning kasvab tavaliselt okaspuidul.",
+      "notes": "Väga peened poorid, noore kübara ripsmeline serv ja esinemine kevadest suveni on parimad tunnused selle eristamiseks liigist Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fa": {
+      "description": "قارچ منفذدار کوچک، سخت و پایه‌دار که روی شاخه‌های افتادهٔ درختان پهن‌برگ می‌روید، با کلاهک نازک قهوه‌ای مایل به زرد تا قهوه‌ای خاکستری که لبه‌اش در نمونه‌های جوان با موهای ریز مژک‌دار است، منافذ سفیدفام بسیار ریز و پایهٔ مرکزی. عمدتاً از اواخر بهار تا تابستان میوه می‌دهد. خوراکی نیست.",
+      "cap": "کلاهک ۲–۸ سانتی‌متر قطر و تنها ۱–۵ میلی‌متر ضخامت دارد، ابتدا محدب و سپس تخت تا اندکی فرورفته در مرکز است. رنگ آن زرد اُخرایی، قهوه‌ای مایل به زرد، قهوه‌ای خاکستری یا قهوه‌ای زیتونی است، مخملی ظریف تا صاف و گاهی با نوارهای کم‌رنگ؛ لبهٔ نازک در نمونه‌های جوان با موهای کوتاه مژک‌دار است.",
+      "hymenium": "سطح زیرین از منافذ بسیار ریز، گرد، سفیدفام تا کرم تشکیل شده، حدود ۵–۶ در هر میلی‌متر، که با چشم غیرمسلح به‌سختی دیده می‌شوند. لوله‌ها تنها ۱–۳ میلی‌متر عمق دارند و اندکی روی پایه پایین می‌روند.",
+      "stipe": "پایه ۲–۶ سانتی‌متر طول و ۰٫۲–۰٫۶ سانتی‌متر ضخامت دارد، مرکزی، قهوه‌ای اُخرایی تا قهوه‌ای خاکستری، نمدی ظریف، اغلب با نقش توری یا خال‌خالی تیره‌تر و در قاعده اندکی ضخیم‌شده است.",
+      "flesh": "گوشت سفید، نازک، سخت و چرمی است و بو و طعم ملایمی دارد.",
+      "sporePrint": "اثر هاگ سفید است. هاگ‌ها استوانه‌ای تا اندکی خمیده، صاف و حدود ۵–۶ × ۱٫۵–۲٫۵ میکرومتر هستند.",
+      "habitat": "گونه‌ای چوب‌تجزیه‌کننده که به‌تنهایی یا در گروه‌های کوچک روی شاخه‌های افتاده و چوب مردهٔ درختان پهن‌برگ، به‌ویژه راش و توس، و نیز توسکا و بلوط، اغلب در جاهای مرطوب می‌روید. در اروپا گسترده است و عمدتاً از آوریل تا سپتامبر، بیشتر در مه و ژوئن، میوه می‌دهد.",
+      "uses": "خوراکی نیست: اندام‌های بارده نازک، سخت و چرمی‌اند.",
+      "confusion": "Lentinus brumalis بسیار شبیه است اما منافذ بزرگ‌تر و زاویه‌دار دارد که با چشم غیرمسلح دیده می‌شوند (۲–۳ در هر میلی‌متر)، کلاهکی قهوه‌ای تیره‌تر بدون لبهٔ مژک‌دار دارد و عمدتاً از پاییز تا بهار میوه می‌دهد. Lentinus tigrinus به‌جای منافذ تیغه دارد و کلاهکی سفیدفام با فلس‌های تیره. Cerioporus squamosus بسیار بزرگ‌تر است، با کلاهک کرم پوشیده از فلس‌های پهن قهوه‌ای و منافذ بزرگ زاویه‌دار. Neolentinus lepideus تیغه و کلاهکی روشن و فلس‌دار دارد و معمولاً روی چوب سوزنی‌برگان می‌روید.",
+      "notes": "منافذ بسیار ریز، لبهٔ مژک‌دار کلاهک جوان و ظهور از بهار تا تابستان بهترین ویژگی‌ها برای جدا کردن آن از Lentinus brumalis هستند.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Pieni, sitkeä, jalallinen kääpä, joka kasvaa lehtipuiden pudonneilla oksilla; sillä on ohut, kellanruskea tai harmaanruskea lakki, jonka reunassa on nuorena hienoja ripsikarvoja, hyvin pienet valkeahkot huokoset ja keskeinen jalka. Se muodostaa itiöemiä pääasiassa myöhäiskeväästä kesään. Se on syötäväksi kelpaamaton.",
+      "cap": "Lakki on 2–8 cm leveä ja vain 1–5 mm paksu, aluksi kupera, sitten tasainen tai keskeltä hieman painunut. Se on okrankeltainen, kellanruskea, harmaanruskea tai oliivinruskea, hienosti samettinen tai sileä, joskus heikosti vyöhykkeinen; ohuessa reunassa on nuorena lyhyitä ripsikarvoja.",
+      "hymenium": "Alapinta koostuu hyvin pienistä, pyöreistä, valkeahkoista tai kermanvärisistä huokosista, noin 5–6 millimetrillä, joita on vaikea erottaa paljaalla silmällä. Pillit ovat vain 1–3 mm syviä ja jatkuvat hieman jalalle.",
+      "stipe": "Jalka on 2–6 cm pitkä ja 0,2–0,6 cm paksu, keskeinen, okranruskea tai harmaanruskea, hienosti huopainen, usein tummemmin verkkomaisesti tai laikukkaasti kuvioitu ja tyveltään hieman paksuuntunut.",
+      "flesh": "Malto on valkoinen, ohut, sitkeä ja nahkea, ja sen haju ja maku ovat miedot.",
+      "sporePrint": "Itiöpöly on valkoinen. Itiöt ovat lieriömäisiä tai hieman kaarevia, sileitä, noin 5–6 × 1,5–2,5 µm.",
+      "habitat": "Puuta lahottava laji, joka kasvaa yksittäin tai pieninä ryhminä lehtipuiden pudonneilla oksilla ja kuolleella puulla, erityisesti pyökillä ja koivulla, myös lepällä ja tammella, usein kosteilla paikoilla. Se on levinnyt laajalti Euroopassa ja muodostaa itiöemiä pääasiassa huhtikuusta syyskuuhun, useimmiten touko- ja kesäkuussa.",
+      "uses": "Se ei ole syötävä: itiöemät ovat ohuita, sitkeitä ja nahkeita.",
+      "confusion": "Lentinus brumalis on hyvin samankaltainen, mutta sillä on suuremmat, kulmikkaat, paljaalla silmällä näkyvät huokoset (2–3 millimetrillä), tummemman ruskea lakki ilman ripsireunaa, ja se kasvaa pääasiassa syksystä kevääseen. Lajilla Lentinus tigrinus on huokosten sijaan heltat, ja sen lakki on valkeahko ja tummasuomuinen. Cerioporus squamosus on paljon suurempi, sen kermanvärinen lakki on leveiden ruskeiden suomujen peittämä ja huokoset ovat suuret ja kulmikkaat. Neolentinus lepideus on helttainen, sen lakki on vaalea ja suomuinen, ja se kasvaa yleensä havupuulla.",
+      "notes": "Hyvin pienet huokoset, nuoren lakin ripsireuna ja esiintyminen keväästä kesään ovat parhaat tuntomerkit, joilla sen erottaa lajista Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://fi.wikipedia.org/wiki/Kev%C3%A4tk%C3%A4%C3%A4p%C3%A4",
+        "https://api.gbif.org/v1/species/9445944/vernacularNames",
+        "https://www.wikidata.org/wiki/Q96932901"
+      ],
+      "label": "kevätkääpä"
+    },
+    "fr": {
+      "description": "Petit polypore coriace et stipité des branches tombées de feuillus, au chapeau mince brun jaune à brun gris dont la marge est ciliée de fins poils chez les jeunes exemplaires, aux pores blanchâtres très fins et au pied central. Il fructifie surtout de la fin du printemps à l'été. Il n'est pas comestible.",
+      "cap": "Le chapeau mesure 2–8 cm et seulement 1–5 mm d'épaisseur, d'abord convexe, puis plat à légèrement déprimé au centre. Il est jaune ocre, brun jaune, brun gris ou brun olive, finement velouté à lisse, parfois faiblement zoné ; la marge mince est ciliée de poils courts chez les jeunes exemplaires.",
+      "hymenium": "La face inférieure est formée de pores très fins, ronds, blanchâtres à crème, environ 5–6 par mm, difficiles à voir à l'œil nu. Les tubes ne mesurent que 1–3 mm et sont légèrement décurrents sur le pied.",
+      "stipe": "Le pied mesure 2–6 cm de long et 0,2–0,6 cm d'épaisseur, central, brun ocre à brun gris, finement feutré, souvent orné d'un motif réticulé ou chiné plus foncé, et légèrement épaissi à la base.",
+      "flesh": "La chair est blanche, mince, coriace et tenace, à odeur et saveur douces.",
+      "sporePrint": "La sporée est blanche. Les spores sont cylindriques à légèrement arquées, lisses, d'environ 5–6 × 1,5–2,5 µm.",
+      "habitat": "Espèce lignicole qui pousse isolément ou en petits groupes sur les branches tombées et le bois mort de feuillus, surtout hêtre et bouleau, aussi aulne et chêne, souvent dans des endroits humides. Elle est répandue en Europe et fructifie surtout d'avril à septembre, le plus souvent en mai et juin.",
+      "uses": "Il n'est pas comestible : les fructifications sont minces, coriaces et tenaces.",
+      "confusion": "Lentinus brumalis est très semblable mais possède des pores plus grands et anguleux, visibles à l'œil nu (2–3 par mm), un chapeau brun plus foncé sans marge ciliée, et fructifie surtout de l'automne au printemps. Lentinus tigrinus a des lames au lieu de pores et un chapeau blanchâtre à squames sombres. Cerioporus squamosus est bien plus grand, avec un chapeau crème couvert de larges squames brunes et de grands pores anguleux. Neolentinus lepideus a des lames et un chapeau pâle squameux, et pousse généralement sur bois de conifères.",
+      "notes": "Les pores très fins, la marge ciliée des jeunes chapeaux et l'apparition du printemps à l'été sont les meilleurs caractères pour le distinguer de Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "polypore cilié"
+    },
+    "he": {
+      "description": "פטרייה נקבובית קטנה, קשה ובעלת רגל, הגדלה על ענפים נשורים של עצים נשירים, עם כובע דק בצבע חום-צהבהב עד חום-אפרפר ששוליו מעוטרים בשערות דקות בפטריות צעירות, נקבוביות לבנבנות דקות מאוד ורגל מרכזית. היא מניבה בעיקר מסוף האביב ועד הקיץ. היא אינה ראויה למאכל.",
+      "cap": "הכובע ברוחב 2–8 ס\"מ ובעובי 1–5 מ\"מ בלבד, תחילה קמור, אחר כך שטוח עד שקוע מעט במרכזו. צבעו צהוב-אוכרה, חום-צהבהב, חום-אפרפר או חום-זיתי, קטיפתי עדין עד חלק, לעיתים מאוזר במעט; השוליים הדקים מעוטרים בשערות קצרות בפטריות צעירות.",
+      "hymenium": "הצד התחתון בנוי מנקבוביות דקות מאוד, עגולות, לבנבנות עד קרם, כ-5–6 למ\"מ, שקשה להבחין בהן בעין בלתי מזוינת. הצינוריות עמוקות 1–3 מ\"מ בלבד ויורדות מעט על הרגל.",
+      "stipe": "הרגל באורך 2–6 ס\"מ ובעובי 0.2–0.6 ס\"מ, מרכזית, חומה-אוכרה עד חומה-אפרפרה, לבידית עדינה, לעיתים קרובות עם דוגמה רשתית או מנומרת כהה יותר, ומעובה מעט בבסיסה.",
+      "flesh": "הבשר לבן, דק, קשה ועורי, בעל ריח וטעם עדינים.",
+      "sporePrint": "טביעת הנבגים לבנה. הנבגים גליליים עד מעוקלים מעט, חלקים, בגודל כ-5–6 × 1.5–2.5 מיקרומטר.",
+      "habitat": "מין מפרק עץ הגדל בודד או בקבוצות קטנות על ענפים נשורים ועץ מת של עצים נשירים, במיוחד אשור ושדר, וגם אלמון ואלון, לעיתים קרובות במקומות לחים. הוא נפוץ באירופה ומניב בעיקר מאפריל עד ספטמבר, לרוב במאי וביוני.",
+      "uses": "אינה ראויה למאכל: גופי הפרי דקים, קשים ועוריים.",
+      "confusion": "Lentinus brumalis דומה מאוד, אך יש לו נקבוביות גדולות וזוויתיות הנראות בעין בלתי מזוינת (2–3 למ\"מ), כובע חום כהה יותר ללא שוליים משוערים, והוא מניב בעיקר מהסתיו ועד האביב. ל-Lentinus tigrinus יש למלים במקום נקבוביות וכובע לבנבן עם קשקשים כהים. Cerioporus squamosus גדול בהרבה, עם כובע בצבע קרם המכוסה קשקשים חומים רחבים ונקבוביות גדולות וזוויתיות. ל-Neolentinus lepideus יש למלים וכובע בהיר וקשקשי, והוא גדל בדרך כלל על עץ מחטני.",
+      "notes": "הנקבוביות הדקות מאוד, השוליים המשוערים של הכובע הצעיר והופעתה מהאביב ועד הקיץ הם הסימנים הטובים ביותר להבחנה בינה לבין Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "गिरी हुई चौड़ी पत्ती वाले पेड़ों की शाखाओं पर उगने वाला एक छोटा, सख़्त, डंठलयुक्त छिद्रिल कवक, जिसकी पतली टोपी पीली-भूरी से धूसर-भूरी होती है और युवा अवस्था में उसका किनारा महीन रोमों से झालरदार होता है; इसके छिद्र बहुत महीन और सफ़ेद-से होते हैं और डंठल बीच में होता है। यह मुख्यतः देर वसंत से गर्मियों तक फलता है। यह खाने योग्य नहीं है।",
+      "cap": "टोपी 2–8 सेमी चौड़ी और केवल 1–5 मिमी मोटी होती है, पहले उत्तल, फिर चपटी से बीच में थोड़ी धँसी हुई। यह गेरुआ-पीली, पीली-भूरी, धूसर-भूरी या जैतूनी-भूरी, महीन मखमली से चिकनी, कभी-कभी हल्की पट्टीदार होती है; युवा अवस्था में पतला किनारा छोटे रोमों से झालरदार होता है।",
+      "hymenium": "निचली सतह बहुत महीन, गोल, सफ़ेद-से से क्रीम रंग के छिद्रों से बनी होती है, लगभग 5–6 प्रति मिमी, जो नंगी आँख से मुश्किल से दिखते हैं। नलिकाएँ केवल 1–3 मिमी गहरी होती हैं और डंठल पर थोड़ी नीचे उतरती हैं।",
+      "stipe": "डंठल 2–6 सेमी लंबा और 0.2–0.6 सेमी मोटा, बीच में, गेरुआ-भूरा से धूसर-भूरा, महीन नमदेदार होता है, अक्सर गहरे जालीदार या चित्तीदार पैटर्न के साथ, और आधार पर थोड़ा मोटा होता है।",
+      "flesh": "गूदा सफ़ेद, पतला, सख़्त और चमड़े जैसा होता है, हल्की गंध और स्वाद वाला।",
+      "sporePrint": "बीजाणु छाप सफ़ेद होती है। बीजाणु बेलनाकार से थोड़े मुड़े हुए, चिकने, लगभग 5–6 × 1.5–2.5 µm होते हैं।",
+      "habitat": "लकड़ी अपघटित करने वाली प्रजाति, जो चौड़ी पत्ती वाले पेड़ों, विशेषकर बीच और भूर्ज, साथ ही एल्डर और ओक, की गिरी शाखाओं और मृत लकड़ी पर अकेले या छोटे समूहों में, अक्सर नम स्थानों पर उगती है। यह यूरोप में व्यापक है और मुख्यतः अप्रैल से सितंबर तक, सबसे अधिक मई और जून में फलती है।",
+      "uses": "यह खाने योग्य नहीं है: फलकाय पतले, सख़्त और चमड़े जैसे होते हैं।",
+      "confusion": "Lentinus brumalis बहुत मिलता-जुलता है, पर उसके छिद्र बड़े और कोणीय होते हैं जो नंगी आँख से दिखते हैं (2–3 प्रति मिमी), टोपी गहरी भूरी और बिना झालरदार किनारे की होती है, और वह मुख्यतः शरद से वसंत तक फलता है। Lentinus tigrinus में छिद्रों की जगह गलफड़े और गहरे शल्कों वाली सफ़ेद-सी टोपी होती है। Cerioporus squamosus कहीं बड़ा होता है, उसकी क्रीम टोपी चौड़े भूरे शल्कों से ढकी होती है और छिद्र बड़े व कोणीय होते हैं। Neolentinus lepideus में गलफड़े और हल्की शल्की टोपी होती है और यह प्रायः शंकुधारी लकड़ी पर उगता है।",
+      "notes": "बहुत महीन छिद्र, युवा टोपी का झालरदार किनारा और वसंत से गर्मियों तक दिखना इसे Lentinus brumalis से अलग करने के सबसे अच्छे लक्षण हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Mala, žilava rupičavka sa stručkom koja raste na otpalim granama listača, s tankim žutosmeđim do sivosmeđim šeširom čiji je rub kod mladih plodišta obrubljen finim dlačicama, s vrlo sitnim bjelkastim porama i središnjim stručkom. Plodišta razvija uglavnom od kasnog proljeća do ljeta. Nije jestiva.",
+      "cap": "Šešir je širok 2–8 cm i debeo samo 1–5 mm, najprije ispupčen, zatim ravan do u sredini blago udubljen. Okerastožut je, žutosmeđ, sivosmeđ ili maslinastosmeđ, fino baršunast do gladak, ponekad slabo zonalan; tanki rub kod mladih plodišta obrubljen je kratkim dlačicama.",
+      "hymenium": "Donju stranu čine vrlo sitne, okrugle, bjelkaste do krem pore, oko 5–6 na mm, golim okom teško vidljive. Cjevčice su duboke samo 1–3 mm i blago se spuštaju niz stručak.",
+      "stipe": "Stručak je dug 2–6 cm i debeo 0,2–0,6 cm, središnji, okerastosmeđ do sivosmeđ, fino pustenast, često s tamnijim mrežastim ili pjegavim uzorkom, pri dnu blago zadebljan.",
+      "flesh": "Meso je bijelo, tanko, žilavo i kožasto, blagog mirisa i okusa.",
+      "sporePrint": "Otisak spora je bijel. Spore su valjkaste do blago zakrivljene, glatke, oko 5–6 × 1,5–2,5 µm.",
+      "habitat": "Vrsta koja razgrađuje drvo; raste pojedinačno ili u malim skupinama na otpalim granama i mrtvom drvu listača, osobito bukve i breze, također johe i hrasta, često na vlažnim mjestima. Raširena je u Europi i plodišta razvija uglavnom od travnja do rujna, najčešće u svibnju i lipnju.",
+      "uses": "Nije jestiva: plodišta su tanka, žilava i kožasta.",
+      "confusion": "Lentinus brumalis vrlo je sličan, ali ima veće, uglate pore vidljive golim okom (2–3 na mm), tamniji smeđi šešir bez dlakava ruba i raste uglavnom od jeseni do proljeća. Lentinus tigrinus umjesto pora ima listiće i bjelkast šešir s tamnim ljuskicama. Cerioporus squamosus mnogo je veći, s krem šeširom prekrivenim širokim smeđim ljuskama i velikim uglatim porama. Neolentinus lepideus ima listiće i svijetao ljuskav šešir te obično raste na drvu četinjača.",
+      "notes": "Vrlo sitne pore, dlakav rub mladog šešira i pojavljivanje od proljeća do ljeta najbolja su obilježja za razlikovanje od Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Kicsi, szívós, tönkös likacsosgomba lombos fák lehullott ágain, vékony, sárgásbarna–szürkésbarna kalappal, amelynek széle fiatalon finom szőrökkel pillás, igen apró fehéres pórusokkal és központi tönkkel. Termőtesteit főként késő tavasztól nyárig hozza. Nem ehető.",
+      "cap": "A kalap 2–8 cm széles és csak 1–5 mm vastag, eleinte domború, később lapos vagy közepén kissé bemélyedő. Okkersárga, sárgásbarna, szürkésbarna vagy olívbarna, finoman bársonyos vagy sima, néha halványan zónázott; vékony széle fiatalon rövid szőrökkel pillás.",
+      "hymenium": "Az alsó oldalt igen apró, kerek, fehéres vagy krémszínű pórusok alkotják, kb. 5–6 milliméterenként, szabad szemmel alig láthatók. A csövek csak 1–3 mm mélyek, és kissé lefutnak a tönkre.",
+      "stipe": "A tönk 2–6 cm hosszú és 0,2–0,6 cm vastag, központi, okkerbarna–szürkésbarna, finoman nemezes, gyakran sötétebb hálózatos vagy foltos mintázattal, tövénél kissé megvastagodott.",
+      "flesh": "A hús fehér, vékony, szívós és bőrszerű, enyhe szagú és ízű.",
+      "sporePrint": "A spórapor fehér. A spórák hengeresek vagy enyhén görbültek, simák, kb. 5–6 × 1,5–2,5 µm.",
+      "habitat": "Fabontó faj, amely magányosan vagy kis csoportokban nő lombos fák lehullott ágain és holt faanyagán, különösen bükkön és nyíren, égeren és tölgyön is, gyakran nedves helyeken. Európában elterjedt, termőtesteit főként áprilistól szeptemberig hozza, leggyakrabban májusban és júniusban.",
+      "uses": "Nem ehető: termőtestei vékonyak, szívósak és bőrszerűek.",
+      "confusion": "A Lentinus brumalis nagyon hasonló, de nagyobb, szögletes, szabad szemmel látható pórusai vannak (2–3 milliméterenként), sötétebb barna kalapja pillás szél nélkül, és főként ősztől tavaszig terem. A Lentinus tigrinus pórusok helyett lemezes, kalapja fehéres, sötét pikkelyekkel. A Cerioporus squamosus sokkal nagyobb, krémszínű kalapját széles barna pikkelyek borítják, pórusai nagyok és szögletesek. A Neolentinus lepideus lemezes, kalapja világos és pikkelyes, többnyire tűlevelűek faanyagán nő.",
+      "notes": "Az igen apró pórusok, a fiatal kalap pillás széle és a tavasztól nyárig tartó megjelenés a legjobb bélyegek a Lentinus brumalis fajtól való elkülönítéshez.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Tavaszi_likacsosgomba",
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "tavaszi likacsosgomba"
+    },
+    "id": {
+      "description": "Jamur berpori kecil, liat, dan bertangkai yang tumbuh pada ranting gugur pohon berdaun lebar, dengan tudung tipis cokelat kekuningan hingga cokelat keabuan yang tepinya berumbai rambut halus saat muda, pori keputihan yang sangat halus, dan tangkai di tengah. Jamur ini terutama berbuah dari akhir musim semi hingga musim panas. Tidak dapat dimakan.",
+      "cap": "Tudung berukuran 2–8 cm dan tebalnya hanya 1–5 mm, mula-mula cembung, lalu datar hingga sedikit cekung di tengah. Warnanya kuning oker, cokelat kekuningan, cokelat keabuan, atau cokelat zaitun, halus seperti beludru hingga licin, kadang berzona samar; tepi yang tipis berumbai rambut pendek saat muda.",
+      "hymenium": "Sisi bawah terdiri atas pori yang sangat halus, bulat, keputihan hingga krem, sekitar 5–6 per mm, sulit dilihat dengan mata telanjang. Tabungnya hanya sedalam 1–3 mm dan sedikit menurun ke tangkai.",
+      "stipe": "Tangkai panjangnya 2–6 cm dan tebalnya 0,2–0,6 cm, di tengah, cokelat oker hingga cokelat keabuan, berbulu kempa halus, sering dengan pola jala atau belang yang lebih gelap, dan sedikit menebal di pangkal.",
+      "flesh": "Dagingnya putih, tipis, liat, dan seperti kulit, dengan bau dan rasa lembut.",
+      "sporePrint": "Cetak spora berwarna putih. Spora silindris hingga sedikit melengkung, halus, sekitar 5–6 × 1,5–2,5 µm.",
+      "habitat": "Spesies pengurai kayu yang tumbuh tunggal atau dalam kelompok kecil pada ranting gugur dan kayu mati pohon berdaun lebar, terutama beech dan birch, juga alder dan ek, sering di tempat lembap. Tersebar luas di Eropa dan terutama berbuah dari April hingga September, paling sering pada Mei dan Juni.",
+      "uses": "Tidak dapat dimakan: tubuh buahnya tipis, liat, dan seperti kulit.",
+      "confusion": "Lentinus brumalis sangat mirip, tetapi porinya lebih besar dan bersudut sehingga terlihat dengan mata telanjang (2–3 per mm), tudungnya cokelat lebih gelap tanpa tepi berumbai, dan terutama berbuah dari musim gugur hingga musim semi. Lentinus tigrinus memiliki bilah alih-alih pori dan tudung keputihan bersisik gelap. Cerioporus squamosus jauh lebih besar, dengan tudung krem bersisik cokelat lebar dan pori besar bersudut. Neolentinus lepideus memiliki bilah dan tudung pucat bersisik, dan biasanya tumbuh pada kayu konifer.",
+      "notes": "Pori yang sangat halus, tepi berumbai pada tudung muda, dan kemunculan dari musim semi hingga musim panas adalah ciri terbaik untuk membedakannya dari Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un piccolo poliporo coriaceo e gambato dei rami caduti di latifoglie, con cappello sottile da bruno-giallo a bruno-grigio il cui margine è cigliato di fini peli negli esemplari giovani, pori biancastri finissimi e gambo centrale. Fruttifica soprattutto dalla tarda primavera all'estate. Non è commestibile.",
+      "cap": "Il cappello misura 2–8 cm ed è spesso solo 1–5 mm, prima convesso, poi piano o leggermente depresso al centro. È giallo ocra, bruno-giallo, bruno-grigio o bruno-oliva, finemente vellutato o liscio, talvolta debolmente zonato; il margine sottile è cigliato di peli corti negli esemplari giovani.",
+      "hymenium": "La faccia inferiore è formata da pori finissimi, rotondi, da biancastri a crema, circa 5–6 per mm, difficili da vedere a occhio nudo. I tubuli sono profondi solo 1–3 mm e leggermente decorrenti sul gambo.",
+      "stipe": "Il gambo è lungo 2–6 cm e spesso 0,2–0,6 cm, centrale, da bruno-ocra a bruno-grigio, finemente feltrato, spesso con un disegno reticolato o screziato più scuro e leggermente ingrossato alla base.",
+      "flesh": "La carne è bianca, sottile, tenace e coriacea, con odore e sapore miti.",
+      "sporePrint": "La sporata è bianca. Le spore sono cilindriche o leggermente curve, lisce, di circa 5–6 × 1,5–2,5 µm.",
+      "habitat": "Specie che decompone il legno; cresce isolata o in piccoli gruppi su rami caduti e legno morto di latifoglie, soprattutto faggio e betulla, anche ontano e quercia, spesso in luoghi umidi. È diffusa in Europa e fruttifica soprattutto da aprile a settembre, più spesso in maggio e giugno.",
+      "uses": "Non è commestibile: i carpofori sono sottili, tenaci e coriacei.",
+      "confusion": "Lentinus brumalis è molto simile, ma ha pori più grandi e angolosi, visibili a occhio nudo (2–3 per mm), un cappello bruno più scuro senza margine cigliato e fruttifica soprattutto dall'autunno alla primavera. Lentinus tigrinus ha lamelle invece dei pori e un cappello biancastro con squame scure. Cerioporus squamosus è molto più grande, con un cappello crema coperto di larghe squame brune e grandi pori angolosi. Neolentinus lepideus ha lamelle e un cappello pallido squamoso e cresce di solito su legno di conifere.",
+      "notes": "I pori finissimi, il margine cigliato dei cappelli giovani e la comparsa dalla primavera all'estate sono i caratteri migliori per distinguerlo da Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "広葉樹の落枝に生える小型で強靭な有柄の多孔菌。傘は薄く黄褐色〜灰褐色で、若いうちは縁に細かい毛が縁取り、孔口はごく細かく白っぽく、柄は中心生。主に晩春から夏にかけて発生する。食用不適。",
+      "cap": "傘は径2–8 cm、厚さわずか1–5 mmで、初め丸山形、のち平らから中央がややくぼむ。黄土色、黄褐色、灰褐色またはオリーブ褐色で、細かいビロード状から平滑、ときにかすかな環紋がある。薄い縁は若いうち短い毛で縁取られる。",
+      "hymenium": "裏面はごく細かい円形の白っぽい〜クリーム色の孔口からなり、1 mmあたり約5–6個で、肉眼では見えにくい。管孔は深さ1–3 mmにすぎず、柄にやや垂生する。",
+      "stipe": "柄は長さ2–6 cm、太さ0.2–0.6 cm、中心生で黄土褐色〜灰褐色、細かいフェルト状で、しばしば濃色の網目状またはまだら模様があり、基部はやや太まる。",
+      "flesh": "肉は白く薄く、強靭で革質、匂いと味は穏やか。",
+      "sporePrint": "胞子紋は白色。胞子は円柱形〜わずかに湾曲し、平滑、約5–6 × 1.5–2.5 µm。",
+      "habitat": "木材腐朽菌で、広葉樹、特にブナやカバノキ、またハンノキやナラの落枝や枯れ木に単生または小群生し、湿った場所に多い。ヨーロッパに広く分布し、主に4月から9月、特に5月と6月に発生する。",
+      "uses": "食用にならない。子実体は薄く強靭で革質である。",
+      "confusion": "Lentinus brumalis はよく似るが、孔口が大きく角張って肉眼で見え(1 mmあたり2–3個)、傘はより濃い褐色で縁に毛がなく、主に秋から春に発生する。Lentinus tigrinus は孔口ではなくひだをもち、傘は白っぽく暗色の鱗片がある。Cerioporus squamosus ははるかに大きく、クリーム色の傘に幅広い褐色の鱗片があり、孔口は大きく角張る。Neolentinus lepideus はひだをもち、傘は淡色で鱗片があり、通常針葉樹材に生える。",
+      "notes": "ごく細かい孔口、若い傘の毛で縁取られた縁、春から夏の発生時期が、Lentinus brumalis と区別する最良の特徴である。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "エゾノアミスギタケ"
+    },
+    "ko": {
+      "description": "활엽수의 떨어진 가지에 자라는 작고 질긴 자루가 있는 구멍버섯으로, 얇은 황갈색~회갈색 갓은 어릴 때 가장자리에 가는 털이 술처럼 나 있고, 구멍은 매우 작고 희끄무레하며, 자루는 중심에 붙는다. 주로 늦봄부터 여름까지 발생한다. 식용할 수 없다.",
+      "cap": "갓은 지름 2–8 cm, 두께는 1–5 mm에 불과하며, 처음에는 둥근 산 모양이다가 평평해지거나 가운데가 약간 오목해진다. 황토색, 황갈색, 회갈색 또는 올리브갈색이며, 미세한 벨벳 모양에서 매끄럽고, 때로 희미한 고리 무늬가 있다. 얇은 가장자리는 어릴 때 짧은 털로 술처럼 장식된다.",
+      "hymenium": "아랫면은 매우 작고 둥근 희끄무레한~크림색 구멍으로 이루어지며, 1 mm당 약 5–6개로 맨눈으로는 보기 어렵다. 관공은 깊이가 1–3 mm에 불과하고 자루에 약간 내려붙는다.",
+      "stipe": "자루는 길이 2–6 cm, 굵기 0.2–0.6 cm로 중심에 붙고, 황토갈색~회갈색이며 가는 펠트 모양이고, 흔히 더 짙은 그물 또는 얼룩 무늬가 있으며 밑동이 약간 굵다.",
+      "flesh": "살은 희고 얇으며 질기고 가죽질이며, 냄새와 맛은 순하다.",
+      "sporePrint": "포자문은 흰색이다. 포자는 원통형~약간 굽은 모양이고 매끄러우며 약 5–6 × 1.5–2.5 µm이다.",
+      "habitat": "목재를 분해하는 종으로, 활엽수, 특히 너도밤나무와 자작나무, 또한 오리나무와 참나무의 떨어진 가지와 죽은 나무에 홀로 또는 작은 무리로 자라며 흔히 습한 곳에 난다. 유럽에 널리 분포하며 주로 4월부터 9월까지, 특히 5월과 6월에 발생한다.",
+      "uses": "식용할 수 없다. 자실체가 얇고 질기며 가죽질이다.",
+      "confusion": "Lentinus brumalis는 매우 비슷하지만 구멍이 더 크고 각져 맨눈으로 보이며(1 mm당 2–3개), 갓이 더 짙은 갈색이고 털 난 가장자리가 없으며, 주로 가을부터 봄까지 발생한다. Lentinus tigrinus는 구멍 대신 주름살이 있고 갓은 희끄무레하며 어두운 비늘이 있다. Cerioporus squamosus는 훨씬 크고, 크림색 갓에 넓은 갈색 비늘이 덮여 있으며 구멍이 크고 각져 있다. Neolentinus lepideus는 주름살이 있고 갓은 연한 색에 비늘이 있으며 보통 침엽수 목재에 자란다.",
+      "notes": "매우 작은 구멍, 어린 갓의 털 난 가장자리, 봄부터 여름까지의 발생 시기가 Lentinus brumalis와 구별하는 가장 좋은 특징이다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Mažas, kietas, kotuotas kempininis grybas, augantis ant nukritusių lapuočių šakų, su plona gelsvai rusva iki pilkšvai rusvos kepurėle, kurios kraštas jauniems vaisiakūniams apaugęs smulkiais blakstienų pavidalo plaukeliais, labai smulkiomis balsvomis poromis ir centriniu kotu. Vaisiakūnius sudaro daugiausia nuo vėlyvo pavasario iki vasaros. Nevalgomas.",
+      "cap": "Kepurėlė 2–8 cm skersmens ir tik 1–5 mm storio, iš pradžių išgaubta, vėliau plokščia iki centre šiek tiek įdubusios. Ji ochriškai geltona, gelsvai rusva, pilkšvai rusva arba alyvuogiškai rusva, smulkiai aksominė iki lygios, kartais silpnai zonuota; plonas kraštas jauniems vaisiakūniams apaugęs trumpais plaukeliais.",
+      "hymenium": "Apatinę pusę sudaro labai smulkios, apvalios, balsvos iki kreminių poros, maždaug 5–6 viename mm, plika akimi sunkiai matomos. Vamzdeliai tik 1–3 mm gylio ir šiek tiek nusileidžia kotu.",
+      "stipe": "Kotas 2–6 cm ilgio ir 0,2–0,6 cm storio, centrinis, ochriškai rusvas iki pilkšvai rusvo, smulkiai veltiniškas, dažnai su tamsesniu tinkliniu ar dėmėtu raštu, prie pagrindo šiek tiek sustorėjęs.",
+      "flesh": "Trama balta, plona, kieta ir odiška, švelnaus kvapo ir skonio.",
+      "sporePrint": "Sporų milteliai balti. Sporos cilindrinės iki šiek tiek išlenktų, lygios, maždaug 5–6 × 1,5–2,5 µm.",
+      "habitat": "Medieną skaidanti rūšis, auganti pavieniui arba nedidelėmis grupėmis ant nukritusių šakų ir negyvos lapuočių medienos, ypač bukų ir beržų, taip pat alksnių ir ąžuolų, dažnai drėgnose vietose. Paplitusi Europoje, vaisiakūnius sudaro daugiausia nuo balandžio iki rugsėjo, dažniausiai gegužę ir birželį.",
+      "uses": "Nevalgomas: vaisiakūniai ploni, kieti ir odiški.",
+      "confusion": "Lentinus brumalis labai panašus, tačiau turi didesnes, kampuotas, plika akimi matomas poras (2–3 viename mm), tamsiau rudą kepurėlę be blakstienuoto krašto ir auga daugiausia nuo rudens iki pavasario. Lentinus tigrinus vietoj porų turi lakštelius ir balsvą kepurėlę su tamsiais žvyneliais. Cerioporus squamosus daug didesnis, su kremine kepurėle, padengta plačiais rudais žvynais, ir didelėmis kampuotomis poromis. Neolentinus lepideus turi lakštelius ir šviesią žvynuotą kepurėlę, paprastai auga ant spygliuočių medienos.",
+      "notes": "Labai smulkios poros, blakstienuotas jaunos kepurėlės kraštas ir pasirodymas nuo pavasario iki vasaros yra geriausi požymiai atskirti ją nuo Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "vasarinė skylėtbudė"
+    },
+    "lv": {
+      "description": "Neliela, sīksta piepe ar kātiņu, kas aug uz nokritušiem lapu koku zariem; tai ir plāna dzeltenbrūna līdz pelēkbrūna cepurīte, kuras mala jauniem augļķermeņiem ir ar smalkām skropstiņām, ļoti sīkas bālganas poras un centrāls kātiņš. Augļķermeņus veido galvenokārt no vēla pavasara līdz vasarai. Tā ir neēdama.",
+      "cap": "Cepurīte ir 2–8 cm plata un tikai 1–5 mm bieza, sākumā izliekta, vēlāk plakana līdz vidū nedaudz iedobta. Tā ir okerdzeltena, dzeltenbrūna, pelēkbrūna vai olīvbrūna, smalki samtaina līdz gluda, dažkārt vāji zonāla; plānā mala jauniem augļķermeņiem ir ar īsām skropstiņām.",
+      "hymenium": "Apakšpusi veido ļoti sīkas, apaļas, bālganas līdz krēmkrāsas poras, apmēram 5–6 uz mm, ar neapbruņotu aci grūti saskatāmas. Stobriņi ir tikai 1–3 mm dziļi un nedaudz nolaižas uz kātiņa.",
+      "stipe": "Kātiņš ir 2–6 cm garš un 0,2–0,6 cm resns, centrāls, okerbrūns līdz pelēkbrūns, smalki filcains, bieži ar tumšāku tīklveida vai raibu rakstu, pie pamatnes nedaudz resnāks.",
+      "flesh": "Mīkstums ir balts, plāns, sīksts un ādains, ar maigu smaržu un garšu.",
+      "sporePrint": "Sporu pulveris ir balts. Sporas ir cilindriskas līdz nedaudz izliektas, gludas, apmēram 5–6 × 1,5–2,5 µm.",
+      "habitat": "Koksni noārdoša suga, kas aug pa vienai vai nelielās grupās uz nokritušiem zariem un atmirušas lapu koku koksnes, īpaši dižskābarža un bērza, arī alkšņa un ozola, bieži mitrās vietās. Tā ir izplatīta Eiropā un augļķermeņus veido galvenokārt no aprīļa līdz septembrim, visbiežāk maijā un jūnijā.",
+      "uses": "Tā nav ēdama: augļķermeņi ir plāni, sīksti un ādaini.",
+      "confusion": "Lentinus brumalis ir ļoti līdzīga, bet tai ir lielākas, stūrainas, ar neapbruņotu aci redzamas poras (2–3 uz mm), tumšāk brūna cepurīte bez skropstainas malas, un tā aug galvenokārt no rudens līdz pavasarim. Lentinus tigrinus poru vietā ir lapiņas un bālgana cepurīte ar tumšām zvīņām. Cerioporus squamosus ir daudz lielāka, ar krēmkrāsas cepurīti, ko klāj platas brūnas zvīņas, un lielām stūrainām porām. Neolentinus lepideus ir lapiņas un gaiša, zvīņaina cepurīte, un tā parasti aug uz skujkoku koksnes.",
+      "notes": "Ļoti sīkās poras, jaunās cepurītes skropstainā mala un parādīšanās no pavasara līdz vasarai ir labākās pazīmes, lai to atšķirtu no Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "skropstainā kātiņpiepe"
+    },
+    "nl": {
+      "description": "Een kleine, taaie, gesteelde houtzwam op gevallen takken van loofbomen, met een dunne geelbruine tot grijsbruine hoed waarvan de rand bij jonge exemplaren fijn gewimperd is, zeer fijne witachtige poriën en een centrale steel. Hij vormt vruchtlichamen vooral van laat in het voorjaar tot in de zomer. Hij is oneetbaar.",
+      "cap": "De hoed is 2–8 cm breed en slechts 1–5 mm dik, eerst gewelfd, daarna vlak tot in het midden licht ingedeukt. Hij is okergeel, geelbruin, grijsbruin of olijfbruin, fijn fluweelachtig tot glad, soms zwak gezoneerd; de dunne rand is bij jonge exemplaren gewimperd met korte haartjes.",
+      "hymenium": "De onderkant bestaat uit zeer fijne, ronde, witachtige tot crèmekleurige poriën, ongeveer 5–6 per mm, met het blote oog nauwelijks te zien. De buisjes zijn maar 1–3 mm diep en lopen iets af langs de steel.",
+      "stipe": "De steel is 2–6 cm lang en 0,2–0,6 cm dik, centraal, okerbruin tot grijsbruin, fijn viltig, vaak met een donkerder netvormig of gevlekt patroon en aan de voet iets verdikt.",
+      "flesh": "Het vlees is wit, dun, taai en leerachtig, met een milde geur en smaak.",
+      "sporePrint": "De sporenprint is wit. De sporen zijn cilindrisch tot iets gebogen, glad, ongeveer 5–6 × 1,5–2,5 µm.",
+      "habitat": "Een houtafbrekende soort die alleen of in kleine groepjes groeit op gevallen takken en dood hout van loofbomen, vooral beuk en berk, ook els en eik, vaak op vochtige plekken. Hij is wijdverbreid in Europa en vormt vruchtlichamen vooral van april tot september, het vaakst in mei en juni.",
+      "uses": "Hij is niet eetbaar: de vruchtlichamen zijn dun, taai en leerachtig.",
+      "confusion": "Lentinus brumalis lijkt er sterk op, maar heeft grotere, hoekige poriën die met het blote oog zichtbaar zijn (2–3 per mm), een donkerder bruine hoed zonder gewimperde rand en verschijnt vooral van de herfst tot het voorjaar. Lentinus tigrinus heeft plaatjes in plaats van poriën en een witachtige hoed met donkere schubjes. Cerioporus squamosus is veel groter, met een crèmekleurige hoed vol brede bruine schubben en grote hoekige poriën. Neolentinus lepideus heeft plaatjes en een lichte, geschubde hoed en groeit meestal op naaldhout.",
+      "notes": "De zeer fijne poriën, de gewimperde rand van jonge hoeden en het voorkomen van voorjaar tot zomer zijn de beste kenmerken om hem van Lentinus brumalis te onderscheiden.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Vroege_houtzwam",
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "vroege houtzwam"
+    },
+    "no": {
+      "description": "En liten, seig kjuke med stilk som vokser på nedfalne greiner av løvtrær, med en tynn gulbrun til gråbrun hatt der kanten hos unge fruktlegemer er fint frynset av hår, svært fine hvitaktige porer og en sentral stilk. Den danner fruktlegemer særlig fra sen vår til sommer. Den er uspiselig.",
+      "cap": "Hatten er 2–8 cm bred og bare 1–5 mm tykk, først hvelvet, senere flat til svakt nedsenket i midten. Den er okergul, gulbrun, gråbrun eller olivenbrun, fint fløyelsaktig til glatt, av og til svakt sonert; den tynne kanten er hos unge fruktlegemer frynset av korte hår.",
+      "hymenium": "Undersiden består av svært fine, runde, hvitaktige til kremfargede porer, omtrent 5–6 per mm, vanskelige å se med det blotte øye. Rørene er bare 1–3 mm dype og løper litt ned på stilken.",
+      "stipe": "Stilken er 2–6 cm lang og 0,2–0,6 cm tykk, sentral, okerbrun til gråbrun, fint filtet, ofte med et mørkere nettaktig eller marmorert mønster og svakt fortykket ved basis.",
+      "flesh": "Kjøttet er hvitt, tynt, seigt og læraktig, med mild lukt og smak.",
+      "sporePrint": "Sporefargen er hvit. Sporene er sylindriske til svakt bøyde, glatte, omtrent 5–6 × 1,5–2,5 µm.",
+      "habitat": "En vednedbrytende art som vokser enkeltvis eller i små grupper på nedfalne greiner og død ved av løvtrær, særlig bøk og bjørk, også or og eik, ofte på fuktige steder. Den er utbredt i Europa og danner fruktlegemer særlig fra april til september, oftest i mai og juni.",
+      "uses": "Den er ikke spiselig: fruktlegemene er tynne, seige og læraktige.",
+      "confusion": "Lentinus brumalis er svært lik, men har større, kantete porer som kan ses med det blotte øye (2–3 per mm), en mørkere brun hatt uten frynset kant og vokser særlig fra høst til vår. Lentinus tigrinus har skiver i stedet for porer og en hvitaktig hatt med mørke skjell. Cerioporus squamosus er mye større, med en kremfarget hatt dekket av brede brune skjell og store kantete porer. Neolentinus lepideus har skiver og en lys, skjellete hatt og vokser oftest på bartreved.",
+      "notes": "De svært fine porene, den frynsete kanten på unge hatter og forekomsten fra vår til sommer er de beste kjennetegnene for å skille den fra Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "finporet vinterstilkkjuke"
+    },
+    "pl": {
+      "description": "Mała, twarda huba porowata na trzonie, rosnąca na opadłych gałęziach drzew liściastych, z cienkim żółtobrązowym do szarobrązowego kapeluszem, którego brzeg u młodych owocników jest orzęsiony drobnymi włoskami, z bardzo drobnymi białawymi porami i centralnym trzonem. Owocniki wytwarza głównie od późnej wiosny do lata. Jest niejadalna.",
+      "cap": "Kapelusz ma 2–8 cm średnicy i tylko 1–5 mm grubości, początkowo wypukły, potem płaski do lekko wklęsłego w środku. Jest ochrowożółty, żółtobrązowy, szarobrązowy lub oliwkowobrązowy, drobno aksamitny do gładkiego, czasem słabo strefowany; cienki brzeg u młodych owocników jest orzęsiony krótkimi włoskami.",
+      "hymenium": "Spód tworzą bardzo drobne, okrągłe, białawe do kremowych pory, około 5–6 na mm, trudno widoczne gołym okiem. Rurki mają tylko 1–3 mm głębokości i lekko zbiegają na trzon.",
+      "stipe": "Trzon ma 2–6 cm długości i 0,2–0,6 cm grubości, jest centralny, ochrowobrązowy do szarobrązowego, drobno filcowaty, często z ciemniejszym siateczkowatym lub plamistym wzorem, u podstawy lekko zgrubiały.",
+      "flesh": "Miąższ jest biały, cienki, twardy i skórzasty, o łagodnym zapachu i smaku.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są cylindryczne do lekko wygiętych, gładkie, około 5–6 × 1,5–2,5 µm.",
+      "habitat": "Gatunek rozkładający drewno, rośnie pojedynczo lub w małych grupach na opadłych gałęziach i martwym drewnie drzew liściastych, zwłaszcza buka i brzozy, także olszy i dębu, często w wilgotnych miejscach. Jest szeroko rozprzestrzeniony w Europie i owocniki wytwarza głównie od kwietnia do września, najczęściej w maju i czerwcu.",
+      "uses": "Nie jest jadalna: owocniki są cienkie, twarde i skórzaste.",
+      "confusion": "Lentinus brumalis jest bardzo podobny, ale ma większe, kanciaste pory widoczne gołym okiem (2–3 na mm), ciemniejszy brązowy kapelusz bez orzęsionego brzegu i owocnikuje głównie od jesieni do wiosny. Lentinus tigrinus ma blaszki zamiast porów i białawy kapelusz z ciemnymi łuseczkami. Cerioporus squamosus jest znacznie większy, ma kremowy kapelusz pokryty szerokimi brązowymi łuskami i duże kanciaste pory. Neolentinus lepideus ma blaszki i jasny łuskowaty kapelusz i zwykle rośnie na drewnie iglastym.",
+      "notes": "Bardzo drobne pory, orzęsiony brzeg młodego kapelusza i pojawianie się od wiosny do lata to najlepsze cechy odróżniające go od Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "twardziak orzęsiony"
+    },
+    "pt": {
+      "description": "Um pequeno políporo coriáceo e com pé que cresce em ramos caídos de folhosas, com um chapéu fino castanho-amarelado a castanho-acinzentado cuja margem é ciliada com pelos finos nos exemplares jovens, poros esbranquiçados muito finos e pé central. Frutifica sobretudo do fim da primavera ao verão. Não é comestível.",
+      "cap": "O chapéu mede 2–8 cm e apenas 1–5 mm de espessura, primeiro convexo, depois plano a ligeiramente deprimido no centro. É amarelo-ocre, castanho-amarelado, castanho-acinzentado ou castanho-oliváceo, finamente aveludado a liso, por vezes fracamente zonado; a margem fina é ciliada com pelos curtos nos exemplares jovens.",
+      "hymenium": "A face inferior é formada por poros muito finos, redondos, esbranquiçados a creme, cerca de 5–6 por mm, difíceis de ver a olho nu. Os tubos têm apenas 1–3 mm e são ligeiramente decorrentes no pé.",
+      "stipe": "O pé mede 2–6 cm de comprimento e 0,2–0,6 cm de espessura, central, castanho-ocre a castanho-acinzentado, finamente feltrado, muitas vezes com um padrão reticulado ou mosqueado mais escuro, e ligeiramente engrossado na base.",
+      "flesh": "A carne é branca, fina, tenaz e coriácea, com cheiro e sabor suaves.",
+      "sporePrint": "A esporada é branca. Os esporos são cilíndricos a ligeiramente curvos, lisos, com cerca de 5–6 × 1,5–2,5 µm.",
+      "habitat": "Espécie decompositora de madeira que cresce isolada ou em pequenos grupos em ramos caídos e madeira morta de folhosas, sobretudo faia e bétula, também amieiro e carvalho, muitas vezes em locais húmidos. Está difundida na Europa e frutifica sobretudo de abril a setembro, mais frequentemente em maio e junho.",
+      "uses": "Não é comestível: os carpóforos são finos, tenazes e coriáceos.",
+      "confusion": "Lentinus brumalis é muito semelhante, mas tem poros maiores e angulosos, visíveis a olho nu (2–3 por mm), um chapéu castanho mais escuro sem margem ciliada, e frutifica sobretudo do outono à primavera. Lentinus tigrinus tem lâminas em vez de poros e um chapéu esbranquiçado com escamas escuras. Cerioporus squamosus é muito maior, com um chapéu creme coberto de largas escamas castanhas e poros grandes e angulosos. Neolentinus lepideus tem lâminas e um chapéu pálido escamoso, e cresce geralmente em madeira de coníferas.",
+      "notes": "Os poros muito finos, a margem ciliada dos chapéus jovens e o aparecimento da primavera ao verão são os melhores caracteres para o distinguir de Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Un mic poliporaceu tenace, cu picior, care crește pe ramuri căzute de foioase, cu o pălărie subțire brun-gălbuie până la brun-cenușie a cărei margine este ciliată cu peri fini la exemplarele tinere, pori albicioși foarte fini și picior central. Fructifică mai ales de la sfârșitul primăverii până vara. Nu este comestibil.",
+      "cap": "Pălăria are 2–8 cm și doar 1–5 mm grosime, la început convexă, apoi plată până la ușor adâncită în centru. Este galben-ocru, brun-gălbuie, brun-cenușie sau brun-măslinie, fin catifelată până la netedă, uneori slab zonată; marginea subțire este ciliată cu peri scurți la exemplarele tinere.",
+      "hymenium": "Fața inferioară este formată din pori foarte fini, rotunzi, albicioși până la crem, cam 5–6 pe mm, greu de văzut cu ochiul liber. Tuburile au doar 1–3 mm și sunt ușor decurente pe picior.",
+      "stipe": "Piciorul are 2–6 cm lungime și 0,2–0,6 cm grosime, central, brun-ocru până la brun-cenușiu, fin pâslos, adesea cu un model reticulat sau marmorat mai închis și ușor îngroșat la bază.",
+      "flesh": "Carnea este albă, subțire, tenace și pieloasă, cu miros și gust slabe.",
+      "sporePrint": "Pulberea sporală este albă. Sporii sunt cilindrici până la ușor curbați, netezi, de circa 5–6 × 1,5–2,5 µm.",
+      "habitat": "Specie care descompune lemnul; crește solitar sau în grupuri mici pe ramuri căzute și lemn mort de foioase, mai ales fag și mesteacăn, de asemenea arin și stejar, adesea în locuri umede. Este răspândită în Europa și fructifică mai ales din aprilie până în septembrie, cel mai des în mai și iunie.",
+      "uses": "Nu este comestibil: corpurile fructifere sunt subțiri, tenace și pieloase.",
+      "confusion": "Lentinus brumalis este foarte asemănător, dar are pori mai mari și unghiulari, vizibili cu ochiul liber (2–3 pe mm), o pălărie brună mai închisă fără margine ciliată și fructifică mai ales din toamnă până primăvara. Lentinus tigrinus are lamele în loc de pori și o pălărie albicioasă cu solzi închiși. Cerioporus squamosus este mult mai mare, cu o pălărie crem acoperită de solzi bruni largi și pori mari, unghiulari. Neolentinus lepideus are lamele și o pălărie palidă, solzoasă, și crește de obicei pe lemn de conifere.",
+      "notes": "Porii foarte fini, marginea ciliată a pălăriilor tinere și apariția din primăvară până vara sunt cele mai bune caractere pentru a-l deosebi de Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Небольшой жёсткий трутовик с ножкой, растущий на опавших ветках лиственных деревьев, с тонкой жёлто-коричневой или серо-коричневой шляпкой, край которой у молодых плодовых тел реснитчатый от тонких волосков, очень мелкими беловатыми порами и центральной ножкой. Плодоносит в основном с конца весны до лета. Несъедобен.",
+      "cap": "Шляпка 2–8 см в диаметре и толщиной всего 1–5 мм, сначала выпуклая, затем плоская или слегка вдавленная в центре. Она охристо-жёлтая, жёлто-коричневая, серо-коричневая или оливково-коричневая, тонкобархатистая или гладкая, иногда слабо зональная; тонкий край у молодых плодовых тел покрыт короткими ресничками.",
+      "hymenium": "Нижняя сторона образована очень мелкими округлыми беловатыми или кремовыми порами, около 5–6 на мм, плохо различимыми невооружённым глазом. Трубочки глубиной всего 1–3 мм, слегка нисбегают на ножку.",
+      "stipe": "Ножка длиной 2–6 см и толщиной 0,2–0,6 см, центральная, охристо-коричневая или серо-коричневая, тонковойлочная, часто с более тёмным сетчатым или пятнистым рисунком, у основания слегка утолщённая.",
+      "flesh": "Мякоть белая, тонкая, жёсткая и кожистая, с мягким запахом и вкусом.",
+      "sporePrint": "Споровый порошок белый. Споры цилиндрические или слегка изогнутые, гладкие, около 5–6 × 1,5–2,5 мкм.",
+      "habitat": "Дереворазрушающий вид, растущий поодиночке или небольшими группами на опавших ветках и мёртвой древесине лиственных пород, особенно бука и берёзы, также ольхи и дуба, часто во влажных местах. Широко распространён в Европе и плодоносит в основном с апреля по сентябрь, чаще всего в мае и июне.",
+      "uses": "Несъедобен: плодовые тела тонкие, жёсткие и кожистые.",
+      "confusion": "Lentinus brumalis очень похож, но имеет более крупные угловатые поры, видимые невооружённым глазом (2–3 на мм), более тёмную коричневую шляпку без реснитчатого края и плодоносит в основном с осени до весны. У Lentinus tigrinus вместо пор пластинки и беловатая шляпка с тёмными чешуйками. Cerioporus squamosus гораздо крупнее, с кремовой шляпкой, покрытой широкими коричневыми чешуями, и крупными угловатыми порами. Neolentinus lepideus имеет пластинки и светлую чешуйчатую шляпку и обычно растёт на древесине хвойных.",
+      "notes": "Очень мелкие поры, реснитчатый край молодой шляпки и появление с весны до лета — лучшие признаки, отличающие его от Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "трутовик майский"
+    },
+    "sk": {
+      "description": "Malý, tuhý trúdnik s hlúbikom, rastúci na spadnutých konároch listnáčov, s tenkým žltohnedým až sivohnedým klobúkom, ktorého okraj je v mladosti strapkatý od jemných chĺpkov, s veľmi jemnými belavými pórmi a centrálnym hlúbikom. Plodnice tvorí hlavne od neskorej jari do leta. Je nejedlý.",
+      "cap": "Klobúk má 2–8 cm a je len 1–5 mm hrubý, najprv vypuklý, potom plochý až v strede mierne vhĺbený. Je okrovožltý, žltohnedý, sivohnedý alebo olivovohnedý, jemne zamatový až hladký, niekedy slabo pásikavý; tenký okraj je v mladosti obrvený krátkymi chĺpkami.",
+      "hymenium": "Spodnú stranu tvoria veľmi jemné, okrúhle, belavé až krémové póry, asi 5–6 na mm, voľným okom ťažko viditeľné. Rúrky sú hlboké len 1–3 mm a mierne zbiehajú na hlúbik.",
+      "stipe": "Hlúbik je 2–6 cm dlhý a 0,2–0,6 cm hrubý, centrálny, okrovohnedý až sivohnedý, jemne plstnatý, často s tmavšou sieťovitou alebo škvrnitou kresbou, pri báze mierne zhrubnutý.",
+      "flesh": "Dužina je biela, tenká, tuhá a kožovitá, s miernou vôňou a chuťou.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú valcovité až mierne zahnuté, hladké, asi 5–6 × 1,5–2,5 µm.",
+      "habitat": "Drevokazná huba, ktorá rastie jednotlivo alebo v malých skupinách na spadnutých konároch a mŕtvom dreve listnáčov, najmä buka a brezy, aj jelše a duba, často na vlhkých miestach. V Európe je rozšírená a plodnice tvorí hlavne od apríla do septembra, najčastejšie v máji a júni.",
+      "uses": "Nie je jedlý: plodnice sú tenké, tuhé a kožovité.",
+      "confusion": "Lentinus brumalis je veľmi podobný, ale má väčšie, hranaté póry viditeľné voľným okom (2–3 na mm), tmavší hnedý klobúk bez strapkatého okraja a rastie hlavne od jesene do jari. Lentinus tigrinus má namiesto pórov lupene a belavý klobúk s tmavými šupinkami. Cerioporus squamosus je oveľa väčší, s krémovým klobúkom pokrytým širokými hnedými šupinami a veľkými hranatými pórmi. Neolentinus lepideus má lupene a svetlý šupinatý klobúk a rastie obvykle na dreve ihličnanov.",
+      "notes": "Veľmi jemné póry, strapkatý okraj mladého klobúka a jarný až letný výskyt sú najlepšie znaky na odlíšenie od Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/ID760",
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "trúdnik strapkatý"
+    },
+    "sl": {
+      "description": "Majhna, žilava luknjičarka z betom, ki raste na odpadlih vejah listavcev, s tankim rumenorjavim do sivorjavim klobukom, katerega rob je pri mladih trosnjakih obrobljen s finimi dlačicami, z zelo drobnimi belkastimi luknjicami in osrednjim betom. Trosnjake razvija predvsem od pozne pomladi do poletja. Je neužitna.",
+      "cap": "Klobuk meri 2–8 cm in je debel le 1–5 mm, sprva izbočen, nato raven do v sredini rahlo vdrt. Je okrasto rumen, rumenorjav, sivorjav ali olivno rjav, fino žametast do gladek, včasih rahlo pasast; tanek rob je pri mladih trosnjakih obrobljen s kratkimi dlačicami.",
+      "hymenium": "Spodnjo stran sestavljajo zelo drobne, okrogle, belkaste do kremaste luknjice, približno 5–6 na mm, s prostim očesom težko vidne. Cevke so globoke le 1–3 mm in rahlo zajedajo na bet.",
+      "stipe": "Bet je dolg 2–6 cm in debel 0,2–0,6 cm, osrednji, okrasto rjav do sivorjav, fino polstenast, pogosto s temnejšim mrežastim ali lisastim vzorcem, ob dnu rahlo odebeljen.",
+      "flesh": "Meso je belo, tanko, žilavo in usnjato, blagega vonja in okusa.",
+      "sporePrint": "Trosni prah je bel. Trosi so valjasti do rahlo ukrivljeni, gladki, približno 5–6 × 1,5–2,5 µm.",
+      "habitat": "Vrsta, ki razkraja les; raste posamič ali v manjših skupinah na odpadlih vejah in odmrlem lesu listavcev, zlasti bukve in breze, tudi jelše in hrasta, pogosto na vlažnih mestih. V Evropi je razširjena in trosnjake razvija predvsem od aprila do septembra, najpogosteje maja in junija.",
+      "uses": "Ni užitna: trosnjaki so tanki, žilavi in usnjati.",
+      "confusion": "Lentinus brumalis je zelo podoben, vendar ima večje, oglate luknjice, vidne s prostim očesom (2–3 na mm), temnejši rjav klobuk brez dlakavega roba in raste predvsem od jeseni do pomladi. Lentinus tigrinus ima namesto luknjic lističe in belkast klobuk s temnimi luskami. Cerioporus squamosus je veliko večji, s kremastim klobukom, pokritim s širokimi rjavimi luskami, in z velikimi oglatimi luknjicami. Neolentinus lepideus ima lističe in svetel luskast klobuk ter običajno raste na lesu iglavcev.",
+      "notes": "Zelo drobne luknjice, dlakav rob mladega klobuka in pojavljanje od pomladi do poletja so najboljši znaki za ločevanje od Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://sl.wikipedia.org/wiki/%C5%A0%C4%8Detinasta_strnjenka",
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "ščetinasta strnjenka"
+    },
+    "sr": {
+      "description": "Мала, жилава рупичарка са дршком која расте на отпалим гранама листопадног дрвећа, са танким жутосмеђим до сивосмеђим шеширом чија је ивица код младих плодних тела обрубљена финим длачицама, са веома ситним беличастим порама и централном дршком. Плодна тела образује углавном од касног пролећа до лета. Није јестива.",
+      "cap": "Шешир је широк 2–8 cm и дебео само 1–5 mm, најпре испупчен, затим раван до у средини благо удубљен. Окержут је, жутосмеђ, сивосмеђ или маслинастосмеђ, фино сомотаст до гладак, понекад слабо зонаран; танка ивица код младих плодних тела обрубљена је кратким длачицама.",
+      "hymenium": "Доњу страну чине веома ситне, округле, беличасте до крем поре, око 5–6 на mm, голим оком тешко видљиве. Цевчице су дубоке само 1–3 mm и благо се спуштају низ дршку.",
+      "stipe": "Дршка је дуга 2–6 cm и дебела 0,2–0,6 cm, централна, окерсмеђа до сивосмеђа, фино пустенаста, често са тамнијим мрежастим или пегавим узорком, при дну благо задебљана.",
+      "flesh": "Месо је бело, танко, жилаво и кожасто, благог мириса и укуса.",
+      "sporePrint": "Отисак спора је бео. Споре су ваљкасте до благо закривљене, глатке, око 5–6 × 1,5–2,5 µm.",
+      "habitat": "Врста која разграђује дрво; расте појединачно или у малим групама на отпалим гранама и мртвом дрвету листопадног дрвећа, нарочито букве и брезе, такође јове и храста, често на влажним местима. Распрострањена је у Европи и плодна тела образује углавном од априла до септембра, најчешће у мају и јуну.",
+      "uses": "Није јестива: плодна тела су танка, жилава и кожаста.",
+      "confusion": "Lentinus brumalis је веома сличан, али има веће, угласте поре видљиве голим оком (2–3 на mm), тамнији смеђи шешир без длакаве ивице и расте углавном од јесени до пролећа. Lentinus tigrinus уместо пора има листиће и беличаст шешир са тамним љуспицама. Cerioporus squamosus је много већи, са крем шеширом прекривеним широким смеђим љуспама и великим угластим порама. Neolentinus lepideus има листиће и светао љускав шешир и обично расте на дрвету четинара.",
+      "notes": "Веома ситне поре, длакава ивица младог шешира и појављивање од пролећа до лета најбоље су особине за разликовање од Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten, seg, skaftad ticka på nedfallna lövträdsgrenar, med en tunn gulbrun till gråbrun hatt vars kant hos unga fruktkroppar är fint fransad av hår, mycket fina vitaktiga porer och en central fot. Den bildar fruktkroppar främst från sen vår till sommar. Den är oätlig.",
+      "cap": "Hatten är 2–8 cm bred och bara 1–5 mm tjock, först välvd, sedan platt till svagt nedsänkt i mitten. Den är ockragul, gulbrun, gråbrun eller olivbrun, fint sammetslen till slät, ibland svagt zonerad; den tunna kanten är hos unga fruktkroppar fransad av korta hår.",
+      "hymenium": "Undersidan består av mycket fina, runda, vitaktiga till gräddfärgade porer, ungefär 5–6 per mm, svåra att se med blotta ögat. Rören är bara 1–3 mm djupa och löper något ned på foten.",
+      "stipe": "Foten är 2–6 cm lång och 0,2–0,6 cm tjock, central, ockrabrun till gråbrun, fint filtad, ofta med ett mörkare nätlikt eller marmorerat mönster och något förtjockad vid basen.",
+      "flesh": "Köttet är vitt, tunt, segt och läderartat, med mild lukt och smak.",
+      "sporePrint": "Sporpulvret är vitt. Sporerna är cylindriska till svagt böjda, släta, ungefär 5–6 × 1,5–2,5 µm.",
+      "habitat": "En vednedbrytande art som växer ensam eller i små grupper på nedfallna grenar och död ved av lövträd, särskilt bok och björk, även al och ek, ofta på fuktiga platser. Den är spridd i Europa och bildar fruktkroppar främst från april till september, oftast i maj och juni.",
+      "uses": "Den är inte ätlig: fruktkropparna är tunna, sega och läderartade.",
+      "confusion": "Lentinus brumalis är mycket lik men har större, kantiga porer som syns med blotta ögat (2–3 per mm), en mörkare brun hatt utan fransad kant och växer främst från höst till vår. Lentinus tigrinus har skivor i stället för porer och en vitaktig hatt med mörka fjäll. Cerioporus squamosus är mycket större, med en gräddfärgad hatt täckt av breda bruna fjäll och stora kantiga porer. Neolentinus lepideus har skivor och en ljus, fjällig hatt och växer oftast på barrträ.",
+      "notes": "De mycket fina porerna, den fransade kanten på unga hattar och förekomsten från vår till sommar är de bästa kännetecknen för att skilja den från Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Sommarticka",
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "sommarticka"
+    },
+    "tr": {
+      "description": "Yaprak döken ağaçların düşmüş dalları üzerinde yetişen, küçük, sert, saplı bir delikli mantar; ince, sarımsı kahverengi ile grimsi kahverengi şapkasının kenarı gençken ince tüylerle saçaklıdır, gözenekleri çok ince ve beyazımsıdır, sapı merkezîdir. Başlıca ilkbaharın sonundan yaza kadar meyve verir. Yenmez.",
+      "cap": "Şapka 2–8 cm çapında ve yalnızca 1–5 mm kalınlığındadır; önce dışbükey, sonra düz ya da ortası hafifçe çukur olur. Okra sarısı, sarımsı kahverengi, grimsi kahverengi veya zeytin kahverengisidir; ince kadifemsi ile pürüzsüz arasında, bazen hafifçe kuşaklıdır; ince kenarı gençken kısa tüylerle saçaklıdır.",
+      "hymenium": "Alt yüzey çok ince, yuvarlak, beyazımsı ile krem renkli gözeneklerden oluşur; milimetrede yaklaşık 5–6 tanedir ve çıplak gözle zor görülür. Tüpler yalnızca 1–3 mm derinliğindedir ve sapa doğru hafifçe iner.",
+      "stipe": "Sap 2–6 cm uzunluğunda ve 0,2–0,6 cm kalınlığında, merkezî, okra kahverengi ile grimsi kahverengi, ince keçemsi, çoğu zaman daha koyu ağsı ya da benekli desenli ve tabanda hafifçe kalınlaşmıştır.",
+      "flesh": "Eti beyaz, ince, sert ve derimsi olup kokusu ve tadı hafiftir.",
+      "sporePrint": "Spor izi beyazdır. Sporlar silindirik ile hafifçe kıvrık, düz yüzeyli, yaklaşık 5–6 × 1,5–2,5 µm boyutundadır.",
+      "habitat": "Odun çürüten bir türdür; yaprak döken ağaçların, özellikle kayın ve huşun, ayrıca kızılağaç ve meşenin düşmüş dalları ve ölü odunu üzerinde tek tek ya da küçük gruplar hâlinde, çoğu zaman nemli yerlerde yetişir. Avrupa'da yaygındır ve başlıca nisandan eylüle kadar, en çok mayıs ve haziranda meyve verir.",
+      "uses": "Yenmez: meyve gövdeleri ince, sert ve derimsidir.",
+      "confusion": "Lentinus brumalis çok benzerdir ancak çıplak gözle görülebilen daha büyük, köşeli gözenekleri (milimetrede 2–3), saçaklı kenarı olmayan daha koyu kahverengi bir şapkası vardır ve başlıca sonbahardan ilkbahara kadar meyve verir. Lentinus tigrinus gözenek yerine lamellere ve koyu pullu beyazımsı bir şapkaya sahiptir. Cerioporus squamosus çok daha büyüktür; krem renkli şapkası geniş kahverengi pullarla kaplıdır ve gözenekleri büyük ve köşelidir. Neolentinus lepideus lamellidir, şapkası açık renkli ve pulludur ve genellikle iğne yapraklı ağaç odunu üzerinde yetişir.",
+      "notes": "Çok ince gözenekler, genç şapkanın saçaklı kenarı ve ilkbahardan yaza kadar görülmesi, onu Lentinus brumalis türünden ayırmak için en iyi özelliklerdir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Невеликий жорсткий трутовик із ніжкою, що росте на опалих гілках листяних дерев, з тонкою жовто-коричневою або сіро-коричневою шапинкою, край якої в молодих плодових тіл війчастий від тонких волосків, дуже дрібними білуватими порами та центральною ніжкою. Плодоносить переважно з кінця весни до літа. Неїстівний.",
+      "cap": "Шапинка 2–8 см у діаметрі й завтовшки лише 1–5 мм, спочатку опукла, потім плоска або злегка вдавлена в центрі. Вона вохряно-жовта, жовто-коричнева, сіро-коричнева або оливково-коричнева, тонкооксамитова або гладенька, іноді слабко зональна; тонкий край у молодих плодових тіл вкритий короткими війками.",
+      "hymenium": "Нижній бік утворений дуже дрібними округлими білуватими або кремовими порами, близько 5–6 на мм, погано помітними неозброєним оком. Трубочки завглибшки лише 1–3 мм, злегка збігають на ніжку.",
+      "stipe": "Ніжка завдовжки 2–6 см і завтовшки 0,2–0,6 см, центральна, вохряно-коричнева або сіро-коричнева, тонкоповстиста, часто з темнішим сітчастим або плямистим візерунком, біля основи злегка потовщена.",
+      "flesh": "М'якоть біла, тонка, жорстка й шкіряста, з м'яким запахом і смаком.",
+      "sporePrint": "Спорова маса біла. Спори циліндричні або злегка зігнуті, гладенькі, близько 5–6 × 1,5–2,5 мкм.",
+      "habitat": "Дереворуйнівний вид, що росте поодинці або невеликими групами на опалих гілках і мертвій деревині листяних порід, особливо бука й берези, також вільхи й дуба, часто у вологих місцях. Поширений у Європі й плодоносить переважно з квітня до вересня, найчастіше у травні та червні.",
+      "uses": "Неїстівний: плодові тіла тонкі, жорсткі й шкірясті.",
+      "confusion": "Lentinus brumalis дуже схожий, але має більші кутасті пори, помітні неозброєним оком (2–3 на мм), темнішу коричневу шапинку без війчастого краю й плодоносить переважно з осені до весни. Lentinus tigrinus має пластинки замість пор і білувату шапинку з темними лусочками. Cerioporus squamosus значно більший, з кремовою шапинкою, вкритою широкими коричневими лусками, і великими кутастими порами. Neolentinus lepideus має пластинки й світлу лускату шапинку та зазвичай росте на деревині хвойних.",
+      "notes": "Дуже дрібні пори, війчастий край молодої шапинки й поява з весни до літа — найкращі ознаки, що відрізняють його від Lentinus brumalis.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9445944/vernacularNames"
+      ],
+      "label": "трутовик травневий"
+    },
+    "zh": {
+      "description": "一種生於闊葉樹落枝上的小型、堅韌、具柄的多孔菌，菌蓋薄，黃褐色至灰褐色，幼時邊緣具細毛形成的緣毛，孔口極細、白色，菌柄中生。主要於晚春至夏季發生。不可食用。",
+      "cap": "菌蓋直徑2–8 cm，厚僅1–5 mm，初凸鏡形，後平展至中央稍下凹。呈赭黃色、黃褐色、灰褐色或橄欖褐色，具細絨毛至光滑，有時有淡環紋；薄的邊緣幼時具短緣毛。",
+      "hymenium": "下表面由極細、圓形、白色至奶油色的孔口構成，每毫米約5–6個，肉眼難以看清。菌管深僅1–3 mm，稍延生至菌柄。",
+      "stipe": "菌柄長2–6 cm，粗0.2–0.6 cm，中生，赭褐色至灰褐色，具細絨氈，常有較深色的網狀或斑駁花紋，基部稍膨大。",
+      "flesh": "菌肉白色、薄、堅韌、革質，氣味和味道溫和。",
+      "sporePrint": "孢子印白色。孢子圓柱形至稍彎曲，光滑，約5–6 × 1.5–2.5 µm。",
+      "habitat": "木材分解菌，單生或小群生於闊葉樹的落枝和枯木上，尤其是山毛櫸和樺樹，也見於赤楊和櫟樹，常在潮濕處。廣布於歐洲，主要於4月至9月發生，以5月和6月最多。",
+      "uses": "不可食用：子實體薄、堅韌且呈革質。",
+      "confusion": "Lentinus brumalis 十分相似，但孔口較大且呈多角形，肉眼可見（每毫米2–3個），菌蓋褐色較深且無緣毛，主要於秋季至春季發生。Lentinus tigrinus 具菌褶而非孔口，菌蓋白色並有深色鱗片。Cerioporus squamosus 大得多，奶油色菌蓋上覆寬大的褐色鱗片，孔口大而呈多角形。Neolentinus lepideus 具菌褶，菌蓋淡色有鱗片，通常生於針葉樹木材上。",
+      "notes": "極細的孔口、幼時菌蓋邊緣的緣毛以及春季至夏季的發生期，是與 Lentinus brumalis 區分的最佳特徵。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh-hans": {
+      "description": "一种生于阔叶树落枝上的小型、坚韧、具柄的多孔菌，菌盖薄，黄褐色至灰褐色，幼时边缘具细毛形成的缘毛，孔口极细、白色，菌柄中生。主要于晚春至夏季发生。不可食用。",
+      "cap": "菌盖直径2–8 cm，厚仅1–5 mm，初凸镜形，后平展至中央稍下凹。呈赭黄色、黄褐色、灰褐色或橄榄褐色，具细绒毛至光滑，有时有淡环纹；薄的边缘幼时具短缘毛。",
+      "hymenium": "下表面由极细、圆形、白色至奶油色的孔口构成，每毫米约5–6个，肉眼难以看清。菌管深仅1–3 mm，稍延生至菌柄。",
+      "stipe": "菌柄长2–6 cm，粗0.2–0.6 cm，中生，赭褐色至灰褐色，具细绒毡，常有较深色的网状或斑驳花纹，基部稍膨大。",
+      "flesh": "菌肉白色、薄、坚韧、革质，气味和味道温和。",
+      "sporePrint": "孢子印白色。孢子圆柱形至稍弯曲，光滑，约5–6 × 1.5–2.5 µm。",
+      "habitat": "木材分解菌，单生或小群生于阔叶树的落枝和枯木上，尤其是山毛榉和桦树，也见于赤杨和栎树，常在潮湿处。广布于欧洲，主要于4月至9月发生，以5月和6月最多。",
+      "uses": "不可食用：子实体薄、坚韧且呈革质。",
+      "confusion": "Lentinus brumalis 十分相似，但孔口较大且呈多角形，肉眼可见（每毫米2–3个），菌盖褐色较深且无缘毛，主要于秋季至春季发生。Lentinus tigrinus 具菌褶而非孔口，菌盖白色并有深色鳞片。Cerioporus squamosus 大得多，奶油色菌盖上覆宽大的褐色鳞片，孔口大而呈多角形。Neolentinus lepideus 具菌褶，菌盖淡色有鳞片，通常生于针叶树木材上。",
+      "notes": "极细的孔口、幼时菌盖边缘的缘毛以及春季至夏季的发生期，是与 Lentinus brumalis 区分的最佳特征。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Boletus substrictus",
+      "author": "Bolton",
+      "year": 1792,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Polyporus substrictus",
+      "author": "(Bolton) Sacc.",
+      "year": 1916,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Polyporus ciliatus",
+      "author": "Fr.",
+      "year": 1815,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporellus ciliatus",
+      "author": "(Fr.) P. Karst.",
+      "year": 1879,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Leucoporus ciliatus",
+      "author": "(Fr.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lentinus ciliatus",
+      "author": "(Fr.) Zmitr.",
+      "year": 2010,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus guarapiensis",
+      "author": "Speg.",
+      "year": 1888,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Leucoporus guarapiensis",
+      "author": "(Speg.) Pat.",
+      "year": 1900,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus coerulescens",
+      "author": "Velen.",
+      "year": 1922,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus ustalis",
+      "author": "Velen.",
+      "year": 1922,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus zonatus",
+      "author": "Velen.",
+      "year": 1922,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus saitoi",
+      "author": "Lloyd",
+      "year": 1924,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 344,
+  "citation": "Int. J. Med. Mushrooms 18(1): 35 (2016)"
 }
 ];
