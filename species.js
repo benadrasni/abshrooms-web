@@ -346221,5 +346221,1880 @@ export const CATALOG = [
   "reserved": false,
   "id": 344,
   "citation": "Int. J. Med. Mushrooms 18(1): 35 (2016)"
+},
+{
+  "name": "Lepiota subincarnata",
+  "author": "J.E. Lange",
+  "family": "Agaricaceae",
+  "genus": "Lepiota",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Agaricaceae",
+    "Lepiota"
+  ],
+  "summary": [
+    "Agaricales",
+    "Agaricaceae",
+    "Lepiota"
+  ],
+  "edibility": "deadly",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "red",
+    "brown",
+    "white"
+  ],
+  "capFrom": 1.5,
+  "capTo": 5.0,
+  "stipeHeightFrom": 2.0,
+  "stipeHeightTo": 5.0,
+  "stipeThickFrom": 0.3,
+  "stipeThickTo": 0.8,
+  "fruitingFrom": 8,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "bedla namasovělá",
+    "da": "kødfarvet parasolhat",
+    "de": "Fleischrosa Schirmling",
+    "en": "fatal dapperling",
+    "fi": "iltaukonsieni",
+    "fr": "lépiote de Josserand",
+    "he": "מטריינית ורדרדה",
+    "hu": "rózsás őzlábgomba",
+    "lt": "rausvažvynė žvynabudėlė",
+    "nl": "vaalroze parasolzwam",
+    "pl": "czubajeczka różowawa",
+    "ru": "лепиота розоватая",
+    "sk": "bedlička ružovkastá",
+    "sl": "rožnati dežniček",
+    "uk": "лепіота рожева"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=299506",
+      "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=299506",
+      "https://api.gbif.org/v1/species/2535445",
+      "https://www.wikidata.org/wiki/Q4259141",
+      "https://www.inaturalist.org/taxa/382931",
+      "https://www.nahuby.sk/atlas-hub/Lepiota-subincarnata/bedlicka-ruzovkasta/bedla-namasovela/ID3217",
+      "https://www.myko.cz/myko-atlas/Lepiota-subincarnata/",
+      "https://www.first-nature.com/fungi/lepiota-subincarnata.php",
+      "https://www.123pilzsuche.de/daten/details/FleischrosaSchirmling.htm",
+      "https://de.wikipedia.org/wiki/Fleischrosa_Schirmling",
+      "https://www.fundkorb.de/pilze/lepiota-subincarnata-fleischrosa-schirmling",
+      "https://api.gbif.org/v1/species/2535445/vernacularNames",
+      "https://en.wikipedia.org/wiki/Lepiota_subincarnata"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Lepiota-subincarnata/",
+      "https://api.gbif.org/v1/species/2535445/vernacularNames",
+      "https://www.wikidata.org/wiki/Q4259141"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/2535445/vernacularNames"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Fleischrosa_Schirmling",
+      "https://www.fundkorb.de/pilze/lepiota-subincarnata-fleischrosa-schirmling",
+      "https://www.123pilzsuche.de/daten/details/FleischrosaSchirmling.htm"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/2535445/vernacularNames",
+      "https://www.wikidata.org/wiki/Q4259141"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/2535445/vernacularNames"
+    ],
+    "he": [
+      "https://api.gbif.org/v1/species/2535445/vernacularNames"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/R%C3%B3zs%C3%A1s_%C5%91zl%C3%A1bgomba",
+      "https://api.gbif.org/v1/species/2535445/vernacularNames"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "https://api.gbif.org/v1/species/2535445/vernacularNames"
+    ],
+    "lv": [],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Vaalroze_parasolzwam",
+      "https://api.gbif.org/v1/species/2535445/vernacularNames",
+      "https://www.wikidata.org/wiki/Q4259141"
+    ],
+    "no": [],
+    "pl": [
+      "https://api.gbif.org/v1/species/2535445/vernacularNames"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BF%D0%B8%D0%BE%D1%82%D0%B0_%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B0%D1%8F",
+      "https://www.wikidata.org/wiki/Q4259141"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Lepiota-subincarnata/bedlicka-ruzovkasta/bedla-namasovela/ID3217",
+      "https://api.gbif.org/v1/species/2535445/vernacularNames"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/2535445/vernacularNames"
+    ],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BF%D1%96%D0%BE%D1%82%D0%B0_%D1%80%D0%BE%D0%B6%D0%B5%D0%B2%D0%B0"
+    ],
+    "zh": [],
+    "zh-hans": []
+  },
+  "added": "2026-12-12",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata_1.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/441965990/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata_2.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/29587357/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata_3.webp",
+      "author": "Piermario Maculan",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/442184721/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata_4.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/453954622/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata_5.webp",
+      "author": "Enrico Tomschke",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/569863182/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Lepiota_subincarnata_adrian_supplied.jpeg (from Adrian's ~/Downloads/'Lepiota subincarnata.jpeg' on the Mac, 460688 bytes, plain single space in the name), 1752×2336 RGB JPEG (3:4), SHA-256 dfa79ed85d22e579fbbef0794d45bc147f23e3d1f5ecd087ee51dbffedde5531, copied byte-for-byte, not regenerated or edited. It carries a cursive 'Gemini' mark at lower right (source x ≈ 1576–1695, y ≈ 2264–2315), which extends past the standard crop's right edge (x 1654); so a 1556×2334 2:3 crop shifted 50 px right (x 148–1704, y 1–2335) was used. It keeps the whole signature and all figures (x ≈ 157–1695), removing only border paper. The crop is enlarged uniformly to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py (sha 5e6204c8) with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata_1.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/441965990/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata_2.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29587357/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata_3.webp",
+      "author": "Piermario Maculan",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/442184721/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata_4.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/453954622/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Agaricaceae/Lepiota_subincarnata/Lepiota_subincarnata_5.webp",
+      "author": "Enrico Tomschke",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/569863182/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر صغير قاتل من جنس اللبيوطا ينمو في فرشة أوراق الغابات والحدائق العامة والبساتين، قبعته وردية مغطاة بحلقات متحدة المركز من حراشف بنية محمرة على أرضية بيضاء مائلة، وصفائحه حرة بيضاء مائلة، وساقه نحيلة. يثمر أساسًا من أواخر الصيف إلى الخريف. يحتوي على الأماتوكسينات.",
+      "cap": "يبلغ قطر القبعة ١٫٥–٥ سم، محدبة في البداية ثم مسطحة، وأحيانًا ذات حدبة منخفضة. وسطها قرص متصل لونه وردي لحمي إلى بني محمر. نحو الحافة يتشقق الجلد إلى حراشف صوفية صغيرة مرتبة في حلقات متحدة المركز على أرضية بيضاء مائلة.",
+      "hymenium": "الصفائح حرة، متقاربة، بيضاء مائلة إلى قشدية؛ وحوافها وردية أحيانًا.",
+      "stipe": "يبلغ طول الساق ٢–٥ سم وسمكها ٠٫٣–٠٫٨ سم، أسطوانية، ومتسعة قليلًا عند القاعدة أحيانًا. لونها أبيض مائل في الأعلى ووردي إلى بني محمر في الأسفل، مع منطقة حلقية صوفية سريعة الزوال وحراشف صغيرة تحتها.",
+      "flesh": "اللحم أبيض مائل، وردي في الساق، ذو رائحة فاكهية وطعم كريه.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ إهليلجية إلى أسطوانية، ملساء، نحو ٦–٧٫٥ × ٣–٤٫٥ ميكرومتر.",
+      "habitat": "نوع رمّي يعيش على فرشة الأوراق والدبال، ينمو منفردًا أو في مجموعات صغيرة في الغابات عريضة الأوراق والمختلطة والحدائق العامة والبساتين والأراضي المضطربة. في أوروبا يثمر أساسًا من أغسطس إلى نوفمبر.",
+      "uses": "سام قاتل: يحتوي على الأماتوكسينات التي تسبب تلفًا شديدًا في الكبد. لا يجوز أكله أبدًا.",
+      "confusion": "يشبهه Lepiota brunneoincarnata كثيرًا وهو قاتل أيضًا؛ وهو عادة أكثر امتلاءً، بحراشف أغمق بلون بني نبيذي وساق مطوقة بحراشف بنية. أما Lepiota magnispora فقبعته بنية مصفرة وساقه مكسوة بصوف مصفر. Echinoderma asperum أكبر بكثير، وعلى قبعته حراشف بنية مدببة. Leucocoprinus leucothites أكبر وأبيض، بقبعة ملساء وحلقة متينة. وقد تلتبس القبعات الصغيرة الوردية أيضًا بـ Marasmius oreades، الذي له صفائح قاسية متباعدة وينمو في حلقات في المروج.",
+      "notes": "من السمات المميزة الحراشف المتحدة المركز الوردية إلى البنية المحمرة على قبعة بيضاء مائلة وصغر الحجم. يجب ألا تُجمع فطور اللبيوطا الصغيرة للأكل أبدًا.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Малка, смъртоносно отровна лепиота от листната постилка на гори, паркове и градини, с розовееща шапка, покрита с концентрични кръгове червеникавокафяви люспички върху белезникав фон, свободни белезникави ламели и тънко пънче. Плододава главно от края на лятото до есента. Съдържа аматоксини.",
+      "cap": "Шапката е 1,5–5 cm, отначало изпъкнала, после плоска, понякога с ниска гърбица. Центърът е цялостен месесто розов до червеникавокафяв диск. Към ръба кожицата се напуква на дребни вълнести люспички, подредени в концентрични кръгове върху белезникав фон.",
+      "hymenium": "Ламелите са свободни, гъсти, белезникави до кремави; ръбовете понякога са розовеещи.",
+      "stipe": "Пънчето е 2–5 cm дълго и 0,3–0,8 cm дебело, цилиндрично, в основата понякога леко разширено. Горе е белезникаво, долу розовеещо до червеникавокафяво, с бързо изчезваща вълнеста пръстеновидна зона и дребни люспички под нея.",
+      "flesh": "Месото е белезникаво, в пънчето розовеещо, с плодов мирис и неприятен вкус.",
+      "sporePrint": "Спорите на маса са бели. Спорите са елипсоидни до цилиндрични, гладки, около 6–7,5 × 3–4,5 µm.",
+      "habitat": "Сапротрофен вид на листната постилка и хумуса, който расте единично или на малки групи в широколистни и смесени гори, паркове, градини и на нарушени терени. В Европа плододава главно от август до ноември.",
+      "uses": "Смъртоносно отровна: съдържа аматоксини, които причиняват тежко увреждане на черния дроб. Никога не бива да се яде.",
+      "confusion": "Lepiota brunneoincarnata е много сходна и също смъртоносно отровна; обикновено е по-набита, с по-тъмни виненокафяви люспи и пънче, опасано с кафеникави люспи. Lepiota magnispora има жълтеникавокафява шапка и пънче, рошаво от жълтеникав мъх. Echinoderma asperum е много по-едра, с остри кафяви люспи по шапката. Leucocoprinus leucothites е по-едър и бял, с гладка шапка и здрав пръстен. Малките розовеещи шапки могат да се объркат и с Marasmius oreades, която има жилави, редки ламели и расте в кръгове по ливадите.",
+      "notes": "Типични са розовите до червеникавокафяви концентрични люспички върху белезникава шапка и малкият размер. Дребните лепиоти никога не бива да се берат за ядене.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Malá, smrtelně jedovatá bedla z opadu lesů, parků a zahrad, s narůžovělým kloboukem pokrytým soustřednými kruhy červenohnědých šupin na bělavém podkladu, volnými bělavými lupeny a štíhlým třeněm. Plodnice tvoří hlavně od pozdního léta do podzimu. Obsahuje amatoxiny.",
+      "cap": "Klobouk má 1,5–5 cm, nejprve je sklenutý, pak plochý, někdy s nízkým hrbolkem. Střed tvoří souvislý masově růžový až červenohnědý terč. Směrem k okraji se pokožka rozpadá na drobné vlnaté šupinky uspořádané v soustředných kruzích na bělavém podkladu.",
+      "hymenium": "Lupeny jsou volné, husté, bělavé až krémové; ostří je někdy narůžovělé.",
+      "stipe": "Třeň je 2–5 cm dlouhý a 0,3–0,8 cm silný, válcovitý, na bázi někdy mírně rozšířený. Nahoře je bělavý, dole narůžovělý až červenohnědý, s prchavou vlnatou prstenovou zónou a drobnými šupinkami pod ní.",
+      "flesh": "Dužnina je bělavá, v třeni narůžovělá, s ovocnou vůní a nepříjemnou chutí.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou elipsoidní až válcovité, hladké, asi 6–7,5 × 3–4,5 µm.",
+      "habitat": "Saprotrofní druh listového opadu a humusu, který roste jednotlivě nebo v malých skupinách v listnatých a smíšených lesích, parcích, zahradách a na narušených místech. V Evropě tvoří plodnice hlavně od srpna do listopadu.",
+      "uses": "Smrtelně jedovatá: obsahuje amatoxiny, které těžce poškozují játra. Nesmí se nikdy jíst.",
+      "confusion": "Lepiota brunneoincarnata je velmi podobná a rovněž smrtelně jedovatá; bývá zavalitější, s tmavšími vínově hnědými šupinami a třeněm pásovaným hnědavými šupinami. Lepiota magnispora má žlutavě hnědý klobouk a třeň huňatý žlutavou vlnou. Echinoderma asperum je mnohem větší, se špičatými hnědými šupinami na klobouku. Leucocoprinus leucothites je větší a bílý, s hladkým kloboukem a pevným prstenem. Malé narůžovělé klobouky lze zaměnit i s Marasmius oreades, která má tuhé, řídké lupeny a roste v kruzích na travnatých místech.",
+      "notes": "Typické jsou růžové až červenohnědé soustředné šupiny na bělavém klobouku a malá velikost. Malé bedly se nikdy nesmějí sbírat k jídlu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Lepiota-subincarnata/",
+        "https://api.gbif.org/v1/species/2535445/vernacularNames",
+        "https://www.wikidata.org/wiki/Q4259141"
+      ],
+      "label": "bedla namasovělá"
+    },
+    "da": {
+      "description": "En lille, dødeligt giftig parasolhat fra løvførne i skove, parker og haver, med lyserød hat dækket af koncentriske ringe af rødbrune skæl på hvidlig bund, fri hvidlige lameller og slank stok. Den sætter frugtlegemer mest fra sensommer til efterår. Den indeholder amatoksiner.",
+      "cap": "Hatten er 1,5–5 cm bred, først hvælvet, siden flad, undertiden med en lav pukkel. Midten er en sammenhængende kødrosa til rødbrun skive. Ud mod randen brister huden op i små, uldne skæl, der sidder i koncentriske ringe på hvidlig bund.",
+      "hymenium": "Lamellerne er fri, tætte og hvidlige til cremefarvede; ægen er undertiden lyserød.",
+      "stipe": "Stokken er 2–5 cm lang og 0,3–0,8 cm tyk, cylindrisk, ved basis undertiden lidt udvidet. Foroven er den hvidlig, forneden lyserød til rødbrun, med en flygtig, ulden ringzone og små skæl under den.",
+      "flesh": "Kødet er hvidligt, i stokken lyserødt, med frugtagtig lugt og ubehagelig smag.",
+      "sporePrint": "Sporepulveret er hvidt. Sporerne er ellipsoide til cylindriske, glatte, ca. 6–7,5 × 3–4,5 µm.",
+      "habitat": "En saprotrof art i løvførne og muld, der vokser enkeltvis eller i små grupper i løv- og blandskove, parker, haver og på forstyrret jord. I Europa sætter den frugtlegemer mest fra august til november.",
+      "uses": "Dødeligt giftig: den indeholder amatoksiner, som giver alvorlige leverskader. Den må aldrig spises.",
+      "confusion": "Lepiota brunneoincarnata ligner meget og er også dødeligt giftig; den er som regel mere undersætsig, med mørkere vinbrune skæl og en stok med bånd af brunlige skæl. Lepiota magnispora har gulligbrun hat og en stok, der er laset af gullig uld. Echinoderma asperum er meget større, med spidse brune skæl på hatten. Leucocoprinus leucothites er større og hvid, med glat hat og fast ring. Små lyserøde hatte kan også forveksles med Marasmius oreades, som har seje, fjerntstående lameller og vokser i ringe på græsarealer.",
+      "notes": "Typiske er de lyserøde til rødbrune koncentriske skæl på den hvidlige hat og den lille størrelse. Små parasolhatte bør aldrig samles til spisebrug.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535445/vernacularNames"
+      ],
+      "label": "kødfarvet parasolhat"
+    },
+    "de": {
+      "description": "Ein kleiner, tödlich giftiger Schirmling der Laubstreu in Wäldern, Parks und Gärten, mit rosafarbenem Hut, der mit konzentrischen Ringen rotbrauner Schüppchen auf weißlichem Grund bedeckt ist, freien weißlichen Lamellen und schlankem Stiel. Er fruktifiziert vor allem vom Spätsommer bis zum Herbst. Er enthält Amatoxine.",
+      "cap": "Der Hut misst 1,5–5 cm, ist zuerst gewölbt, dann flach, manchmal mit niedrigem Buckel. Die Mitte bildet eine geschlossene fleischrosa bis rotbraune Scheibe. Zum Rand hin reißt die Huthaut in kleine, wollige Schüppchen auf, die in konzentrischen Ringen auf weißlichem Grund angeordnet sind.",
+      "hymenium": "Die Lamellen sind frei, gedrängt und weißlich bis cremefarben; die Schneiden sind manchmal rosa.",
+      "stipe": "Der Stiel ist 2–5 cm lang und 0,3–0,8 cm dick, zylindrisch, an der Basis manchmal leicht verbreitert. Oben ist er weißlich, unten rosa bis rotbraun, mit einer flüchtigen, wolligen Ringzone und kleinen Schüppchen darunter.",
+      "flesh": "Das Fleisch ist weißlich, im Stiel rosa, mit fruchtigem Geruch und unangenehmem Geschmack.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind ellipsoid bis zylindrisch, glatt, etwa 6–7,5 × 3–4,5 µm.",
+      "habitat": "Eine saprobiontische Art der Laubstreu und des Humus, die einzeln oder in kleinen Gruppen in Laub- und Mischwäldern, Parks, Gärten und an gestörten Stellen wächst. In Europa fruktifiziert sie vor allem von August bis November.",
+      "uses": "Tödlich giftig: Er enthält Amatoxine, die schwere Leberschäden verursachen. Er darf niemals gegessen werden.",
+      "confusion": "Lepiota brunneoincarnata ist sehr ähnlich und ebenfalls tödlich giftig; sie ist meist gedrungener, mit dunkleren weinbraunen Schuppen und einem mit bräunlichen Schuppen gebänderten Stiel. Lepiota magnispora hat einen gelblich braunen Hut und einen von gelblicher Wolle zottigen Stiel. Echinoderma asperum ist viel größer, mit spitzen braunen Schuppen auf dem Hut. Leucocoprinus leucothites ist größer und weiß, mit glattem Hut und festem Ring. Kleine rosafarbene Hüte können auch mit Marasmius oreades verwechselt werden, der zähe, entfernte Lamellen hat und in Ringen auf Wiesen wächst.",
+      "notes": "Typisch sind die rosa bis rotbraunen, konzentrisch angeordneten Schüppchen auf dem weißlichen Hut und die geringe Größe. Kleine Schirmlinge sollten nie zum Essen gesammelt werden.",
+      "names": [],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Fleischrosa_Schirmling",
+        "https://www.fundkorb.de/pilze/lepiota-subincarnata-fleischrosa-schirmling",
+        "https://www.123pilzsuche.de/daten/details/FleischrosaSchirmling.htm"
+      ],
+      "label": "Fleischrosa Schirmling"
+    },
+    "en": {
+      "description": "A small, deadly poisonous dapperling of woodland litter, parks and gardens, with a pinkish cap covered in concentric rings of reddish-brown scales on a whitish ground, free whitish gills and a slender stem. It fruits mainly from late summer to autumn. It contains amatoxins.",
+      "cap": "The cap is 1.5–5 cm across, convex at first, then flat, sometimes with a low umbo. The centre is an unbroken flesh-pink to reddish-brown disc. Towards the margin the skin breaks into small woolly scales arranged in concentric rings on a whitish ground.",
+      "hymenium": "The gills are free, crowded and whitish to cream; the edges are sometimes pinkish.",
+      "stipe": "The stem is 2–5 cm long and 0.3–0.8 cm thick, cylindrical, sometimes slightly widened at the base. It is whitish above and pinkish to reddish-brown below, with a fleeting woolly ring zone and small scales below it.",
+      "flesh": "The flesh is whitish, pinkish in the stem, with a fruity smell and an unpleasant taste.",
+      "sporePrint": "The spore print is white. The spores are ellipsoid to cylindrical, smooth, about 6–7.5 × 3–4.5 µm.",
+      "habitat": "A saprotrophic species of leaf litter and humus that grows singly or in small groups in broadleaved and mixed woods, parks, gardens and on disturbed ground. In Europe it fruits mainly from August to November.",
+      "uses": "Deadly poisonous: it contains amatoxins, which cause severe liver damage. It must never be eaten.",
+      "confusion": "Lepiota brunneoincarnata is very similar and also deadly; it is usually stockier, with darker wine-brown scales and a stem banded with brownish scales. Lepiota magnispora has a yellowish-brown cap and a stem shaggy with yellowish wool. Echinoderma asperum is much larger, with pointed brown scales on the cap. Leucocoprinus leucothites is larger and white, with a smooth cap and a firm ring. Small pinkish caps can also be mistaken for Marasmius oreades, which has tough, distant gills and grows in rings in grassland.",
+      "notes": "The pink to reddish-brown concentric scales on a whitish cap and the small size are typical. Small dapperlings should never be collected for eating.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=299506",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=299506",
+        "https://api.gbif.org/v1/species/2535445",
+        "https://www.wikidata.org/wiki/Q4259141",
+        "https://www.inaturalist.org/taxa/382931",
+        "https://www.nahuby.sk/atlas-hub/Lepiota-subincarnata/bedlicka-ruzovkasta/bedla-namasovela/ID3217",
+        "https://www.myko.cz/myko-atlas/Lepiota-subincarnata/",
+        "https://www.first-nature.com/fungi/lepiota-subincarnata.php",
+        "https://www.123pilzsuche.de/daten/details/FleischrosaSchirmling.htm",
+        "https://de.wikipedia.org/wiki/Fleischrosa_Schirmling",
+        "https://www.fundkorb.de/pilze/lepiota-subincarnata-fleischrosa-schirmling",
+        "https://api.gbif.org/v1/species/2535445/vernacularNames",
+        "https://en.wikipedia.org/wiki/Lepiota_subincarnata"
+      ],
+      "label": "fatal dapperling"
+    },
+    "es": {
+      "description": "Una pequeña lepiota mortal de la hojarasca de bosques, parques y jardines, con el sombrero rosado cubierto de anillos concéntricos de escamas pardo rojizas sobre fondo blanquecino, láminas libres blanquecinas y pie esbelto. Fructifica sobre todo desde finales del verano hasta el otoño. Contiene amatoxinas.",
+      "cap": "El sombrero mide 1,5–5 cm, primero convexo y luego plano, a veces con un mamelón bajo. El centro es un disco continuo rosa carne a pardo rojizo. Hacia el margen la cutícula se rompe en pequeñas escamas lanosas dispuestas en anillos concéntricos sobre fondo blanquecino.",
+      "hymenium": "Las láminas son libres, apretadas y blanquecinas a crema; la arista es a veces rosada.",
+      "stipe": "El pie mide 2–5 cm de largo y 0,3–0,8 cm de grosor, es cilíndrico y a veces algo ensanchado en la base. Es blanquecino arriba y rosado a pardo rojizo abajo, con una zona anular lanosa fugaz y pequeñas escamas por debajo.",
+      "flesh": "La carne es blanquecina, rosada en el pie, con olor afrutado y sabor desagradable.",
+      "sporePrint": "La esporada es blanca. Las esporas son elipsoides a cilíndricas, lisas, de unos 6–7,5 × 3–4,5 µm.",
+      "habitat": "Especie saprótrofa de la hojarasca y el humus que crece aislada o en pequeños grupos en bosques de frondosas y mixtos, parques, jardines y terrenos alterados. En Europa fructifica sobre todo de agosto a noviembre.",
+      "uses": "Mortal: contiene amatoxinas, que causan graves daños en el hígado. No debe comerse nunca.",
+      "confusion": "Lepiota brunneoincarnata es muy parecida y también mortal; suele ser más robusta, con escamas pardo vinosas más oscuras y un pie con bandas de escamas parduscas. Lepiota magnispora tiene el sombrero pardo amarillento y el pie hirsuto de lana amarillenta. Echinoderma asperum es mucho mayor, con escamas pardas puntiagudas en el sombrero. Leucocoprinus leucothites es mayor y blanco, con el sombrero liso y un anillo firme. Los sombreros pequeños y rosados también pueden confundirse con Marasmius oreades, que tiene láminas correosas y espaciadas y crece en corros en los prados.",
+      "notes": "Son típicas las escamas concéntricas rosadas a pardo rojizas sobre un sombrero blanquecino y el tamaño pequeño. Las lepiotas pequeñas nunca deben recogerse para comer.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Väike, surmavalt mürgine sirmik metsade, parkide ja aedade lehevarises; roosaka kübaraga, mida katavad valkjal põhjal kontsentriliste ringidena punakaspruunid soomused, vabade valkjate eoslehtede ja saleda jalaga. Viljakehi moodustab peamiselt hilissuvest sügiseni. Sisaldab amatoksiine.",
+      "cap": "Kübar on 1,5–5 cm lai, algul kumer, hiljem lame, vahel madala küüruga. Keskosa on ühtlane lihaskarva roosa kuni punakaspruun ketas. Serva poole puruneb kübaranahk väikesteks villasteks soomusteks, mis paiknevad valkjal põhjal kontsentriliste ringidena.",
+      "hymenium": "Eoslehed on vabad, tihedad, valkjad kuni kreemikad; servad on vahel roosakad.",
+      "stipe": "Jalg on 2–5 cm pikk ja 0,3–0,8 cm jäme, silindriline, alusel vahel veidi laienev. Ülaosas on see valkjas, alaosas roosakas kuni punakaspruun, kaduva villase rõngavööndi ja selle all väikeste soomustega.",
+      "flesh": "Viljaliha on valkjas, jalas roosakas, puuviljase lõhna ja ebameeldiva maitsega.",
+      "sporePrint": "Eospulber on valge. Eosed on ellipsoidsed kuni silindrilised, siledad, umbes 6–7,5 × 3–4,5 µm.",
+      "habitat": "Lehevarise ja huumuse saprotroof, mis kasvab üksikult või väikeste rühmadena leht- ja segametsades, parkides, aedades ja rikutud pinnasel. Euroopas moodustab viljakehi peamiselt augustist novembrini.",
+      "uses": "Surmavalt mürgine: sisaldab amatoksiine, mis kahjustavad raskelt maksa. Seda ei tohi kunagi süüa.",
+      "confusion": "Lepiota brunneoincarnata on väga sarnane ja samuti surmavalt mürgine; see on tavaliselt jässakam, tumedamate veinpruunide soomuste ja pruunikate soomusvöötidega jalaga. Lepiota magnispora kübar on kollakaspruun ja jalg kollaka villaga narmendav. Echinoderma asperum on palju suurem, kübaral teravad pruunid soomused. Leucocoprinus leucothites on suurem ja valge, sileda kübara ja püsiva rõngaga. Väikesi roosakaid kübaraid võib segi ajada ka liigiga Marasmius oreades, millel on sitked, hõredad eoslehed ja mis kasvab rohumaadel ringidena.",
+      "notes": "Tüüpilised on valkjal kübaral olevad roosad kuni punakaspruunid kontsentrilised soomused ja väike suurus. Väikesi sirmikuid ei tohi kunagi toiduks korjata.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fa": {
+      "description": "قارچی کوچک و کشنده از سرده لپیوتا که در لاشبرگ جنگل‌ها، پارک‌ها و باغ‌ها می‌روید. کلاهک آن صورتی است و با حلقه‌های هم‌مرکز از فلس‌های قهوه‌ای مایل به قرمز بر زمینه‌ای سفیدفام پوشیده شده است؛ تیغه‌ها آزاد و سفیدفام و پایه باریک است. بیشتر از اواخر تابستان تا پاییز میوه می‌دهد. حاوی آماتوکسین است.",
+      "cap": "کلاهک ۱٫۵–۵ سانتی‌متر قطر دارد، ابتدا محدب و سپس تخت است و گاهی برآمدگی کوتاهی دارد. مرکز آن صفحه‌ای پیوسته به رنگ صورتی گوشتی تا قهوه‌ای مایل به قرمز است. به سمت حاشیه، پوست کلاهک به فلس‌های پشمی کوچکی می‌شکند که در حلقه‌های هم‌مرکز بر زمینه‌ای سفیدفام قرار دارند.",
+      "hymenium": "تیغه‌ها آزاد، فشرده و سفیدفام تا کرم‌رنگ‌اند؛ لبه‌ها گاهی صورتی‌اند.",
+      "stipe": "پایه ۲–۵ سانتی‌متر طول و ۰٫۳–۰٫۸ سانتی‌متر ضخامت دارد، استوانه‌ای است و گاهی در قاعده کمی پهن می‌شود. بخش بالایی سفیدفام و بخش پایینی صورتی تا قهوه‌ای مایل به قرمز است و ناحیه حلقه‌ای پشمی زودگذر و فلس‌های کوچکی زیر آن دارد.",
+      "flesh": "گوشت سفیدفام و در پایه صورتی است، با بوی میوه‌ای و طعمی ناخوشایند.",
+      "sporePrint": "اثر هاگ سفید است. هاگ‌ها بیضوی تا استوانه‌ای، صاف و حدود ۶–۷٫۵ × ۳–۴٫۵ میکرومترند.",
+      "habitat": "گونه‌ای گندرو در لاشبرگ و هوموس که به‌صورت تکی یا در گروه‌های کوچک در جنگل‌های پهن‌برگ و آمیخته، پارک‌ها، باغ‌ها و زمین‌های دست‌خورده می‌روید. در اروپا بیشتر از اوت تا نوامبر میوه می‌دهد.",
+      "uses": "کشنده: حاوی آماتوکسین‌هایی است که آسیب شدید کبدی ایجاد می‌کنند. هرگز نباید خورده شود.",
+      "confusion": "Lepiota brunneoincarnata بسیار شبیه و آن هم کشنده است؛ معمولاً تنومندتر است، با فلس‌های تیره‌تر قهوه‌ای شرابی و پایه‌ای که با فلس‌های قهوه‌ای کمربندی شده است. Lepiota magnispora کلاهکی قهوه‌ای مایل به زرد و پایه‌ای پوشیده از پشم زردفام دارد. Echinoderma asperum بسیار بزرگ‌تر است و فلس‌های قهوه‌ای نوک‌تیز روی کلاهک دارد. Leucocoprinus leucothites بزرگ‌تر و سفید است، با کلاهک صاف و حلقه محکم. کلاهک‌های کوچک صورتی را ممکن است با Marasmius oreades نیز اشتباه گرفت که تیغه‌های سفت و دور از هم دارد و در چمنزارها به شکل حلقه می‌روید.",
+      "notes": "فلس‌های هم‌مرکز صورتی تا قهوه‌ای مایل به قرمز بر کلاهک سفیدفام و اندازه کوچک از ویژگی‌های شاخص‌اند. لپیوتاهای کوچک را هرگز نباید برای خوردن جمع کرد.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Pieni, tappavan myrkyllinen ukonsieni metsien, puistojen ja puutarhojen lehtikarikkeessa. Sen lakki on vaaleanpunainen, ja sitä peittävät samankeskisinä renkaina punaruskeat suomut vaalealla pohjalla; heltat ovat vapaat ja vaaleat ja jalka hoikka. Se tekee itiöemiä pääasiassa loppukesästä syksyyn. Se sisältää amatoksiineja.",
+      "cap": "Lakki on 1,5–5 cm leveä, aluksi kupera, myöhemmin tasainen, joskus matalanyhyinen. Keskusta on yhtenäinen lihanpunertava tai punaruskea kiekko. Reunaa kohti pintakalvo rikkoutuu pieniksi villamaisiksi suomuiksi, jotka ovat samankeskisinä renkaina vaalealla pohjalla.",
+      "hymenium": "Heltat ovat vapaat, tiheät ja vaaleat tai kermanväriset; särmät ovat joskus vaaleanpunaiset.",
+      "stipe": "Jalka on 2–5 cm pitkä ja 0,3–0,8 cm paksu, lieriömäinen, tyvestä joskus hieman levenevä. Yläosa on vaalea, alaosa vaaleanpunainen tai punaruskea, ja siinä on häviävä villamainen rengasvyöhyke ja sen alla pieniä suomuja.",
+      "flesh": "Malto on vaaleaa, jalassa vaaleanpunaista; haju on hedelmäinen ja maku epämiellyttävä.",
+      "sporePrint": "Itiöjauhe on valkoinen. Itiöt ovat ellipsoidisia tai lieriömäisiä, sileitä, noin 6–7,5 × 3–4,5 µm.",
+      "habitat": "Lehtikarikkeen ja humuksen lahottaja, joka kasvaa yksittäin tai pieninä ryhminä lehti- ja sekametsissä, puistoissa, puutarhoissa ja häiriintyneillä paikoilla. Euroopassa se tekee itiöemiä pääasiassa elokuusta marraskuuhun.",
+      "uses": "Tappavan myrkyllinen: se sisältää amatoksiineja, jotka vaurioittavat maksaa vakavasti. Sitä ei saa koskaan syödä.",
+      "confusion": "Lepiota brunneoincarnata on hyvin samankaltainen ja myös tappavan myrkyllinen; se on yleensä tanakampi, ja sillä on tummemmat viininruskeat suomut ja ruskehtavin suomuvyöhykkein kirjottu jalka. Lepiota magnispora on lakiltaan kellanruskea, ja sen jalka on kellertävän villan peittämä. Echinoderma asperum on paljon kookkaampi, ja sen lakissa on teräviä ruskeita suomuja. Leucocoprinus leucothites on kookkaampi ja valkoinen, ja sillä on sileä lakki ja kiinteä rengas. Pieniä vaaleanpunaisia lakkeja voi sekoittaa myös Marasmius oreades -lajiin, jolla on sitkeät, harvat heltat ja joka kasvaa noidankehinä nurmikoilla.",
+      "notes": "Tyypillisiä ovat vaalean lakin vaaleanpunaiset tai punaruskeat samankeskiset suomut ja pieni koko. Pieniä ukonsieniä ei pidä koskaan kerätä syötäväksi.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535445/vernacularNames",
+        "https://www.wikidata.org/wiki/Q4259141"
+      ],
+      "label": "iltaukonsieni"
+    },
+    "fr": {
+      "description": "Une petite lépiote mortelle de la litière des bois, des parcs et des jardins, au chapeau rosé couvert de cercles concentriques de squames brun rougeâtre sur fond blanchâtre, aux lames libres blanchâtres et au pied grêle. Elle fructifie surtout de la fin de l’été à l’automne. Elle contient des amatoxines.",
+      "cap": "Le chapeau mesure 1,5–5 cm, d’abord convexe puis plat, parfois avec un mamelon bas. Le centre forme un disque continu rose chair à brun rougeâtre. Vers la marge, la cuticule se fragmente en petites squames laineuses disposées en cercles concentriques sur fond blanchâtre.",
+      "hymenium": "Les lames sont libres, serrées, blanchâtres à crème ; l’arête est parfois rosée.",
+      "stipe": "Le pied mesure 2–5 cm de long et 0,3–0,8 cm d’épaisseur ; il est cylindrique, parfois légèrement élargi à la base. Il est blanchâtre en haut, rosé à brun rougeâtre en bas, avec une zone annulaire laineuse fugace et de petites squames en dessous.",
+      "flesh": "La chair est blanchâtre, rosée dans le pied, à odeur fruitée et saveur désagréable.",
+      "sporePrint": "La sporée est blanche. Les spores sont ellipsoïdes à cylindriques, lisses, d’environ 6–7,5 × 3–4,5 µm.",
+      "habitat": "Espèce saprotrophe de la litière de feuilles et de l’humus, qui pousse isolément ou en petits groupes dans les forêts de feuillus et mixtes, les parcs, les jardins et les terrains remaniés. En Europe, elle fructifie surtout d’août à novembre.",
+      "uses": "Mortelle : elle contient des amatoxines, qui provoquent de graves lésions du foie. Elle ne doit jamais être consommée.",
+      "confusion": "Lepiota brunneoincarnata est très semblable et également mortelle ; elle est en général plus trapue, avec des squames brun vineux plus sombres et un pied ceinturé de squames brunâtres. Lepiota magnispora a un chapeau brun jaunâtre et un pied hirsute de laine jaunâtre. Echinoderma asperum est beaucoup plus grande, avec des squames brunes pointues sur le chapeau. Leucocoprinus leucothites est plus grand et blanc, avec un chapeau lisse et un anneau ferme. De petits chapeaux rosés peuvent aussi être confondus avec Marasmius oreades, qui a des lames coriaces et espacées et pousse en ronds dans les prairies.",
+      "notes": "Les squames concentriques roses à brun rougeâtre sur un chapeau blanchâtre et la petite taille sont caractéristiques. Les petites lépiotes ne doivent jamais être cueillies pour la consommation.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535445/vernacularNames"
+      ],
+      "label": "lépiote de Josserand"
+    },
+    "he": {
+      "description": "פטרייה קטנה וקטלנית מסוג מטריינית, הגדלה בשכבת העלים הנושרים ביערות, בפארקים ובגנים. כיפתה ורדרדה ומכוסה בטבעות קונצנטריות של קשקשים חומים־אדמדמים על רקע לבנבן; למלותיה חופשיות ולבנבנות, ורגלה דקה. היא מניבה בעיקר מסוף הקיץ ועד הסתיו. היא מכילה אמטוקסינים.",
+      "cap": "הכיפה בקוטר 1.5–5 ס\"מ, תחילה קמורה ואחר כך שטוחה, לעיתים עם גבשושית נמוכה. מרכזה דיסקה רציפה בצבע ורוד־בשר עד חום־אדמדם. לכיוון השוליים העור נסדק לקשקשים צמריים קטנים, המסודרים בטבעות קונצנטריות על רקע לבנבן.",
+      "hymenium": "הלמלות חופשיות, צפופות, לבנבנות עד שמנתיות; שוליהן לעיתים ורדרדים.",
+      "stipe": "הרגל באורך 2–5 ס\"מ ובעובי 0.3–0.8 ס\"מ, גלילית, ולעיתים מעט מורחבת בבסיסה. בחלקה העליון היא לבנבנה ובתחתון ורדרדה עד חומה־אדמדמה, עם אזור טבעת צמרי חולף וקשקשים קטנים מתחתיו.",
+      "flesh": "הבשר לבנבן, ורדרד ברגל, בעל ריח פירותי וטעם לא נעים.",
+      "sporePrint": "אבקת הנבגים לבנה. הנבגים אליפסואידיים עד גליליים, חלקים, כ־6–7.5 × 3–4.5 מיקרומטר.",
+      "habitat": "מין ספרוטרופי של שכבת העלים והחומוס, הגדל בודד או בקבוצות קטנות ביערות נשירים ומעורבים, בפארקים, בגנים ובקרקע מופרת. באירופה הוא מניב בעיקר מאוגוסט עד נובמבר.",
+      "uses": "רעילה קטלנית: מכילה אמטוקסינים הגורמים לנזק כבד חמור. אסור לאכול אותה לעולם.",
+      "confusion": "Lepiota brunneoincarnata דומה מאוד וגם היא קטלנית; היא בדרך כלל גוצה יותר, עם קשקשים כהים יותר בצבע חום־יין ורגל חגורה בקשקשים חומחמים. ל־Lepiota magnispora כיפה חומה־צהבהבה ורגל שעירה בצמר צהבהב. Echinoderma asperum גדולה בהרבה, עם קשקשים חומים מחודדים על הכיפה. Leucocoprinus leucothites גדולה יותר ולבנה, עם כיפה חלקה וטבעת יציבה. כיפות קטנות וורדרדות עלולות להתבלבל גם עם Marasmius oreades, שלה למלות קשיחות ומרווחות והיא גדלה במעגלים בכרי דשא.",
+      "notes": "אופייניים הקשקשים הקונצנטריים הוורודים עד החומים־אדמדמים על כיפה לבנבנה והגודל הקטן. אין לאסוף לעולם מטרייניות קטנות למאכל.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535445/vernacularNames"
+      ],
+      "label": "מטריינית ורדרדה"
+    },
+    "hi": {
+      "description": "जंगलों, पार्कों और बगीचों की पत्ती-परत में उगने वाली एक छोटी, घातक विषैली लेपियोटा। इसकी गुलाबी टोपी सफ़ेद-सी पृष्ठभूमि पर लाल-भूरे शल्कों के संकेंद्रित वलयों से ढकी होती है; गलफड़े मुक्त और सफ़ेद-से होते हैं और डंठल पतला होता है। यह मुख्यतः देर गर्मियों से शरद ऋतु तक फलती है। इसमें एमाटॉक्सिन होते हैं।",
+      "cap": "टोपी 1.5–5 सेमी चौड़ी होती है, पहले उत्तल और फिर चपटी, कभी-कभी एक नीचे उभार के साथ। बीच का भाग मांस-गुलाबी से लाल-भूरे रंग की अखंड चकती होता है। किनारे की ओर त्वचा छोटे ऊनी शल्कों में टूट जाती है, जो सफ़ेद-सी पृष्ठभूमि पर संकेंद्रित वलयों में लगे होते हैं।",
+      "hymenium": "गलफड़े मुक्त, घने और सफ़ेद-से से क्रीम रंग के होते हैं; किनारे कभी-कभी गुलाबी होते हैं।",
+      "stipe": "डंठल 2–5 सेमी लंबा और 0.3–0.8 सेमी मोटा, बेलनाकार होता है और आधार पर कभी-कभी थोड़ा चौड़ा होता है। ऊपर यह सफ़ेद-सा और नीचे गुलाबी से लाल-भूरा होता है, जिसमें जल्दी मिटने वाला ऊनी वलय-क्षेत्र और उसके नीचे छोटे शल्क होते हैं।",
+      "flesh": "गूदा सफ़ेद-सा, डंठल में गुलाबी, फल जैसी गंध और अप्रिय स्वाद वाला होता है।",
+      "sporePrint": "बीजाणु छाप सफ़ेद होती है। बीजाणु दीर्घवृत्ताकार से बेलनाकार, चिकने, लगभग 6–7.5 × 3–4.5 µm होते हैं।",
+      "habitat": "पत्ती-परत और ह्यूमस पर रहने वाली मृतजीवी प्रजाति, जो चौड़ी पत्ती वाले और मिश्रित जंगलों, पार्कों, बगीचों और अशांत भूमि पर अकेले या छोटे समूहों में उगती है। यूरोप में यह मुख्यतः अगस्त से नवंबर तक फलती है।",
+      "uses": "घातक विषैली: इसमें एमाटॉक्सिन होते हैं, जो यकृत को गंभीर क्षति पहुँचाते हैं। इसे कभी नहीं खाना चाहिए।",
+      "confusion": "Lepiota brunneoincarnata बहुत मिलती-जुलती है और वह भी घातक है; वह आमतौर पर अधिक गठीली होती है, जिसके शल्क गहरे वाइन-भूरे होते हैं और डंठल पर भूरे शल्कों की पट्टियाँ होती हैं। Lepiota magnispora की टोपी पीली-भूरी और डंठल पीली ऊन से झबरा होता है। Echinoderma asperum कहीं बड़ी होती है, जिसकी टोपी पर नुकीले भूरे शल्क होते हैं। Leucocoprinus leucothites बड़ी और सफ़ेद होती है, जिसकी टोपी चिकनी और वलय मज़बूत होता है। छोटी गुलाबी टोपियाँ Marasmius oreades से भी भ्रमित हो सकती हैं, जिसके गलफड़े सख़्त और दूर-दूर होते हैं और जो घास के मैदानों में घेरों में उगती है।",
+      "notes": "सफ़ेद-सी टोपी पर गुलाबी से लाल-भूरे संकेंद्रित शल्क और छोटा आकार इसकी पहचान हैं। छोटी लेपियोटा को कभी भी खाने के लिए नहीं तोड़ना चाहिए।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Mala, smrtno otrovna sunčanica iz listinca šuma, parkova i vrtova, s ružičastim klobukom prekrivenim koncentričnim krugovima crvenosmeđih ljusaka na bjelkastoj podlozi, slobodnim bjelkastim listićima i vitkim stručkom. Plodna tijela razvija uglavnom od kasnog ljeta do jeseni. Sadrži amatoksine.",
+      "cap": "Klobuk je širok 1,5–5 cm, isprva ispupčen, zatim ravan, ponekad s niskom grbicom. Središte čini cjelovit mesnato ružičast do crvenosmeđ disk. Prema rubu kožica puca u sitne vunaste ljuskice poredane u koncentričnim krugovima na bjelkastoj podlozi.",
+      "hymenium": "Listići su slobodni, gusti, bjelkasti do krem; oštrice su ponekad ružičaste.",
+      "stipe": "Stručak je dug 2–5 cm i debeo 0,3–0,8 cm, valjkast, pri dnu ponekad blago proširen. Gore je bjelkast, dolje ružičast do crvenosmeđ, s prolaznom vunastom zonom prstena i sitnim ljuskicama ispod nje.",
+      "flesh": "Meso je bjelkasto, u stručku ružičasto, voćnog mirisa i neugodnog okusa.",
+      "sporePrint": "Otisak spora je bijel. Spore su elipsoidne do valjkaste, glatke, oko 6–7,5 × 3–4,5 µm.",
+      "habitat": "Saprotrofna vrsta listinca i humusa koja raste pojedinačno ili u malim skupinama u listopadnim i mješovitim šumama, parkovima, vrtovima i na poremećenom tlu. U Europi plodna tijela razvija uglavnom od kolovoza do studenoga.",
+      "uses": "Smrtno otrovna: sadrži amatoksine koji teško oštećuju jetru. Nikada se ne smije jesti.",
+      "confusion": "Lepiota brunneoincarnata vrlo je slična i također smrtno otrovna; obično je zdepastija, s tamnijim vinskosmeđim ljuskama i stručkom opasanim smećkastim ljuskama. Lepiota magnispora ima žućkastosmeđ klobuk i stručak čupav od žućkaste vune. Echinoderma asperum mnogo je veća, sa šiljastim smeđim ljuskama na klobuku. Leucocoprinus leucothites veći je i bijel, s glatkim klobukom i čvrstim prstenom. Male ružičaste klobuke moguće je zamijeniti i s Marasmius oreades, koja ima žilave, rijetke listiće i raste u krugovima na travnjacima.",
+      "notes": "Tipične su ružičaste do crvenosmeđe koncentrične ljuske na bjelkastom klobuku i mala veličina. Male sunčanice nikada se ne smiju brati za jelo.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Kis termetű, halálosan mérgező őzlábgomba erdők, parkok és kertek avarjában. Rózsaszínes kalapját fehéres alapon koncentrikus körökben vörösesbarna pikkelyek borítják, lemezei szabadok és fehéresek, tönkje karcsú. Főleg nyár végétől őszig terem. Amatoxinokat tartalmaz.",
+      "cap": "A kalap 1,5–5 cm széles, eleinte domború, később lapos, néha alacsony púppal. Közepe egybefüggő hússzínű rózsaszín vagy vörösesbarna korong. A szél felé a kalapbőr apró, gyapjas pikkelyekre szakadozik, amelyek fehéres alapon koncentrikus körökben állnak.",
+      "hymenium": "A lemezek szabadok, sűrűk, fehéresek vagy krémszínűek; élük néha rózsaszínes.",
+      "stipe": "A tönk 2–5 cm hosszú és 0,3–0,8 cm vastag, hengeres, tövénél néha kissé kiszélesedő. Felül fehéres, alul rózsaszínes vagy vörösesbarna, hamar eltűnő, gyapjas gallérzónával és alatta apró pikkelyekkel.",
+      "flesh": "A hús fehéres, a tönkben rózsaszínes, gyümölcsös illatú és kellemetlen ízű.",
+      "sporePrint": "A spórapor fehér. A spórák ellipszoidok vagy hengeresek, simák, kb. 6–7,5 × 3–4,5 µm-esek.",
+      "habitat": "Szaprotróf faj, amely lombavarban és humuszon nő egyesével vagy kis csoportokban lomblevelű és elegyes erdőkben, parkokban, kertekben és bolygatott talajon. Európában főleg augusztustól novemberig terem.",
+      "uses": "Halálosan mérgező: amatoxinokat tartalmaz, amelyek súlyos májkárosodást okoznak. Soha nem szabad megenni.",
+      "confusion": "A Lepiota brunneoincarnata nagyon hasonló és szintén halálosan mérgező; általában zömökebb, sötétebb borbarna pikkelyekkel és barnás pikkelyövekkel díszített tönkkel. A Lepiota magnispora kalapja sárgásbarna, tönkje sárgás gyapjútól bozontos. Az Echinoderma asperum sokkal nagyobb, kalapján hegyes barna pikkelyekkel. A Leucocoprinus leucothites nagyobb és fehér, sima kalappal és szilárd gallérral. Az apró rózsaszínes kalapok összetéveszthetők a Marasmius oreades fajjal is, amelynek szívós, ritkás lemezei vannak, és gyepeken boszorkánykörökben nő.",
+      "notes": "Jellemzők a fehéres kalapon lévő rózsaszín vagy vörösesbarna koncentrikus pikkelyek és a kis méret. Kis őzlábgombákat soha nem szabad étkezési célra gyűjteni.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/R%C3%B3zs%C3%A1s_%C5%91zl%C3%A1bgomba",
+        "https://api.gbif.org/v1/species/2535445/vernacularNames"
+      ],
+      "label": "rózsás őzlábgomba"
+    },
+    "id": {
+      "description": "Jamur lepiota kecil yang sangat beracun dan mematikan, tumbuh di serasah daun hutan, taman, dan kebun, dengan tudung merah muda yang tertutup lingkaran konsentris sisik cokelat kemerahan di atas dasar keputihan, bilah bebas keputihan, dan tangkai ramping. Jamur ini terutama berbuah dari akhir musim panas hingga musim gugur. Jamur ini mengandung amatoksin.",
+      "cap": "Tudung berdiameter 1,5–5 cm, mula-mula cembung lalu datar, kadang dengan tonjolan rendah. Bagian tengahnya berupa cakram utuh berwarna merah muda daging hingga cokelat kemerahan. Ke arah tepi, kulit tudung pecah menjadi sisik kecil berbulu wol yang tersusun dalam lingkaran konsentris di atas dasar keputihan.",
+      "hymenium": "Bilah bebas, rapat, dan keputihan hingga krem; tepinya kadang merah muda.",
+      "stipe": "Tangkai panjangnya 2–5 cm dan tebalnya 0,3–0,8 cm, silindris, kadang sedikit melebar di pangkal. Bagian atasnya keputihan dan bagian bawahnya merah muda hingga cokelat kemerahan, dengan zona cincin berbulu wol yang cepat hilang dan sisik kecil di bawahnya.",
+      "flesh": "Dagingnya keputihan, merah muda di tangkai, berbau buah dan berasa tidak enak.",
+      "sporePrint": "Cetak spora berwarna putih. Spora elipsoid hingga silindris, halus, sekitar 6–7,5 × 3–4,5 µm.",
+      "habitat": "Spesies saprotrof pada serasah daun dan humus yang tumbuh soliter atau dalam kelompok kecil di hutan berdaun lebar dan campuran, taman, kebun, dan tanah terganggu. Di Eropa jamur ini terutama berbuah dari Agustus hingga November.",
+      "uses": "Beracun mematikan: mengandung amatoksin yang menyebabkan kerusakan hati berat. Jamur ini tidak boleh dimakan sama sekali.",
+      "confusion": "Lepiota brunneoincarnata sangat mirip dan juga mematikan; biasanya lebih kekar, dengan sisik cokelat anggur yang lebih gelap dan tangkai berpita sisik kecokelatan. Lepiota magnispora memiliki tudung cokelat kekuningan dan tangkai yang berbulu wol kekuningan. Echinoderma asperum jauh lebih besar, dengan sisik cokelat runcing pada tudung. Leucocoprinus leucothites lebih besar dan putih, dengan tudung halus dan cincin yang kokoh. Tudung kecil berwarna merah muda juga dapat tertukar dengan Marasmius oreades, yang memiliki bilah liat dan jarang serta tumbuh melingkar di padang rumput.",
+      "notes": "Ciri khasnya adalah sisik konsentris merah muda hingga cokelat kemerahan pada tudung keputihan dan ukurannya yang kecil. Jamur lepiota kecil tidak boleh dipetik untuk dimakan.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Una piccola lepiota mortale della lettiera di boschi, parchi e giardini, con cappello rosato coperto da anelli concentrici di squame bruno-rossastre su fondo biancastro, lamelle libere biancastre e gambo esile. Fruttifica soprattutto da fine estate all’autunno. Contiene amatossine.",
+      "cap": "Il cappello misura 1,5–5 cm, dapprima convesso, poi piano, talvolta con un basso umbone. Il centro è un disco continuo rosa carne fino a bruno-rossastro. Verso il margine la cuticola si rompe in piccole squame lanose disposte in anelli concentrici su fondo biancastro.",
+      "hymenium": "Le lamelle sono libere, fitte, da biancastre a crema; il filo è talvolta rosato.",
+      "stipe": "Il gambo è lungo 2–5 cm e spesso 0,3–0,8 cm, cilindrico, talvolta leggermente allargato alla base. È biancastro in alto e da rosato a bruno-rossastro in basso, con una zona anulare lanosa fugace e piccole squame al di sotto.",
+      "flesh": "La carne è biancastra, rosata nel gambo, con odore fruttato e sapore sgradevole.",
+      "sporePrint": "La sporata è bianca. Le spore sono da ellissoidali a cilindriche, lisce, di circa 6–7,5 × 3–4,5 µm.",
+      "habitat": "Specie saprotrofa della lettiera di foglie e dell’humus che cresce isolata o in piccoli gruppi in boschi di latifoglie e misti, parchi, giardini e terreni disturbati. In Europa fruttifica soprattutto da agosto a novembre.",
+      "uses": "Mortale: contiene amatossine, che provocano gravi danni al fegato. Non deve mai essere mangiata.",
+      "confusion": "Lepiota brunneoincarnata è molto simile e anch’essa mortale; di solito è più tozza, con squame bruno-vinose più scure e un gambo fasciato da squame brunastre. Lepiota magnispora ha il cappello bruno-giallastro e il gambo irsuto di lana giallastra. Echinoderma asperum è molto più grande, con squame brune appuntite sul cappello. Leucocoprinus leucothites è più grande e bianco, con cappello liscio e anello consistente. I piccoli cappelli rosati possono essere confusi anche con Marasmius oreades, che ha lamelle coriacee e distanziate e cresce in cerchi nei prati.",
+      "notes": "Sono tipiche le squame concentriche da rosa a bruno-rossastre su un cappello biancastro e le piccole dimensioni. Le piccole lepiote non vanno mai raccolte a scopo alimentare.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "森林、公園、庭園の落ち葉の中に生える、小型で猛毒のキノコ（Lepiota属）。かさは淡紅色で、白っぽい地に赤褐色の鱗片が同心円状に並び、ひだは離生して白っぽく、柄は細い。主に晩夏から秋に発生する。アマトキシンを含む。",
+      "cap": "かさは径1.5〜5 cm、初め丸山形のちに平らに開き、ときに低い中丘がある。中央部は肉色がかった淡紅色〜赤褐色の連続した円盤状。周縁に向かって表皮は細かい綿毛状の鱗片に裂け、白っぽい地に同心円状に並ぶ。",
+      "hymenium": "ひだは離生し、密で、白色〜クリーム色。縁はときに淡紅色を帯びる。",
+      "stipe": "柄は長さ2〜5 cm、太さ0.3〜0.8 cm、円柱形で、基部はときにやや太まる。上部は白っぽく、下部は淡紅色〜赤褐色で、消えやすい綿毛状のつば状部と、その下に小さな鱗片がある。",
+      "flesh": "肉は白っぽく、柄では淡紅色を帯び、果物のような匂いと不快な味がある。",
+      "sporePrint": "胞子紋は白色。胞子は楕円形〜円柱形、平滑で、約6〜7.5 × 3〜4.5 µm。",
+      "habitat": "落ち葉や腐植に生える腐生菌で、広葉樹林や混交林、公園、庭園、撹乱地に単生または小群生する。ヨーロッパでは主に8月から11月に発生する。",
+      "uses": "猛毒：肝臓に重い障害を起こすアマトキシンを含む。決して食べてはならない。",
+      "confusion": "Lepiota brunneoincarnataはよく似ており、同じく猛毒である。ふつうより太短く、鱗片はより暗いワイン褐色で、柄には褐色の鱗片が帯状につく。Lepiota magnisporaはかさが黄褐色で、柄は黄色っぽい綿毛でけば立つ。Echinoderma asperumはずっと大きく、かさにとがった褐色の鱗片がある。Leucocoprinus leucothitesはより大きく白色で、かさは平滑、つばはしっかりしている。小さな淡紅色のかさはMarasmius oreadesとも間違えられることがあるが、こちらは強靭で疎なひだをもち、草地に菌輪をつくって生える。",
+      "notes": "白っぽいかさに淡紅色〜赤褐色の同心円状の鱗片があることと、小型であることが特徴。小型のLepiota類は決して食用に採取してはならない。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ko": {
+      "description": "숲, 공원, 정원의 낙엽층에 자라는 작고 치명적인 독버섯(Lepiota속)이다. 갓은 분홍빛이며 흰빛 바탕에 적갈색 인편이 동심원 모양으로 덮여 있고, 주름살은 끝붙은주름살로 흰빛이며 자루는 가늘다. 주로 늦여름부터 가을까지 발생한다. 아마톡신을 함유한다.",
+      "cap": "갓은 지름 1.5–5 cm로 처음에는 둥근 산 모양이다가 나중에 편평해지며, 때로 낮은 돌기가 있다. 중앙은 살색 분홍빛에서 적갈색의 끊어지지 않은 원반이다. 가장자리 쪽으로 표피가 작은 솜털 모양 인편으로 갈라져 흰빛 바탕에 동심원 모양으로 배열된다.",
+      "hymenium": "주름살은 끝붙은주름살이고 빽빽하며 흰빛에서 크림색이다. 가장자리는 때로 분홍빛을 띤다.",
+      "stipe": "자루는 길이 2–5 cm, 굵기 0.3–0.8 cm의 원통형이며 밑동이 때로 약간 굵어진다. 위쪽은 흰빛이고 아래쪽은 분홍빛에서 적갈색이며, 쉽게 사라지는 솜털 모양의 턱받이 부분과 그 아래에 작은 인편이 있다.",
+      "flesh": "살은 흰빛이고 자루에서는 분홍빛이며, 과일 같은 냄새와 불쾌한 맛이 있다.",
+      "sporePrint": "포자문은 흰색이다. 포자는 타원형에서 원통형이며 매끄럽고 약 6–7.5 × 3–4.5 µm이다.",
+      "habitat": "낙엽층과 부식질에 자라는 부생균으로, 활엽수림과 혼합림, 공원, 정원, 교란된 땅에 홀로 또는 작은 무리를 지어 자란다. 유럽에서는 주로 8월부터 11월까지 발생한다.",
+      "uses": "치명적인 독버섯: 간에 심각한 손상을 일으키는 아마톡신을 함유한다. 절대 먹어서는 안 된다.",
+      "confusion": "Lepiota brunneoincarnata는 매우 비슷하며 역시 치명적이다. 대개 더 땅딸막하고, 인편이 더 짙은 포도주 갈색이며, 자루에 갈색 인편이 띠 모양으로 있다. Lepiota magnispora는 갓이 노란빛 갈색이고 자루가 노란빛 솜털로 덥수룩하다. Echinoderma asperum은 훨씬 크고 갓에 뾰족한 갈색 인편이 있다. Leucocoprinus leucothites는 더 크고 흰색이며, 갓이 매끄럽고 턱받이가 단단하다. 작은 분홍빛 갓은 Marasmius oreades와도 혼동될 수 있는데, 이 버섯은 질기고 성긴 주름살을 가지며 풀밭에 균환을 이루어 자란다.",
+      "notes": "흰빛 갓 위의 분홍빛에서 적갈색의 동심원 인편과 작은 크기가 특징이다. 작은 Lepiota류는 절대 식용으로 채취해서는 안 된다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Mažas, mirtinai nuodingas žvynabudėlis, augantis miškų, parkų ir sodų paklotėje; jo kepurėlė rausva, padengta koncentriniais rudai rausvų žvynelių ratais ant balsvo pagrindo, lakšteliai laisvi, balsvi, kotas laibas. Vaisiakūnius daugiausia sudaro nuo vėlyvos vasaros iki rudens. Jame yra amatoksinų.",
+      "cap": "Kepurėlė 1,5–5 cm skersmens, iš pradžių išgaubta, vėliau plokščia, kartais su žemu gumburėliu. Vidurys – vientisas mėsos rausvumo ar rusvai raudonas diskas. Link krašto odelė suskyla į smulkius vilnotus žvynelius, išsidėsčiusius koncentriniais ratais ant balsvo pagrindo.",
+      "hymenium": "Lakšteliai laisvi, tankūs, balsvi ar kreminiai; briaunos kartais rausvos.",
+      "stipe": "Kotas 2–5 cm ilgio ir 0,3–0,8 cm storio, cilindriškas, prie pagrindo kartais šiek tiek praplatėjęs. Viršuje balsvas, apačioje rausvas ar rusvai raudonas, su greitai nykstančia vilnota žiedo zona ir smulkiais žvyneliais po ja.",
+      "flesh": "Trama balsva, kote rausva, vaisių kvapo ir nemalonaus skonio.",
+      "sporePrint": "Sporų milteliai balti. Sporos elipsoidinės ar cilindriškos, lygios, maždaug 6–7,5 × 3–4,5 µm.",
+      "habitat": "Saprotrofinė lapų paklotės ir humuso rūšis, auganti pavieniui ar mažomis grupėmis lapuočių ir mišriuose miškuose, parkuose, soduose ir pažeistoje dirvoje. Europoje vaisiakūnius daugiausia sudaro nuo rugpjūčio iki lapkričio.",
+      "uses": "Mirtinai nuodingas: jame yra amatoksinų, kurie sunkiai pažeidžia kepenis. Jo niekada negalima valgyti.",
+      "confusion": "Lepiota brunneoincarnata labai panaši ir taip pat mirtinai nuodinga; ji paprastai kresnesnė, su tamsesniais vyno rudumo žvynais ir rusvais žvynų juostomis apjuostu kotu. Lepiota magnispora turi gelsvai rudą kepurėlę ir gelsvos vilnos apaugusį kotą. Echinoderma asperum daug didesnė, su smailiais rudais žvynais ant kepurėlės. Leucocoprinus leucothites didesnis ir baltas, su lygia kepurėle ir tvirtu žiedu. Mažas rausvas kepurėles taip pat galima supainioti su Marasmius oreades, kurios lakšteliai kieti, reti, o vaisiakūniai auga ratais pievose.",
+      "notes": "Būdingi rausvi ar rusvai raudoni koncentriniai žvyneliai ant balsvos kepurėlės ir mažas dydis. Mažų žvynabudėlių niekada negalima rinkti maistui.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535445/vernacularNames"
+      ],
+      "label": "rausvažvynė žvynabudėlė"
+    },
+    "lv": {
+      "description": "Neliela, nāvējoši indīga lapiņu sēne no mežu, parku un dārzu lapu nobirām; tai ir sārta cepurīte, ko klāj koncentriski sarkanbrūnu zvīņu loki uz bālgana pamata, brīvas bālganas lapiņas un slaida kātiņš. Augļķermeņus veido galvenokārt no vasaras beigām līdz rudenim. Tā satur amatoksīnus.",
+      "cap": "Cepurīte ir 1,5–5 cm plata, sākumā izliekta, vēlāk plakana, dažreiz ar zemu pauguriņu. Centrs ir vienlaidu miesas sārts līdz sarkanbrūns disks. Malas virzienā miziņa saplaisā sīkās vilnainās zvīņās, kas izkārtotas koncentriskos lokos uz bālgana pamata.",
+      "hymenium": "Lapiņas ir brīvas, biezas, bālganas līdz krēmkrāsas; asmeņi dažreiz sārti.",
+      "stipe": "Kātiņš ir 2–5 cm garš un 0,3–0,8 cm resns, cilindrisks, pie pamata dažreiz nedaudz paplašināts. Augšdaļā tas ir bālgans, apakšdaļā sārts līdz sarkanbrūns, ar gaistošu vilnainu gredzena zonu un sīkām zvīņām zem tās.",
+      "flesh": "Mīkstums ir bālgans, kātiņā sārts, ar augļu smaržu un nepatīkamu garšu.",
+      "sporePrint": "Sporu nospiedums ir balts. Sporas ir elipsoīdas līdz cilindriskas, gludas, apmēram 6–7,5 × 3–4,5 µm.",
+      "habitat": "Saprotrofa lapu nobiru un humusa suga, kas aug pa vienai vai nelielās grupās lapu koku un jauktos mežos, parkos, dārzos un traucētās vietās. Eiropā augļķermeņus veido galvenokārt no augusta līdz novembrim.",
+      "uses": "Nāvējoši indīga: satur amatoksīnus, kas smagi bojā aknas. To nekad nedrīkst ēst.",
+      "confusion": "Lepiota brunneoincarnata ir ļoti līdzīga un arī nāvējoši indīga; tā parasti ir druknāka, ar tumšākām vīnbrūnām zvīņām un kātiņu, ko apjož brūnganu zvīņu joslas. Lepiota magnispora ir dzeltenbrūna cepurīte un kātiņš, kas pinkains no dzeltenīgas vilnas. Echinoderma asperum ir daudz lielāka, ar smailām brūnām zvīņām uz cepurītes. Leucocoprinus leucothites ir lielāka un balta, ar gludu cepurīti un stingru gredzenu. Mazas sārtas cepurītes var sajaukt arī ar Marasmius oreades, kurai ir stingras, retas lapiņas un kas aug lokos zālājos.",
+      "notes": "Raksturīgas ir sārtas līdz sarkanbrūnas koncentriskas zvīņas uz bālganas cepurītes un mazais izmērs. Mazas sēnes ar zvīņainu cepurīti nekad nedrīkst lasīt ēšanai.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "nl": {
+      "description": "Een kleine, dodelijk giftige parasolzwam van bladstrooisel in bossen, parken en tuinen, met een roze hoed die bedekt is met concentrische ringen roodbruine schubjes op een witachtige ondergrond, vrije witachtige plaatjes en een slanke steel. Hij vormt vruchtlichamen vooral van de nazomer tot in de herfst. Hij bevat amatoxinen.",
+      "cap": "De hoed is 1,5–5 cm breed, eerst gewelfd, later vlak, soms met een lage bult. Het midden is een gesloten vleesroze tot roodbruine schijf. Naar de rand toe breekt de hoedhuid open in kleine, wollige schubjes die in concentrische ringen op een witachtige ondergrond staan.",
+      "hymenium": "De plaatjes zijn vrij, dicht opeen en witachtig tot crème; de snede is soms roze.",
+      "stipe": "De steel is 2–5 cm lang en 0,3–0,8 cm dik, cilindrisch, aan de voet soms iets verbreed. Boven is hij witachtig, onder roze tot roodbruin, met een vergankelijke, wollige ringzone en kleine schubjes daaronder.",
+      "flesh": "Het vlees is witachtig, in de steel roze, met een fruitige geur en een onaangename smaak.",
+      "sporePrint": "De sporenprint is wit. De sporen zijn ellipsoïde tot cilindrisch, glad, ongeveer 6–7,5 × 3–4,5 µm.",
+      "habitat": "Een saprotrofe soort van bladstrooisel en humus die alleen of in kleine groepjes groeit in loof- en gemengde bossen, parken, tuinen en op verstoorde grond. In Europa vormt hij vruchtlichamen vooral van augustus tot november.",
+      "uses": "Dodelijk giftig: hij bevat amatoxinen, die ernstige leverschade veroorzaken. Hij mag nooit gegeten worden.",
+      "confusion": "Lepiota brunneoincarnata lijkt sterk en is ook dodelijk giftig; ze is meestal steviger, met donkerder wijnbruine schubben en een steel met banden van bruinachtige schubben. Lepiota magnispora heeft een geelachtig bruine hoed en een steel die ruig is van geelachtige wol. Echinoderma asperum is veel groter, met spitse bruine schubben op de hoed. Leucocoprinus leucothites is groter en wit, met een gladde hoed en een stevige ring. Kleine roze hoeden kunnen ook worden verward met Marasmius oreades, die taaie, wijd uiteenstaande plaatjes heeft en in kringen in grasland groeit.",
+      "notes": "Kenmerkend zijn de roze tot roodbruine concentrische schubjes op een witachtige hoed en het kleine formaat. Kleine parasolzwammen mogen nooit voor consumptie worden geplukt.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Vaalroze_parasolzwam",
+        "https://api.gbif.org/v1/species/2535445/vernacularNames",
+        "https://www.wikidata.org/wiki/Q4259141"
+      ],
+      "label": "vaalroze parasolzwam"
+    },
+    "no": {
+      "description": "En liten, dødelig giftig parasollsopp i løvstrø i skog, parker og hager, med rosa hatt dekket av konsentriske ringer av rødbrune skjell på hvitaktig bunn, frie hvitaktige skiver og slank stilk. Den danner fruktlegemer mest fra sensommer til høst. Den inneholder amatoksiner.",
+      "cap": "Hatten er 1,5–5 cm bred, først hvelvet, senere flat, iblant med en lav pukkel. Midten er en sammenhengende kjøttrosa til rødbrun skive. Mot kanten sprekker hatthuden opp i små, ullne skjell som sitter i konsentriske ringer på hvitaktig bunn.",
+      "hymenium": "Skivene er frie, tette og hvitaktige til kremfargede; eggen er iblant rosa.",
+      "stipe": "Stilken er 2–5 cm lang og 0,3–0,8 cm tykk, sylindrisk, ved basis iblant litt utvidet. Øverst er den hvitaktig, nederst rosa til rødbrun, med en flyktig, ullen ringsone og små skjell under den.",
+      "flesh": "Kjøttet er hvitaktig, i stilken rosa, med fruktaktig lukt og ubehagelig smak.",
+      "sporePrint": "Sporepulveret er hvitt. Sporene er ellipsoide til sylindriske, glatte, omtrent 6–7,5 × 3–4,5 µm.",
+      "habitat": "En saprotrof art i løvstrø og humus som vokser enkeltvis eller i små grupper i løv- og blandingsskog, parker, hager og på forstyrret mark. I Europa danner den fruktlegemer mest fra august til november.",
+      "uses": "Dødelig giftig: den inneholder amatoksiner, som gir alvorlige leverskader. Den må aldri spises.",
+      "confusion": "Lepiota brunneoincarnata er svært lik og også dødelig giftig; den er vanligvis mer satt, med mørkere vinbrune skjell og en stilk med bånd av brunlige skjell. Lepiota magnispora har gulbrun hatt og en stilk som er lodden av gulaktig ull. Echinoderma asperum er mye større, med spisse brune skjell på hatten. Leucocoprinus leucothites er større og hvit, med glatt hatt og fast ring. Små rosa hatter kan også forveksles med Marasmius oreades, som har seige, glisne skiver og vokser i ringer i gressmark.",
+      "notes": "Typisk er de rosa til rødbrune konsentriske skjellene på den hvitaktige hatten og den lille størrelsen. Små parasollsopper bør aldri plukkes til mat.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "pl": {
+      "description": "Mała, śmiertelnie trująca czubajeczka ze ściółki lasów, parków i ogrodów, o różowawym kapeluszu pokrytym koncentrycznymi kręgami czerwonobrązowych łusek na białawym tle, wolnych białawych blaszkach i smukłym trzonie. Owocniki tworzy głównie od późnego lata do jesieni. Zawiera amatoksyny.",
+      "cap": "Kapelusz ma 1,5–5 cm średnicy, najpierw jest wypukły, potem płaski, czasem z niskim garbkiem. Środek tworzy jednolita, cieliście różowa do czerwonobrązowej tarczka. Ku brzegowi skórka rozpada się na drobne, wełniste łuseczki ułożone w koncentryczne kręgi na białawym tle.",
+      "hymenium": "Blaszki są wolne, gęste, białawe do kremowych; ostrza bywają różowawe.",
+      "stipe": "Trzon ma 2–5 cm długości i 0,3–0,8 cm grubości, jest walcowaty, u podstawy czasem lekko poszerzony. U góry jest białawy, niżej różowawy do czerwonobrązowego, z nietrwałą, wełnistą strefą pierścienia i drobnymi łuseczkami poniżej niej.",
+      "flesh": "Miąższ jest białawy, w trzonie różowawy, o owocowym zapachu i nieprzyjemnym smaku.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są elipsoidalne do cylindrycznych, gładkie, około 6–7,5 × 3–4,5 µm.",
+      "habitat": "Gatunek saprotroficzny rosnący na ściółce liściowej i próchnicy, pojedynczo lub w małych grupach, w lasach liściastych i mieszanych, parkach, ogrodach i na terenach przekształconych. W Europie owocniki tworzy głównie od sierpnia do listopada.",
+      "uses": "Śmiertelnie trujący: zawiera amatoksyny, które powodują ciężkie uszkodzenie wątroby. Nigdy nie wolno go jeść.",
+      "confusion": "Lepiota brunneoincarnata jest bardzo podobna i również śmiertelnie trująca; zwykle jest bardziej krępa, ma ciemniejsze, winnobrązowe łuski i trzon przepasany brązowawymi łuskami. Lepiota magnispora ma żółtawobrązowy kapelusz i trzon kosmaty od żółtawej wełny. Echinoderma asperum jest znacznie większa, ze spiczastymi brązowymi łuskami na kapeluszu. Leucocoprinus leucothites jest większy i biały, z gładkim kapeluszem i trwałym pierścieniem. Małe różowawe kapelusze można też pomylić z Marasmius oreades, który ma twarde, rzadkie blaszki i rośnie w kręgach na łąkach i trawnikach.",
+      "notes": "Typowe są różowe do czerwonobrązowych koncentryczne łuski na białawym kapeluszu oraz małe rozmiary. Małych czubajeczek nigdy nie należy zbierać do jedzenia.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535445/vernacularNames"
+      ],
+      "label": "czubajeczka różowawa"
+    },
+    "pt": {
+      "description": "Uma pequena lepiota mortal da manta morta de bosques, parques e jardins, com chapéu rosado coberto de anéis concêntricos de escamas castanho-avermelhadas sobre fundo esbranquiçado, lâminas livres esbranquiçadas e pé delgado. Frutifica sobretudo do fim do verão ao outono. Contém amatoxinas.",
+      "cap": "O chapéu mede 1,5–5 cm, primeiro convexo e depois plano, por vezes com um umbo baixo. O centro é um disco contínuo rosa-carne a castanho-avermelhado. Em direção à margem, a cutícula parte-se em pequenas escamas lanosas dispostas em anéis concêntricos sobre fundo esbranquiçado.",
+      "hymenium": "As lâminas são livres, apertadas e esbranquiçadas a creme; a aresta é por vezes rosada.",
+      "stipe": "O pé mede 2–5 cm de comprimento e 0,3–0,8 cm de espessura, é cilíndrico e por vezes ligeiramente alargado na base. É esbranquiçado em cima e rosado a castanho-avermelhado em baixo, com uma zona anelar lanosa fugaz e pequenas escamas por baixo dela.",
+      "flesh": "A carne é esbranquiçada, rosada no pé, com cheiro frutado e sabor desagradável.",
+      "sporePrint": "A esporada é branca. Os esporos são elipsoides a cilíndricos, lisos, com cerca de 6–7,5 × 3–4,5 µm.",
+      "habitat": "Espécie saprotrófica da folhada e do húmus que cresce isolada ou em pequenos grupos em bosques de folhosas e mistos, parques, jardins e terrenos perturbados. Na Europa frutifica sobretudo de agosto a novembro.",
+      "uses": "Mortal: contém amatoxinas, que causam lesões graves no fígado. Nunca deve ser comida.",
+      "confusion": "Lepiota brunneoincarnata é muito parecida e também mortal; é normalmente mais robusta, com escamas castanho-vinosas mais escuras e um pé com faixas de escamas acastanhadas. Lepiota magnispora tem chapéu castanho-amarelado e pé hirsuto de lã amarelada. Echinoderma asperum é muito maior, com escamas castanhas pontiagudas no chapéu. Leucocoprinus leucothites é maior e branco, com chapéu liso e anel firme. Chapéus pequenos e rosados também podem ser confundidos com Marasmius oreades, que tem lâminas coriáceas e espaçadas e cresce em círculos nos prados.",
+      "notes": "São típicas as escamas concêntricas rosadas a castanho-avermelhadas sobre um chapéu esbranquiçado e o tamanho pequeno. As lepiotas pequenas nunca devem ser apanhadas para comer.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O lepiotă mică, mortal de otrăvitoare, din litiera pădurilor, parcurilor și grădinilor, cu pălăria rozalie acoperită de cercuri concentrice de solzi brun-roșcați pe fond albicios, lame libere albicioase și picior subțire. Fructifică mai ales de la sfârșitul verii până toamna. Conține amatoxine.",
+      "cap": "Pălăria are 1,5–5 cm, la început convexă, apoi plată, uneori cu un umbo scund. Centrul este un disc continuu roz-carne până la brun-roșcat. Spre margine, cuticula se rupe în solzișori lânoși dispuși în cercuri concentrice pe fond albicios.",
+      "hymenium": "Lamele sunt libere, dese, albicioase până la crem; muchia este uneori rozalie.",
+      "stipe": "Piciorul are 2–5 cm lungime și 0,3–0,8 cm grosime, este cilindric, uneori ușor lățit la bază. Sus este albicios, jos rozaliu până la brun-roșcat, cu o zonă inelară lânoasă efemeră și solzișori sub ea.",
+      "flesh": "Carnea este albicioasă, rozalie în picior, cu miros fructat și gust neplăcut.",
+      "sporePrint": "Sporii în masă sunt albi. Sporii sunt elipsoidali până la cilindrici, netezi, de circa 6–7,5 × 3–4,5 µm.",
+      "habitat": "Specie saprotrofă a litierei de frunze și a humusului, care crește solitar sau în grupuri mici în păduri de foioase și mixte, parcuri, grădini și pe terenuri deranjate. În Europa fructifică mai ales din august până în noiembrie.",
+      "uses": "Mortal de otrăvitoare: conține amatoxine, care provoacă leziuni grave ale ficatului. Nu trebuie consumată niciodată.",
+      "confusion": "Lepiota brunneoincarnata este foarte asemănătoare și tot mortală; este de obicei mai îndesată, cu solzi brun-vinoși mai închiși și piciorul încins cu solzi brunii. Lepiota magnispora are pălăria brun-gălbuie și piciorul zbârlit de o lână gălbuie. Echinoderma asperum este mult mai mare, cu solzi bruni ascuțiți pe pălărie. Leucocoprinus leucothites este mai mare și alb, cu pălăria netedă și un inel ferm. Pălăriile mici și rozalii pot fi confundate și cu Marasmius oreades, care are lame tari, distanțate și crește în cercuri pe pajiști.",
+      "notes": "Tipice sunt solzii concentrici roz până la brun-roșcați pe pălăria albicioasă și dimensiunea mică. Lepiotele mici nu trebuie culese niciodată pentru consum.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Небольшая смертельно ядовитая лепиота лесной подстилки, парков и садов с розоватой шляпкой, покрытой концентрическими кругами красновато-коричневых чешуек на беловатом фоне, свободными беловатыми пластинками и тонкой ножкой. Плодоносит главным образом с конца лета до осени. Содержит аматоксины.",
+      "cap": "Шляпка 1,5–5 см в диаметре, сначала выпуклая, затем плоская, иногда с низким бугорком. Центр — сплошной телесно-розовый до красновато-коричневого диск. К краю кожица растрескивается на мелкие шерстистые чешуйки, расположенные концентрическими кругами на беловатом фоне.",
+      "hymenium": "Пластинки свободные, частые, беловатые до кремовых; края иногда розоватые.",
+      "stipe": "Ножка 2–5 см длиной и 0,3–0,8 см толщиной, цилиндрическая, у основания иногда слегка расширенная. Вверху беловатая, внизу розоватая до красновато-коричневой, с быстро исчезающей шерстистой кольцевой зоной и мелкими чешуйками под ней.",
+      "flesh": "Мякоть беловатая, в ножке розоватая, с фруктовым запахом и неприятным вкусом.",
+      "sporePrint": "Споровый порошок белый. Споры эллипсоидные до цилиндрических, гладкие, около 6–7,5 × 3–4,5 мкм.",
+      "habitat": "Сапротроф лиственной подстилки и гумуса, растёт одиночно или небольшими группами в лиственных и смешанных лесах, парках, садах и на нарушенных почвах. В Европе плодоносит главным образом с августа по ноябрь.",
+      "uses": "Смертельно ядовита: содержит аматоксины, вызывающие тяжёлое поражение печени. Её нельзя есть ни в каком виде.",
+      "confusion": "Lepiota brunneoincarnata очень похожа и тоже смертельно ядовита; обычно она коренастее, с более тёмными винно-коричневыми чешуйками и ножкой, опоясанной буроватыми чешуйками. У Lepiota magnispora желтовато-коричневая шляпка и ножка, лохматая от желтоватого войлока. Echinoderma asperum намного крупнее, с острыми коричневыми чешуйками на шляпке. Leucocoprinus leucothites крупнее и белый, с гладкой шляпкой и плотным кольцом. Мелкие розоватые шляпки можно спутать и с Marasmius oreades, у которого жёсткие редкие пластинки и который растёт кругами на лугах.",
+      "notes": "Характерны розовые до красновато-коричневых концентрические чешуйки на беловатой шляпке и небольшой размер. Мелкие лепиоты никогда нельзя собирать в пищу.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BF%D0%B8%D0%BE%D1%82%D0%B0_%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B0%D1%8F",
+        "https://www.wikidata.org/wiki/Q4259141"
+      ],
+      "label": "лепиота розоватая"
+    },
+    "sk": {
+      "description": "Malá, smrteľne jedovatá bedlička z opadu lesov, parkov a záhrad, s ružovkastým klobúkom pokrytým sústrednými kruhmi červenohnedých šupín na belavom podklade, voľnými belavými lupeňmi a štíhlym hlúbikom. Plodnice tvorí najmä od neskorého leta do jesene. Obsahuje amatoxíny.",
+      "cap": "Klobúk má 1,5–5 cm, najprv je klenutý, potom plochý, niekedy s nízkym hrbolčekom. Stred tvorí súvislý mäsovoružový až červenohnedý terčík. Smerom k okraju sa pokožka rozpadá na drobné vlnaté šupinky usporiadané v sústredných kruhoch na belavom podklade.",
+      "hymenium": "Lupene sú voľné, husté, belavé až krémové; ostrie je niekedy ružovkasté.",
+      "stipe": "Hlúbik je 2–5 cm dlhý a 0,3–0,8 cm hrubý, valcovitý, na báze niekedy mierne rozšírený. Hore je belavý, dole ružovkastý až červenohnedý, s prchavou vlnatou prstencovou zónou a drobnými šupinkami pod ňou.",
+      "flesh": "Dužina je belavá, v hlúbiku ružovkastá, s ovocnou vôňou a nepríjemnou chuťou.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú elipsoidné až valcovité, hladké, asi 6–7,5 × 3–4,5 µm.",
+      "habitat": "Saprotrofný druh lístkovej hrabanky a humusu, ktorý rastie jednotlivo alebo v malých skupinách v listnatých a zmiešaných lesoch, parkoch, záhradách a na narušených miestach. V Európe tvorí plodnice najmä od augusta do novembra.",
+      "uses": "Smrteľne jedovatá: obsahuje amatoxíny, ktoré ťažko poškodzujú pečeň. Nikdy sa nesmie jesť.",
+      "confusion": "Lepiota brunneoincarnata je veľmi podobná a tiež smrteľne jedovatá; býva zavalitejšia, s tmavšími vínovohnedými šupinami a hlúbikom pásikovaným hnedastými šupinami. Lepiota magnispora má žltkastohnedý klobúk a hlúbik chlpatý od žltkastej vlny. Echinoderma asperum je oveľa väčšia, so špicatými hnedými šupinami na klobúku. Leucocoprinus leucothites je väčšia a biela, s hladkým klobúkom a pevným prsteňom. Malé ružovkasté klobúky možno zameniť aj s Marasmius oreades, ktorá má tuhé, riedke lupene a rastie v kruhoch na trávnatých miestach.",
+      "notes": "Typické sú ružové až červenohnedé sústredné šupiny na belavom klobúku a malá veľkosť. Malé bedličky sa nikdy nesmú zbierať na jedenie.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Lepiota-subincarnata/bedlicka-ruzovkasta/bedla-namasovela/ID3217",
+        "https://api.gbif.org/v1/species/2535445/vernacularNames"
+      ],
+      "label": "bedlička ružovkastá"
+    },
+    "sl": {
+      "description": "Majhen, smrtno strupen dežniček iz listnega opada gozdov, parkov in vrtov, z rožnatim klobukom, pokritim s koncentričnimi krogi rdečerjavih lusk na belkasti podlagi, s prostimi belkastimi listi in vitkim betom. Trosnjake razvija predvsem od poznega poletja do jeseni. Vsebuje amatoksine.",
+      "cap": "Klobuk meri 1,5–5 cm, sprva je izbočen, nato raven, včasih z nizko grbico. Sredino tvori sklenjen mesnato rožnat do rdečerjav kolut. Proti robu se kožica razpoka v drobne volnate luskice, razporejene v koncentričnih krogih na belkasti podlagi.",
+      "hymenium": "Listi so prosti, gosti, belkasti do kremni; robovi so včasih rožnati.",
+      "stipe": "Bet je dolg 2–5 cm in debel 0,3–0,8 cm, valjast, ob dnu včasih rahlo razširjen. Zgoraj je belkast, spodaj rožnat do rdečerjav, z minljivim volnatim obročkastim pasom in drobnimi luskicami pod njim.",
+      "flesh": "Meso je belkasto, v betu rožnato, z vonjem po sadju in neprijetnim okusom.",
+      "sporePrint": "Trosni prah je bel. Trosi so elipsoidni do valjasti, gladki, približno 6–7,5 × 3–4,5 µm.",
+      "habitat": "Saprotrofna vrsta listnega opada in humusa, ki raste posamič ali v majhnih skupinah v listnatih in mešanih gozdovih, parkih, vrtovih in na motenih tleh. V Evropi trosnjake razvija predvsem od avgusta do novembra.",
+      "uses": "Smrtno strupen: vsebuje amatoksine, ki hudo poškodujejo jetra. Nikoli se ga ne sme jesti.",
+      "confusion": "Lepiota brunneoincarnata je zelo podobna in prav tako smrtno strupena; običajno je bolj čokata, s temnejšimi vinsko rjavimi luskami in z betom, opasanim z rjavkastimi luskami. Lepiota magnispora ima rumenkasto rjav klobuk in bet, kosmat od rumenkaste volne. Echinoderma asperum je veliko večja, s koničastimi rjavimi luskami na klobuku. Leucocoprinus leucothites je večji in bel, z gladkim klobukom in čvrstim obročkom. Majhne rožnate klobuke je mogoče zamenjati tudi z Marasmius oreades, ki ima žilave, redke liste in raste v krogih na travnikih.",
+      "notes": "Značilne so rožnate do rdečerjave koncentrične luske na belkastem klobuku in majhnost. Majhnih dežničkov nikoli ne nabiramo za jed.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535445/vernacularNames"
+      ],
+      "label": "rožnati dežniček"
+    },
+    "sr": {
+      "description": "Мала, смртно отровна сунчаница из листинца шума, паркова и вртова, са ружичастим шеширом прекривеним концентричним круговима црвенкастомрких љуспи на беличастој подлози, слободним беличастим листићима и витком дршком. Плодна тела образује углавном од касног лета до јесени. Садржи аматоксине.",
+      "cap": "Шешир је широк 1,5–5 cm, најпре испупчен, затим раван, понекад са ниском грбицом. Средиште чини целовит месноружичаст до црвенкастомрк диск. Према ободу кожица пуца у ситне вунасте љуспице поређане у концентричним круговима на беличастој подлози.",
+      "hymenium": "Листићи су слободни, густи, беличасти до крем; ивице су понекад ружичасте.",
+      "stipe": "Дршка је дуга 2–5 cm и дебела 0,3–0,8 cm, ваљкаста, при дну понекад благо проширена. Горе је беличаста, доле ружичаста до црвенкастомрка, са пролазном вунастом зоном прстена и ситним љуспицама испод ње.",
+      "flesh": "Месо је беличасто, у дршци ружичасто, воћног мириса и непријатног укуса.",
+      "sporePrint": "Отисак спора је бео. Споре су елипсоидне до ваљкасте, глатке, око 6–7,5 × 3–4,5 µm.",
+      "habitat": "Сапротрофна врста листинца и хумуса која расте појединачно или у малим групама у листопадним и мешовитим шумама, парковима, вртовима и на поремећеном тлу. У Европи плодна тела образује углавном од августа до новембра.",
+      "uses": "Смртно отровна: садржи аматоксине који тешко оштећују јетру. Никада се не сме јести.",
+      "confusion": "Lepiota brunneoincarnata је веома слична и такође смртно отровна; обично је здепастија, са тамнијим винскомрким љуспама и дршком опасаном мркастим љуспама. Lepiota magnispora има жућкастомрк шешир и дршку чупаву од жућкасте вуне. Echinoderma asperum је много већа, са шиљатим мрким љуспама на шеширу. Leucocoprinus leucothites је већи и бео, са глатким шеширом и чврстим прстеном. Мали ружичасти шешири могу се заменити и са Marasmius oreades, која има жилаве, ретке листиће и расте у круговима на травњацима.",
+      "notes": "Типичне су ружичасте до црвенкастомрке концентричне љуспе на беличастом шеширу и мала величина. Мале сунчанице никада не треба брати за јело.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten, dödligt giftig parasollsvamp i lövförna i skogar, parker och trädgårdar, med rosa hatt täckt av koncentriska ringar av rödbruna fjäll på vitaktig botten, fria vitaktiga skivor och smal fot. Den bildar fruktkroppar främst från sensommar till höst. Den innehåller amatoxiner.",
+      "cap": "Hatten är 1,5–5 cm bred, först välvd, sedan platt, ibland med en låg puckel. Mitten är en sammanhängande köttrosa till rödbrun skiva. Mot kanten spricker hatthuden upp i små ulliga fjäll som sitter i koncentriska ringar på vitaktig botten.",
+      "hymenium": "Skivorna är fria, täta och vitaktiga till gräddfärgade; eggarna är ibland rosa.",
+      "stipe": "Foten är 2–5 cm lång och 0,3–0,8 cm tjock, cylindrisk, vid basen ibland något vidgad. Upptill är den vitaktig, nedtill rosa till rödbrun, med en flyktig ullig ringzon och små fjäll under den.",
+      "flesh": "Köttet är vitaktigt, i foten rosa, med fruktig lukt och obehaglig smak.",
+      "sporePrint": "Sporpulvret är vitt. Sporerna är ellipsoida till cylindriska, släta, cirka 6–7,5 × 3–4,5 µm.",
+      "habitat": "En saprotrof art i lövförna och humus som växer enstaka eller i små grupper i löv- och blandskogar, parker, trädgårdar och på störd mark. I Europa bildar den fruktkroppar främst från augusti till november.",
+      "uses": "Dödligt giftig: den innehåller amatoxiner som ger svåra leverskador. Den får aldrig ätas.",
+      "confusion": "Lepiota brunneoincarnata är mycket lik och också dödligt giftig; den är oftast mer satt, med mörkare vinbruna fjäll och en fot med band av brunaktiga fjäll. Lepiota magnispora har gulbrun hatt och en fot som är luden av gulaktig ull. Echinoderma asperum är mycket större, med spetsiga bruna fjäll på hatten. Leucocoprinus leucothites är större och vit, med slät hatt och fast ring. Små rosa hattar kan också förväxlas med Marasmius oreades, som har sega, glesa skivor och växer i ringar i gräsmark.",
+      "notes": "Typiska är de rosa till rödbruna koncentriska fjällen på den vitaktiga hatten och den ringa storleken. Små parasollsvampar ska aldrig plockas för att ätas.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "tr": {
+      "description": "Ormanların, parkların ve bahçelerin yaprak örtüsünde yetişen, küçük ve ölümcül derecede zehirli bir lepiota türüdür. Pembemsi şapkası beyazımsı zemin üzerinde eş merkezli halkalar hâlinde kırmızımsı kahverengi pullarla kaplıdır; lamelleri serbest ve beyazımsı, sapı incedir. Çoğunlukla yaz sonundan sonbahara kadar meyve verir. Amatoksin içerir.",
+      "cap": "Şapka 1,5–5 cm çapında, önce dışbükey, sonra düzdür; bazen alçak bir tümseği vardır. Ortası kesintisiz, et pembesi ile kırmızımsı kahverengi arası bir disktir. Kenara doğru şapka derisi, beyazımsı zemin üzerinde eş merkezli halkalar hâlinde dizilen küçük yünümsü pullara ayrılır.",
+      "hymenium": "Lameller serbest, sık ve beyazımsı ile krem arasıdır; kenarları bazen pembemsidir.",
+      "stipe": "Sap 2–5 cm uzunluğunda ve 0,3–0,8 cm kalınlığında, silindirik, tabanda bazen hafifçe genişlemiştir. Üstte beyazımsı, altta pembemsi ile kırmızımsı kahverengi arasıdır; çabuk kaybolan yünümsü bir halka bölgesi ve onun altında küçük pullar bulunur.",
+      "flesh": "Eti beyazımsı, sapta pembemsidir; meyvemsi kokulu ve hoş olmayan tatlıdır.",
+      "sporePrint": "Spor izi beyazdır. Sporlar elipsoit ile silindirik arası, düz, yaklaşık 6–7,5 × 3–4,5 µm'dir.",
+      "habitat": "Yaprak örtüsü ve humus üzerinde yaşayan saprotrof bir türdür; yaprak döken ve karışık ormanlarda, parklarda, bahçelerde ve bozulmuş arazilerde tek tek ya da küçük gruplar hâlinde yetişir. Avrupa'da çoğunlukla ağustostan kasıma kadar meyve verir.",
+      "uses": "Ölümcül derecede zehirlidir: karaciğerde ağır hasara yol açan amatoksinler içerir. Asla yenmemelidir.",
+      "confusion": "Lepiota brunneoincarnata çok benzer ve o da ölümcül derecede zehirlidir; genellikle daha tıknazdır, daha koyu şarap kahverengisi pulları ve kahverengimsi pul kuşaklı bir sapı vardır. Lepiota magnispora sarımsı kahverengi bir şapkaya ve sarımsı yünle tüylü bir sapa sahiptir. Echinoderma asperum çok daha büyüktür ve şapkasında sivri kahverengi pullar vardır. Leucocoprinus leucothites daha büyük ve beyazdır; şapkası düz, halkası sağlamdır. Küçük pembemsi şapkalar, sert ve seyrek lamelleri olan ve çayırlarda halka biçiminde yetişen Marasmius oreades ile de karıştırılabilir.",
+      "notes": "Beyazımsı şapka üzerindeki pembe ile kırmızımsı kahverengi arası eş merkezli pullar ve küçük boyut tipiktir. Küçük lepiota türleri asla yemek için toplanmamalıdır.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Невелика смертельно отруйна лепіота лісової підстилки, парків і садів з рожевуватою шапинкою, вкритою концентричними колами червонувато-коричневих лусочок на білуватому тлі, вільними білуватими пластинками і тонкою ніжкою. Плодоносить переважно з кінця літа до осені. Містить аматоксини.",
+      "cap": "Шапинка 1,5–5 см у діаметрі, спочатку опукла, потім плоска, іноді з низьким горбиком. Центр — суцільний тілесно-рожевий до червонувато-коричневого диск. До краю шкірка розтріскується на дрібні повстисті лусочки, розташовані концентричними колами на білуватому тлі.",
+      "hymenium": "Пластинки вільні, густі, білуваті до кремових; краї іноді рожевуваті.",
+      "stipe": "Ніжка 2–5 см завдовжки і 0,3–0,8 см завтовшки, циліндрична, біля основи іноді трохи розширена. Угорі білувата, внизу рожевувата до червонувато-коричневої, зі швидкоплинною повстистою кільцевою зоною і дрібними лусочками під нею.",
+      "flesh": "М’якуш білуватий, у ніжці рожевуватий, з фруктовим запахом і неприємним смаком.",
+      "sporePrint": "Споровий порошок білий. Спори еліпсоїдні до циліндричних, гладенькі, приблизно 6–7,5 × 3–4,5 мкм.",
+      "habitat": "Сапротроф листової підстилки і гумусу, росте поодинці або невеликими групами в листяних і мішаних лісах, парках, садах і на порушених ґрунтах. У Європі плодоносить переважно з серпня до листопада.",
+      "uses": "Смертельно отруйна: містить аматоксини, які спричиняють тяжке ураження печінки. Її ніколи не можна їсти.",
+      "confusion": "Lepiota brunneoincarnata дуже схожа і теж смертельно отруйна; зазвичай вона кремезніша, з темнішими винно-коричневими лусками і ніжкою, оперезаною буруватими лусками. Lepiota magnispora має жовтувато-коричневу шапинку і ніжку, кошлату від жовтуватої повсті. Echinoderma asperum значно більша, з гострими коричневими лусками на шапинці. Leucocoprinus leucothites більший і білий, з гладенькою шапинкою і щільним кільцем. Дрібні рожевуваті шапинки можна сплутати й з Marasmius oreades, який має жорсткі рідкі пластинки і росте колами на луках.",
+      "notes": "Характерні рожеві до червонувато-коричневих концентричні лусочки на білуватій шапинці та невеликий розмір. Дрібні лепіоти ніколи не можна збирати для їжі.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BF%D1%96%D0%BE%D1%82%D0%B0_%D1%80%D0%BE%D0%B6%D0%B5%D0%B2%D0%B0"
+      ],
+      "label": "лепіота рожева"
+    },
+    "zh": {
+      "description": "一種生長於森林、公園和庭園落葉層中的小型劇毒環柄菇（Lepiota屬）。菌蓋淡粉紅色，在白色底上覆有呈同心環排列的紅褐色鱗片；菌褶離生、白色，菌柄纖細。主要在夏末至秋季發生。含有鵝膏毒素。",
+      "cap": "菌蓋直徑1.5–5 cm，初為凸鏡形，後平展，有時具低矮的突起。中央為連續的肉粉色至紅褐色圓盤。向邊緣處表皮裂成細小的綿毛狀鱗片，在白色底上排成同心環。",
+      "hymenium": "菌褶離生，密，白色至奶油色；褶緣有時帶粉紅色。",
+      "stipe": "菌柄長2–5 cm，粗0.3–0.8 cm，圓柱形，基部有時稍膨大。上部白色，下部淡粉紅色至紅褐色，具易消失的綿毛狀菌環區，其下有細小鱗片。",
+      "flesh": "菌肉白色，菌柄內帶粉紅色，有果香氣味，味道令人不快。",
+      "sporePrint": "孢子印白色。孢子橢圓形至圓柱形，光滑，約6–7.5 × 3–4.5 µm。",
+      "habitat": "腐生於落葉層和腐殖質上，單生或小群生於闊葉林和混交林、公園、庭園及受擾動的地面。在歐洲主要於8月至11月發生。",
+      "uses": "劇毒：含有鵝膏毒素，可造成嚴重的肝臟損傷。絕對不可食用。",
+      "confusion": "Lepiota brunneoincarnata與本種非常相似，同樣劇毒；通常較粗壯，鱗片為較深的酒褐色，菌柄上有褐色鱗片形成的環帶。Lepiota magnispora菌蓋黃褐色，菌柄被黃色綿毛而呈蓬亂狀。Echinoderma asperum大得多，菌蓋上有尖銳的褐色鱗片。Leucocoprinus leucothites較大且呈白色，菌蓋光滑，菌環牢固。小型粉紅色菌蓋也可能與Marasmius oreades混淆，後者菌褶堅韌而稀疏，在草地上形成蘑菇圈生長。",
+      "notes": "白色菌蓋上淡粉紅色至紅褐色的同心環狀鱗片及小型的體型是其特徵。小型環柄菇切勿採食。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh-hans": {
+      "description": "一种生长于森林、公园和庭园落叶层中的小型剧毒环柄菇（Lepiota属）。菌盖淡粉红色，在白色底上覆有呈同心环排列的红褐色鳞片；菌褶离生、白色，菌柄纤细。主要在夏末至秋季发生。含有鹅膏毒素。",
+      "cap": "菌盖直径1.5–5 cm，初为凸镜形，后平展，有时具低矮的突起。中央为连续的肉粉色至红褐色圆盘。向边缘处表皮裂成细小的绵毛状鳞片，在白色底上排成同心环。",
+      "hymenium": "菌褶离生，密，白色至奶油色；褶缘有时带粉红色。",
+      "stipe": "菌柄长2–5 cm，粗0.3–0.8 cm，圆柱形，基部有时稍膨大。上部白色，下部淡粉红色至红褐色，具易消失的绵毛状菌环区，其下有细小鳞片。",
+      "flesh": "菌肉白色，菌柄内带粉红色，有果香气味，味道令人不快。",
+      "sporePrint": "孢子印白色。孢子椭圆形至圆柱形，光滑，约6–7.5 × 3–4.5 µm。",
+      "habitat": "腐生于落叶层和腐殖质上，单生或小群生于阔叶林和混交林、公园、庭园及受扰动的地面。在欧洲主要于8月至11月发生。",
+      "uses": "剧毒：含有鹅膏毒素，可造成严重的肝脏损伤。绝对不可食用。",
+      "confusion": "Lepiota brunneoincarnata与本种非常相似，同样剧毒；通常较粗壮，鳞片为较深的酒褐色，菌柄上有褐色鳞片形成的环带。Lepiota magnispora菌盖黄褐色，菌柄被黄色绵毛而呈蓬乱状。Echinoderma asperum大得多，菌盖上有尖锐的褐色鳞片。Leucocoprinus leucothites较大且呈白色，菌盖光滑，菌环牢固。小型粉红色菌盖也可能与Marasmius oreades混淆，后者菌褶坚韧而稀疏，在草地上形成蘑菇圈生长。",
+      "notes": "白色菌盖上淡粉红色至红褐色的同心环状鳞片及小型的体型是其特征。小型环柄菇切勿采食。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Lepiota josserandii",
+      "author": "Bon & Boiffard",
+      "year": 1974,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 345,
+  "citation": "Fl. Agaric. Danic. 5(Taxon. Consp.): V (1940)"
+},
+{
+  "name": "Phellodon tomentosus",
+  "author": "(L.) Banker",
+  "family": "Bankeraceae",
+  "genus": "Phellodon",
+  "order": "Thelephorales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Thelephorales",
+    "Bankeraceae",
+    "Phellodon"
+  ],
+  "summary": [
+    "Thelephorales",
+    "Bankeraceae",
+    "Phellodon"
+  ],
+  "edibility": "inedible",
+  "hymenium": "teeth",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "white"
+  ],
+  "capFrom": 2.0,
+  "capTo": 6.0,
+  "stipeHeightFrom": 1.0,
+  "stipeHeightTo": 4.0,
+  "stipeThickFrom": 0.2,
+  "stipeThickTo": 0.8,
+  "fruitingFrom": 8,
+  "fruitingTo": 10,
+  "label": {
+    "cs": "lošáček číškovitý",
+    "de": "Becherförmiger Duftstacheling",
+    "en": "woolly tooth",
+    "et": "viltjas vöötnarmik",
+    "fi": "ryytiorakas",
+    "hu": "tölcséres szagosgereben",
+    "ja": "ジョウゴハリタケ",
+    "lt": "gauruotasis tampriadyglis",
+    "lv": "tūbainā baltzobe",
+    "nl": "dennestekelzwam",
+    "no": "beltesølvpigg",
+    "pl": "korkoząb kieliszkowaty",
+    "ru": "феллодон войлочный",
+    "sk": "korkovec čiaškovitý",
+    "sl": "blazinasti plutozob",
+    "sv": "trattaggsvamp",
+    "uk": "фелодон повстистий"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=414467",
+      "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=414467",
+      "https://api.gbif.org/v1/species/2522171",
+      "https://www.wikidata.org/wiki/Q10701446",
+      "https://www.inaturalist.org/taxa/179734",
+      "https://www.nahuby.sk/atlas-hub/Phellodon-tomentosus/korkovec-ciaskovity/losacek-ciskovity/ID202",
+      "https://www.myko.cz/myko-atlas/Phellodon-tomentosus/",
+      "https://pl.wikipedia.org/wiki/Korkoz%C4%85b_kieliszkowaty",
+      "https://en.wikipedia.org/wiki/Phellodon_tomentosus",
+      "https://api.gbif.org/v1/species/2522171/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Phellodon-tomentosus/",
+      "https://api.gbif.org/v1/species/2522171/vernacularNames",
+      "https://www.wikidata.org/wiki/Q10701446"
+    ],
+    "da": [],
+    "de": [
+      "https://api.gbif.org/v1/species/2522171/vernacularNames"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/Viltjas_v%C3%B6%C3%B6tnarmik",
+      "https://www.wikidata.org/wiki/Q10701446"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/2522171/vernacularNames",
+      "https://www.wikidata.org/wiki/Q10701446"
+    ],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/T%C3%B6lcs%C3%A9res_szagosgereben",
+      "https://api.gbif.org/v1/species/2522171/vernacularNames",
+      "https://www.wikidata.org/wiki/Q10701446"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/2522171/vernacularNames"
+    ],
+    "ko": [],
+    "lt": [
+      "https://api.gbif.org/v1/species/2522171/vernacularNames"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/2522171/vernacularNames"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/2522171/vernacularNames"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/2522171/vernacularNames",
+      "https://www.wikidata.org/wiki/Q10701446"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Korkoz%C4%85b_kieliszkowaty",
+      "https://api.gbif.org/v1/species/2522171/vernacularNames",
+      "https://www.wikidata.org/wiki/Q10701446"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://api.gbif.org/v1/species/2522171/vernacularNames"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Phellodon-tomentosus/korkovec-ciaskovity/losacek-ciskovity/ID202",
+      "https://api.gbif.org/v1/species/2522171/vernacularNames"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/2522171/vernacularNames"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Trattaggsvamp",
+      "https://api.gbif.org/v1/species/2522171/vernacularNames",
+      "https://www.wikidata.org/wiki/Q10701446"
+    ],
+    "tr": [],
+    "uk": [
+      "https://api.gbif.org/v1/species/2522171/vernacularNames"
+    ],
+    "zh": [],
+    "zh-hans": []
+  },
+  "added": "2026-12-12",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus_1.webp",
+      "author": "Iida Österman",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/556412574/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus_2.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/53463454/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus_3.webp",
+      "author": "Elena_Sherehora",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/223973766/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus_4.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/48067956/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus_5.webp",
+      "author": "Nadja Berglund",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/442861720/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Phellodon_tomentosus_adrian_supplied.jpeg (from Adrian's ~/Downloads/'Phellodon tomentosus .jpeg' on the Mac — note the space before .jpeg — 773,071 bytes), 1752×2336 RGB JPEG (3:4), SHA-256 ca85cc7c911c1579f35bfcbdfbd1b368cb474fee5e3a8fe38f9015bb41fe1007, copied byte-for-byte, not regenerated or edited. Standard centred 2:3 crop x 98–1654, y 1–2335; the cursive 'Gemini' mark (source x ≈ 1360–1460, y ≈ 2080–2120) and all figures lie inside. The crop is enlarged uniformly to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py (sha 5e6204c8) with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus_1.webp",
+      "author": "Iida Österman",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/556412574/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus_2.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53463454/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus_3.webp",
+      "author": "Elena_Sherehora",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/223973766/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus_4.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48067956/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Thelephorales/Bankeraceae/Phellodon_tomentosus/Phellodon_tomentosus_5.webp",
+      "author": "Nadja Berglund",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/442861720/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر شوكي صغير قاسٍ من غابات الصنوبريات، قبعاته رقيقة جلدية قمعية الشكل، تحمل مناطق بنية متحدة المركز وحافة بيضاء مائلة، وتحتها أشواك قصيرة بيضاء مائلة إلى رمادية، وساقه قصيرة بنية. كثيرًا ما تلتحم الأجسام الثمرية المتجاورة. ينمو من أواخر الصيف إلى الخريف وهو غير صالح للأكل.",
+      "cap": "يبلغ قطر القبعة ٢–٦ سم، رقيقة وجلدية، مسطحة بمركز منخفض إلى قمعي. سطحها مطفأ، لبادي ناعم، مجعد شعاعيًا نحو المركز، بمناطق متحدة المركز بلون بني مغري وبني رمادي وبني صدئي، وأغمقها في المركز. الحافة بيضاء مائلة إلى قشدية شاحبة. كثيرًا ما تلتحم القبعات المتجاورة في مجموعات غير منتظمة.",
+      "hymenium": "يحمل الوجه السفلي أشواكًا قصيرة متقاربة يصل طولها إلى ٣ مم، بيضاء مائلة أولًا ثم رمادية إلى رمادية مغرية، تنزل قليلًا على الساق.",
+      "stipe": "يبلغ طول الساق ١–٤ سم وسمكها ٠٫٢–٠٫٨ سم، أسطوانية، تضيق نحو القاعدة، بنية مغرية إلى بنية داكنة، بلا حلقة. كثيرًا ما تتصل السيقان المتجاورة بالغزل الفطري.",
+      "flesh": "اللحم رقيق، قاسٍ وفليني، منطّق، بني فاتح في القبعة وبني داكن في الساق. رائحته كالحلبة أو مكعبات المرق، خاصة عند الجفاف.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ شبه كروية، شوكية دقيقة، نحو ٣–٤ × ٢٫٥–٣٫٥ ميكرومتر.",
+      "habitat": "ينمو على الأرض في فرشة الإبر، خاصة تحت التنوب والصنوبر، وغالبًا بين شجيرات العنبية، منفردًا أو في مجموعات وصفوف. في أوروبا يثمر أساسًا من أغسطس إلى أكتوبر.",
+      "uses": "غير صالح للأكل: الأجسام الثمرية رقيقة وقاسية وفلينية.",
+      "confusion": "Sarcodon imbricatus أكبر بكثير ولحمي، وعلى قبعته حراشف خشنة بنية داكنة. أما Hydnellum ferrugineum فقبعته أسمك وبنية صدئية، تفرز قطرات حمراء في صغرها، وأشواكه بنية. وHydnellum peckii قبعته بيضاء مائلة إلى وردية بقطرات حمراء زاهية وطعم حارق. وHydnellum mirabile قبعته بنية أشعث مشعرة وساقه سميكة.",
+      "notes": "تميّزه عن أنواع جنسي Hydnellum وSarcodon، ذات طبعة الأبواغ البنية، طبعةُ أبواغه البيضاء، ومناطقه البنية المتحدة المركز ذات الحافة الفاتحة، والرائحة التوابلية للحم عند الجفاف، وقبعاته الرقيقة الفلينية.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Малка, жилава гъба с шипове от иглолистните гори, с тънки, кожести, фуниевидни шапки с концентрични кафяви зони и белезникав ръб, къси белезникави до сиви шипове отдолу и късо кафяво пънче. Съседните плодни тела често се сливат. Расте от края на лятото до есента и не е годна за ядене.",
+      "cap": "Шапката е 2–6 cm, тънка и кожеста, плоска, в средата вдлъбната до фуниевидна. Матова е, фино филцеста, към средата радиално набръчкана, с концентрични охрено-кафяви, сиво-кафяви и ръждиво-кафяви зони, най-тъмна в средата. Ръбът е белезникав до бледокремав. Съседните шапки често се сливат в неправилни групи.",
+      "hymenium": "Отдолу има къси, гъсти шипове, дълги до 3 mm, отначало белезникави, по-късно сиви до сиво-охрени, леко низбягващи по пънчето.",
+      "stipe": "Пънчето е 1–4 cm дълго и 0,2–0,8 cm дебело, цилиндрично, стеснено към основата, охрено-кафяво до тъмнокафяво, без пръстен. Съседните пънчета често са свързани с мицел.",
+      "flesh": "Месото е тънко, жилаво и корково, зонирано, светлокафеникаво в шапката и тъмнокафяво в пънчето. Мирише на сминдух или бульон, особено при изсъхване.",
+      "sporePrint": "Спорите на маса са бели. Спорите са почти кръгли, фино шиповидни, около 3–4 × 2,5–3,5 µm.",
+      "habitat": "Расте на земята в иглената постилка, особено под смърчове и борове, често сред боровинки, единично или на групи и редици. В Европа плододава главно от август до октомври.",
+      "uses": "Не е годна за ядене: плодните тела са тънки, жилави и коркови.",
+      "confusion": "Sarcodon imbricatus е много по-едър и месест, с груби тъмнокафяви люспи по шапката. Hydnellum ferrugineum има по-дебела, ръждиво-кафява шапка, която като млада отделя червени капки, и кафяви шипове. Hydnellum peckii има белезникава до розовееща шапка с яркочервени капки и парещ вкус. Hydnellum mirabile има рошава, космата кафява шапка и дебело пънче.",
+      "notes": "Белите спори, концентричните кафяви зони със светъл ръб, пикантният мирис на изсъхващото месо и тънките коркови шапки я отличават от видовете от родовете Hydnellum и Sarcodon, които имат кафяви спори.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Malá, houževnatá lošákovitá houba jehličnatých lesů s tenkými, kožovitými, nálevkovitými klobouky se soustřednými hnědými pásy a bělavým okrajem, s krátkými bělavými až šedými ostny na spodní straně a krátkým hnědým třeněm. Sousední plodnice často srůstají. Roste od pozdního léta do podzimu a je nejedlá.",
+      "cap": "Klobouk má 2–6 cm, je tenký a kožovitý, plochý, uprostřed vmáčklý až nálevkovitý. Je matný, jemně plstnatý, ke středu paprsčitě vrásčitý, se soustřednými pásy okrově hnědé, šedohnědé a rezavě hnědé barvy, nejtmavší uprostřed. Okraj je bělavý až světle krémový. Sousední klobouky často srůstají v nepravidelné skupiny.",
+      "hymenium": "Na spodní straně jsou krátké, husté ostny dlouhé až 3 mm, zprvu bělavé, později šedé až šedookrové, mírně sbíhající na třeň.",
+      "stipe": "Třeň je 1–4 cm dlouhý a 0,2–0,8 cm silný, válcovitý, k bázi zúžený, okrově hnědý až tmavě hnědý, bez prstenu. Sousední třeně často spojuje mycelium.",
+      "flesh": "Dužnina je tenká, tuhá a korkovitá, pásovaná, v klobouku světle hnědavá, v třeni tmavě hnědá. Voní po pískavici nebo polévkovém koření, zvláště při zasychání.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou téměř kulovité, jemně ostnité, asi 3–4 × 2,5–3,5 µm.",
+      "habitat": "Roste na zemi v jehličí, zejména pod smrky a borovicemi, často mezi borůvkami, jednotlivě nebo ve skupinách a řadách. V Evropě tvoří plodnice hlavně od srpna do října.",
+      "uses": "Není jedlá: plodnice jsou tenké, tuhé a korkovité.",
+      "confusion": "Sarcodon imbricatus je mnohem větší a masitý, s hrubými tmavě hnědými šupinami na klobouku. Hydnellum ferrugineum má silnější, rezavě hnědý klobouk, který v mládí vylučuje červené kapky, a hnědé ostny. Hydnellum peckii má bělavý až narůžovělý klobouk s jasně červenými kapkami a pálivou chutí. Hydnellum mirabile má huňatý, chlupatý hnědý klobouk a silný třeň.",
+      "notes": "Bílý výtrusný prach, soustředné hnědé pásy se světlým okrajem, kořenitá vůně usychající dužniny a tenké, korkovité klobouky ji odlišují od druhů rodů Hydnellum a Sarcodon, které mají hnědý výtrusný prach.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Phellodon-tomentosus/",
+        "https://api.gbif.org/v1/species/2522171/vernacularNames",
+        "https://www.wikidata.org/wiki/Q10701446"
+      ],
+      "label": "lošáček číškovitý"
+    },
+    "da": {
+      "description": "En lille, sej pigsvamp fra nåleskove med tynde, læderagtige, tragtformede hatte med koncentriske brune zoner og hvidlig rand, korte hvidlige til grå pigge på undersiden og en kort brun stok. Nabofrugtlegemer vokser ofte sammen. Den vokser fra sensommer til efterår og er uspiselig.",
+      "cap": "Hatten er 2–6 cm bred, tynd og læderagtig, flad med fordybet til tragtformet midte. Den er mat, fint filtet, mod midten radiært rynket, med koncentriske zoner i okkerbrunt, gråbrunt og rustbrunt, mørkest i midten. Randen er hvidlig til bleg cremefarvet. Nabohatte vokser ofte sammen i uregelmæssige grupper.",
+      "hymenium": "Undersiden har korte, tætte pigge op til 3 mm lange, først hvidlige, senere grå til gråokker, lidt nedløbende på stokken.",
+      "stipe": "Stokken er 1–4 cm lang og 0,2–0,8 cm tyk, cylindrisk, tilspidset mod basis, okkerbrun til mørkebrun, uden ring. Nabostokke er ofte forbundet af mycelium.",
+      "flesh": "Kødet er tyndt, sejt og korkagtigt, zoneret, lysebrunligt i hatten og mørkebrunt i stokken. Det dufter af bukkehorn eller suppeterning, især når det tørrer.",
+      "sporePrint": "Sporepulveret er hvidt. Sporerne er næsten runde, fint piggede, ca. 3–4 × 2,5–3,5 µm.",
+      "habitat": "Den vokser på jorden i nåleførne, især under gran og fyr, ofte mellem blåbær, enkeltvis eller i grupper og rækker. I Europa sætter den frugtlegemer mest fra august til oktober.",
+      "uses": "Ikke spiselig: frugtlegemerne er tynde, seje og korkagtige.",
+      "confusion": "Sarcodon imbricatus er meget større og kødfuld, med grove mørkebrune skæl på hatten. Hydnellum ferrugineum har en tykkere, rustbrun hat, der som ung udskiller røde dråber, og brune pigge. Hydnellum peckii har en hvidlig til lyserød hat med klart røde dråber og brændende smag. Hydnellum mirabile har en laset, håret brun hat og en tyk stok.",
+      "notes": "Det hvide sporepulver, de koncentriske brune zoner med lys rand, den krydrede duft af tørrende kød og de tynde, korkagtige hatte adskiller den fra arter af Hydnellum og Sarcodon, som har brunt sporepulver.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "de": {
+      "description": "Ein kleiner, zäher Stachelpilz der Nadelwälder mit dünnen, ledrigen, trichterförmigen Hüten mit konzentrischen braunen Zonen und weißlichem Rand, kurzen weißlichen bis grauen Stacheln auf der Unterseite und kurzem braunem Stiel. Benachbarte Fruchtkörper verwachsen oft miteinander. Er erscheint vom Spätsommer bis in den Herbst und ist ungenießbar.",
+      "cap": "Der Hut misst 2–6 cm, ist dünn und ledrig, flach, in der Mitte vertieft bis trichterförmig. Er ist matt, fein filzig, zur Mitte hin radial runzelig, mit konzentrischen ockerbraunen, graubraunen und rostbraunen Zonen, in der Mitte am dunkelsten. Der Rand ist weißlich bis blass cremefarben. Benachbarte Hüte verwachsen oft zu unregelmäßigen Gruppen.",
+      "hymenium": "Die Unterseite trägt kurze, dichte Stacheln bis 3 mm Länge, jung weißlich, später grau bis grauocker, etwas am Stiel herablaufend.",
+      "stipe": "Der Stiel ist 1–4 cm lang und 0,2–0,8 cm dick, zylindrisch, zur Basis verjüngt, ockerbraun bis dunkelbraun, ohne Ring. Benachbarte Stiele sind oft durch Myzel verbunden.",
+      "flesh": "Das Fleisch ist dünn, zäh und korkig, gezont, im Hut hell bräunlich, im Stiel dunkelbraun. Es riecht nach Bockshornklee oder Suppenwürze, besonders beim Trocknen.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind fast rund, fein stachelig, etwa 3–4 × 2,5–3,5 µm.",
+      "habitat": "Er wächst am Boden in der Nadelstreu, besonders unter Fichten und Kiefern, oft zwischen Heidelbeeren, einzeln oder in Gruppen und Reihen. In Europa fruktifiziert er vor allem von August bis Oktober.",
+      "uses": "Nicht essbar: Die Fruchtkörper sind dünn, zäh und korkig.",
+      "confusion": "Sarcodon imbricatus ist viel größer und fleischig, mit groben dunkelbraunen Schuppen auf dem Hut. Hydnellum ferrugineum hat einen dickeren, rostbraunen Hut, der jung rote Tropfen absondert, und braune Stacheln. Hydnellum peckii hat einen weißlichen bis rosa Hut mit leuchtend roten Tropfen und brennend scharfem Geschmack. Hydnellum mirabile hat einen zottigen, haarigen braunen Hut und einen dicken Stiel.",
+      "notes": "Das weiße Sporenpulver, die konzentrischen braunen Zonen mit hellem Rand, der würzige Geruch des trocknenden Fleisches und die dünnen, korkigen Hüte unterscheiden ihn von den Arten der Gattungen Hydnellum und Sarcodon, die braunes Sporenpulver haben.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2522171/vernacularNames"
+      ],
+      "label": "Becherförmiger Duftstacheling"
+    },
+    "en": {
+      "description": "A small, tough tooth fungus of conifer woods, with thin, leathery, funnel-shaped caps marked with concentric brown zones and a whitish margin, short whitish to grey spines underneath and a short brown stem. Neighbouring fruitbodies often fuse together. It fruits from late summer to autumn and is inedible.",
+      "cap": "The cap is 2–6 cm across, thin and leathery, flat with a depressed to funnel-shaped centre. It is matte and finely felted, radially wrinkled towards the middle, with concentric zones of ochre-brown, grey-brown and rusty brown, darkest at the centre. The margin is whitish to pale cream. Neighbouring caps often fuse into irregular groups.",
+      "hymenium": "The underside bears short, crowded spines up to 3 mm long, whitish when young and later grey to grey-ochre, running slightly down the stem.",
+      "stipe": "The stem is 1–4 cm long and 0.2–0.8 cm thick, cylindrical, narrowing towards the base, ochre-brown to dark brown, without a ring. Neighbouring stems are often joined by mycelium.",
+      "flesh": "The flesh is thin, tough and corky, zoned, light brownish in the cap and dark brown in the stem. It smells of fenugreek or stock cubes, especially when drying.",
+      "sporePrint": "The spore print is white. The spores are almost round, finely spiny, about 3–4 × 2.5–3.5 µm.",
+      "habitat": "It grows on the ground in conifer needle litter, especially under spruce and pine, often among bilberry, singly or in groups and rows. In Europe it fruits mainly from August to October.",
+      "uses": "It is not edible: the fruitbodies are thin, tough and corky.",
+      "confusion": "Sarcodon imbricatus is much larger and fleshy, with coarse dark brown scales on the cap. Hydnellum ferrugineum has a thicker, rusty brown cap that exudes red droplets when young, and brown spines. Hydnellum peckii has a whitish to pinkish cap with bright red droplets and a burning taste. Hydnellum mirabile has a shaggy, hairy brown cap and a thick stem.",
+      "notes": "The white spore print, the concentric brown zones with a pale margin, the spicy smell of the dried flesh and the thin, corky caps separate it from Hydnellum and Sarcodon species, which have brown spore prints.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=414467",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=414467",
+        "https://api.gbif.org/v1/species/2522171",
+        "https://www.wikidata.org/wiki/Q10701446",
+        "https://www.inaturalist.org/taxa/179734",
+        "https://www.nahuby.sk/atlas-hub/Phellodon-tomentosus/korkovec-ciaskovity/losacek-ciskovity/ID202",
+        "https://www.myko.cz/myko-atlas/Phellodon-tomentosus/",
+        "https://pl.wikipedia.org/wiki/Korkoz%C4%85b_kieliszkowaty",
+        "https://en.wikipedia.org/wiki/Phellodon_tomentosus",
+        "https://api.gbif.org/v1/species/2522171/vernacularNames"
+      ],
+      "label": "woolly tooth"
+    },
+    "es": {
+      "description": "Un pequeño hongo de púas, coriáceo, de los bosques de coníferas, con sombreros finos, correosos y en forma de embudo, marcados con zonas pardas concéntricas y margen blanquecino, púas cortas blanquecinas a grises por debajo y un pie corto y pardo. Los cuerpos fructíferos vecinos a menudo se sueldan. Fructifica de finales del verano al otoño y no es comestible.",
+      "cap": "El sombrero mide 2–6 cm, es fino y correoso, plano con el centro deprimido o en embudo. Es mate, finamente afieltrado, arrugado radialmente hacia el centro, con zonas concéntricas pardo ocre, pardo grisáceas y pardo herrumbre, más oscuro en el centro. El margen es blanquecino a crema pálido. Los sombreros vecinos a menudo se sueldan en grupos irregulares.",
+      "hymenium": "La cara inferior lleva púas cortas y apretadas de hasta 3 mm, primero blanquecinas y luego grises a gris ocre, algo decurrentes por el pie.",
+      "stipe": "El pie mide 1–4 cm de largo y 0,2–0,8 cm de grosor, es cilíndrico, se estrecha hacia la base y es pardo ocre a pardo oscuro, sin anillo. Los pies vecinos suelen estar unidos por micelio.",
+      "flesh": "La carne es fina, correosa y acorchada, zonada, pardusca clara en el sombrero y parda oscura en el pie. Huele a fenogreco o a caldo, sobre todo al secarse.",
+      "sporePrint": "La esporada es blanca. Las esporas son casi redondas, finamente espinosas, de unos 3–4 × 2,5–3,5 µm.",
+      "habitat": "Crece en el suelo, en la pinocha, sobre todo bajo píceas y pinos, a menudo entre arándanos, aislado o en grupos e hileras. En Europa fructifica sobre todo de agosto a octubre.",
+      "uses": "No es comestible: los cuerpos fructíferos son finos, correosos y acorchados.",
+      "confusion": "Sarcodon imbricatus es mucho mayor y carnoso, con gruesas escamas pardo oscuras en el sombrero. Hydnellum ferrugineum tiene un sombrero más grueso, pardo herrumbre, que exuda gotas rojas de joven, y púas pardas. Hydnellum peckii tiene un sombrero blanquecino a rosado con gotas rojo vivo y sabor ardiente. Hydnellum mirabile tiene un sombrero pardo, hirsuto y peludo, y un pie grueso.",
+      "notes": "La esporada blanca, las zonas pardas concéntricas con margen claro, el olor especiado de la carne al secarse y los sombreros finos y acorchados lo distinguen de las especies de Hydnellum y Sarcodon, que tienen esporada parda.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Väike, sitke okasseen okasmetsadest, õhukeste, nahkjate, lehtrikujuliste kübaratega, millel on kontsentrilised pruunid vööndid ja valkjas serv, alaküljel lühikesed valkjad kuni hallid ogad ja lühike pruun jalg. Naabruses olevad viljakehad kasvavad sageli kokku. Kasvab hilissuvest sügiseni ega ole söödav.",
+      "cap": "Kübar on 2–6 cm lai, õhuke ja nahkjas, lame, keskelt lohkus kuni lehtrikujuline. See on matt, peenelt viltjas, keskosa suunas radiaalselt kortsus, ookerpruunide, hallikaspruunide ja roostepruunide kontsentriliste vöönditega, keskel kõige tumedam. Serv on valkjas kuni kahvatukreemjas. Naaberkübarad kasvavad sageli ebakorrapärasteks rühmadeks kokku.",
+      "hymenium": "Alaküljel on lühikesed, tihedad, kuni 3 mm pikkused ogad, algul valkjad, hiljem hallid kuni hallikasookrid, veidi jalale laskuvad.",
+      "stipe": "Jalg on 1–4 cm pikk ja 0,2–0,8 cm jäme, silindriline, aluse suunas ahenev, ookerpruun kuni tumepruun, rõngata. Naaberjalad on sageli seeneniidistikuga ühendatud.",
+      "flesh": "Viljaliha on õhuke, sitke ja korgitaoline, vööndiline, kübaras helepruunikas, jalas tumepruun. See lõhnab lambaläätse või puljongi järele, eriti kuivades.",
+      "sporePrint": "Eospulber on valge. Eosed on peaaegu ümarad, peenelt ogalised, umbes 3–4 × 2,5–3,5 µm.",
+      "habitat": "Kasvab maapinnal okkavarises, eriti kuuskede ja mändide all, sageli mustikate vahel, üksikult või rühmade ja ridadena. Euroopas moodustab viljakehi peamiselt augustist oktoobrini.",
+      "uses": "Ei ole söödav: viljakehad on õhukesed, sitked ja korgitaolised.",
+      "confusion": "Sarcodon imbricatus on palju suurem ja lihakas, kübaral jämedad tumepruunid soomused. Hydnellum ferrugineum kübar on paksem ja roostepruun, noorena eritab punaseid piisku, ogad on pruunid. Hydnellum peckii kübar on valkjas kuni roosakas, erepunaste piiskadega ja kõrvetava maitsega. Hydnellum mirabile kübar on narmendav, karvane ja pruun, jalg jäme.",
+      "notes": "Valge eospulber, heleda servaga kontsentrilised pruunid vööndid, kuivava viljaliha vürtsikas lõhn ning õhukesed, korgitaolised kübarad eristavad seda perekondade Hydnellum ja Sarcodon liikidest, mille eospulber on pruun.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Viltjas_v%C3%B6%C3%B6tnarmik",
+        "https://www.wikidata.org/wiki/Q10701446"
+      ],
+      "label": "viltjas vöötnarmik"
+    },
+    "fa": {
+      "description": "قارچ خاردار کوچک و سفتی از جنگل‌های سوزنی‌برگ، با کلاهک‌های نازک، چرمی و قیفی‌شکل که نوارهای قهوه‌ای هم‌مرکز و لبه‌ای سفیدفام دارند، خارهای کوتاه سفیدفام تا خاکستری در زیر و پایه‌ای کوتاه و قهوه‌ای. اندام‌های بارده مجاور اغلب به هم جوش می‌خورند. از اواخر تابستان تا پاییز می‌روید و خوراکی نیست.",
+      "cap": "کلاهک ۲–۶ سانتی‌متر، نازک و چرمی، تخت با مرکز فرورفته تا قیفی‌شکل است. سطح آن مات، نمدی ظریف و به سمت مرکز به‌طور شعاعی چین‌دار است و نوارهای هم‌مرکز قهوه‌ای اُخرایی، قهوه‌ای خاکستری و قهوه‌ای زنگاری دارد که مرکز آن تیره‌ترین بخش است. لبه سفیدفام تا کرم کم‌رنگ است. کلاهک‌های مجاور اغلب در گروه‌های نامنظم به هم جوش می‌خورند.",
+      "hymenium": "سطح زیرین خارهای کوتاه و فشرده‌ای تا طول ۳ میلی‌متر دارد که ابتدا سفیدفام و بعد خاکستری تا خاکستری اُخرایی‌اند و کمی روی پایه پایین می‌روند.",
+      "stipe": "پایه ۱–۴ سانتی‌متر طول و ۰٫۲–۰٫۸ سانتی‌متر ضخامت دارد، استوانه‌ای، به سمت قاعده باریک‌شونده، قهوه‌ای اُخرایی تا قهوه‌ای تیره و بدون حلقه است. پایه‌های مجاور اغلب با میسلیوم به هم متصل‌اند.",
+      "flesh": "گوشت نازک، سفت و چوب‌پنبه‌ای و نواردار است، در کلاهک قهوه‌ای روشن و در پایه قهوه‌ای تیره. بوی شنبلیله یا عصاره‌ی آبگوشت می‌دهد، به‌ویژه هنگام خشک شدن.",
+      "sporePrint": "رنگ هاگ سفید است. هاگ‌ها تقریباً کروی، با خارهای ریز و حدود ۳–۴ × ۲٫۵–۳٫۵ میکرومتر هستند.",
+      "habitat": "روی زمین در لایه‌ی برگ‌های سوزنی، به‌ویژه زیر نوئل‌ها و کاج‌ها و اغلب میان بوته‌های قره‌قاط، به‌صورت تکی یا گروهی و ردیفی می‌روید. در اروپا عمدتاً از اوت تا اکتبر بار می‌دهد.",
+      "uses": "خوراکی نیست: اندام‌های بارده نازک، سفت و چوب‌پنبه‌ای‌اند.",
+      "confusion": "Sarcodon imbricatus بسیار بزرگ‌تر و گوشتی است و روی کلاهک فلس‌های درشت قهوه‌ای تیره دارد. Hydnellum ferrugineum کلاهکی ضخیم‌تر و قهوه‌ای زنگاری دارد که در جوانی قطره‌های قرمز ترشح می‌کند و خارهایش قهوه‌ای است. Hydnellum peckii کلاهکی سفیدفام تا صورتی با قطره‌های قرمز روشن و مزه‌ای سوزاننده دارد. Hydnellum mirabile کلاهکی قهوه‌ای، ژولیده و پرمو و پایه‌ای ضخیم دارد.",
+      "notes": "رنگ هاگ سفید، نوارهای قهوه‌ای هم‌مرکز با لبه‌ی روشن، بوی ادویه‌ای گوشت در حال خشک شدن و کلاهک‌های نازک چوب‌پنبه‌ای آن را از گونه‌های سرده‌های Hydnellum و Sarcodon که رنگ هاگ قهوه‌ای دارند جدا می‌کند.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Pieni, sitkeä orakas havumetsistä. Sen ohuet, nahkeat, suppilomaiset lakit ovat samankeskisesti ruskeavyöhykkeisiä ja vaaleareunaisia, alapinnalla on lyhyitä vaaleita tai harmaita piikkejä ja jalka on lyhyt ja ruskea. Vierekkäiset itiöemät kasvavat usein yhteen. Se kasvaa loppukesästä syksyyn eikä ole syötävä.",
+      "cap": "Lakki on 2–6 cm leveä, ohut ja nahkea, tasainen ja keskeltä painunut tai suppilomainen. Pinta on himmeä, hienohuopainen, keskustaa kohti säteittäin ryppyinen, ja siinä on samankeskisiä okranruskeita, harmaanruskeita ja ruosteenruskeita vyöhykkeitä, tummimpana keskellä. Reuna on vaalea tai vaalean kermanvärinen. Vierekkäiset lakit kasvavat usein yhteen epäsäännöllisiksi ryhmiksi.",
+      "hymenium": "Alapinnalla on lyhyitä, tiheitä, enintään 3 mm pitkiä piikkejä, aluksi vaaleita, myöhemmin harmaita tai harmaanokraisia, hieman jalalle laskeutuvia.",
+      "stipe": "Jalka on 1–4 cm pitkä ja 0,2–0,8 cm paksu, lieriömäinen, tyveä kohti kapeneva, okranruskea tai tummanruskea, rengasta ei ole. Vierekkäiset jalat yhdistyvät usein rihmastolla.",
+      "flesh": "Malto on ohutta, sitkeää ja korkkimaista, vyöhykkeistä, lakissa vaalean ruskehtavaa ja jalassa tummanruskeaa. Se tuoksuu sarviapilalta tai liemikuutiolta, etenkin kuivuessaan.",
+      "sporePrint": "Itiöjauhe on valkoinen. Itiöt ovat lähes pyöreitä, hienopiikkisiä, noin 3–4 × 2,5–3,5 µm.",
+      "habitat": "Se kasvaa maassa havukarikkeessa, erityisesti kuusten ja mäntyjen alla, usein mustikan seassa, yksittäin tai ryhminä ja riveinä. Euroopassa se tekee itiöemiä pääasiassa elokuusta lokakuuhun.",
+      "uses": "Ei syötävä: itiöemät ovat ohuita, sitkeitä ja korkkimaisia.",
+      "confusion": "Sarcodon imbricatus on paljon kookkaampi ja lihaisa, ja sen lakissa on karkeita tummanruskeita suomuja. Hydnellum ferrugineum -lajilla on paksumpi, ruosteenruskea lakki, joka nuorena erittää punaisia pisaroita, ja ruskeat piikit. Hydnellum peckii -lajilla on vaalea tai vaaleanpunainen lakki, kirkkaanpunaisia pisaroita ja polttava maku. Hydnellum mirabile -lajilla on takkuinen, karvainen ruskea lakki ja paksu jalka.",
+      "notes": "Valkoinen itiöjauhe, vaaleareunaiset samankeskiset ruskeat vyöhykkeet, kuivuvan malton mausteinen tuoksu ja ohuet, korkkimaiset lakit erottavat sen Hydnellum- ja Sarcodon-suvun lajeista, joiden itiöjauhe on ruskea.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2522171/vernacularNames",
+        "https://www.wikidata.org/wiki/Q10701446"
+      ],
+      "label": "ryytiorakas"
+    },
+    "fr": {
+      "description": "Un petit hydne coriace des forêts de conifères, aux chapeaux minces, coriaces et en entonnoir, marqués de zones brunes concentriques et d’une marge blanchâtre, aux aiguillons courts blanchâtres à gris en dessous et au pied court et brun. Les carpophores voisins se soudent souvent. Il pousse de la fin de l’été à l’automne et n’est pas comestible.",
+      "cap": "Le chapeau mesure 2–6 cm, mince et coriace, plat à centre déprimé ou en entonnoir. Il est mat, finement feutré, ridé radialement vers le centre, avec des zones concentriques brun ocre, brun gris et brun rouille, plus sombre au centre. La marge est blanchâtre à crème pâle. Les chapeaux voisins se soudent souvent en groupes irréguliers.",
+      "hymenium": "Le dessous porte des aiguillons courts et serrés, jusqu’à 3 mm, d’abord blanchâtres puis gris à gris ocre, un peu décurrents sur le pied.",
+      "stipe": "Le pied mesure 1–4 cm de long et 0,2–0,8 cm d’épaisseur ; il est cylindrique, aminci vers la base, brun ocre à brun foncé, sans anneau. Les pieds voisins sont souvent reliés par du mycélium.",
+      "flesh": "La chair est mince, coriace et subéreuse, zonée, brunâtre clair dans le chapeau et brun foncé dans le pied. Elle sent le fenugrec ou le bouillon, surtout en séchant.",
+      "sporePrint": "La sporée est blanche. Les spores sont presque rondes, finement épineuses, d’environ 3–4 × 2,5–3,5 µm.",
+      "habitat": "Il pousse au sol dans la litière d’aiguilles, surtout sous épicéas et pins, souvent parmi les myrtilles, isolé ou en groupes et en lignes. En Europe, il fructifie surtout d’août à octobre.",
+      "uses": "Non comestible : les carpophores sont minces, coriaces et subéreux.",
+      "confusion": "Sarcodon imbricatus est bien plus grand et charnu, avec de grosses écailles brun foncé sur le chapeau. Hydnellum ferrugineum a un chapeau plus épais, brun rouille, qui exsude des gouttes rouges quand il est jeune, et des aiguillons bruns. Hydnellum peckii a un chapeau blanchâtre à rosé avec des gouttes rouge vif et une saveur brûlante. Hydnellum mirabile a un chapeau brun hirsute et poilu et un pied épais.",
+      "notes": "La sporée blanche, les zones brunes concentriques à marge claire, l’odeur épicée de la chair qui sèche et les chapeaux minces et subéreux le distinguent des espèces des genres Hydnellum et Sarcodon, à sporée brune.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "he": {
+      "description": "פטריית קוצים קטנה וקשיחה של יערות מחטניים, בעלת כיפות דקות, עוריות ומשפכיות, המסומנות באזורים חומים קונצנטריים ובשוליים לבנבנים, קוצים קצרים לבנבנים עד אפורים בצד התחתון ורגל קצרה וחומה. גופי פרי סמוכים מתאחים לעיתים קרובות. היא גדלה מסוף הקיץ ועד הסתיו ואינה ראויה למאכל.",
+      "cap": "הכיפה בקוטר 2–6 ס\"מ, דקה ועורית, שטוחה עם מרכז שקוע עד משפכי. היא עמומה, לבידית דקה, מקומטת רדיאלית לכיוון המרכז, עם אזורים קונצנטריים בצבעי חום־אוקר, חום־אפור וחום־חלודה, הכהה ביותר במרכז. השוליים לבנבנים עד שמנת חיוורת. כיפות סמוכות מתאחות לעיתים קרובות לקבוצות לא סדירות.",
+      "hymenium": "בצד התחתון קוצים קצרים וצפופים באורך עד 3 מ\"מ, לבנבנים בתחילה ובהמשך אפורים עד אפור־אוקר, יורדים מעט על הרגל.",
+      "stipe": "הרגל באורך 1–4 ס\"מ ובעובי 0.2–0.8 ס\"מ, גלילית, מצרה לכיוון הבסיס, חומה־אוקר עד חומה כהה, ללא טבעת. רגליים סמוכות מחוברות לעיתים קרובות בתפטיר.",
+      "flesh": "הבשר דק, קשיח ושעמי, מאוזר, חום בהיר בכיפה וחום כהה ברגל. יש לו ריח של חילבה או של אבקת מרק, במיוחד בעת התייבשות.",
+      "sporePrint": "אבקת הנבגים לבנה. הנבגים כמעט עגולים, קוצניים בעדינות, כ־3–4 × 2.5–3.5 מיקרומטר.",
+      "habitat": "גדלה על הקרקע בשכבת המחטים, במיוחד תחת אשוחיות ואורנים, לעיתים קרובות בין שיחי אוכמניות, בודדת או בקבוצות ובשורות. באירופה היא מניבה בעיקר מאוגוסט עד אוקטובר.",
+      "uses": "אינה ראויה למאכל: גופי הפרי דקים, קשיחים ושעמיים.",
+      "confusion": "Sarcodon imbricatus גדולה בהרבה ובשרנית, עם קשקשים גסים בצבע חום כהה על הכיפה. ל־Hydnellum ferrugineum כיפה עבה יותר, חומה־חלודה, המפרישה טיפות אדומות בצעירותה, וקוצים חומים. ל־Hydnellum peckii כיפה לבנבנה עד ורדרדה עם טיפות אדומות בוהקות וטעם צורב. ל־Hydnellum mirabile כיפה חומה, פרועה ושעירה, ורגל עבה.",
+      "notes": "אבקת הנבגים הלבנה, האזורים החומים הקונצנטריים עם שוליים בהירים, הריח התבליני של הבשר המתייבש והכיפות הדקות והשעמיות מבדילים אותה ממיני הסוגים Hydnellum ו־Sarcodon, שאבקת הנבגים שלהם חומה.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "शंकुधारी वनों का एक छोटा, सख़्त काँटेदार कवक, जिसकी पतली, चमड़े जैसी, कीपनुमा टोपियों पर संकेंद्रित भूरे पट्टे और सफ़ेद-सा किनारा होता है, नीचे छोटे सफ़ेद-से से धूसर काँटे और छोटा भूरा डंठल होता है। पास-पास के फलन-काय अक्सर आपस में जुड़ जाते हैं। यह गर्मियों के अंत से शरद ऋतु तक उगता है और खाने योग्य नहीं है।",
+      "cap": "टोपी 2–6 सेमी चौड़ी, पतली और चमड़े जैसी, चपटी, बीच में धँसी हुई से कीपनुमा होती है। सतह मैट, बारीक नमदे जैसी, बीच की ओर अरीय रूप से झुर्रीदार होती है, जिस पर गेरुआ-भूरे, धूसर-भूरे और ज़ंग-भूरे संकेंद्रित पट्टे होते हैं; बीच सबसे गहरा होता है। किनारा सफ़ेद-सा से हल्का क्रीम होता है। पास की टोपियाँ अक्सर अनियमित समूहों में जुड़ जाती हैं।",
+      "hymenium": "निचली सतह पर 3 मिमी तक लंबे, छोटे और घने काँटे होते हैं, पहले सफ़ेद-से, बाद में धूसर से धूसर-गेरुआ, जो डंठल पर थोड़ा नीचे उतरते हैं।",
+      "stipe": "डंठल 1–4 सेमी लंबा और 0.2–0.8 सेमी मोटा, बेलनाकार, आधार की ओर पतला, गेरुआ-भूरा से गहरा भूरा और बिना छल्ले का होता है। पास के डंठल अक्सर कवकजाल से जुड़े रहते हैं।",
+      "flesh": "गूदा पतला, सख़्त और कॉर्क जैसा, पट्टेदार, टोपी में हल्का भूरा और डंठल में गहरा भूरा होता है। इसमें मेथी या सूप-क्यूब जैसी गंध आती है, विशेषकर सूखते समय।",
+      "sporePrint": "बीजाणु छाप सफ़ेद होती है। बीजाणु लगभग गोल, बारीक काँटेदार, लगभग 3–4 × 2.5–3.5 µm होते हैं।",
+      "habitat": "यह ज़मीन पर सुइयों की परत में उगता है, विशेषकर स्प्रूस और चीड़ के नीचे, अक्सर बिलबेरी के बीच, अकेले या समूहों और कतारों में। यूरोप में यह मुख्यतः अगस्त से अक्टूबर तक फलता है।",
+      "uses": "खाने योग्य नहीं: फलन-काय पतले, सख़्त और कॉर्क जैसे होते हैं।",
+      "confusion": "Sarcodon imbricatus कहीं बड़ा और मांसल होता है, जिसकी टोपी पर मोटे गहरे भूरे शल्क होते हैं। Hydnellum ferrugineum की टोपी मोटी, ज़ंग-भूरी होती है जो युवा अवस्था में लाल बूँदें छोड़ती है, और इसके काँटे भूरे होते हैं। Hydnellum peckii की टोपी सफ़ेद-सी से गुलाबी होती है, जिस पर चमकीली लाल बूँदें होती हैं और स्वाद तीखा-जलनभरा होता है। Hydnellum mirabile की टोपी झबरी, रोएँदार भूरी और डंठल मोटा होता है।",
+      "notes": "सफ़ेद बीजाणु छाप, हल्के किनारे वाले संकेंद्रित भूरे पट्टे, सूखते गूदे की मसालेदार गंध और पतली कॉर्क जैसी टोपियाँ इसे Hydnellum और Sarcodon वंशों की प्रजातियों से अलग करती हैं, जिनकी बीजाणु छाप भूरी होती है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Mala, žilava gljiva s bodljama iz crnogoričnih šuma, s tankim, kožastim, ljevkastim klobucima s koncentričnim smeđim zonama i bjelkastim rubom, kratkim bjelkastim do sivim bodljama s donje strane i kratkim smeđim stručkom. Susjedna plodna tijela često srastaju. Raste od kasnog ljeta do jeseni i nije jestiva.",
+      "cap": "Klobuk je širok 2–6 cm, tanak i kožast, ravan, u sredini udubljen do ljevkast. Mat je, sitno pustenast, prema sredini zrakasto naboran, s koncentričnim zonama okerastosmeđe, sivosmeđe i hrđavosmeđe boje, najtamniji u sredini. Rub je bjelkast do svijetlo krem. Susjedni klobuci često srastaju u nepravilne skupine.",
+      "hymenium": "S donje strane nalaze se kratke, guste bodlje duge do 3 mm, isprva bjelkaste, kasnije sive do sivookeraste, malo silazne niz stručak.",
+      "stipe": "Stručak je dug 1–4 cm i debeo 0,2–0,8 cm, valjkast, prema dnu sužen, okerastosmeđ do tamnosmeđ, bez prstena. Susjedne stručke često povezuje micelij.",
+      "flesh": "Meso je tanko, žilavo i plutasto, zonirano, u klobuku svijetlo smećkasto, u stručku tamnosmeđe. Miriše na piskavicu ili začin za juhu, osobito pri sušenju.",
+      "sporePrint": "Otisak spora je bijel. Spore su gotovo okrugle, sitno bodljikave, oko 3–4 × 2,5–3,5 µm.",
+      "habitat": "Raste na tlu u iglicama, osobito pod smrekama i borovima, često među borovnicama, pojedinačno ili u skupinama i nizovima. U Europi plodna tijela razvija uglavnom od kolovoza do listopada.",
+      "uses": "Nije jestiva: plodna tijela su tanka, žilava i plutasta.",
+      "confusion": "Sarcodon imbricatus mnogo je veći i mesnat, s grubim tamnosmeđim ljuskama na klobuku. Hydnellum ferrugineum ima deblji, hrđavosmeđ klobuk koji u mladosti izlučuje crvene kapljice, i smeđe bodlje. Hydnellum peckii ima bjelkast do ružičast klobuk sa žarko crvenim kapljicama i ljutim okusom. Hydnellum mirabile ima čupav, dlakav smeđi klobuk i debeo stručak.",
+      "notes": "Bijeli otisak spora, koncentrične smeđe zone sa svijetlim rubom, začinski miris mesa pri sušenju i tanki, plutasti klobuci razlikuju je od vrsta iz rodova Hydnellum i Sarcodon, koje imaju smeđi otisak spora.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Kis termetű, szívós, tüskés termőrétegű gomba fenyvesekből. Vékony, bőrszerű, tölcséres kalapjain koncentrikus barna zónák és fehéres szegély látható, alul rövid, fehéres vagy szürke tüskék vannak, tönkje rövid és barna. A szomszédos termőtestek gyakran összenőnek. Nyár végétől őszig terem, nem ehető.",
+      "cap": "A kalap 2–6 cm széles, vékony és bőrszerű, lapos, közepe bemélyedő vagy tölcséres. Felszíne matt, finoman nemezes, a közép felé sugarasan ráncos, okkerbarna, szürkésbarna és rozsdabarna koncentrikus zónákkal, közepe a legsötétebb. Széle fehéres vagy halvány krémszínű. A szomszédos kalapok gyakran szabálytalan csoportokká nőnek össze.",
+      "hymenium": "Alsó oldalán rövid, sűrű, legfeljebb 3 mm-es tüskék vannak, eleinte fehéresek, később szürkék vagy szürkésokkeresek, kissé lefutnak a tönkre.",
+      "stipe": "A tönk 1–4 cm hosszú és 0,2–0,8 cm vastag, hengeres, a tő felé elvékonyodó, okkerbarna vagy sötétbarna, gallér nélküli. A szomszédos tönköket gyakran micélium köti össze.",
+      "flesh": "A hús vékony, szívós és parafaszerű, zónázott, a kalapban világos barnás, a tönkben sötétbarna. Görögszéna vagy leveskocka illatú, különösen száradáskor.",
+      "sporePrint": "A spórapor fehér. A spórák csaknem gömbölyűek, finoman tüskések, kb. 3–4 × 2,5–3,5 µm-esek.",
+      "habitat": "A talajon nő a tűavarban, főleg lucfenyő és erdeifenyő alatt, gyakran fekete áfonya között, egyesével vagy csoportosan és sorokban. Európában főleg augusztustól októberig terem.",
+      "uses": "Nem ehető: termőtestei vékonyak, szívósak és parafaszerűek.",
+      "confusion": "A Sarcodon imbricatus sokkal nagyobb és húsos, kalapján durva sötétbarna pikkelyekkel. A Hydnellum ferrugineum kalapja vastagabb, rozsdabarna, fiatalon vörös cseppeket választ ki, tüskéi barnák. A Hydnellum peckii kalapja fehéres vagy rózsaszínes, élénkvörös cseppekkel, íze csípős. A Hydnellum mirabile kalapja bozontos, szőrös, barna, tönkje vastag.",
+      "notes": "A fehér spórapor, a világos szegélyű koncentrikus barna zónák, a száradó hús fűszeres illata és a vékony, parafaszerű kalapok különítik el a Hydnellum és Sarcodon nemzetség fajaitól, amelyek spórapora barna.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/T%C3%B6lcs%C3%A9res_szagosgereben",
+        "https://api.gbif.org/v1/species/2522171/vernacularNames",
+        "https://www.wikidata.org/wiki/Q10701446"
+      ],
+      "label": "tölcséres szagosgereben"
+    },
+    "id": {
+      "description": "Jamur berduri kecil dan alot dari hutan konifer, dengan tudung tipis, seperti kulit, dan berbentuk corong yang bergaris zona cokelat konsentris serta bertepi keputihan, duri pendek keputihan hingga abu-abu di bagian bawah, dan tangkai pendek berwarna cokelat. Tubuh buah yang berdekatan sering menyatu. Tumbuh dari akhir musim panas hingga musim gugur dan tidak dapat dimakan.",
+      "cap": "Tudung berdiameter 2–6 cm, tipis dan seperti kulit, datar dengan bagian tengah cekung hingga berbentuk corong. Permukaannya kusam, berbulu halus seperti kempa, berkerut menjari ke arah tengah, dengan zona konsentris cokelat oker, cokelat keabuan, dan cokelat karat; bagian tengah paling gelap. Tepinya keputihan hingga krem pucat. Tudung yang berdekatan sering menyatu menjadi kelompok tak beraturan.",
+      "hymenium": "Bagian bawah berduri pendek dan rapat hingga 3 mm panjangnya, mula-mula keputihan lalu abu-abu hingga oker keabuan, sedikit menurun ke tangkai.",
+      "stipe": "Tangkai panjangnya 1–4 cm dan tebalnya 0,2–0,8 cm, silindris, menyempit ke pangkal, cokelat oker hingga cokelat tua, tanpa cincin. Tangkai yang berdekatan sering terhubung oleh miselium.",
+      "flesh": "Daging tipis, alot, dan seperti gabus, berzona, cokelat muda di tudung dan cokelat tua di tangkai. Berbau seperti kelabat atau kaldu blok, terutama saat mengering.",
+      "sporePrint": "Cetakan spora putih. Spora hampir bulat, berduri halus, sekitar 3–4 × 2,5–3,5 µm.",
+      "habitat": "Tumbuh di tanah pada serasah daun jarum, terutama di bawah pohon cemara dan pinus, sering di antara semak bilberi, soliter atau berkelompok dan berbaris. Di Eropa terutama berbuah dari Agustus hingga Oktober.",
+      "uses": "Tidak dapat dimakan: tubuh buahnya tipis, alot, dan seperti gabus.",
+      "confusion": "Sarcodon imbricatus jauh lebih besar dan berdaging, dengan sisik kasar cokelat tua di tudungnya. Hydnellum ferrugineum memiliki tudung lebih tebal berwarna cokelat karat yang mengeluarkan tetesan merah saat muda, dan durinya cokelat. Hydnellum peckii memiliki tudung keputihan hingga merah muda dengan tetesan merah cerah dan rasa pedas membakar. Hydnellum mirabile memiliki tudung cokelat yang kusut dan berbulu serta tangkai tebal.",
+      "notes": "Cetakan spora putih, zona cokelat konsentris dengan tepi pucat, bau rempah dari daging yang mengering, dan tudung tipis seperti gabus membedakannya dari spesies genus Hydnellum dan Sarcodon, yang cetakan sporanya cokelat.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un piccolo fungo a aculei, coriaceo, dei boschi di conifere, con cappelli sottili, coriacei e imbutiformi, segnati da zone brune concentriche e da un margine biancastro, aculei corti da biancastri a grigi nella parte inferiore e gambo corto e bruno. I corpi fruttiferi vicini spesso si saldano. Cresce da fine estate all’autunno e non è commestibile.",
+      "cap": "Il cappello misura 2–6 cm, è sottile e coriaceo, piano con il centro depresso o imbutiforme. È opaco, finemente feltrato, rugoso in senso radiale verso il centro, con zone concentriche bruno-ocra, bruno-grigie e bruno-ruggine, più scuro al centro. Il margine è da biancastro a crema pallido. I cappelli vicini spesso si saldano in gruppi irregolari.",
+      "hymenium": "La parte inferiore porta aculei corti e fitti fino a 3 mm, dapprima biancastri, poi grigi o grigio-ocra, un po’ decorrenti sul gambo.",
+      "stipe": "Il gambo è lungo 1–4 cm e spesso 0,2–0,8 cm, cilindrico, assottigliato verso la base, da bruno-ocra a bruno scuro, senza anello. I gambi vicini sono spesso uniti dal micelio.",
+      "flesh": "La carne è sottile, coriacea e sugherosa, zonata, brunastra chiara nel cappello e bruno scura nel gambo. Odora di fieno greco o di dado da brodo, soprattutto seccando.",
+      "sporePrint": "La sporata è bianca. Le spore sono quasi rotonde, finemente spinose, di circa 3–4 × 2,5–3,5 µm.",
+      "habitat": "Cresce a terra tra gli aghi, soprattutto sotto abeti rossi e pini, spesso tra i mirtilli, isolato o in gruppi e file. In Europa fruttifica soprattutto da agosto a ottobre.",
+      "uses": "Non commestibile: i corpi fruttiferi sono sottili, coriacei e sugherosi.",
+      "confusion": "Sarcodon imbricatus è molto più grande e carnoso, con grosse squame bruno scure sul cappello. Hydnellum ferrugineum ha un cappello più spesso, bruno-ruggine, che da giovane essuda gocce rosse, e aculei bruni. Hydnellum peckii ha un cappello da biancastro a rosato con gocce rosso vivo e sapore bruciante. Hydnellum mirabile ha un cappello bruno, irsuto e peloso, e un gambo spesso.",
+      "notes": "La sporata bianca, le zone brune concentriche con margine chiaro, l’odore speziato della carne che secca e i cappelli sottili e sugherosi lo distinguono dalle specie di Hydnellum e Sarcodon, che hanno sporata bruna.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "針葉樹林に生える小型で強靭な歯菌類で、薄く革質の漏斗形の傘には同心円状の褐色の環紋と白っぽい縁があり、下面には白っぽい〜灰色の短い針、短い褐色の柄をもつ。隣り合う子実体はしばしば癒着する。晩夏から秋に発生し、食用には適さない。",
+      "cap": "傘は径2–6 cm、薄く革質で、平らで中央がくぼむか漏斗形。表面はつやがなく細かいフェルト状で、中央に向かって放射状にしわがあり、黄土褐色、灰褐色、さび褐色の同心円状の環紋があり、中央が最も濃い。縁は白っぽい〜淡いクリーム色。隣り合う傘はしばしば不規則な群れに癒着する。",
+      "hymenium": "下面には長さ3 mmまでの短く密な針があり、初め白っぽく、のち灰色〜灰黄土色になり、柄にやや垂生する。",
+      "stipe": "柄は長さ1–4 cm、太さ0.2–0.8 cm、円柱形で基部に向かって細まり、黄土褐色〜暗褐色、つばはない。隣り合う柄はしばしば菌糸でつながる。",
+      "flesh": "肉は薄く強靭でコルク質、環紋があり、傘では淡褐色、柄では暗褐色。特に乾くとフェヌグリークやブイヨンのようなにおいがする。",
+      "sporePrint": "胞子紋は白色。胞子はほぼ球形で細かいとげがあり、約3–4 × 2.5–3.5 µm。",
+      "habitat": "針葉の落葉層の地上、特にトウヒやマツの下に、しばしばビルベリーの間に、単生または群生・列生する。ヨーロッパでは主に8月から10月に発生する。",
+      "uses": "食用不適：子実体は薄く、強靭でコルク質である。",
+      "confusion": "Sarcodon imbricatus ははるかに大きく肉質で、傘に粗い暗褐色の鱗片がある。Hydnellum ferrugineum は傘が厚くさび褐色で、若いうちは赤い液滴を分泌し、針は褐色。Hydnellum peckii は傘が白っぽい〜淡紅色で鮮やかな赤い液滴をもち、焼けるような辛味がある。Hydnellum mirabile は毛羽立った毛深い褐色の傘と太い柄をもつ。",
+      "notes": "白色の胞子紋、淡い縁をもつ同心円状の褐色の環紋、乾きかけた肉のスパイスのようなにおい、薄いコルク質の傘により、胞子紋が褐色の Hydnellum 属や Sarcodon 属の種と区別できる。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2522171/vernacularNames"
+      ],
+      "label": "ジョウゴハリタケ"
+    },
+    "ko": {
+      "description": "침엽수림에 나는 작고 질긴 이빨버섯으로, 얇고 가죽질이며 깔때기 모양인 갓에 동심원 모양의 갈색 띠와 흰빛 가장자리가 있고, 아랫면에는 흰빛~회색의 짧은 침이 있으며 자루는 짧고 갈색이다. 이웃한 자실체는 흔히 서로 붙어 자란다. 늦여름부터 가을까지 나며 식용할 수 없다.",
+      "cap": "갓은 지름 2–6 cm로 얇고 가죽질이며, 편평하고 가운데가 오목하거나 깔때기 모양이다. 표면은 광택이 없고 가는 펠트 모양이며 가운데 쪽으로 방사상 주름이 있고, 황토갈색, 회갈색, 녹갈색의 동심원 띠가 있으며 가운데가 가장 짙다. 가장자리는 흰빛~연한 크림색이다. 이웃한 갓은 흔히 불규칙한 무리로 붙어 자란다.",
+      "hymenium": "아랫면에는 길이 3 mm까지의 짧고 빽빽한 침이 있으며, 처음에는 흰빛이다가 나중에 회색~회황토색이 되고 자루로 약간 내려붙는다.",
+      "stipe": "자루는 길이 1–4 cm, 굵기 0.2–0.8 cm로 원통형이며 밑동 쪽으로 가늘어지고, 황토갈색~암갈색이며 턱받이가 없다. 이웃한 자루는 흔히 균사로 연결된다.",
+      "flesh": "살은 얇고 질기며 코르크질이고 띠무늬가 있으며, 갓에서는 연한 갈색, 자루에서는 암갈색이다. 특히 마를 때 호로파나 고형 수프 같은 냄새가 난다.",
+      "sporePrint": "포자문은 흰색이다. 포자는 거의 구형이고 가는 가시가 있으며 약 3–4 × 2.5–3.5 µm이다.",
+      "habitat": "침엽 낙엽층의 땅 위, 특히 가문비나무와 소나무 아래, 흔히 빌베리 사이에서 홀로 또는 무리지어 줄지어 난다. 유럽에서는 주로 8월부터 10월까지 발생한다.",
+      "uses": "식용 불가: 자실체가 얇고 질기며 코르크질이다.",
+      "confusion": "Sarcodon imbricatus는 훨씬 크고 살이 많으며 갓에 거친 암갈색 비늘이 있다. Hydnellum ferrugineum은 갓이 더 두껍고 녹갈색이며 어릴 때 붉은 물방울을 내고 침이 갈색이다. Hydnellum peckii는 갓이 흰빛~분홍빛이며 선명한 붉은 물방울이 있고 맛이 타는 듯이 맵다. Hydnellum mirabile는 갓이 덥수룩하고 털이 많은 갈색이며 자루가 굵다.",
+      "notes": "흰색 포자문, 연한 가장자리를 가진 동심원 갈색 띠, 마르는 살의 향신료 같은 냄새, 얇은 코르크질 갓으로 포자문이 갈색인 Hydnellum 속과 Sarcodon 속의 종들과 구별된다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Mažas, kietas dyglėtasis grybas iš spygliuočių miškų; jo kepurėlės plonos, odiškos, piltuvėlio formos, su koncentrinėmis rudomis zonomis ir balsvu kraštu, apačioje trumpi balsvi ar pilki dygliai, kotas trumpas, rudas. Gretimi vaisiakūniai dažnai suauga. Auga nuo vėlyvos vasaros iki rudens, nevalgomas.",
+      "cap": "Kepurėlė 2–6 cm skersmens, plona ir odiška, plokščia, viduryje įdubusi ar piltuvėliška. Paviršius matinis, smulkiai veltiniškas, link vidurio radialiai raukšlėtas, su koncentrinėmis ochriškai rudomis, pilkai rudomis ir rūdžių rudumo zonomis, tamsiausias viduryje. Kraštas balsvas ar blyškiai kreminis. Gretimos kepurėlės dažnai suauga į netaisyklingas grupes.",
+      "hymenium": "Apačioje trumpi, tankūs, iki 3 mm ilgio dygliai, iš pradžių balsvi, vėliau pilki ar pilkai ochriniai, šiek tiek nusileidžiantys kotu.",
+      "stipe": "Kotas 1–4 cm ilgio ir 0,2–0,8 cm storio, cilindriškas, link pagrindo siaurėjantis, ochriškai rudas ar tamsiai rudas, be žiedo. Gretimus kotus dažnai jungia grybiena.",
+      "flesh": "Trama plona, kieta ir kamštiška, zonuota, kepurėlėje šviesiai rusva, kote tamsiai ruda. Kvepia ožragėmis ar sultinio prieskoniais, ypač džiūdama.",
+      "sporePrint": "Sporų milteliai balti. Sporos beveik apvalios, smulkiai dygliuotos, maždaug 3–4 × 2,5–3,5 µm.",
+      "habitat": "Auga ant žemės spyglių paklotėje, ypač po eglėmis ir pušimis, dažnai tarp mėlynių, pavieniui arba grupėmis ir eilėmis. Europoje vaisiakūnius daugiausia sudaro nuo rugpjūčio iki spalio.",
+      "uses": "Nevalgomas: vaisiakūniai ploni, kieti ir kamštiški.",
+      "confusion": "Sarcodon imbricatus daug didesnis ir mėsingas, kepurėlėje stambūs tamsiai rudi žvynai. Hydnellum ferrugineum kepurėlė storesnė, rūdžių rudumo, jauna išskiria raudonus lašelius, dygliai rudi. Hydnellum peckii kepurėlė balsva ar rausva, su ryškiai raudonais lašeliais ir deginančio skonio. Hydnellum mirabile kepurėlė gauruota, plaukuota, ruda, kotas storas.",
+      "notes": "Balti sporų milteliai, koncentrinės rudos zonos su šviesiu kraštu, džiūstančios tramos prieskoninis kvapas ir plonos, kamštiškos kepurėlės skiria jį nuo Hydnellum ir Sarcodon genčių rūšių, kurių sporų milteliai rudi.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2522171/vernacularNames"
+      ],
+      "label": "gauruotasis tampriadyglis"
+    },
+    "lv": {
+      "description": "Neliela, sīksta dzeloņsēne no skujkoku mežiem ar plānām, ādainām, piltuvveida cepurītēm, kurām ir koncentriskas brūnas joslas un bālgana mala, apakšpusē īsi bālgani līdz pelēki dzeloņi un īss brūns kātiņš. Blakus augošie augļķermeņi bieži saaug. Aug no vasaras beigām līdz rudenim un nav ēdama.",
+      "cap": "Cepurīte ir 2–6 cm plata, plāna un ādaina, plakana, vidū iedobta līdz piltuvveida. Tā ir matēta, smalki filcaina, uz vidu radiāli krunkaina, ar koncentriskām okerbrūnām, pelēkbrūnām un rūsganbrūnām joslām, vidū vistumšākā. Mala ir bālgana līdz gaiši krēmkrāsas. Blakus esošās cepurītes bieži saaug neregulārās grupās.",
+      "hymenium": "Apakšpusē ir īsi, blīvi dzeloņi līdz 3 mm gari, sākumā bālgani, vēlāk pelēki līdz pelēkokera, nedaudz nolaižas uz kātiņa.",
+      "stipe": "Kātiņš ir 1–4 cm garš un 0,2–0,8 cm resns, cilindrisks, uz pamatni sašaurināts, okerbrūns līdz tumši brūns, bez gredzena. Blakus esošos kātiņus bieži savieno micēlijs.",
+      "flesh": "Mīkstums ir plāns, sīksts un korķains, joslains, cepurītē gaiši brūngans, kātiņā tumši brūns. Tas smaržo pēc sierāboliņa vai buljona, īpaši žūstot.",
+      "sporePrint": "Sporu nospiedums ir balts. Sporas ir gandrīz apaļas, smalki dzeloņainas, apmēram 3–4 × 2,5–3,5 µm.",
+      "habitat": "Aug uz zemes skuju nobirās, īpaši zem eglēm un priedēm, bieži starp mellenēm, pa vienai vai grupās un rindās. Eiropā augļķermeņus veido galvenokārt no augusta līdz oktobrim.",
+      "uses": "Nav ēdama: augļķermeņi ir plāni, sīksti un korķaini.",
+      "confusion": "Sarcodon imbricatus ir daudz lielāka un gaļīga, ar rupjām tumši brūnām zvīņām uz cepurītes. Hydnellum ferrugineum ir biezāka, rūsganbrūna cepurīte, kas jaunībā izdala sarkanus pilienus, un brūni dzeloņi. Hydnellum peckii ir bālgana līdz sārta cepurīte ar spilgti sarkaniem pilieniem un dedzinošu garšu. Hydnellum mirabile ir pinkaina, mataina brūna cepurīte un resns kātiņš.",
+      "notes": "Balts sporu nospiedums, koncentriskas brūnas joslas ar gaišu malu, žūstoša mīkstuma pikantā smarža un plānās, korķainās cepurītes to atšķir no Hydnellum un Sarcodon ģinšu sugām, kurām sporu nospiedums ir brūns.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2522171/vernacularNames"
+      ],
+      "label": "tūbainā baltzobe"
+    },
+    "nl": {
+      "description": "Een kleine, taaie stekelzwam van naaldbossen met dunne, leerachtige, trechtervormige hoeden met concentrische bruine zones en een witachtige rand, korte witachtige tot grijze stekels aan de onderkant en een korte bruine steel. Naburige vruchtlichamen groeien vaak aan elkaar. Hij verschijnt van de nazomer tot in de herfst en is oneetbaar.",
+      "cap": "De hoed is 2–6 cm breed, dun en leerachtig, vlak met een verdiept tot trechtervormig midden. Hij is mat, fijn vervilt, naar het midden toe radiaal gerimpeld, met concentrische zones in okerbruin, grijsbruin en roestbruin, in het midden het donkerst. De rand is witachtig tot bleek crème. Naburige hoeden groeien vaak samen tot onregelmatige groepen.",
+      "hymenium": "De onderkant draagt korte, dichte stekels tot 3 mm lang, eerst witachtig, later grijs tot grijsoker, iets aflopend langs de steel.",
+      "stipe": "De steel is 1–4 cm lang en 0,2–0,8 cm dik, cilindrisch, naar de voet versmald, okerbruin tot donkerbruin, zonder ring. Naburige stelen zijn vaak met mycelium verbonden.",
+      "flesh": "Het vlees is dun, taai en kurkachtig, gezoneerd, lichtbruinachtig in de hoed en donkerbruin in de steel. Het ruikt naar fenegriek of bouillon, vooral bij het drogen.",
+      "sporePrint": "De sporenprint is wit. De sporen zijn bijna rond, fijn stekelig, ongeveer 3–4 × 2,5–3,5 µm.",
+      "habitat": "Hij groeit op de grond in naaldstrooisel, vooral onder sparren en dennen, vaak tussen blauwe bosbes, alleen of in groepen en rijen. In Europa vormt hij vruchtlichamen vooral van augustus tot oktober.",
+      "uses": "Niet eetbaar: de vruchtlichamen zijn dun, taai en kurkachtig.",
+      "confusion": "Sarcodon imbricatus is veel groter en vlezig, met grove donkerbruine schubben op de hoed. Hydnellum ferrugineum heeft een dikkere, roestbruine hoed die jong rode druppels afscheidt, en bruine stekels. Hydnellum peckii heeft een witachtige tot roze hoed met felrode druppels en een brandende smaak. Hydnellum mirabile heeft een ruige, behaarde bruine hoed en een dikke steel.",
+      "notes": "De witte sporenprint, de concentrische bruine zones met lichte rand, de kruidige geur van het drogende vlees en de dunne, kurkachtige hoeden onderscheiden hem van soorten van Hydnellum en Sarcodon, die een bruine sporenprint hebben.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2522171/vernacularNames"
+      ],
+      "label": "dennestekelzwam"
+    },
+    "no": {
+      "description": "En liten, seig piggsopp i barskog med tynne, læraktige, traktformede hatter med konsentriske brune soner og hvitaktig kant, korte hvitaktige til grå pigger på undersiden og en kort brun stilk. Nabofruktlegemer vokser ofte sammen. Den vokser fra sensommer til høst og er uspiselig.",
+      "cap": "Hatten er 2–6 cm bred, tynn og læraktig, flat med nedsenket til traktformet midte. Den er matt, fint filtet, mot midten radiært rynket, med konsentriske soner i okerbrunt, gråbrunt og rustbrunt, mørkest i midten. Kanten er hvitaktig til blekt kremfarget. Nabohatter vokser ofte sammen i uregelmessige grupper.",
+      "hymenium": "Undersiden har korte, tette pigger opptil 3 mm lange, først hvitaktige, senere grå til gråoker, litt nedløpende på stilken.",
+      "stipe": "Stilken er 1–4 cm lang og 0,2–0,8 cm tykk, sylindrisk, avsmalnende mot basis, okerbrun til mørkebrun, uten ring. Nabostilker er ofte forbundet med mycel.",
+      "flesh": "Kjøttet er tynt, seigt og korkaktig, sonert, lyst brunlig i hatten og mørkebrunt i stilken. Det lukter bukkehornkløver eller buljong, særlig ved tørking.",
+      "sporePrint": "Sporepulveret er hvitt. Sporene er nesten runde, fint piggete, omtrent 3–4 × 2,5–3,5 µm.",
+      "habitat": "Den vokser på bakken i barstrø, særlig under gran og furu, ofte blant blåbær, enkeltvis eller i grupper og rekker. I Europa danner den fruktlegemer mest fra august til oktober.",
+      "uses": "Ikke spiselig: fruktlegemene er tynne, seige og korkaktige.",
+      "confusion": "Sarcodon imbricatus er mye større og kjøttfull, med grove mørkebrune skjell på hatten. Hydnellum ferrugineum har en tykkere, rustbrun hatt som skiller ut røde dråper når den er ung, og brune pigger. Hydnellum peckii har en hvitaktig til rosa hatt med klarrøde dråper og brennende smak. Hydnellum mirabile har en lodden, hårete brun hatt og en tykk stilk.",
+      "notes": "Det hvite sporepulveret, de konsentriske brune sonene med lys kant, den krydrede lukten av tørkende kjøtt og de tynne, korkaktige hattene skiller den fra arter av Hydnellum og Sarcodon, som har brunt sporepulver.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2522171/vernacularNames",
+        "https://www.wikidata.org/wiki/Q10701446"
+      ],
+      "label": "beltesølvpigg"
+    },
+    "pl": {
+      "description": "Mały, twardy grzyb kolczasty lasów iglastych o cienkich, skórzastych, lejkowatych kapeluszach z koncentrycznymi brązowymi strefami i białawym brzegiem, z krótkimi białawymi do szarych kolcami pod spodem i krótkim brązowym trzonem. Sąsiednie owocniki często się zrastają. Owocniki tworzy od późnego lata do jesieni; jest niejadalny.",
+      "cap": "Kapelusz ma 2–6 cm średnicy, jest cienki i skórzasty, płaski, pośrodku wklęsły do lejkowatego. Jest matowy, drobno pilśniowy, ku środkowi promieniście pomarszczony, z koncentrycznymi strefami w kolorze ochrowobrązowym, szarobrązowym i rdzawobrązowym, najciemniejszy pośrodku. Brzeg jest białawy do jasnokremowego. Sąsiednie kapelusze często zrastają się w nieregularne grupy.",
+      "hymenium": "Na spodzie znajdują się krótkie, gęste kolce do 3 mm długości, u młodych owocników białawe, później szare do szaroochrowych, nieco zbiegające na trzon.",
+      "stipe": "Trzon ma 1–4 cm długości i 0,2–0,8 cm grubości, jest walcowaty, zwężony ku podstawie, ochrowobrązowy do ciemnobrązowego, bez pierścienia. Sąsiednie trzony często łączy grzybnia.",
+      "flesh": "Miąższ jest cienki, twardy i korkowaty, strefowany, w kapeluszu jasnobrązowawy, w trzonie ciemnobrązowy. Pachnie kozieradką lub przyprawą do zup, zwłaszcza podczas suszenia.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są niemal kuliste, drobno kolczaste, około 3–4 × 2,5–3,5 µm.",
+      "habitat": "Rośnie na ziemi w igliwiu, zwłaszcza pod świerkami i sosnami, często wśród borówek, pojedynczo lub w grupach i rzędach. W Europie owocniki tworzy głównie od sierpnia do października.",
+      "uses": "Nie jest jadalny: owocniki są cienkie, twarde i korkowate.",
+      "confusion": "Sarcodon imbricatus jest znacznie większy i mięsisty, z grubymi ciemnobrązowymi łuskami na kapeluszu. Hydnellum ferrugineum ma grubszy, rdzawobrązowy kapelusz, który u młodych owocników wydziela czerwone krople, oraz brązowe kolce. Hydnellum peckii ma białawy do różowawego kapelusz z jaskrawoczerwonymi kroplami i piekący smak. Hydnellum mirabile ma kudłaty, włochaty brązowy kapelusz i gruby trzon.",
+      "notes": "Biały wysyp zarodników, koncentryczne brązowe strefy z jasnym brzegiem, korzenny zapach suszonego miąższu i cienkie, korkowate kapelusze odróżniają go od gatunków z rodzajów Hydnellum i Sarcodon, które mają brązowy wysyp zarodników.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Korkoz%C4%85b_kieliszkowaty",
+        "https://api.gbif.org/v1/species/2522171/vernacularNames",
+        "https://www.wikidata.org/wiki/Q10701446"
+      ],
+      "label": "korkoząb kieliszkowaty"
+    },
+    "pt": {
+      "description": "Um pequeno fungo de espinhos, coriáceo, das florestas de coníferas, com chapéus finos, coriáceos e em forma de funil, marcados por zonas castanhas concêntricas e margem esbranquiçada, espinhos curtos esbranquiçados a cinzentos por baixo e pé curto e castanho. Os corpos frutíferos vizinhos fundem-se muitas vezes. Frutifica do fim do verão ao outono e não é comestível.",
+      "cap": "O chapéu mede 2–6 cm, é fino e coriáceo, plano com o centro deprimido ou em funil. É mate, finamente feltrado, enrugado radialmente para o centro, com zonas concêntricas castanho-ocre, castanho-acinzentadas e castanho-ferrugem, mais escuro no centro. A margem é esbranquiçada a creme-pálida. Os chapéus vizinhos fundem-se muitas vezes em grupos irregulares.",
+      "hymenium": "A face inferior tem espinhos curtos e apertados até 3 mm, primeiro esbranquiçados e depois cinzentos a cinzento-ocre, um pouco decorrentes pelo pé.",
+      "stipe": "O pé mede 1–4 cm de comprimento e 0,2–0,8 cm de espessura, é cilíndrico, estreita para a base e é castanho-ocre a castanho-escuro, sem anel. Os pés vizinhos estão muitas vezes unidos por micélio.",
+      "flesh": "A carne é fina, coriácea e suberosa, zonada, acastanhada-clara no chapéu e castanho-escura no pé. Cheira a feno-grego ou a caldo, sobretudo ao secar.",
+      "sporePrint": "A esporada é branca. Os esporos são quase redondos, finamente espinhosos, com cerca de 3–4 × 2,5–3,5 µm.",
+      "habitat": "Cresce no solo, na caruma, sobretudo sob abetos e pinheiros, muitas vezes entre mirtilos, isolado ou em grupos e filas. Na Europa frutifica sobretudo de agosto a outubro.",
+      "uses": "Não é comestível: os corpos frutíferos são finos, coriáceos e suberosos.",
+      "confusion": "Sarcodon imbricatus é muito maior e carnudo, com escamas grossas castanho-escuras no chapéu. Hydnellum ferrugineum tem um chapéu mais espesso, castanho-ferrugem, que exsuda gotas vermelhas quando jovem, e espinhos castanhos. Hydnellum peckii tem um chapéu esbranquiçado a rosado com gotas vermelho-vivo e sabor ardente. Hydnellum mirabile tem um chapéu castanho, hirsuto e peludo, e um pé grosso.",
+      "notes": "A esporada branca, as zonas castanhas concêntricas com margem clara, o cheiro condimentado da carne ao secar e os chapéus finos e suberosos distinguem-no das espécies de Hydnellum e Sarcodon, que têm esporada castanha.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă mică, tenace, cu țepi, din pădurile de conifere, cu pălării subțiri, pieloase, în formă de pâlnie, marcate cu zone brune concentrice și margine albicioasă, cu țepi scurți albicioși până la cenușii dedesubt și picior scurt și brun. Corpurile fructifere vecine se unesc adesea. Crește de la sfârșitul verii până toamna și nu este comestibilă.",
+      "cap": "Pălăria are 2–6 cm, este subțire și pieloasă, plată, cu centrul adâncit sau în formă de pâlnie. Este mată, fin pâsloasă, încrețită radial spre centru, cu zone concentrice brun-ocru, brun-cenușii și brun-ruginii, mai închisă la centru. Marginea este albicioasă până la crem-pal. Pălăriile vecine se unesc adesea în grupuri neregulate.",
+      "hymenium": "Partea inferioară poartă țepi scurți și deși, de până la 3 mm, la început albicioși, apoi cenușii până la cenușiu-ocru, puțin decurenți pe picior.",
+      "stipe": "Piciorul are 1–4 cm lungime și 0,2–0,8 cm grosime, este cilindric, îngustat spre bază, brun-ocru până la brun închis, fără inel. Picioarele vecine sunt adesea unite prin miceliu.",
+      "flesh": "Carnea este subțire, tenace și suberoasă, zonată, brunie-deschis în pălărie și brun închis în picior. Miroase a schinduf sau a supă concentrată, mai ales la uscare.",
+      "sporePrint": "Sporii în masă sunt albi. Sporii sunt aproape rotunzi, fin spinoși, de circa 3–4 × 2,5–3,5 µm.",
+      "habitat": "Crește pe sol, în litiera de ace, mai ales sub molizi și pini, adesea printre afini, solitar sau în grupuri și șiruri. În Europa fructifică mai ales din august până în octombrie.",
+      "uses": "Nu este comestibilă: corpurile fructifere sunt subțiri, tenace și suberoase.",
+      "confusion": "Sarcodon imbricatus este mult mai mare și cărnos, cu solzi grosieri brun-închis pe pălărie. Hydnellum ferrugineum are o pălărie mai groasă, brun-ruginie, care în tinerețe exsudă picături roșii, și țepi bruni. Hydnellum peckii are o pălărie albicioasă până la rozalie, cu picături roșu-aprins și gust arzător. Hydnellum mirabile are o pălărie brună, zbârlită și păroasă, și un picior gros.",
+      "notes": "Sporii albi, zonele brune concentrice cu margine deschisă, mirosul condimentat al cărnii la uscare și pălăriile subțiri și suberoase o deosebesc de speciile din genurile Hydnellum și Sarcodon, care au sporii bruni.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Небольшой жёсткий ежовиковый гриб хвойных лесов с тонкими кожистыми воронковидными шляпками, покрытыми концентрическими коричневыми зонами, с беловатым краем, короткими беловатыми или серыми шипами снизу и короткой коричневой ножкой. Соседние плодовые тела часто срастаются. Растёт с конца лета до осени, несъедобен.",
+      "cap": "Шляпка 2–6 см в диаметре, тонкая и кожистая, плоская, в центре вдавленная или воронковидная. Поверхность матовая, тонковойлочная, к центру радиально-морщинистая, с концентрическими охристо-коричневыми, серо-коричневыми и ржаво-коричневыми зонами, темнее всего в центре. Край беловатый или бледно-кремовый. Соседние шляпки часто срастаются в неправильные группы.",
+      "hymenium": "Снизу короткие густые шипы длиной до 3 мм, сначала беловатые, позднее серые или серо-охристые, слегка нисбегающие на ножку.",
+      "stipe": "Ножка 1–4 см длиной и 0,2–0,8 см толщиной, цилиндрическая, суженная к основанию, охристо-коричневая или тёмно-коричневая, без кольца. Соседние ножки часто соединены мицелием.",
+      "flesh": "Мякоть тонкая, жёсткая и пробковая, зональная, в шляпке светло-коричневатая, в ножке тёмно-коричневая. Пахнет пажитником или бульонной приправой, особенно при подсыхании.",
+      "sporePrint": "Споровый порошок белый. Споры почти округлые, мелкошиповатые, около 3–4 × 2,5–3,5 мкм.",
+      "habitat": "Растёт на земле в хвойной подстилке, особенно под елями и соснами, часто среди черники, одиночно или группами и рядами. В Европе плодоносит главным образом с августа по октябрь.",
+      "uses": "Несъедобен: плодовые тела тонкие, жёсткие и пробковые.",
+      "confusion": "Sarcodon imbricatus намного крупнее и мясистый, с грубыми тёмно-коричневыми чешуями на шляпке. У Hydnellum ferrugineum шляпка толще, ржаво-коричневая, в молодости выделяет красные капли, шипы коричневые. У Hydnellum peckii шляпка беловатая или розоватая с ярко-красными каплями и жгучим вкусом. У Hydnellum mirabile лохматая, волосистая коричневая шляпка и толстая ножка.",
+      "notes": "Белый споровый порошок, концентрические коричневые зоны со светлым краем, пряный запах подсыхающей мякоти и тонкие пробковые шляпки отличают его от видов родов Hydnellum и Sarcodon, у которых споровый порошок коричневый.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2522171/vernacularNames"
+      ],
+      "label": "феллодон войлочный"
+    },
+    "sk": {
+      "description": "Malá, tuhá ostnatá huba ihličnatých lesov s tenkými, kožovitými, lievikovitými klobúkmi so sústrednými hnedými pásmi a belavým okrajom, s krátkymi belavými až sivými ostňami na spodnej strane a krátkym hnedým hlúbikom. Susedné plodnice často zrastajú. Rastie od neskorého leta do jesene a je nejedlá.",
+      "cap": "Klobúk má 2–6 cm, je tenký a kožovitý, plochý, v strede vtlačený až lievikovitý. Je matný, jemne plstnatý, k stredu lúčovito vráskavý, so sústrednými pásmi okrovohnedej, sivohnedej a hrdzavohnedej farby, najtmavší v strede. Okraj je belavý až svetlokrémový. Susedné klobúky často zrastajú do nepravidelných skupín.",
+      "hymenium": "Na spodnej strane sú krátke, husté ostne dlhé do 3 mm, spočiatku belavé, neskôr sivé až sivookrové, mierne zbiehajúce na hlúbik.",
+      "stipe": "Hlúbik je 1–4 cm dlhý a 0,2–0,8 cm hrubý, valcovitý, k báze zúžený, okrovohnedý až tmavohnedý, bez prsteňa. Susedné hlúbiky často spája podhubie.",
+      "flesh": "Dužina je tenká, tuhá a korkovitá, pásikovaná, v klobúku svetlohnedastá, v hlúbiku tmavohnedá. Vonia po senovke alebo polievkovom korení, najmä pri zasychaní.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú takmer guľovité, jemne ostnité, asi 3–4 × 2,5–3,5 µm.",
+      "habitat": "Rastie na zemi v ihličí, najmä pod smrekmi a borovicami, často medzi čučoriedkami, jednotlivo alebo v skupinách a radoch. V Európe tvorí plodnice najmä od augusta do októbra.",
+      "uses": "Nie je jedlá: plodnice sú tenké, tuhé a korkovité.",
+      "confusion": "Sarcodon imbricatus je oveľa väčší a mäsitý, s hrubými tmavohnedými šupinami na klobúku. Hydnellum ferrugineum má hrubší, hrdzavohnedý klobúk, ktorý v mladosti vylučuje červené kvapky, a hnedé ostne. Hydnellum peckii má belavý až ružovkastý klobúk s jasnočervenými kvapkami a pálivou chuťou. Hydnellum mirabile má strapatý, chlpatý hnedý klobúk a hrubý hlúbik.",
+      "notes": "Biely výtrusný prach, sústredné hnedé pásy so svetlým okrajom, korenistá vôňa zasychajúcej dužiny a tenké, korkovité klobúky ju odlišujú od druhov rodov Hydnellum a Sarcodon, ktoré majú hnedý výtrusný prach.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Phellodon-tomentosus/korkovec-ciaskovity/losacek-ciskovity/ID202",
+        "https://api.gbif.org/v1/species/2522171/vernacularNames"
+      ],
+      "label": "korkovec čiaškovitý"
+    },
+    "sl": {
+      "description": "Majhna, žilava gliva z bodicami iz iglastih gozdov, s tankimi, usnjatimi, lijakastimi klobuki s koncentričnimi rjavimi pasovi in belkastim robom, kratkimi belkastimi do sivimi bodicami na spodnji strani in kratkim rjavim betom. Sosednji trosnjaki se pogosto zraščajo. Raste od poznega poletja do jeseni in ni užitna.",
+      "cap": "Klobuk meri 2–6 cm, je tanek in usnjat, raven, na sredini vdrt do lijakast. Je moten, drobno klobučevinast, proti sredini radialno naguban, s koncentričnimi pasovi okrasto rjave, sivo rjave in rjasto rjave barve, najtemnejši na sredini. Rob je belkast do svetlo kremast. Sosednji klobuki se pogosto zraščajo v nepravilne skupine.",
+      "hymenium": "Na spodnji strani so kratke, goste bodice, dolge do 3 mm, sprva belkaste, pozneje sive do sivo okraste, rahlo pobegle na bet.",
+      "stipe": "Bet je dolg 1–4 cm in debel 0,2–0,8 cm, valjast, proti dnu zožen, okrasto rjav do temno rjav, brez obročka. Sosednje bete pogosto povezuje podgobje.",
+      "flesh": "Meso je tanko, žilavo in plutasto, pasovito, v klobuku svetlo rjavkasto, v betu temno rjavo. Diši po sabljici ali jušni začimbi, posebno ko se suši.",
+      "sporePrint": "Trosni prah je bel. Trosi so skoraj okrogli, drobno bodičasti, približno 3–4 × 2,5–3,5 µm.",
+      "habitat": "Raste na tleh med iglicami, zlasti pod smrekami in borovci, pogosto med borovnicami, posamič ali v skupinah in vrstah. V Evropi trosnjake razvija predvsem od avgusta do oktobra.",
+      "uses": "Ni užitna: trosnjaki so tanki, žilavi in plutasti.",
+      "confusion": "Sarcodon imbricatus je veliko večji in mesnat, z grobimi temno rjavimi luskami na klobuku. Hydnellum ferrugineum ima debelejši, rjasto rjav klobuk, ki v mladosti izloča rdeče kapljice, in rjave bodice. Hydnellum peckii ima belkast do rožnat klobuk z živo rdečimi kapljicami in pekočim okusom. Hydnellum mirabile ima kosmat, dlakav rjav klobuk in debel bet.",
+      "notes": "Bel trosni prah, koncentrični rjavi pasovi s svetlim robom, začinjen vonj sušečega se mesa in tanki, plutasti klobuki jo ločijo od vrst iz rodov Hydnellum in Sarcodon, ki imajo rjav trosni prah.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2522171/vernacularNames"
+      ],
+      "label": "blazinasti plutozob"
+    },
+    "sr": {
+      "description": "Мала, жилава гљива са бодљама из четинарских шума, са танким, кожастим, левкастим шеширима са концентричним мрким зонама и беличастим ободом, кратким беличастим до сивим бодљама са доње стране и кратком мрком дршком. Суседна плодна тела често срастају. Расте од касног лета до јесени и није јестива.",
+      "cap": "Шешир је широк 2–6 cm, танак и кожаст, раван, у средини удубљен до левкаст. Мат је, ситно пустенаст, према средини зракасто наборан, са концентричним зонама окерастомрке, сивомрке и рђастомрке боје, најтамнији у средини. Обод је беличаст до светлокрем. Суседни шешири често срастају у неправилне групе.",
+      "hymenium": "Са доње стране налазе се кратке, густе бодље дуге до 3 mm, најпре беличасте, касније сиве до сивоокерасте, мало силазне низ дршку.",
+      "stipe": "Дршка је дуга 1–4 cm и дебела 0,2–0,8 cm, ваљкаста, према дну сужена, окерастомрка до тамномрка, без прстена. Суседне дршке често повезује мицелијум.",
+      "flesh": "Месо је танко, жилаво и плутасто, зонирано, у шеширу светло мркасто, у дршци тамномрко. Мирише на пискавицу или зачин за супу, нарочито при сушењу.",
+      "sporePrint": "Отисак спора је бео. Споре су готово округле, ситно бодљикаве, око 3–4 × 2,5–3,5 µm.",
+      "habitat": "Расте на тлу у иглицама, нарочито под смрчама и боровима, често међу боровницама, појединачно или у групама и низовима. У Европи плодна тела образује углавном од августа до октобра.",
+      "uses": "Није јестива: плодна тела су танка, жилава и плутаста.",
+      "confusion": "Sarcodon imbricatus је много већи и меснат, са грубим тамномрким љуспама на шеширу. Hydnellum ferrugineum има дебљи, рђастомрк шешир који у младости излучује црвене капљице, и мрке бодље. Hydnellum peckii има беличаст до ружичаст шешир са јарко црвеним капљицама и љутим укусом. Hydnellum mirabile има чупав, длакав мрк шешир и дебелу дршку.",
+      "notes": "Бели отисак спора, концентричне мрке зоне са светлим ободом, зачински мирис меса при сушењу и танки, плутасти шешири разликују је од врста из родова Hydnellum и Sarcodon, које имају мрк отисак спора.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten, seg taggsvamp i barrskog med tunna, läderartade, trattformade hattar med koncentriska bruna zoner och vitaktig kant, korta vitaktiga till grå taggar på undersidan och en kort brun fot. Intilliggande fruktkroppar växer ofta ihop. Den växer från sensommar till höst och är oätlig.",
+      "cap": "Hatten är 2–6 cm bred, tunn och läderartad, platt med nedsänkt till trattformad mitt. Den är matt, fint filtad, mot mitten radiärt rynkig, med koncentriska zoner i ockrabrunt, gråbrunt och rostbrunt, mörkast i mitten. Kanten är vitaktig till blekt gräddfärgad. Intilliggande hattar växer ofta ihop till oregelbundna grupper.",
+      "hymenium": "Undersidan bär korta, täta taggar upp till 3 mm långa, först vitaktiga, senare grå till gråockra, något nedlöpande på foten.",
+      "stipe": "Foten är 1–4 cm lång och 0,2–0,8 cm tjock, cylindrisk, avsmalnande mot basen, ockrabrun till mörkbrun, utan ring. Intilliggande fötter är ofta förenade av mycel.",
+      "flesh": "Köttet är tunt, segt och korkartat, zonerat, ljust brunaktigt i hatten och mörkbrunt i foten. Det doftar av bockhornsklöver eller buljong, särskilt vid torkning.",
+      "sporePrint": "Sporpulvret är vitt. Sporerna är nästan runda, fint taggiga, cirka 3–4 × 2,5–3,5 µm.",
+      "habitat": "Den växer på marken i barrförna, särskilt under gran och tall, ofta bland blåbär, enstaka eller i grupper och rader. I Europa bildar den fruktkroppar främst från augusti till oktober.",
+      "uses": "Inte ätlig: fruktkropparna är tunna, sega och korkartade.",
+      "confusion": "Sarcodon imbricatus är mycket större och köttig, med grova mörkbruna fjäll på hatten. Hydnellum ferrugineum har en tjockare, rostbrun hatt som utsöndrar röda droppar när den är ung, och bruna taggar. Hydnellum peckii har en vitaktig till rosa hatt med klarröda droppar och brännande smak. Hydnellum mirabile har en raggig, hårig brun hatt och en tjock fot.",
+      "notes": "Det vita sporpulvret, de koncentriska bruna zonerna med ljus kant, den kryddiga doften av torkande kött och de tunna, korkartade hattarna skiljer den från arter av Hydnellum och Sarcodon, som har brunt sporpulver.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Trattaggsvamp",
+        "https://api.gbif.org/v1/species/2522171/vernacularNames",
+        "https://www.wikidata.org/wiki/Q10701446"
+      ],
+      "label": "trattaggsvamp"
+    },
+    "tr": {
+      "description": "İğne yapraklı ormanlarda yetişen, küçük ve sert dikenli bir mantardır. İnce, deri gibi, huni biçimli şapkaları eş merkezli kahverengi kuşaklarla ve beyazımsı bir kenarla işaretlidir; alt yüzünde kısa, beyazımsı ile gri arası dikenler, kısa ve kahverengi bir sapı vardır. Komşu meyve gövdeleri sıklıkla birbirine kaynaşır. Yaz sonundan sonbahara kadar yetişir ve yenmez.",
+      "cap": "Şapka 2–6 cm çapında, ince ve deri gibidir; düz, ortası çökük ile huni biçimli arasıdır. Mat, ince keçemsi, ortaya doğru ışınsal kırışıktır; okr kahverengi, gri kahverengi ve pas kahverengisi eş merkezli kuşakları vardır, en koyu yeri ortasıdır. Kenarı beyazımsı ile soluk krem arasıdır. Komşu şapkalar sıklıkla düzensiz gruplar hâlinde kaynaşır.",
+      "hymenium": "Alt yüzde 3 mm'ye kadar uzunlukta kısa, sık dikenler bulunur; önce beyazımsı, sonra gri ile gri okr arasıdır ve sap boyunca biraz aşağı iner.",
+      "stipe": "Sap 1–4 cm uzunluğunda ve 0,2–0,8 cm kalınlığında, silindirik, tabana doğru incelen, okr kahverengi ile koyu kahverengi arasıdır ve halkası yoktur. Komşu saplar sıklıkla misel ile birbirine bağlıdır.",
+      "flesh": "Eti ince, sert ve mantarımsıdır, kuşaklıdır; şapkada açık kahverengimsi, sapta koyu kahverengidir. Özellikle kururken çemen otu ya da bulyon kokar.",
+      "sporePrint": "Spor izi beyazdır. Sporlar neredeyse yuvarlak, ince dikenli, yaklaşık 3–4 × 2,5–3,5 µm'dir.",
+      "habitat": "Toprakta, iğne yaprak döküntüsü arasında, özellikle ladin ve çam altında, sıklıkla yaban mersinleri arasında, tek tek ya da gruplar ve sıralar hâlinde yetişir. Avrupa'da çoğunlukla ağustostan ekime kadar meyve verir.",
+      "uses": "Yenmez: meyve gövdeleri ince, sert ve mantarımsıdır.",
+      "confusion": "Sarcodon imbricatus çok daha büyük ve etlidir, şapkasında kaba koyu kahverengi pullar vardır. Hydnellum ferrugineum daha kalın, pas kahverengisi bir şapkaya sahiptir; gençken kırmızı damlacıklar salgılar ve dikenleri kahverengidir. Hydnellum peckii beyazımsı ile pembemsi arası şapkalı, parlak kırmızı damlacıklı ve yakıcı tatlıdır. Hydnellum mirabile kabarık, tüylü kahverengi bir şapkaya ve kalın bir sapa sahiptir.",
+      "notes": "Beyaz spor izi, açık kenarlı eş merkezli kahverengi kuşaklar, kuruyan etin baharatlı kokusu ve ince, mantarımsı şapkalar onu spor izi kahverengi olan Hydnellum ve Sarcodon cinslerinin türlerinden ayırır.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Невеликий жорсткий їжаковий гриб хвойних лісів з тонкими шкірястими лійкоподібними шапинками, вкритими концентричними коричневими зонами, з білуватим краєм, короткими білуватими або сірими шипами знизу і короткою коричневою ніжкою. Сусідні плодові тіла часто зростаються. Росте з кінця літа до осені, неїстівний.",
+      "cap": "Шапинка 2–6 см у діаметрі, тонка і шкіряста, плоска, в центрі вдавлена або лійкоподібна. Поверхня матова, тонкоповстиста, до центру радіально-зморшкувата, з концентричними вохристо-коричневими, сіро-коричневими та іржаво-коричневими зонами, найтемніша в центрі. Край білуватий або блідо-кремовий. Сусідні шапинки часто зростаються в неправильні групи.",
+      "hymenium": "Знизу короткі густі шипи завдовжки до 3 мм, спочатку білуваті, пізніше сірі або сіро-вохристі, трохи збігають на ніжку.",
+      "stipe": "Ніжка 1–4 см завдовжки і 0,2–0,8 см завтовшки, циліндрична, звужена до основи, вохристо-коричнева або темно-коричнева, без кільця. Сусідні ніжки часто з’єднані міцелієм.",
+      "flesh": "М’якуш тонкий, жорсткий і корковий, зональний, у шапинці світло-коричнюватий, у ніжці темно-коричневий. Пахне гуньбою або бульйонною приправою, особливо під час підсихання.",
+      "sporePrint": "Споровий порошок білий. Спори майже кулясті, дрібношипуваті, приблизно 3–4 × 2,5–3,5 мкм.",
+      "habitat": "Росте на землі в хвойній підстилці, особливо під ялинами і соснами, часто серед чорниць, поодинці або групами й рядами. У Європі плодоносить переважно з серпня до жовтня.",
+      "uses": "Неїстівний: плодові тіла тонкі, жорсткі й коркові.",
+      "confusion": "Sarcodon imbricatus значно більший і м’ясистий, з грубими темно-коричневими лусками на шапинці. Hydnellum ferrugineum має товщу іржаво-коричневу шапинку, яка в молодості виділяє червоні краплі, і коричневі шипи. Hydnellum peckii має білувату або рожевувату шапинку з яскраво-червоними краплями та пекучим смаком. Hydnellum mirabile має кошлату, волохату коричневу шапинку і товсту ніжку.",
+      "notes": "Білий споровий порошок, концентричні коричневі зони зі світлим краєм, пряний запах м’якуша під час підсихання і тонкі коркові шапинки відрізняють його від видів родів Hydnellum і Sarcodon, у яких споровий порошок коричневий.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2522171/vernacularNames"
+      ],
+      "label": "фелодон повстистий"
+    },
+    "zh": {
+      "description": "一種生於針葉林的小型堅韌齒菌，菌蓋薄、革質、漏斗形，具同心環狀的褐色環帶和白色邊緣，下面有白色至灰色的短刺，菌柄短而呈褐色。相鄰的子實體常癒合在一起。夏末至秋季發生，不可食用。",
+      "cap": "菌蓋直徑2–6 cm，薄而革質，平展，中央下凹至漏斗形。表面無光澤，具細絨氈狀毛，向中央有放射狀皺紋，具赭褐色、灰褐色和鏽褐色的同心環帶，中央顏色最深。邊緣白色至淡奶油色。相鄰菌蓋常癒合成不規則的群體。",
+      "hymenium": "下面具長達3 mm的短而密的刺，初為白色，後變灰色至灰赭色，稍延生至菌柄。",
+      "stipe": "菌柄長1–4 cm，粗0.2–0.8 cm，圓柱形，向基部漸細，赭褐色至暗褐色，無菌環。相鄰菌柄常由菌絲相連。",
+      "flesh": "菌肉薄，堅韌，木栓質，具環紋，菌蓋中淡褐色，菌柄中暗褐色。具葫蘆巴或湯塊般的氣味，乾燥時尤為明顯。",
+      "sporePrint": "孢子印白色。孢子近球形，具細刺，約3–4 × 2.5–3.5 µm。",
+      "habitat": "生於針葉落葉層的地上，尤其在雲杉和松樹下，常見於越橘叢間，單生或成群、成行生長。在歐洲主要於8月至10月發生。",
+      "uses": "不可食用：子實體薄、堅韌且呈木栓質。",
+      "confusion": "Sarcodon imbricatus 遠為大型且肉質，菌蓋上有粗大的暗褐色鱗片。Hydnellum ferrugineum 菌蓋較厚，鏽褐色，幼時分泌紅色液滴，刺為褐色。Hydnellum peckii 菌蓋白色至粉紅色，具鮮紅色液滴，味道灼辣。Hydnellum mirabile 菌蓋蓬亂多毛，褐色，菌柄粗壯。",
+      "notes": "白色孢子印、淺色邊緣的同心褐色環帶、乾燥菌肉的香料氣味以及薄而木栓質的菌蓋，可將其與孢子印為褐色的 Hydnellum 屬和 Sarcodon 屬物種區分開來。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh-hans": {
+      "description": "一种生于针叶林的小型坚韧齿菌，菌盖薄、革质、漏斗形，具同心环状的褐色环带和白色边缘，下面有白色至灰色的短刺，菌柄短而呈褐色。相邻的子实体常愈合在一起。夏末至秋季发生，不可食用。",
+      "cap": "菌盖直径2–6 cm，薄而革质，平展，中央下凹至漏斗形。表面无光泽，具细绒毡状毛，向中央有放射状皱纹，具赭褐色、灰褐色和锈褐色的同心环带，中央颜色最深。边缘白色至淡奶油色。相邻菌盖常愈合成不规则的群体。",
+      "hymenium": "下面具长达3 mm的短而密的刺，初为白色，后变灰色至灰赭色，稍延生至菌柄。",
+      "stipe": "菌柄长1–4 cm，粗0.2–0.8 cm，圆柱形，向基部渐细，赭褐色至暗褐色，无菌环。相邻菌柄常由菌丝相连。",
+      "flesh": "菌肉薄，坚韧，木栓质，具环纹，菌盖中淡褐色，菌柄中暗褐色。具葫芦巴或汤块般的气味，干燥时尤为明显。",
+      "sporePrint": "孢子印白色。孢子近球形，具细刺，约3–4 × 2.5–3.5 µm。",
+      "habitat": "生于针叶落叶层的地上，尤其在云杉和松树下，常见于越橘丛间，单生或成群、成行生长。在欧洲主要于8月至10月发生。",
+      "uses": "不可食用：子实体薄、坚韧且呈木栓质。",
+      "confusion": "Sarcodon imbricatus 远为大型且肉质，菌盖上有粗大的暗褐色鳞片。Hydnellum ferrugineum 菌盖较厚，锈褐色，幼时分泌红色液滴，刺为褐色。Hydnellum peckii 菌盖白色至粉红色，具鲜红色液滴，味道灼辣。Hydnellum mirabile 菌盖蓬乱多毛，褐色，菌柄粗壮。",
+      "notes": "白色孢子印、浅色边缘的同心褐色环带、干燥菌肉的香料气味以及薄而木栓质的菌盖，可将其与孢子印为褐色的 Hydnellum 属和 Sarcodon 属物种区分开来。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Hydnum tomentosum",
+      "author": "L.",
+      "year": 1753,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Calodon tomentosus",
+      "author": "(L.) Maire",
+      "year": 1937,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Hydnum cyathiforme",
+      "author": "Schaeff.",
+      "year": 1774,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hydnellum cyathiforme",
+      "author": "P. Karst.",
+      "year": 1879,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hydnum zonatum",
+      "author": "Batsch",
+      "year": 1783,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hydnellum zonatum",
+      "author": "(Batsch) P. Karst.",
+      "year": 1879,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Calodon zonatus",
+      "author": "(Batsch) P. Karst.",
+      "year": 1882,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Phaeodon zonatus",
+      "author": "(Batsch) J. Schröt.",
+      "year": 1888,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hydnum cyathiforme",
+      "author": "Vahl",
+      "year": 1790,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hydnum tomentosum",
+      "author": "Schrad.",
+      "year": 1794,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Phaeodon tomentosus",
+      "author": "J. Schröt.",
+      "year": 1888,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hydnum connatum",
+      "author": "Schultz",
+      "year": 1806,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hydnellum connatum",
+      "author": "(Schultz) P. Karst.",
+      "year": 1879,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Phaeodon connatus",
+      "author": "(Schultz) Henn.",
+      "year": 1898,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hydnum variecolor",
+      "author": "Secr. ex Fr.",
+      "year": 1838,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Acia variecolor",
+      "author": "(Secr. ex Fr.) P. Karst.",
+      "year": 1879,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Calodon variecolor",
+      "author": "(Secr. ex Fr.) Quél.",
+      "year": 1883,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hydnum torulosum",
+      "author": "Fr.",
+      "year": 1851,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Sarcodon torulosus",
+      "author": "(Fr.) P. Karst.",
+      "year": 1882,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Phellodon cyathiformis",
+      "author": "(P. Karst.) P. Karst.",
+      "year": 1881,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Calodon cyathiformis",
+      "author": "(P. Karst.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Aciella tomentosa",
+      "author": "(J. Schröt.) P. Karst.",
+      "year": 1899,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hydnum connatum",
+      "author": "Rick",
+      "year": 1959,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 346,
+  "citation": "Mem. Torrey bot. Club 12(2): 171 (1906)"
 }
 ];

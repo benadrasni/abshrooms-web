@@ -1434,5 +1434,8 @@ export const TAXA = {
   },
   Cystodermella: {
     rank: "genus"
+  },
+  Phellodon: {
+    rank: "genus"
   }
 };
