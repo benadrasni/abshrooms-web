@@ -342455,5 +342455,1927 @@ export const CATALOG = [
   "reserved": false,
   "id": 340,
   "citation": "Lilloa 22: 386 (1951) [1949]"
+},
+{
+  "name": "Agrocybe pediades",
+  "author": "(Fr.) Fayod",
+  "family": "Strophariaceae",
+  "genus": "Agrocybe",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Strophariaceae",
+    "Agrocybe"
+  ],
+  "summary": [
+    "Agaricales",
+    "Strophariaceae",
+    "Agrocybe"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "yellow",
+    "brown"
+  ],
+  "capFrom": 1.0,
+  "capTo": 4.0,
+  "stipeHeightFrom": 3.0,
+  "stipeHeightTo": 8.0,
+  "stipeThickFrom": 0.2,
+  "stipeThickTo": 0.5,
+  "fruitingFrom": 5,
+  "fruitingTo": 10,
+  "label": {
+    "cs": "polnička polokulovitá",
+    "da": "almindelig agerhat",
+    "de": "Raustieliger Ackerling",
+    "en": "common fieldcap",
+    "et": "poolkerajas põldseen",
+    "fi": "keltapiennarsieni",
+    "fr": "agrocybe des pelouses",
+    "hu": "sárga rétgomba",
+    "ja": "ハタケキノコ",
+    "ko": "황토볏짚버섯",
+    "lt": "pusgaubtė dirvabudė",
+    "lv": "puslodes tīrumene",
+    "nl": "grasleemhoed",
+    "no": "blek åkersopp",
+    "pl": "polówka półkulista",
+    "sk": "poľnička polguľovitá",
+    "sl": "luskobetna njivnica",
+    "sv": "gul åkerskivling",
+    "zh": "平田頭菇"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=355818",
+      "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=355818",
+      "https://api.gbif.org/v1/species/9050242",
+      "https://www.wikidata.org/wiki/Q1886356",
+      "https://www.inaturalist.org/taxa/118393",
+      "https://en.wikipedia.org/wiki/Agrocybe_pediades",
+      "https://de.wikipedia.org/wiki/Raustieliger_Ackerling",
+      "https://www.nahuby.sk/atlas-hub/Agrocybe-pediades/polnicka-polgulovita/polnicka-polokulovita/ID881",
+      "https://www.myko.cz/myko-atlas/Agrocybe-pediades/",
+      "https://www.ohoubach.cz/atlas-hub/detail/1111/Polnicka-poolokulovita/",
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Agrocybe-pediades/",
+      "https://api.gbif.org/v1/species/9050242/vernacularNames",
+      "https://www.ohoubach.cz/atlas-hub/detail/1111/Polnicka-poolokulovita/"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Raustieliger_Ackerling",
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/Poolkerajas_p%C3%B5ldseen",
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Keltapiennarsieni",
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/S%C3%A1rga_r%C3%A9tgomba",
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/9050242/vernacularNames",
+      "https://www.mycology-jp.org/html/checklist_wlist.html"
+    ],
+    "ko": [
+      "https://www.kjmycology.or.kr/wp-content/uploads/2025/02/KJM-3701-02.pdf",
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "lt": [
+      "https://lt.wikipedia.org/wiki/Pusgaubt%C4%97_dirvabud%C4%97",
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Grasleemhoed",
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Pol%C3%B3wka_p%C3%B3%C5%82kulista",
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Agrocybe-pediades/polnicka-polgulovita/polnicka-polokulovita/ID881",
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Gul_%C3%A5kerskivling",
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "https://taicol.tw/taxon/t0033821",
+      "https://api.gbif.org/v1/species/9050242/vernacularNames"
+    ],
+    "zh-hans": []
+  },
+  "added": "2026-12-12",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades_1.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/29410942/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades_2.webp",
+      "author": "Clive Freedman",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/212006822/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades_3.webp",
+      "author": "szegedigombasz",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/336367701/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades_4.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/700277433/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades_5.webp",
+      "author": "Buckelkopfcichlide",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/663327148/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Agrocybe_pediades_adrian_supplied.jpeg (from Adrian's ~/Downloads/'Agrocybe pediades .jpeg' on the Mac — the file name has a space before .jpeg; 639857 bytes), 1752×2336 RGB JPEG (3:4), SHA-256 422291d2c3177e27e150692f27efa5925cf96b2324b4023559a2f41be7d8240d, copied byte-for-byte, not regenerated or edited. It carries a cursive 'Gemini' mark at lower right (source x ≈ 1622–1730, y ≈ 2290–2325). The standard centred 2:3 crop of 1556×2334 (98 px off each side, 1 px off top and bottom) keeps x 98–1654, so only the first letters of the mark ('Ge') remain on the published plate; all figures (x ≈ 165–1585) are inside the kept area. The crop is enlarged uniformly to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades_1.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29410942/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades_2.webp",
+      "author": "Clive Freedman",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/212006822/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades_3.webp",
+      "author": "szegedigombasz",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/336367701/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades_4.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/700277433/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Strophariaceae/Agrocybe_pediades/Agrocybe_pediades_5.webp",
+      "author": "Buckelkopfcichlide",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/663327148/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر صغير نحيل ينمو في الأماكن العشبية، له قبعة ملساء بلون المغرة إلى البني المصفر، نصف كروية ثم مسطحة، وصفائح تتحول من الفاتح إلى بني التبغ، وساق رفيعة متماسكة بلا حلقة. ينمو في المروج والمراعي والمسطحات العشبية والكثبان، غالبًا من مايو إلى أكتوبر. لا يستحق الجمع ويسهل الخلط بينه وبين فطريات بنية صغيرة سامة.",
+      "cap": "يبلغ عرض القبعة ١–٤ سم، تكون أولًا نصف كروية ثم محدبة وأخيرًا مسطحة، وأحيانًا ذات حدبة منخفضة عريضة. لونها مغرة أو مغرة مصفرة أو بني عسلي، أدكن عند الرطوبة، وتبهت عند الجفاف إلى أصفر مغري فاتح أو لون جلد الظبي. السطح أملس، لزج قليلًا عند الرطوبة وغير مخطط؛ وقد تحمل القبعات الصغيرة بقايا خمار بيضاء دقيقة على الحافة.",
+      "hymenium": "الصفائح ملتصقة التصاقًا عريضًا إلى محزوزة قليلًا، متوسطة التقارب إلى متباعدة نوعًا ما، كريمية فاتحة إلى رمادية في الصغر، ثم بنية طينية إلى بني التبغ، وحافتها أفتح.",
+      "stipe": "يبلغ طول الساق ٣–٨ سم وسمكها ٠٫٢–٠٫٥ سم، وهي أسطوانية متماسكة، مصفرة شاحبة إلى مغرة، دقيقة إلى خشنة الألياف، بلا حلقة. قاعدتها غالبًا منتفخة قليلًا وتحمل حبالًا فطرية بيضاء رفيعة. تصبح جوفاء مع التقدم في العمر.",
+      "flesh": "اللحم رقيق، أبيض مائل إلى مغرة شاحبة، ولا يتغير لونه عند القطع. الرائحة والطعم دقيقيان أو غير مميزين.",
+      "sporePrint": "طبعة الأبواغ بنية. الأبواغ إهليلجية ملساء سميكة الجدار ذات ثقب إنبات، نحو ١٠–١٨ × ٧–١٢ ميكرومتر.",
+      "habitat": "ينمو على التربة بين العشب القصير في المسطحات العشبية والمروج والمراعي والحدائق والمروج الجافة والكثبان وعلى حواف الحقول والممرات، منفردًا أو في مجموعات صغيرة، في تربة فقيرة أو غنية بالنيتروجين، غالبًا رملية أو طميية. في أوروبا يثمر غالبًا من مايو إلى أكتوبر، وأكثر ما يكون في يونيو ويوليو. وهو نوع شائع واسع الانتشار.",
+      "uses": "غير صالح للأكل. تذكر بعض المصادر أنه صالح للأكل لكنه قليل القيمة؛ وهو صغير جدًا ويسهل الخلط بينه وبين فطريات بنية صغيرة سامة مثل أنواع جنس Hebeloma، لذا لا ينبغي جمعه للأكل.",
+      "confusion": "لفطر Marasmius oreades صفائح كريمية أكثر تباعدًا وساق قاسية شديدة المرونة وطبعة أبواغ بيضاء؛ وهو صالح للأكل. ولفطر Panaeolina foenisecii قبعة أدكن تجف بلونين وصفائح بنية داكنة مرقطة؛ وهو سام. ولفطر Panaeolus papilionaceus قبعة رمادية جرسية وصفائح سوداء مرقطة؛ وهو غير صالح للأكل. ولفطر Bolbitius titubans قبعة لزجة صفراء بلون صفار البيض مخططة وساق هشة جدًا؛ وهو غير صالح للأكل.",
+      "notes": "ابحث عن اجتماع قبعة صغيرة ملساء بلون المغرة بين العشب، وصفائح بنية، وساق رفيعة متماسكة بلا حلقة، وطبعة أبواغ بنية. كثير من فطريات العشب الصغيرة متشابهة، فلا تأكله.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Малка, стройна гъба от тревисти места с гладка, охрена до жълтеникавокафява, полусферична до плоска шапка, ламели, които от светли стават тютюнево кафяви, и тънко, плътно пънче без пръстен. Расте по тревни площи, ливади, пасища и дюни, главно от май до октомври. Не си струва събирането и лесно се бърка с отровни малки кафяви гъби.",
+      "cap": "Шапката е 1–4 cm, отначало полусферична, после изпъкнала и накрая плоска, понякога с ниска широка гърбица. Тя е охрена, жълтеникавоохрена или медено кафява, по-тъмна във влажно време, а при изсъхване избледнява до светла охреножълта или бежова. Повърхността е гладка, леко лепкава във влажно състояние и без ивици; младите шапки може да имат по ръба дребни белезникави остатъци от було.",
+      "hymenium": "Ламелите са широко прираснали до леко изрязани, умерено гъсти до доста редки, при младите светлокремави до сивкави, по-късно глинесто до тютюнево кафяви, с по-светъл ръб.",
+      "stipe": "Пънчето е дълго 3–8 cm и дебело 0,2–0,5 cm, цилиндрично, плътно, бледожълтеникаво до охрено, фино до грубо влакнесто, без пръстен. Основата често е леко задебелена и носи тънки бели мицелни нишки. С възрастта става кухо.",
+      "flesh": "Месото е тънко, белезникаво до бледоохрено и не променя цвета си при разрязване. Мирисът и вкусът са брашнени или неизразени.",
+      "sporePrint": "Споровият отпечатък е кафяв. Спорите са елипсовидни, гладки и дебелостенни, с покълнителна пора, около 10–18 × 7–12 µm.",
+      "habitat": "Расте на почвата в ниска трева по тревни площи, ливади, пасища, паркове, сухи тревища, дюни и край ниви и пътеки, единично или на малки групи, върху бедни и богати на азот, често песъчливи или глинести почви. В Европа плодоноси главно от май до октомври, най-често през юни и юли. Обикновен и широко разпространен вид.",
+      "uses": "Негодна за ядене. Някои източници я сочат като ядлива, но с малка стойност; тя е дребна и лесно се бърка с отровни малки кафяви гъби, например от род Hebeloma, затова не бива да се събира за храна.",
+      "confusion": "Обикновената челядинка (Marasmius oreades) има по-редки кремави ламели, жилаво, много гъвкаво пънче и бял споров отпечатък; тя е ядлива. Panaeolina foenisecii има по-тъмна шапка, която изсъхва двуцветно, и петнисти тъмнокафяви ламели; тя е отровна. Panaeolus papilionaceus има сивкава камбанковидна шапка и черникави петнисти ламели; тя е негодна за ядене. Bolbitius titubans има слизеста, жълтъчножълта, набраздена шапка и много крехко пънче; тя е негодна за ядене.",
+      "notes": "Търсете съчетанието от малка гладка охрена шапка в тревата, кафяви ламели, тънко плътно пънче без пръстен и кафяв споров отпечатък. Много малки тревни гъби си приличат, затова не я яжте.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Malá, štíhlá houba travnatých míst s hladkým okrovým až žlutohnědým, polokulovitým až plochým kloboukem, lupeny, které se mění ze světlých na tabákově hnědé, a tenkým, pevným třeněm bez prstenu. Roste na trávnících, loukách, pastvinách a dunách, hlavně od května do října. Nestojí za sběr a snadno se zamění s jedovatými drobnými hnědými houbami.",
+      "cap": "Klobouk má 1–4 cm, nejprve je polokulovitý, pak sklenutý a nakonec plochý, někdy s nízkým širokým hrbolem. Je okrový, žlutookrový nebo medově hnědý, za vlhka tmavší, a vysycháním bledne do světle okrově žluté až nažloutlé. Povrch je hladký, za vlhka lehce lepkavý a nerýhovaný; mladé klobouky mohou mít na okraji drobné bělavé zbytky závoje.",
+      "hymenium": "Lupeny jsou široce připojené až mírně vykrojené, středně husté až řidší, v mládí světle krémové až našedlé, později hlinitě až tabákově hnědé, se světlejším ostřím.",
+      "stipe": "Třeň je 3–8 cm dlouhý a 0,2–0,5 cm tlustý, válcovitý, pevný, světle nažloutlý až okrový, jemně až hrubě vláknitý, bez prstenu. Báze je často mírně ztluštělá a nese tenká bílá myceliová vlákna. Stářím dutí.",
+      "flesh": "Dužnina je tenká, bělavá až světle okrová a na řezu nemění barvu. Vůně a chuť jsou moučné nebo nevýrazné.",
+      "sporePrint": "Výtrusný prach je hnědý. Výtrusy jsou elipsoidní, hladké, tlustostěnné s klíčním pórem, asi 10–18 × 7–12 µm.",
+      "habitat": "Roste na zemi v nízké trávě na trávnících, loukách, pastvinách, v parcích, na suchých trávnících, dunách a podél okrajů polí a cest, jednotlivě nebo v malých skupinách, na chudých i živinami bohatých, často písčitých nebo hlinitých půdách. V Evropě plodí hlavně od května do října, nejčastěji v červnu a červenci. Je hojná a rozšířená.",
+      "uses": "Nejedlá. Některé zdroje ji uvádějí jako jedlou, ale méně hodnotnou; je drobná a snadno se zamění s jedovatými drobnými hnědými houbami, například slzivkami, proto ji nesbírejte k jídlu.",
+      "confusion": "Špička obecná (Marasmius oreades) má řidší krémové lupeny, houževnatý, velmi pružný třeň a bílý výtrusný prach; je jedlá. Kropenatec otavní (Panaeolina foenisecii) má tmavší klobouk, který vysychá dvoubarevně, a skvrnité tmavě hnědé lupeny; je jedovatý. Kropenatec motýlovitý (Panaeolus papilionaceus) má šedavý zvonovitý klobouk a černavé skvrnité lupeny; je nejedlý. Slzečník žloutkový (Bolbitius titubans) má slizký, žloutkově žlutý, rýhovaný klobouk a velmi křehký třeň; je nejedlý.",
+      "notes": "Hledejte kombinaci malého hladkého okrového klobouku v trávě, hnědých lupenů, tenkého pevného třeně bez prstenu a hnědého výtrusného prachu. Mnoho drobných travních hub vypadá podobně, proto ji nejezte.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Agrocybe-pediades/",
+        "https://api.gbif.org/v1/species/9050242/vernacularNames",
+        "https://www.ohoubach.cz/atlas-hub/detail/1111/Polnicka-poolokulovita/"
+      ],
+      "label": "polnička polokulovitá"
+    },
+    "da": {
+      "description": "En lille, slank svamp fra græsarealer med glat, okkerfarvet til gulbrun, halvkugleformet til flad hat, lameller der skifter fra lyse til tobaksbrune, og en tynd, fast stok uden ring. Den vokser på plæner, enge, græsmarker og klitter, mest fra maj til oktober. Den er ikke værd at samle og forveksles let med giftige små brune svampe.",
+      "cap": "Hatten er 1–4 cm bred, først halvkugleformet, siden hvælvet og til sidst flad, undertiden med en lav, bred puk. Den er okkerfarvet, gulokker eller honningbrun, mørkere i fugtigt vejr, og falmer ved udtørring til lyst okkergul eller læderfarvet. Overfladen er glat, let klæbrig når fugtig og ikke riflet; unge hatte kan bære små hvidlige sløråster ved randen.",
+      "hymenium": "Lamellerne er bredt tilvoksede til let udbugtede, moderat tætte til ret fjerne, som unge lyst cremefarvede til grålige, senere lerbrune til tobaksbrune, med lysere æg.",
+      "stipe": "Stokken er 3–8 cm lang og 0,2–0,5 cm tyk, cylindrisk, fast, blegt gullig til okker og fint til groft trævlet, uden ring. Basis er ofte let opsvulmet og bærer tynde hvide myceliestrenge. Med alderen bliver den hul.",
+      "flesh": "Kødet er tyndt, hvidligt til blegt okker og skifter ikke farve ved snit. Lugt og smag er melagtige eller uudprægede.",
+      "sporePrint": "Sporestøvet er brunt. Sporerne er ellipsoide, glatte og tykvæggede med spirepore, omkring 10–18 × 7–12 µm.",
+      "habitat": "Den vokser på jorden i kort græs på plæner, enge, græsmarker, i parker, på tørre overdrev, klitter og langs mark- og stikanter, enkeltvis eller i små grupper, på både næringsfattig og næringsrig, ofte sandet eller leret jord. I Europa frugter den mest fra maj til oktober, hyppigst i juni og juli. Den er almindelig og udbredt.",
+      "uses": "Ikke spiselig. Nogle kilder angiver den som spiselig, men af ringe værdi; den er lille og forveksles let med giftige små brune svampe som tåreblad, så den bør ikke samles til spisning.",
+      "confusion": "Elledans-bruskhat (Marasmius oreades) har mere fjerntstående cremefarvede lameller, en sej, meget bøjelig stok og hvidt sporestøv; den er spiselig. Panaeolina foenisecii har en mørkere hat, der tørrer tofarvet ud, og plettede mørkebrune lameller; den er giftig. Almindelig glanshat (Panaeolus papilionaceus) har en grålig klokkeformet hat og sortagtige plettede lameller; den er uspiselig. Almindelig gulhat (Bolbitius titubans) har en slimet, æggeblommegul, riflet hat og en meget skrøbelig stok; den er uspiselig.",
+      "notes": "Se efter kombinationen af en lille glat okkerfarvet hat i græs, brune lameller, en tynd fast stok uden ring og brunt sporestøv. Mange små græssvampe ligner hinanden, så den bør ikke spises.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "almindelig agerhat"
+    },
+    "de": {
+      "description": "Ein kleiner, schlanker Pilz von Grasflächen mit glattem, ockerfarbenem bis gelbbraunem, halbkugeligem bis flachem Hut, Lamellen, die von hell zu tabakbraun werden, und einem dünnen, festen Stiel ohne Ring. Er wächst auf Rasen, Wiesen, Weiden und Dünen, meist von Mai bis Oktober. Er lohnt das Sammeln nicht und ist leicht mit giftigen kleinen braunen Pilzen zu verwechseln.",
+      "cap": "Der Hut ist 1–4 cm breit, zuerst halbkugelig, dann gewölbt und schließlich flach, manchmal mit einem flachen, breiten Buckel. Er ist ockerfarben, gelbocker oder honigbraun, feucht dunkler, und blasst beim Trocknen zu hell ockergelb oder lederfarben aus. Die Oberfläche ist glatt, feucht etwas klebrig und nicht gerieft; junge Hüte können am Rand winzige weißliche Velumreste tragen.",
+      "hymenium": "Die Lamellen sind breit angewachsen bis leicht ausgebuchtet, mäßig eng bis ziemlich entfernt, jung hellcreme bis gräulich, später lehm- bis tabakbraun, mit helleren Schneiden.",
+      "stipe": "Der Stiel ist 3–8 cm lang und 0,2–0,5 cm dick, zylindrisch, fest, blass gelblich bis ocker und fein bis grob faserig, ohne Ring. Die Basis ist oft leicht verdickt und trägt dünne weiße Myzelstränge. Im Alter wird er hohl.",
+      "flesh": "Das Fleisch ist dünn, weißlich bis blass ocker und verfärbt sich im Schnitt nicht. Geruch und Geschmack sind mehlartig oder unauffällig.",
+      "sporePrint": "Das Sporenpulver ist braun. Die Sporen sind ellipsoid, glatt und dickwandig mit Keimporus, etwa 10–18 × 7–12 µm.",
+      "habitat": "Er wächst am Boden in kurzem Gras auf Rasen, Wiesen, Weiden, in Parks, auf Trockenrasen, Dünen sowie an Feld- und Wegrändern, einzeln oder in kleinen Gruppen, auf nährstoffarmen wie stickstoffreichen, oft sandigen oder lehmigen Böden. In Europa fruktifiziert er hauptsächlich von Mai bis Oktober, am häufigsten im Juni und Juli. Er ist häufig und weit verbreitet.",
+      "uses": "Nicht essbar. Manche Quellen nennen ihn essbar, aber minderwertig; er ist winzig und leicht mit giftigen kleinen braunen Pilzen wie Fälblingen zu verwechseln, daher sollte er nicht zum Essen gesammelt werden.",
+      "confusion": "Der Nelken-Schwindling (Marasmius oreades) hat entferntere cremefarbene Lamellen, einen zähen, sehr biegsamen Stiel und weißes Sporenpulver; er ist essbar. Der Heudüngerling (Panaeolina foenisecii) hat einen dunkleren Hut, der zweifarbig abtrocknet, und gescheckte dunkelbraune Lamellen; er ist giftig. Der Behangene Düngerling (Panaeolus papilionaceus) hat einen gräulichen, glockigen Hut und schwärzliche, gescheckte Lamellen; er ist ungenießbar. Der Gold-Mistpilz (Bolbitius titubans) hat einen schleimigen, dottergelben, gerieften Hut und einen sehr zerbrechlichen Stiel; er ist ungenießbar.",
+      "notes": "Achten Sie auf die Kombination aus kleinem, glattem, ockerfarbenem Hut im Gras, braunen Lamellen, dünnem, festem Stiel ohne Ring und braunem Sporenpulver. Viele kleine Graspilze sehen ähnlich aus, daher sollte man ihn nicht essen.",
+      "names": [],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Raustieliger_Ackerling",
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "Raustieliger Ackerling"
+    },
+    "en": {
+      "description": "A small, slender grassland mushroom with a smooth ochre to yellow-brown, hemispherical to flattened cap, gills that turn from pale to tobacco-brown, and a thin, firm, ringless stem. It grows in lawns, meadows, pastures and dunes, mostly from May to October. It is not worth eating and is easily confused with poisonous little brown mushrooms.",
+      "cap": "The cap is 1–4 cm across, hemispherical at first, then convex and finally flattened, sometimes with a slight broad umbo. It is ochre, yellow-ochre or honey-brown and darker when wet, fading to pale ochre-yellow or buff as it dries. The surface is smooth, slightly sticky when moist and not striate; young caps may carry tiny whitish veil flecks at the margin.",
+      "hymenium": "The gills are broadly attached to slightly notched, moderately crowded to fairly distant, pale cream to greyish when young, then clay-brown to tobacco-brown, with paler edges.",
+      "stipe": "The stem is 3–8 cm long and 0.2–0.5 cm thick, cylindrical, firm, pale yellowish to ochre and finely to roughly fibrous, without a ring. The base is often slightly swollen and carries thin white mycelial strands. It becomes hollow with age.",
+      "flesh": "The flesh is thin, whitish to pale ochre and does not change colour when cut. The smell and taste are mealy or indistinct.",
+      "sporePrint": "The spore print is brown. The spores are ellipsoid, smooth and thick-walled with a germ pore, about 10–18 × 7–12 µm.",
+      "habitat": "It grows on the ground in short grass in lawns, meadows, pastures, parks, dry grassland, dunes and along field and path edges, singly or in small groups, on poor or nutrient-rich, often sandy or loamy soil. In Europe it fruits mainly from May to October, most often in June and July. It is common and widespread.",
+      "uses": "Not edible. Some sources list it as edible but of low value; it is tiny and easily confused with poisonous little brown mushrooms such as Hebeloma species, so it should not be collected for eating.",
+      "confusion": "Fairy ring mushroom (Marasmius oreades) has wider-spaced cream gills, a tough, very flexible stem and a white spore print; it is edible. Brown mottlegill (Panaeolina foenisecii) has a darker cap that dries two-toned and mottled dark brown gills; it is poisonous. Petticoat mottlegill (Panaeolus papilionaceus) has a greyish bell-shaped cap and blackish mottled gills; it is inedible. Yellow fieldcap (Bolbitius titubans) has a slimy, egg-yellow, striate cap and a very fragile stem; it is inedible.",
+      "notes": "Look for the combination of a small smooth ochre cap in grass, brown gills, a thin firm stem without a ring and a brown spore print. Many small grassland mushrooms look alike, so it is not one to eat.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=355818",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=355818",
+        "https://api.gbif.org/v1/species/9050242",
+        "https://www.wikidata.org/wiki/Q1886356",
+        "https://www.inaturalist.org/taxa/118393",
+        "https://en.wikipedia.org/wiki/Agrocybe_pediades",
+        "https://de.wikipedia.org/wiki/Raustieliger_Ackerling",
+        "https://www.nahuby.sk/atlas-hub/Agrocybe-pediades/polnicka-polgulovita/polnicka-polokulovita/ID881",
+        "https://www.myko.cz/myko-atlas/Agrocybe-pediades/",
+        "https://www.ohoubach.cz/atlas-hub/detail/1111/Polnicka-poolokulovita/",
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "common fieldcap"
+    },
+    "es": {
+      "description": "Una seta pequeña y esbelta de zonas herbosas, con sombrero liso, ocre a pardo amarillento, hemisférico a plano, láminas que pasan de claras a pardo tabaco y un pie delgado y firme, sin anillo. Crece en céspedes, prados, pastizales y dunas, sobre todo de mayo a octubre. No merece la pena recolectarla y se confunde fácilmente con pequeñas setas pardas tóxicas.",
+      "cap": "El sombrero mide 1–4 cm, primero hemisférico, luego convexo y por fin plano, a veces con un mamelón bajo y ancho. Es ocre, ocre amarillento o pardo miel, más oscuro con humedad, y al secarse palidece a ocre amarillo claro o color ante. La superficie es lisa, algo viscosa en tiempo húmedo y no estriada; los sombreros jóvenes pueden llevar diminutos restos blanquecinos de velo en el margen.",
+      "hymenium": "Las láminas son anchamente adnatas a ligeramente escotadas, moderadamente apretadas a bastante espaciadas, de jóvenes crema pálido a grisáceas, luego pardo arcilla a pardo tabaco, con la arista más clara.",
+      "stipe": "El pie mide 3–8 cm de largo y 0,2–0,5 cm de grosor; es cilíndrico, firme, amarillento pálido a ocre y fina a gruesamente fibriloso, sin anillo. La base suele estar algo engrosada y lleva finos cordones miceliares blancos. Con la edad se vuelve hueco.",
+      "flesh": "La carne es delgada, blanquecina a ocre pálido y no cambia de color al corte. Olor y sabor harinosos o poco notables.",
+      "sporePrint": "La esporada es parda. Las esporas son elipsoidales, lisas y de pared gruesa con poro germinativo, de unos 10–18 × 7–12 µm.",
+      "habitat": "Crece en el suelo entre hierba corta en céspedes, prados, pastizales, parques, pastizales secos, dunas y bordes de campos y caminos, aislada o en pequeños grupos, en suelos pobres o ricos en nitrógeno, a menudo arenosos o limosos. En Europa fructifica sobre todo de mayo a octubre, con más frecuencia en junio y julio. Es común y está muy extendida.",
+      "uses": "No comestible. Algunas fuentes la citan como comestible pero de escaso valor; es diminuta y se confunde fácilmente con pequeñas setas pardas tóxicas como las del género Hebeloma, por lo que no debe recolectarse para comer.",
+      "confusion": "La senderuela (Marasmius oreades) tiene láminas crema más espaciadas, un pie correoso muy flexible y esporada blanca; es comestible. Panaeolina foenisecii tiene un sombrero más oscuro que se seca en dos tonos y láminas pardo oscuro moteadas; es tóxica. El panaeolo mariposa (Panaeolus papilionaceus) tiene un sombrero grisáceo acampanado y láminas negruzcas moteadas; no es comestible. El hongo huevo estrellado (Bolbitius titubans) tiene un sombrero viscoso, amarillo yema y estriado y un pie muy frágil; no es comestible.",
+      "notes": "Busque la combinación de un pequeño sombrero ocre y liso en la hierba, láminas pardas, un pie delgado y firme sin anillo y esporada parda. Muchas setas pequeñas de prado se parecen, así que no la consuma.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Väike, sale rohumaade seen sileä, ookerja kuni kollakaspruuni, poolkerajas kuni lameda kübaraga, heledatest tubakapruuniks muutuvate eoslehtedega ja peenikese, kõva rõngata jalaga. Kasvab murul, niitudel, karjamaadel ja luidetel, peamiselt maist oktoobrini. Seda ei tasu korjata ja see on kergesti segiaetav mürgiste väikeste pruunide seentega.",
+      "cap": "Kübar on 1–4 cm lai, algul poolkerajas, siis kumer ja lõpuks lame, vahel madala laia küüruga. See on ookerjas, kollakasookerjas või meepruun, niiskena tumedam, ja kuivades tuhmub heledaks ookerkollaseks või nahkjaks. Pind on sile, niiskena veidi kleepuv ega ole vöödiline; noorte kübarate serval võib olla pisikesi valkjaid loori jäänuseid.",
+      "hymenium": "Eoslehed on laialt kinnitunud kuni veidi väljalõikega, keskmiselt tihedad kuni üsna hõredad, noorelt helekreemjad kuni hallikad, hiljem savipruunid kuni tubakapruunid, heledama servaga.",
+      "stipe": "Jalg on 3–8 cm pikk ja 0,2–0,5 cm jäme, silindriline, kõva, kahvatu kollakas kuni ookerjas ning peenelt kuni jämedalt kiuline, rõngata. Alus on sageli veidi paksenenud ja sellel on peenikesed valged seeneniidikimbud. Vanalt muutub jalg õõnsaks.",
+      "flesh": "Viljaliha on õhuke, valkjas kuni kahvatu ookerjas ega muuda lõikel värvi. Lõhn ja maitse on jahused või tähelepandamatud.",
+      "sporePrint": "Eoste kogum on pruun. Eosed on ellipsoidsed, siledad ja paksuseinalised idupooriga, umbes 10–18 × 7–12 µm.",
+      "habitat": "Kasvab maas lühikeses rohus murul, niitudel, karjamaadel, parkides, kuivadel rohumaadel, luidetel ning põllu- ja teeservadel, üksikult või väikeste rühmadena, nii vaestel kui ka toitaineterikastel, sageli liivastel või savistel muldadel. Euroopas viljub peamiselt maist oktoobrini, kõige sagedamini juunis ja juulis. See on sage ja laialt levinud.",
+      "uses": "Ei ole söödav. Mõned allikad peavad seda söödavaks, kuid väheväärtuslikuks; see on pisike ja kergesti segiaetav mürgiste väikeste pruunide seentega, näiteks perekonna Hebeloma seentega, seega ei tohi seda söögiks korjata.",
+      "confusion": "Aasnööbik (Marasmius oreades) on hõredamate kreemjate eoslehtede, sitke ja väga painduva jala ning valge eoste kogumiga; see on söödav. Koppelseen (Panaeolina foenisecii) on tumedama, kahevärviliseks kuivava kübara ja laiguliste tumepruunide eoslehtedega; see on mürgine. Kahkjas sõnnikuseen (Panaeolus papilionaceus) on hallika kellukjas kübara ja mustjate laiguliste eoslehtedega; see ei ole söödav. Kollane torujalg (Bolbitius titubans) on limase, munakollase, vöödilise kübara ja väga habras jalaga; see ei ole söödav.",
+      "notes": "Otsi kombinatsiooni: väike sile ookerjas kübar rohus, pruunid eoslehed, peenike kõva rõngata jalg ja pruun eoste kogum. Paljud väikesed rohumaaseened on sarnased, seega ära seda söö.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Poolkerajas_p%C3%B5ldseen",
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "poolkerajas põldseen"
+    },
+    "fa": {
+      "description": "قارچی کوچک و باریک از مکان‌های چمنی با کلاهک صاف، اُخرایی تا قهوه‌ای مایل به زرد، نیم‌کروی تا تخت، تیغه‌هایی که از روشن به قهوه‌ای توتونی تغییر می‌کنند و پایه‌ای نازک و سفت بدون حلقه. در چمن‌زارها، مراتع، علفزارها و تپه‌های شنی، بیشتر از مه تا اکتبر می‌روید. ارزش چیدن ندارد و به‌آسانی با قارچ‌های کوچک قهوه‌ای سمی اشتباه گرفته می‌شود.",
+      "cap": "کلاهک ۱–۴ سانتی‌متر پهنا دارد، نخست نیم‌کروی، سپس محدب و سرانجام تخت، گاهی با برآمدگی کوتاه و پهن. رنگ آن اُخرایی، اُخرایی مایل به زرد یا قهوه‌ای عسلی است، در هوای مرطوب تیره‌تر، و با خشک شدن تا زرد اُخرایی روشن یا رنگ جیر کم‌رنگ می‌شود. سطح صاف، در حالت مرطوب کمی چسبنده و بدون شیار است؛ لبه کلاهک‌های جوان ممکن است بقایای ریز و سفیدفام پرده داشته باشد.",
+      "hymenium": "تیغه‌ها پهن‌چسبیده تا کمی بریده، نسبتاً فشرده تا نسبتاً باز، در جوانی کرم روشن تا خاکستری‌فام و بعدها قهوه‌ای رسی تا قهوه‌ای توتونی با لبه روشن‌تر هستند.",
+      "stipe": "پایه ۳–۸ سانتی‌متر طول و ۰٫۲–۰٫۵ سانتی‌متر ضخامت دارد، استوانه‌ای، سفت، زرد کم‌رنگ تا اُخرایی و با الیاف ریز تا درشت و بدون حلقه است. قاعده آن اغلب کمی متورم است و رشته‌های نازک سفید میسلیوم دارد. با افزایش سن توخالی می‌شود.",
+      "flesh": "گوشت نازک، سفیدفام تا اُخرایی کم‌رنگ است و در برش تغییر رنگ نمی‌دهد. بو و مزه آردی یا نامشخص است.",
+      "sporePrint": "اثر هاگ قهوه‌ای است. هاگ‌ها بیضوی، صاف و ضخیم‌دیواره با منفذ رویشی، حدود ۱۰–۱۸ × ۷–۱۲ میکرومتر هستند.",
+      "habitat": "روی خاک در علف کوتاه چمن‌زارها، مراتع، علفزارها، پارک‌ها، علفزارهای خشک، تپه‌های شنی و حاشیه کشتزارها و کوره‌راه‌ها، به‌تنهایی یا در گروه‌های کوچک، در خاک‌های فقیر یا غنی از نیتروژن و اغلب شنی یا لومی می‌روید. در اروپا بیشتر از مه تا اکتبر و بیش از همه در ژوئن و ژوئیه بار می‌دهد. گونه‌ای رایج و گسترده است.",
+      "uses": "خوراکی نیست. برخی منابع آن را خوراکی ولی کم‌ارزش می‌دانند؛ بسیار کوچک است و به‌آسانی با قارچ‌های کوچک قهوه‌ای سمی مانند گونه‌های سرده Hebeloma اشتباه گرفته می‌شود، پس نباید آن را برای خوردن چید.",
+      "confusion": "Marasmius oreades تیغه‌های کرم بازتر، پایه‌ای سخت و بسیار انعطاف‌پذیر و اثر هاگ سفید دارد؛ خوراکی است. Panaeolina foenisecii کلاهکی تیره‌تر که دورنگ خشک می‌شود و تیغه‌های قهوه‌ای تیره خال‌دار دارد؛ سمی است. Panaeolus papilionaceus کلاهکی خاکستری‌فام زنگوله‌ای و تیغه‌های سیاه‌فام خال‌دار دارد؛ خوراکی نیست. قارچ تخم‌مرغی (Bolbitius titubans) کلاهکی لزج، زرد زرده‌تخم‌مرغی و شیاردار و پایه‌ای بسیار شکننده دارد؛ خوراکی نیست.",
+      "notes": "به ترکیب کلاهک کوچک، صاف و اُخرایی در میان چمن، تیغه‌های قهوه‌ای، پایه نازک و سفت بدون حلقه و اثر هاگ قهوه‌ای توجه کنید. بسیاری از قارچ‌های کوچک چمنی شبیه هم‌اند، پس آن را نخورید.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Pieni, hoikka nurmikoiden sieni, jolla on sileä, okranvärinen tai kellanruskea, puolipallomainen tai litteä lakki, vaaleista tupakanruskeiksi muuttuvat heltat ja ohut, tukeva jalka ilman rengasta. Se kasvaa nurmikoilla, niityillä, laitumilla ja dyyneillä, enimmäkseen toukokuusta lokakuuhun. Sitä ei kannata kerätä, ja se sekoittuu helposti myrkyllisiin pieniin ruskeisiin sieniin.",
+      "cap": "Lakki on 1–4 cm leveä, aluksi puolipallomainen, sitten kupera ja lopulta litteä, joskus matalan leveän kyttyrän kanssa. Se on okranvärinen, kelta-okra tai hunajanruskea, kosteana tummempi, ja kuivuessaan se haalistuu vaalean okrankeltaiseksi tai nahanväriseksi. Pinta on sileä, kosteana hieman tahmea eikä juovikas; nuorten lakkien reunassa voi olla pieniä vaaleita verhon jäänteitä.",
+      "hymenium": "Heltat ovat leveästi kiinnittyneet tai hieman lovettuneet, kohtalaisen tiheät tai melko harvat, nuorena vaalean kermanväriset tai harmahtavat, myöhemmin savenruskeat tai tupakanruskeat, terä vaaleampi.",
+      "stipe": "Jalka on 3–8 cm pitkä ja 0,2–0,5 cm paksu, lieriömäinen, tukeva, vaalean kellertävä tai okra ja hienosti tai karkeasti säikeinen, ilman rengasta. Tyvi on usein hieman paksuuntunut ja siinä on ohuita valkoisia rihmastojuosteita. Vanhana jalka on ontto.",
+      "flesh": "Malto on ohut, vaalea tai vaalean okra eikä muuta väriään leikattaessa. Haju ja maku ovat jauhomaiset tai mitäänsanomattomat.",
+      "sporePrint": "Itiöpöly on ruskea. Itiöt ovat ellipsoidisia, sileitä ja paksuseinäisiä, ja niissä on itureikä; noin 10–18 × 7–12 µm.",
+      "habitat": "Se kasvaa maassa lyhyessä ruohikossa nurmikoilla, niityillä, laitumilla, puistoissa, kuivilla nurmilla, dyyneillä sekä pellon- ja polunpientareilla, yksittäin tai pieninä ryhminä, sekä karuilla että ravinteikkailla, usein hiekkaisilla tai savisilla mailla. Euroopassa se tekee itiöemiä enimmäkseen toukokuusta lokakuuhun, useimmiten kesä- ja heinäkuussa. Se on yleinen ja laajalle levinnyt.",
+      "uses": "Ei ruokasieni. Jotkin lähteet mainitsevat sen syötäväksi mutta vähäarvoiseksi; se on pieni ja sekoittuu helposti myrkyllisiin pieniin ruskeisiin sieniin, kuten Hebeloma-suvun sieniin, joten sitä ei pidä kerätä syötäväksi.",
+      "confusion": "Nurminahikas (Marasmius oreades) on harvempiheltainen, heltat kermanväriset, jalka sitkeä ja hyvin taipuisa ja itiöpöly valkoinen; se on syötävä. Nurmikirjoheltta (Panaeolina foenisecii) on tummalakkinen, lakki kuivuu kaksivärisenä ja heltat ovat kirjavan tummanruskeat; se on myrkyllinen. Kalvaskirjoheltta (Panaeolus papilionaceus) on harmahtava, kellomainen lakki ja mustahkon kirjavat heltat; se ei ole syötävä. Keltahäiväkkä (Bolbitius titubans) on limainen, keltuaisenkeltainen, juovikas lakki ja erittäin hauras jalka; se ei ole syötävä.",
+      "notes": "Etsi yhdistelmää: pieni sileä okranvärinen lakki ruohikossa, ruskeat heltat, ohut tukeva jalka ilman rengasta ja ruskea itiöpöly. Monet pienet nurmisienet ovat samannäköisiä, joten sitä ei pidä syödä.",
+      "names": [],
+      "sourceUrls": [
+        "https://fi.wikipedia.org/wiki/Keltapiennarsieni",
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "keltapiennarsieni"
+    },
+    "fr": {
+      "description": "Un petit champignon élancé des pelouses, au chapeau lisse, ocre à brun jaunâtre, hémisphérique puis plat, aux lames passant du clair au brun tabac et au pied mince et ferme, sans anneau. Il pousse dans les pelouses, prairies, pâtures et dunes, surtout de mai à octobre. Il ne vaut pas la cueillette et se confond facilement avec de petits champignons bruns toxiques.",
+      "cap": "Le chapeau mesure 1–4 cm, d'abord hémisphérique, puis convexe et enfin plat, parfois avec un mamelon bas et large. Il est ocre, ocre jaune ou brun miel, plus sombre par temps humide, et pâlit en séchant jusqu'à ocre jaune clair ou chamois. La surface est lisse, un peu visqueuse à l'humidité et non striée ; les jeunes chapeaux peuvent porter de minuscules restes de voile blanchâtres à la marge.",
+      "hymenium": "Les lames sont largement adnées à légèrement échancrées, moyennement serrées à assez espacées, crème pâle à grisâtres chez les jeunes, puis brun argile à brun tabac, avec l'arête plus pâle.",
+      "stipe": "Le pied mesure 3–8 cm de long et 0,2–0,5 cm d'épaisseur ; il est cylindrique, ferme, jaunâtre pâle à ocre et finement à grossièrement fibrilleux, sans anneau. La base est souvent un peu renflée et porte de fins cordons mycéliens blancs. Il devient creux avec l'âge.",
+      "flesh": "La chair est mince, blanchâtre à ocre pâle et ne change pas de couleur à la coupe. L'odeur et la saveur sont farineuses ou insignifiantes.",
+      "sporePrint": "La sporée est brune. Les spores sont ellipsoïdes, lisses et à paroi épaisse avec un pore germinatif, environ 10–18 × 7–12 µm.",
+      "habitat": "Il pousse au sol dans l'herbe rase des pelouses, prairies, pâtures, parcs, pelouses sèches, dunes et bords de champs et de chemins, isolé ou en petits groupes, sur sols pauvres comme riches en azote, souvent sableux ou limoneux. En Europe, il fructifie surtout de mai à octobre, le plus souvent en juin et juillet. Il est commun et largement répandu.",
+      "uses": "Non comestible. Certaines sources le disent comestible mais sans intérêt ; il est minuscule et se confond facilement avec de petits champignons bruns toxiques comme les hébélomes, il ne faut donc pas le cueillir pour le manger.",
+      "confusion": "Le marasme des oréades (Marasmius oreades) a des lames crème plus espacées, un pied coriace très flexible et une sporée blanche ; il est comestible. Le panéole des moissons (Panaeolina foenisecii) a un chapeau plus sombre qui sèche en deux tons et des lames brun foncé marbrées ; il est toxique. Le panéole papilionacé (Panaeolus papilionaceus) a un chapeau grisâtre en cloche et des lames noirâtres marbrées ; il n'est pas comestible. La bolbitie jaune-d'œuf (Bolbitius titubans) a un chapeau visqueux, jaune d'œuf et strié et un pied très fragile ; elle n'est pas comestible.",
+      "notes": "Recherchez la combinaison d'un petit chapeau ocre lisse dans l'herbe, de lames brunes, d'un pied mince et ferme sans anneau et d'une sporée brune. Beaucoup de petits champignons des pelouses se ressemblent ; ne le consommez pas.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "agrocybe des pelouses"
+    },
+    "he": {
+      "description": "פטרייה קטנה ודקה של אזורי דשא, עם כובע חלק, בצבע אוקר עד חום-צהבהב, חצי-כדורי עד שטוח, למלים שמשתנים מבהירים לחום-טבק ורגל דקה ומוצקה ללא טבעת. היא גדלה במדשאות, באחו, במרעה ובדיונות, בעיקר ממאי עד אוקטובר. אין טעם ללקט אותה, וקל לבלבל אותה עם פטריות חומות קטנות רעילות.",
+      "cap": "הכובע ברוחב 1–4 ס\"מ, תחילה חצי-כדורי, אחר כך קמור ולבסוף שטוח, לעיתים עם גבשושית נמוכה ורחבה. צבעו אוקר, אוקר-צהבהב או חום-דבש, כהה יותר כשהוא לח, ובהתייבשות הוא דוהה לאוקר-צהוב בהיר או לצבע עור-צבי. פני השטח חלקים, דביקים מעט כשהם לחים ואינם מפוספסים; בשולי כובעים צעירים עשויים להיות שרידי צעיף לבנבנים זעירים.",
+      "hymenium": "הלמלים מחוברים ברוחב לרגל עד מעט מחורצים, צפופים במידה עד מרווחים למדי, בצעירותם קרם-בהיר עד אפרפרים, ומאוחר יותר חום-חימר עד חום-טבק, עם שוליים בהירים יותר.",
+      "stipe": "הרגל באורך 3–8 ס\"מ ובעובי 0.2–0.5 ס\"מ, גלילית, מוצקה, צהבהבה-חיוורת עד אוקר וסיבית דק עד גס, ללא טבעת. הבסיס מעובה לעיתים קרובות מעט ונושא חוטי תפטיר לבנים דקים. עם הגיל היא נעשית חלולה.",
+      "flesh": "הבשר דק, לבנבן עד אוקר-חיוור ואינו משנה צבע בחיתוך. הריח והטעם קמחיים או לא בולטים.",
+      "sporePrint": "הדפס הנבגים חום. הנבגים אליפסואידיים, חלקים ועבי-דופן עם נקבובית נביטה, כ-10–18 × 7–12 מיקרומטר.",
+      "habitat": "היא גדלה על הקרקע בדשא נמוך במדשאות, באחו, במרעה, בפארקים, בשטחי עשב יבשים, בדיונות ובשולי שדות ושבילים, ביחידים או בקבוצות קטנות, בקרקעות דלות או עשירות בחנקן, לעיתים קרובות חוליות או טיניות. באירופה היא מניבה בעיקר ממאי עד אוקטובר, לרוב ביוני וביולי. זהו מין נפוץ ורחב תפוצה.",
+      "uses": "אינה מאכל. מקורות מסוימים מציינים שהיא אכילה אך חסרת ערך; היא זעירה וקל לבלבל אותה עם פטריות חומות קטנות רעילות כמו מינים מהסוג Hebeloma, ולכן אין ללקט אותה לאכילה.",
+      "confusion": "ל-Marasmius oreades למלים בצבע קרם מרווחים יותר, רגל קשוחה וגמישה מאוד והדפס נבגים לבן; היא אכילה. ל-Panaeolina foenisecii כובע כהה יותר המתייבש בשני גוונים ולמלים חומים-כהים מנומרים; היא רעילה. לצבעונית פעמון (Panaeolus papilionaceus) כובע אפרפר בצורת פעמון ולמלים שחורים-מנומרים; היא אינה מאכל. לגללית צהובה (Bolbitius titubans) כובע רירי, צהוב-חלמון ומפוספס ורגל שבירה מאוד; היא אינה מאכל.",
+      "notes": "חפשו את השילוב של כובע קטן, חלק ובצבע אוקר בדשא, למלים חומים, רגל דקה ומוצקה ללא טבעת והדפס נבגים חום. פטריות דשא קטנות רבות דומות זו לזו, ולכן אין לאכול אותה.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "घास वाले स्थानों का एक छोटा, पतला कवक, जिसकी टोपी चिकनी, गेरुआ से पीली-भूरी, अर्धगोलाकार से चपटी होती है, गलफड़े हल्के से तम्बाकू-भूरे हो जाते हैं और डंठल पतला, सख़्त तथा बिना छल्ले का होता है। यह लॉन, घास के मैदानों, चरागाहों और रेत के टीलों पर, मुख्यतः मई से अक्टूबर तक उगता है। इसे इकट्ठा करना उचित नहीं है और यह ज़हरीले छोटे भूरे कवकों से आसानी से भ्रमित होता है।",
+      "cap": "टोपी 1–4 सेमी चौड़ी होती है, पहले अर्धगोलाकार, फिर उत्तल और अंत में चपटी, कभी-कभी नीचे चौड़े उभार के साथ। यह गेरुआ, पीला-गेरुआ या शहद-भूरी होती है, नमी में अधिक गहरी, और सूखने पर हल्की गेरुआ-पीली या मटमैली हो जाती है। सतह चिकनी, नम होने पर थोड़ी चिपचिपी और बिना धारियों की होती है; युवा टोपियों के किनारे पर आवरण के छोटे सफ़ेद अवशेष हो सकते हैं।",
+      "hymenium": "गलफड़े चौड़ाई से जुड़े से थोड़े खाँचेदार, मध्यम घने से काफ़ी दूर-दूर, युवावस्था में हल्के क्रीम से धूसर और बाद में मिट्टी-भूरे से तम्बाकू-भूरे होते हैं, किनारे अधिक हल्के।",
+      "stipe": "डंठल 3–8 सेमी लंबा और 0.2–0.5 सेमी मोटा, बेलनाकार, सख़्त, हल्का पीला से गेरुआ, बारीक से मोटे रेशेदार और बिना छल्ले का होता है। आधार प्रायः थोड़ा फूला होता है और उस पर पतले सफ़ेद कवकजाल-तंतु होते हैं। उम्र के साथ यह खोखला हो जाता है।",
+      "flesh": "गूदा पतला, सफ़ेद-सा से हल्का गेरुआ होता है और काटने पर रंग नहीं बदलता। गंध और स्वाद आटे जैसे या अस्पष्ट होते हैं।",
+      "sporePrint": "बीजाणु छाप भूरी होती है। बीजाणु दीर्घवृत्ताकार, चिकने और मोटी भित्ति वाले, अंकुरण छिद्र सहित, लगभग 10–18 × 7–12 µm होते हैं।",
+      "habitat": "यह लॉन, घास के मैदानों, चरागाहों, पार्कों, सूखे घासस्थलों, रेत के टीलों तथा खेतों और पगडंडियों के किनारों पर छोटी घास में ज़मीन पर, अकेले या छोटे समूहों में, कम पोषक या नाइट्रोजन-समृद्ध, अक्सर रेतीली या दोमट मिट्टी में उगता है। यूरोप में यह मुख्यतः मई से अक्टूबर तक, सबसे अधिक जून और जुलाई में फलता है। यह सामान्य और व्यापक रूप से फैला हुआ है।",
+      "uses": "खाने योग्य नहीं। कुछ स्रोत इसे खाने योग्य परंतु कम मूल्य का बताते हैं; यह बहुत छोटा है और Hebeloma वंश जैसे ज़हरीले छोटे भूरे कवकों से आसानी से भ्रमित होता है, इसलिए इसे खाने के लिए नहीं तोड़ना चाहिए।",
+      "confusion": "Marasmius oreades के गलफड़े अधिक दूर-दूर और क्रीम रंग के, डंठल कठोर व बहुत लचीला और बीजाणु छाप सफ़ेद होती है; यह खाने योग्य है। Panaeolina foenisecii की टोपी अधिक गहरी होती है जो दो रंगों में सूखती है और गलफड़े चित्तीदार गहरे भूरे होते हैं; यह ज़हरीला है। Panaeolus papilionaceus की टोपी धूसर घंटाकार और गलफड़े काले-से चित्तीदार होते हैं; यह खाने योग्य नहीं है। Bolbitius titubans की टोपी चिपचिपी, अंडे की ज़र्दी जैसी पीली और धारीदार तथा डंठल बहुत नाज़ुक होता है; यह खाने योग्य नहीं है।",
+      "notes": "घास में छोटी चिकनी गेरुआ टोपी, भूरे गलफड़े, बिना छल्ले का पतला सख़्त डंठल और भूरी बीजाणु छाप के संयोजन को देखें। घास के कई छोटे कवक एक जैसे दिखते हैं, इसलिए इसे न खाएँ।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Mala, vitka gljiva travnatih površina s glatkim okerastim do žutosmeđim, polukuglastim do plosnatim šeširom, listićima koji od svijetlih postaju duhanski smeđi i tankim, čvrstim stručkom bez prstena. Raste na travnjacima, livadama, pašnjacima i dinama, uglavnom od svibnja do listopada. Nije vrijedna branja i lako se zamijeni s otrovnim malim smeđim gljivama.",
+      "cap": "Šešir je širok 1–4 cm, isprva polukuglast, zatim izbočen i na kraju plosnat, ponekad s niskom, širokom grbicom. Okerast je, žutookerast ili medeno smeđ, po vlažnom vremenu tamniji, a sušenjem blijedi do svijetle okerastožute ili kožnate boje. Površina je glatka, po vlazi lagano ljepljiva i nije prugasta; mladi šeširi mogu na rubu imati sitne bjelkaste ostatke ovoja.",
+      "hymenium": "Listići su široko prirasli do blago urezani, srednje gusti do rjeđi, u mladosti svijetlo krem do sivkasti, kasnije glinasto do duhanski smeđi, sa svjetlijim oštricama.",
+      "stipe": "Stručak je dug 3–8 cm i debeo 0,2–0,5 cm, valjkast, čvrst, svijetlo žućkast do okerast, fino do grubo vlaknast, bez prstena. Osnova je često blago zadebljana i nosi tanke bijele micelijske niti. Starenjem postaje šupalj.",
+      "flesh": "Meso je tanko, bjelkasto do svijetlo okerasto i na prerezu ne mijenja boju. Miris i okus su brašnasti ili neizraziti.",
+      "sporePrint": "Otisak spora je smeđ. Spore su elipsoidne, glatke, debelih stijenki s klicinom porom, oko 10–18 × 7–12 µm.",
+      "habitat": "Raste na tlu u niskoj travi na travnjacima, livadama, pašnjacima, u parkovima, na suhim travnjacima, dinama i uz rubove polja i putova, pojedinačno ili u malim skupinama, na siromašnim i hranjivima bogatim, često pjeskovitim ili ilovastim tlima. U Europi plodonosi uglavnom od svibnja do listopada, najčešće u lipnju i srpnju. Česta je i rasprostranjena.",
+      "uses": "Nejestiva. Neki je izvori navode kao jestivu, ali male vrijednosti; sitna je i lako se zamijeni s otrovnim malim smeđim gljivama, primjerice vrstama roda Hebeloma, pa je ne treba brati za jelo.",
+      "confusion": "Vilin klinčac (Marasmius oreades) ima rjeđe krem listiće, žilav, vrlo savitljiv stručak i bijel otisak spora; jestiv je. Panaeolina foenisecii ima tamniji šešir koji se suši dvobojno i pjegave tamnosmeđe listiće; otrovna je. Panaeolus papilionaceus ima sivkast zvonolik šešir i crnkaste pjegave listiće; nejestiv je. Zlatan smetištar (Bolbitius titubans) ima sluzav, žumanjčastožut, prugast šešir i vrlo krhak stručak; nejestiv je.",
+      "notes": "Tražite kombinaciju malog glatkog okerastog šešira u travi, smeđih listića, tankog čvrstog stručka bez prstena i smeđeg otiska spora. Mnoge sitne travne gljive izgledaju slično, pa je nemojte jesti.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Kicsi, karcsú gyepi gomba sima, okker- vagy sárgásbarna, félgömb alakú, majd lapos kalappal, világosból dohánybarnává váló lemezekkel és vékony, szilárd, gyűrű nélküli tönkkel. Gyepeken, réteken, legelőkön és dűnéken nő, főleg májustól októberig. Nem érdemes gyűjteni, és könnyen összetéveszthető mérgező kis barna gombákkal.",
+      "cap": "A kalap 1–4 cm széles, eleinte félgömb alakú, majd domború, végül lapos, néha alacsony, széles púppal. Okkersárga, sárgásokker vagy mézbarna, nedvesen sötétebb, száradva világos okkersárgára vagy bőrszínűre fakul. Felszíne sima, nedvesen kissé tapadós, nem bordás; a fiatal kalapok szélén apró fehéres burokmaradványok lehetnek.",
+      "hymenium": "A lemezek szélesen tönkhöz nőttek vagy kissé felkanyarodók, közepesen sűrűk vagy meglehetősen ritkák, fiatalon halvány krémszínűek vagy szürkések, később agyagbarnák vagy dohánybarnák, világosabb éllel.",
+      "stipe": "A tönk 3–8 cm hosszú és 0,2–0,5 cm vastag, hengeres, szilárd, halvány sárgás vagy okker, finoman vagy durván szálas, gyűrű nélküli. Töve gyakran kissé megvastagodott, vékony fehér micéliumzsinórokkal. Idősen üregessé válik.",
+      "flesh": "A hús vékony, fehéres vagy halvány okker, vágásra nem színeződik. Szaga és íze lisztes vagy jellegtelen.",
+      "sporePrint": "A spórapor barna. A spórák ellipszoidok, simák, vastag falúak, csírapórussal, kb. 10–18 × 7–12 µm.",
+      "habitat": "Talajon nő rövid fűben gyepeken, réteken, legelőkön, parkokban, száraz gyepekben, dűnéken, valamint szántó- és útszéleken, magányosan vagy kis csoportokban, tápanyagszegény és nitrogéndús, gyakran homokos vagy vályogos talajon. Európában főleg májustól októberig terem, leggyakrabban júniusban és júliusban. Gyakori és elterjedt faj.",
+      "uses": "Nem ehető. Egyes források ehetőnek, de értéktelennek tartják; apró, és könnyen összetéveszthető mérgező kis barna gombákkal, például a fakógombákkal (Hebeloma), ezért ne gyűjtsük étkezésre.",
+      "confusion": "A mezei szegfűgomba (Marasmius oreades) lemezei ritkábbak és krémszínűek, tönkje szívós, nagyon hajlékony, spórapora fehér; ehető. A Panaeolina foenisecii kalapja sötétebb, kétszínűen szárad, lemezei foltos sötétbarnák; mérgező. A csipkés trágyagomba (Panaeolus papilionaceus) kalapja szürkés, harang alakú, lemezei feketés foltosak; nem ehető. A sárga kérészgomba (Bolbitius titubans) kalapja nyálkás, tojássárgája-sárga és bordás, tönkje nagyon törékeny; nem ehető.",
+      "notes": "Figyeljük a kis, sima, okkersárga kalap a fűben, a barna lemezek, a vékony, szilárd, gyűrű nélküli tönk és a barna spórapor együttesét. Sok kis gyepi gomba hasonlít egymásra, ezért a sárga rétgombát ne fogyasszuk.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/S%C3%A1rga_r%C3%A9tgomba",
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "sárga rétgomba"
+    },
+    "id": {
+      "description": "Jamur kecil dan ramping dari tempat berumput dengan tudung halus, oker hingga cokelat kekuningan, setengah bola hingga datar, bilah yang berubah dari pucat menjadi cokelat tembakau, dan tangkai tipis yang kokoh tanpa cincin. Tumbuh di halaman rumput, padang rumput, padang penggembalaan, dan bukit pasir, terutama dari Mei hingga Oktober. Tidak layak dikumpulkan dan mudah tertukar dengan jamur cokelat kecil yang beracun.",
+      "cap": "Tudung berukuran 1–4 cm, mula-mula setengah bola, lalu cembung dan akhirnya datar, kadang dengan benjolan rendah yang lebar. Warnanya oker, oker kekuningan, atau cokelat madu, lebih gelap saat lembap, dan memudar saat mengering menjadi kuning oker muda atau warna kulit rusa. Permukaannya halus, agak lengket saat lembap, dan tidak bergaris; tudung muda dapat memiliki sisa selubung keputihan yang kecil di tepinya.",
+      "hymenium": "Bilah melekat lebar hingga sedikit bertakik, cukup rapat hingga agak renggang, saat muda krem pucat hingga keabu-abuan, kemudian cokelat tanah liat hingga cokelat tembakau, dengan tepi lebih pucat.",
+      "stipe": "Tangkai panjangnya 3–8 cm dan tebalnya 0,2–0,5 cm, silindris, kokoh, kekuningan pucat hingga oker, berserat halus hingga kasar, tanpa cincin. Pangkalnya sering sedikit menebal dan memiliki untaian miselium putih yang tipis. Dengan bertambahnya umur menjadi berongga.",
+      "flesh": "Dagingnya tipis, keputihan hingga oker pucat, dan tidak berubah warna saat dipotong. Bau dan rasanya seperti tepung atau tidak khas.",
+      "sporePrint": "Cetakan spora berwarna cokelat. Spora elipsoid, halus, berdinding tebal dengan pori kecambah, sekitar 10–18 × 7–12 µm.",
+      "habitat": "Tumbuh di tanah di antara rumput pendek di halaman rumput, padang rumput, padang penggembalaan, taman, padang rumput kering, bukit pasir, serta tepi ladang dan jalan setapak, soliter atau dalam kelompok kecil, di tanah miskin atau kaya nitrogen, sering berpasir atau lempung. Di Eropa berbuah terutama dari Mei hingga Oktober, paling sering pada Juni dan Juli. Spesies ini umum dan tersebar luas.",
+      "uses": "Tidak dapat dimakan. Beberapa sumber menyebutnya dapat dimakan tetapi kurang bernilai; jamur ini sangat kecil dan mudah tertukar dengan jamur cokelat kecil beracun seperti marga Hebeloma, jadi jangan dikumpulkan untuk dimakan.",
+      "confusion": "Marasmius oreades memiliki bilah krem yang lebih renggang, tangkai liat yang sangat lentur, dan cetakan spora putih; dapat dimakan. Panaeolina foenisecii memiliki tudung lebih gelap yang mengering dua warna dan bilah cokelat tua berbintik; beracun. Panaeolus papilionaceus memiliki tudung keabu-abuan berbentuk lonceng dan bilah kehitaman berbintik; tidak dapat dimakan. Bolbitius titubans memiliki tudung berlendir, kuning kuning telur, dan bergaris serta tangkai yang sangat rapuh; tidak dapat dimakan.",
+      "notes": "Perhatikan kombinasi tudung kecil halus berwarna oker di rumput, bilah cokelat, tangkai tipis kokoh tanpa cincin, dan cetakan spora cokelat. Banyak jamur rumput kecil tampak mirip, jadi jangan dimakan.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un fungo piccolo e slanciato dei prati, con cappello liscio, ocra o bruno-giallastro, emisferico poi piano, lamelle che passano da chiare a bruno tabacco e gambo sottile e sodo, senza anello. Cresce su prati, pascoli, tappeti erbosi e dune, soprattutto da maggio a ottobre. Non vale la pena raccoglierlo e si confonde facilmente con piccoli funghi bruni tossici.",
+      "cap": "Il cappello misura 1–4 cm, prima emisferico, poi convesso e infine piano, talvolta con un umbone basso e largo. È ocra, ocra-giallo o bruno miele, più scuro da umido, e asciugando schiarisce a ocra-giallo chiaro o camoscio. La superficie è liscia, un po' viscida da umida e non striata; i cappelli giovani possono avere minuscoli residui biancastri di velo al margine.",
+      "hymenium": "Le lamelle sono largamente adnate o leggermente smarginate, mediamente fitte o piuttosto rade, da giovani crema pallido o grigiastre, poi bruno argilla o bruno tabacco, con il filo più chiaro.",
+      "stipe": "Il gambo misura 3–8 cm di lunghezza e 0,2–0,5 cm di spessore; è cilindrico, sodo, giallastro pallido o ocra e finemente o grossolanamente fibrilloso, senza anello. La base è spesso un po' ingrossata e porta sottili cordoni miceliari bianchi. Con l'età diventa cavo.",
+      "flesh": "La carne è sottile, biancastra o ocra pallido e non cambia colore al taglio. Odore e sapore farinosi o poco distinti.",
+      "sporePrint": "La sporata è bruna. Le spore sono ellissoidali, lisce e a parete spessa con poro germinativo, circa 10–18 × 7–12 µm.",
+      "habitat": "Cresce a terra nell'erba bassa di prati, pascoli, tappeti erbosi, parchi, praterie aride, dune e margini di campi e sentieri, isolato o in piccoli gruppi, su suoli poveri o ricchi di azoto, spesso sabbiosi o limosi. In Europa fruttifica soprattutto da maggio a ottobre, più spesso a giugno e luglio. È comune e ampiamente diffuso.",
+      "uses": "Non commestibile. Alcune fonti lo indicano come commestibile ma di scarso valore; è minuscolo e si confonde facilmente con piccoli funghi bruni tossici come quelli del genere Hebeloma, quindi non va raccolto per mangiarlo.",
+      "confusion": "La gambasecca (Marasmius oreades) ha lamelle crema più rade, gambo tenace molto flessibile e sporata bianca; è commestibile. Panaeolina foenisecii ha un cappello più scuro che asciuga in due toni e lamelle bruno scuro marmorizzate; è tossico. Panaeolus papilionaceus ha un cappello grigiastro campanulato e lamelle nerastre marmorizzate; non è commestibile. Bolbitius titubans ha un cappello viscido, giallo tuorlo e striato e un gambo fragilissimo; non è commestibile.",
+      "notes": "Cercate la combinazione di un piccolo cappello ocra liscio nell'erba, lamelle brune, gambo sottile e sodo senza anello e sporata bruna. Molti piccoli funghi dei prati si somigliano, quindi non mangiatelo.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "芝地に生える小型で細身のきのこで、かさは平滑で黄土色～黄褐色、半球形から平らに開き、ひだは淡色からタバコ褐色に変わり、柄は細くて硬く、つばはない。芝生、草原、牧草地、砂丘などに主に5月から10月に発生する。採る価値はなく、有毒な小型の褐色きのこと間違えやすい。",
+      "cap": "かさは径1–4 cmで、初め半球形、のち饅頭形を経て平らになり、ときに低く幅広い丸い突起がある。色は黄土色、黄土黄色または蜂蜜褐色で、湿ると濃く、乾くと淡い黄土黄色や淡黄褐色に退色する。表面は平滑で、湿時わずかに粘性があり、条線はない。若いかさの縁に白っぽい被膜の小さな破片が残ることがある。",
+      "hymenium": "ひだは広く直生～やや湾生し、やや密～やや疎、若いうちは淡いクリーム色～灰色を帯び、のち粘土褐色～タバコ褐色になり、縁は淡色。",
+      "stipe": "柄は長さ3–8 cm、太さ0.2–0.5 cmで、円柱形、硬く、淡黄色～黄土色で、細かい～粗い繊維状、つばはない。基部はしばしばやや膨らみ、細い白色の菌糸束をつける。古くなると中空になる。",
+      "flesh": "肉は薄く、白色～淡黄土色で、切っても変色しない。においと味は粉臭いか、特徴がない。",
+      "sporePrint": "胞子紋は褐色。胞子は楕円形、平滑、厚壁で発芽孔があり、約10–18 × 7–12 µm。",
+      "habitat": "芝生、草原、牧草地、公園、乾いた草地、砂丘、畑や小道の縁などの短い草の間の地上に、単生または少数群生し、貧栄養地にも窒素の多い土地にも生え、砂質や壌土質の土壌が多い。ヨーロッパでは主に5月から10月に発生し、6月と7月に最も多い。普通種で広く分布する。",
+      "uses": "食用不適。食べられるが価値が低いとする資料もあるが、非常に小さく、ワカフサタケ属（Hebeloma）などの有毒な小型の褐色きのこと間違えやすいので、食用に採ってはならない。",
+      "confusion": "シバフタケ（Marasmius oreades）はひだがより疎でクリーム色、柄が強靭で非常にしなやか、胞子紋は白色で、食用になる。ヒメシバフタケ（Panaeolina foenisecii）はかさがより暗色で二色に乾き、ひだは暗褐色のまだら模様で、有毒。ワライタケ（Panaeolus papilionaceus）は灰色を帯びた鐘形のかさと黒っぽいまだら模様のひだを持ち、食用にならない。シワナシキオキナタケ（Bolbitius titubans）はかさが粘性で卵黄色、条線があり、柄は非常にもろく、食用にならない。",
+      "notes": "芝の中の小さく平滑な黄土色のかさ、褐色のひだ、つばのない細く硬い柄、褐色の胞子紋という組み合わせに注目する。芝地の小型きのこには似たものが多いので、ハタケキノコは食べないこと。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9050242/vernacularNames",
+        "https://www.mycology-jp.org/html/checklist_wlist.html"
+      ],
+      "label": "ハタケキノコ"
+    },
+    "ko": {
+      "description": "풀밭에 나는 작고 가느다란 버섯으로, 갓은 매끄럽고 황토색에서 황갈색이며 반구형에서 편평해지고, 주름살은 연한 색에서 담배 갈색으로 변하며, 대는 가늘고 단단하며 턱받이가 없다. 잔디밭, 초원, 목초지, 모래언덕에서 주로 5월부터 10월까지 난다. 채취할 가치가 없으며 독이 있는 작은 갈색 버섯과 쉽게 혼동된다.",
+      "cap": "갓은 지름 1–4 cm로, 처음에는 반구형이다가 둥근 산 모양을 거쳐 편평해지며, 때로 낮고 넓은 볼록한 돌기가 있다. 색은 황토색, 황황토색 또는 꿀갈색이고 습하면 더 짙으며, 마르면 연한 황토 노란색이나 담황갈색으로 바랜다. 표면은 매끄럽고 습할 때 약간 끈적이며 줄무늬가 없다. 어린 갓의 가장자리에는 희끄무레한 작은 외피 조각이 남기도 한다.",
+      "hymenium": "주름살은 넓게 바른주름살에서 약간 홈파진주름살이며, 약간 촘촘하거나 다소 성기고, 어릴 때는 연한 크림색에서 회색을 띠다가 나중에 점토 갈색에서 담배 갈색이 되며 가장자리는 더 연하다.",
+      "stipe": "대는 길이 3–8 cm, 굵기 0.2–0.5 cm로 원통형이고 단단하며, 연한 노란색에서 황토색이고 가늘거나 거친 섬유질이며 턱받이가 없다. 밑동은 흔히 약간 부풀고 가는 흰색 균사 다발이 붙는다. 오래되면 속이 빈다.",
+      "flesh": "살은 얇고 흰색에서 연한 황토색이며 잘라도 색이 변하지 않는다. 냄새와 맛은 밀가루 같거나 뚜렷하지 않다.",
+      "sporePrint": "포자문은 갈색이다. 포자는 타원형이고 매끄러우며 벽이 두껍고 발아공이 있으며, 약 10–18 × 7–12 µm이다.",
+      "habitat": "잔디밭, 초원, 목초지, 공원, 건조한 풀밭, 모래언덕, 밭과 오솔길 가장자리의 짧은 풀 사이 땅 위에 홀로 또는 작은 무리로 나며, 척박한 땅과 질소가 풍부한 땅 모두에서 자라고 흔히 모래땅이나 양토에 난다. 유럽에서는 주로 5월부터 10월까지 발생하며 6월과 7월에 가장 많다. 흔하고 널리 분포한다.",
+      "uses": "식용 부적합. 일부 자료는 식용이지만 가치가 낮다고 하나, 매우 작고 Hebeloma속 같은 독이 있는 작은 갈색 버섯과 쉽게 혼동되므로 먹으려고 채취해서는 안 된다.",
+      "confusion": "요정반지낙엽버섯(Marasmius oreades)은 주름살이 더 성기고 크림색이며, 대가 질기고 매우 유연하고 포자문이 흰색으로, 식용이다. Panaeolina foenisecii는 갓이 더 어둡고 두 가지 색으로 마르며 주름살이 얼룩덜룩한 짙은 갈색으로, 독성이 있다. Panaeolus papilionaceus는 회색빛 종 모양의 갓과 거무스름한 얼룩 주름살을 가지며 식용이 아니다. Bolbitius titubans는 갓이 끈적하고 달걀노른자색이며 줄무늬가 있고 대가 매우 부서지기 쉬우며, 식용이 아니다.",
+      "notes": "풀밭 속의 작고 매끄러운 황토색 갓, 갈색 주름살, 턱받이 없는 가늘고 단단한 대, 갈색 포자문의 조합을 확인하라. 풀밭의 작은 버섯은 서로 비슷한 것이 많으므로 황토볏짚버섯을 먹지 말라.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.kjmycology.or.kr/wp-content/uploads/2025/02/KJM-3701-02.pdf",
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "황토볏짚버섯"
+    },
+    "lt": {
+      "description": "Mažas, laibas pievų grybas su lygia, ochros iki gelsvai rudos, pusrutuliška iki plokščios kepurėle, lakšteliais, kurie iš šviesių tampa tabako rudumo, ir plonu, tvirtu kotu be žiedo. Auga vejose, pievose, ganyklose ir kopose, daugiausia nuo gegužės iki spalio. Jo neverta rinkti, ir jį lengva supainioti su nuodingais mažais rudais grybais.",
+      "cap": "Kepurėlė 1–4 cm skersmens, iš pradžių pusrutuliška, vėliau išgaubta ir galiausiai plokščia, kartais su žemu plačiu gumburu. Ji ochros, gelsvai ochros arba medaus rudumo, drėgna tamsesnė, o džiūdama išblunka iki šviesiai ochros geltonumo ar zomšinės spalvos. Paviršius lygus, drėgnas šiek tiek lipnus, nebrūkšniuotas; jaunų kepurėlių pakraštyje gali būti smulkių balsvų šydo likučių.",
+      "hymenium": "Lakšteliai plačiai priaugę iki šiek tiek įkirpti, vidutiniškai tankūs iki gana retų, jauni šviesiai kreminiai iki pilkšvų, vėliau molio rudumo iki tabako rudumo, su šviesesne briauna.",
+      "stipe": "Kotas 3–8 cm ilgio ir 0,2–0,5 cm storio, cilindriškas, tvirtas, blyškiai gelsvas iki ochros, smulkiai ar stambiai pluoštuotas, be žiedo. Pagrindas dažnai šiek tiek pastorėjęs, su plonomis baltomis grybienos virvelėmis. Senstant tampa tuščiaviduris.",
+      "flesh": "Trama plona, balsva iki blyškiai ochros, perpjauta nekeičia spalvos. Kvapas ir skonis miltiniai arba neryškūs.",
+      "sporePrint": "Sporų milteliai rudi. Sporos elipsoidinės, lygios, storasienės, su dygimo pora, apie 10–18 × 7–12 µm.",
+      "habitat": "Auga ant dirvos trumpoje žolėje vejose, pievose, ganyklose, parkuose, sausose pievose, kopose ir laukų bei takų pakraščiuose, pavieniui ar nedidelėmis grupėmis, tiek nederlinguose, tiek azoto turtinguose, dažnai smėlinguose ar priemolio dirvožemiuose. Europoje vaisiakūnius daugiausia sudaro nuo gegužės iki spalio, dažniausiai birželį ir liepą. Jis dažnas ir plačiai paplitęs.",
+      "uses": "Nevalgomas. Kai kurie šaltiniai jį vadina valgomu, bet menkaverčiu; jis mažytis ir lengvai supainiojamas su nuodingais mažais rudais grybais, pavyzdžiui, Hebeloma genties, todėl jo nereikėtų rinkti maistui.",
+      "confusion": "Lauminis mažūnis (Marasmius oreades) turi retesnius kreminius lakštelius, kietą labai lankstų kotą ir baltus sporų miltelius; jis valgomas. Pievinis mėšlinukas (Panaeolina foenisecii) turi tamsesnę, dviem atspalviais džiūstančią kepurėlę ir dėmėtus tamsiai rudus lakštelius; jis nuodingas. Blyškusis mėšlinukas (Panaeolus papilionaceus) turi pilkšvą varpelio formos kepurėlę ir juosvus dėmėtus lakštelius; jis nevalgomas. Tikrasis gelsvūnis (Bolbitius titubans) turi gleivėtą, kiaušinio trynio geltonumo, brūkšniuotą kepurėlę ir labai trapų kotą; jis nevalgomas.",
+      "notes": "Ieškokite derinio: maža lygi ochros kepurėlė žolėje, rudi lakšteliai, plonas tvirtas kotas be žiedo ir rudi sporų milteliai. Daug mažų pievų grybų panašūs, todėl pusgaubtės dirvabudės nevalgykite.",
+      "names": [],
+      "sourceUrls": [
+        "https://lt.wikipedia.org/wiki/Pusgaubt%C4%97_dirvabud%C4%97",
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "pusgaubtė dirvabudė"
+    },
+    "lv": {
+      "description": "Neliela, slaida zālāju sēne ar gludu, okera līdz dzeltenbrūnu, puslodes līdz plakanu cepurīti, lapiņām, kas no gaišām kļūst tabakbrūnas, un tievu, stingru kātiņu bez gredzena. Aug zālienos, pļavās, ganībās un kāpās, galvenokārt no maija līdz oktobrim. To nav vērts vākt, un to viegli sajaukt ar indīgām mazām brūnām sēnēm.",
+      "cap": "Cepurīte ir 1–4 cm plata, sākumā puslodes formas, tad izliekta un beigās plakana, dažreiz ar zemu, platu pauguru. Tā ir okera, dzeltenīgi okera vai medus brūna, mitrumā tumšāka, un žūstot izbalē līdz gaiši okerdzeltenai vai zamšādas krāsai. Virsma ir gluda, mitrumā nedaudz lipīga un nav svītrota; jaunām cepurītēm malā var būt sīkas bālganas plīvura atliekas.",
+      "hymenium": "Lapiņas ir plati pieaugušas līdz nedaudz izrobotas, vidēji biezas līdz diezgan retas, jaunībā gaiši krēmkrāsas līdz pelēcīgas, vēlāk māla brūnas līdz tabakbrūnas, ar gaišāku malu.",
+      "stipe": "Kātiņš ir 3–8 cm garš un 0,2–0,5 cm resns, cilindrisks, stingrs, bāli dzeltenīgs līdz okera un smalki līdz rupji šķiedrains, bez gredzena. Pamatne bieži nedaudz resnāka, ar tieviem baltiem micēlija pavedienu kūlīšiem. Vecumā kļūst dobs.",
+      "flesh": "Mīkstums ir plāns, bālgans līdz bāli okera un griezumā nemaina krāsu. Smarža un garša miltaina vai neizteikta.",
+      "sporePrint": "Sporu pulveris ir brūns. Sporas ir elipsoīdas, gludas un biezsienu, ar dīgšanas poru, apmēram 10–18 × 7–12 µm.",
+      "habitat": "Aug uz augsnes īsā zālē zālienos, pļavās, ganībās, parkos, sausos zālājos, kāpās un lauku un taku malās, pa vienai vai nelielās grupās, gan nabadzīgās, gan slāpekli bagātās, bieži smilšainās vai mālainās augsnēs. Eiropā augļķermeņus veido galvenokārt no maija līdz oktobrim, visbiežāk jūnijā un jūlijā. Tā ir bieža un plaši izplatīta.",
+      "uses": "Nav ēdama. Daži avoti to min kā ēdamu, bet mazvērtīgu; tā ir sīka un viegli sajaucama ar indīgām mazām brūnām sēnēm, piemēram, Hebeloma ģints sugām, tāpēc to nevajag vākt ēšanai.",
+      "confusion": "Pļavas vītenei (Marasmius oreades) ir retākas krēmkrāsas lapiņas, sīksts, ļoti lokans kātiņš un balts sporu pulveris; tā ir ēdama. Sugai Panaeolina foenisecii ir tumšāka, divkrāsaini žūstoša cepurīte un raibas tumši brūnas lapiņas; tā ir indīga. Tauriņu svārstenei (Panaeolus papilionaceus) ir pelēcīga zvanveida cepurīte un melnīgas raibas lapiņas; tā nav ēdama. Zaļdzeltenajai mēslenei (Bolbitius titubans) ir gļotaina, olas dzeltenuma krāsas, svītrota cepurīte un ļoti trausls kātiņš; tā nav ēdama.",
+      "notes": "Meklējiet kombināciju: neliela gluda okera cepurīte zālē, brūnas lapiņas, tievs stingrs kātiņš bez gredzena un brūns sporu pulveris. Daudzas mazas zālāju sēnes ir līdzīgas, tāpēc puslodes tīrumeni neēdiet.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "puslodes tīrumene"
+    },
+    "nl": {
+      "description": "Een kleine, slanke paddenstoel van grasland met een gladde, okerkleurige tot geelbruine, halfbolvormige tot vlakke hoed, plaatjes die van licht tabaksbruin worden en een dunne, stevige steel zonder ring. Hij groeit in gazons, weilanden, graslanden en duinen, vooral van mei tot oktober. Hij is het verzamelen niet waard en wordt gemakkelijk verward met giftige kleine bruine paddenstoelen.",
+      "cap": "De hoed is 1–4 cm breed, eerst halfbolvormig, dan gewelfd en ten slotte vlak, soms met een lage, brede bult. Hij is okerkleurig, geeloker of honingbruin, vochtig donkerder, en verbleekt bij uitdrogen tot licht okergeel of zeemkleurig. Het oppervlak is glad, vochtig iets kleverig en niet gestreept; jonge hoeden kunnen aan de rand kleine witachtige velumresten dragen.",
+      "hymenium": "De plaatjes zijn breed aangehecht tot iets uitgebocht, matig dicht tot vrij wijd, jong lichtcrème tot grijsachtig, later leembruin tot tabaksbruin, met lichtere snede.",
+      "stipe": "De steel is 3–8 cm lang en 0,2–0,5 cm dik, cilindrisch, stevig, bleekgeelachtig tot oker en fijn tot grof vezelig, zonder ring. De voet is vaak iets verdikt en draagt dunne witte myceliumstrengen. Met de leeftijd wordt hij hol.",
+      "flesh": "Het vlees is dun, witachtig tot bleekoker en verkleurt niet bij doorsnijden. Geur en smaak zijn melig of onopvallend.",
+      "sporePrint": "De sporenprint is bruin. De sporen zijn ellipsoïde, glad en dikwandig met een kiempore, ongeveer 10–18 × 7–12 µm.",
+      "habitat": "Hij groeit op de grond in kort gras in gazons, weilanden, graslanden, parken, droge graslanden, duinen en langs akker- en padranden, alleen of in kleine groepjes, op voedselarme en voedselrijke, vaak zandige of lemige bodem. In Europa vruchtificeert hij vooral van mei tot oktober, het vaakst in juni en juli. Hij is algemeen en wijdverspreid.",
+      "uses": "Niet eetbaar. Sommige bronnen noemen hem eetbaar maar van weinig waarde; hij is klein en wordt gemakkelijk verward met giftige kleine bruine paddenstoelen zoals vaalhoeden, dus verzamel hem niet om te eten.",
+      "confusion": "De Weidekringzwam (Marasmius oreades) heeft wijder staande crèmekleurige plaatjes, een taaie, zeer buigzame steel en een witte sporenprint; hij is eetbaar. De gazonvlekplaat (Panaeolina foenisecii) heeft een donkerdere hoed die tweekleurig opdroogt en gevlekte donkerbruine plaatjes; hij is giftig. De franjevlekplaat (Panaeolus papilionaceus) heeft een grijzige klokvormige hoed en zwartachtige gevlekte plaatjes; hij is oneetbaar. De Dooiergele mestzwam (Bolbitius titubans) heeft een slijmerige, dooiergele, gestreepte hoed en een zeer breekbare steel; hij is oneetbaar.",
+      "notes": "Let op de combinatie van een kleine, gladde, okerkleurige hoed in het gras, bruine plaatjes, een dunne stevige steel zonder ring en een bruine sporenprint. Veel kleine graslandpaddenstoelen lijken erop, dus eet hem niet.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Grasleemhoed",
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "grasleemhoed"
+    },
+    "no": {
+      "description": "En liten, slank sopp fra gressmark med glatt, okerfarget til gulbrun, halvkuleformet til flat hatt, skiver som går fra lyse til tobakksbrune, og en tynn, fast stilk uten ring. Den vokser på plener, enger, beitemark og sanddyner, mest fra mai til oktober. Den er ikke verdt å plukke og forveksles lett med giftige små brune sopper.",
+      "cap": "Hatten er 1–4 cm bred, først halvkuleformet, så hvelvet og til slutt flat, noen ganger med en lav, bred pukkel. Den er okerfarget, guloker eller honningbrun, mørkere i fuktig vær, og blekner ved uttørking til lyst okergul eller lærfarget. Overflaten er glatt, litt klebrig når den er fuktig, og ikke stripet; unge hatter kan ha små hvitaktige sløredrester i kanten.",
+      "hymenium": "Skivene er bredt tilvokste til svakt utbuktede, middels tette til ganske glisne, som unge lyst kremfargede til gråaktige, senere leirbrune til tobakksbrune, med lysere egg.",
+      "stipe": "Stilken er 3–8 cm lang og 0,2–0,5 cm tykk, sylindrisk, fast, blekt gulaktig til oker og fint til grovt trevlet, uten ring. Basis er ofte svakt oppsvulmet og har tynne hvite myselstrenger. Med alderen blir den hul.",
+      "flesh": "Kjøttet er tynt, hvitaktig til blekt oker og skifter ikke farge i snitt. Lukt og smak er melaktige eller uutpreget.",
+      "sporePrint": "Sporepulveret er brunt. Sporene er ellipsoide, glatte og tykkveggede med spirepore, omtrent 10–18 × 7–12 µm.",
+      "habitat": "Den vokser på bakken i kort gress på plener, enger, beitemark, i parker, på tørrenger, sanddyner og langs åker- og stikanter, enkeltvis eller i små grupper, på både næringsfattig og næringsrik, ofte sandig eller leirholdig jord. I Europa fruktifiserer den mest fra mai til oktober, oftest i juni og juli. Den er vanlig og utbredt.",
+      "uses": "Ikke spiselig. Noen kilder oppgir den som spiselig, men av liten verdi; den er liten og forveksles lett med giftige små brune sopper som arter i slekten Hebeloma, så den bør ikke plukkes til mat.",
+      "confusion": "Nelliksopp (Marasmius oreades) har glissere kremfargede skiver, en seig, svært bøyelig stilk og hvitt sporepulver; den er spiselig. Slåttesopp (Panaeolina foenisecii) har en mørkere hatt som tørker tofarget, og flekkete mørkebrune skiver; den er giftig. Frynseflekkskivesopp (Panaeolus papilionaceus) har en gråaktig klokkeformet hatt og svartaktige flekkete skiver; den er uspiselig. Halmsopp (Bolbitius titubans) har en slimete, eggeplommegul, stripet hatt og en svært skjør stilk; den er uspiselig.",
+      "notes": "Se etter kombinasjonen av en liten glatt okerfarget hatt i gress, brune skiver, en tynn fast stilk uten ring og brunt sporepulver. Mange små gressmarksopper ligner hverandre, så den bør ikke spises.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "blek åkersopp"
+    },
+    "pl": {
+      "description": "Mały, smukły grzyb terenów trawiastych o gładkim, ochrowym do żółtobrązowego, półkulistym do płaskiego kapeluszu, blaszkach zmieniających barwę z jasnej na tytoniowobrązową i cienkim, sztywnym trzonie bez pierścienia. Rośnie na trawnikach, łąkach, pastwiskach i wydmach, głównie od maja do października. Nie nadaje się do zbioru i łatwo go pomylić z trującymi małymi brązowymi grzybami.",
+      "cap": "Kapelusz ma 1–4 cm średnicy, najpierw półkulisty, potem wypukły, w końcu płaski, czasem z niskim, szerokim garbkiem. Jest ochrowy, żółtoochrowy lub miodowobrązowy, w stanie wilgotnym ciemniejszy, a wysychając blednie do jasnoochrowożółtego lub płowego. Powierzchnia jest gładka, w stanie wilgotnym lekko lepka, nieprążkowana; młode kapelusze mogą mieć na brzegu drobne białawe resztki osłony.",
+      "hymenium": "Blaszki są szeroko przyrośnięte do lekko wykrojonych, średnio gęste do dość rzadkich, za młodu jasnokremowe do szarawych, potem gliniastobrązowe do tytoniowobrązowych, z jaśniejszymi ostrzami.",
+      "stipe": "Trzon ma 3–8 cm długości i 0,2–0,5 cm grubości, jest walcowaty, sztywny, jasnożółtawy do ochrowego, drobno do grubo włóknisty, bez pierścienia. Podstawa jest często lekko zgrubiała i ma cienkie białe sznury grzybni. Z wiekiem staje się pusty.",
+      "flesh": "Miąższ jest cienki, białawy do jasnoochrowego i nie zmienia barwy po przekrojeniu. Zapach i smak mączne lub niewyraźne.",
+      "sporePrint": "Wysyp zarodników jest brązowy. Zarodniki są elipsoidalne, gładkie, grubościenne, z porą rostkową, około 10–18 × 7–12 µm.",
+      "habitat": "Rośnie na ziemi w niskiej trawie na trawnikach, łąkach, pastwiskach, w parkach, na suchych murawach, wydmach oraz wzdłuż skrajów pól i dróg, pojedynczo lub w małych grupach, na glebach ubogich i żyznych, często piaszczystych lub gliniastych. W Europie owocnikuje głównie od maja do października, najczęściej w czerwcu i lipcu. Jest pospolity i szeroko rozpowszechniony.",
+      "uses": "Niejadalny. Niektóre źródła podają go jako jadalny, lecz mało wartościowy; jest drobny i łatwo go pomylić z trującymi małymi brązowymi grzybami, np. z włośniankami, dlatego nie należy go zbierać do jedzenia.",
+      "confusion": "Twardzioszek przydrożny (Marasmius oreades) ma rzadsze kremowe blaszki, twardy, bardzo giętki trzon i biały wysyp zarodników; jest jadalny. Kołpakówka szorstkozarodnikowa (Panaeolina foenisecii) ma ciemniejszy kapelusz, który wysycha dwubarwnie, i plamiste ciemnobrązowe blaszki; jest trująca. Kołpaczek mierzwiowy (Panaeolus papilionaceus) ma szarawy dzwonkowaty kapelusz i czarniawe plamiste blaszki; jest niejadalny. Gnojanka żółtawa (Bolbitius titubans) ma śluzowaty, żółtkowożółty, prążkowany kapelusz i bardzo kruchy trzon; jest niejadalna.",
+      "notes": "Szukaj połączenia małego gładkiego ochrowego kapelusza w trawie, brązowych blaszek, cienkiego sztywnego trzonu bez pierścienia i brązowego wysypu zarodników. Wiele drobnych grzybów trawiastych wygląda podobnie, więc nie należy go jeść.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Pol%C3%B3wka_p%C3%B3%C5%82kulista",
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "polówka półkulista"
+    },
+    "pt": {
+      "description": "Um cogumelo pequeno e esguio de relvados, com chapéu liso, ocre a castanho-amarelado, hemisférico a plano, lâminas que passam de claras a castanho-tabaco e um pé fino e firme, sem anel. Cresce em relvados, prados, pastagens e dunas, sobretudo de maio a outubro. Não vale a pena colhê-lo e confunde-se facilmente com pequenos cogumelos castanhos tóxicos.",
+      "cap": "O chapéu tem 1–4 cm, primeiro hemisférico, depois convexo e por fim plano, por vezes com um umbo baixo e largo. É ocre, ocre-amarelado ou castanho-mel, mais escuro quando húmido, e ao secar empalidece para ocre-amarelo claro ou camurça. A superfície é lisa, ligeiramente viscosa quando húmida e não estriada; os chapéus jovens podem ter minúsculos restos esbranquiçados do véu na margem.",
+      "hymenium": "As lâminas são largamente adnatas a ligeiramente chanfradas, moderadamente apertadas a bastante espaçadas, nos jovens creme-pálido a acinzentadas, depois castanho-argila a castanho-tabaco, com a aresta mais clara.",
+      "stipe": "O pé tem 3–8 cm de comprimento e 0,2–0,5 cm de espessura; é cilíndrico, firme, amarelado-pálido a ocre e fina a grosseiramente fibriloso, sem anel. A base é frequentemente um pouco engrossada e tem finos cordões miceliais brancos. Com a idade torna-se oco.",
+      "flesh": "A carne é fina, esbranquiçada a ocre-pálido e não muda de cor ao corte. O cheiro e o sabor são farinhosos ou pouco marcados.",
+      "sporePrint": "A esporada é castanha. Os esporos são elipsoides, lisos e de parede espessa com poro germinativo, cerca de 10–18 × 7–12 µm.",
+      "habitat": "Cresce no solo em erva curta de relvados, prados, pastagens, parques, prados secos, dunas e bordas de campos e caminhos, isolado ou em pequenos grupos, em solos pobres ou ricos em azoto, muitas vezes arenosos ou limosos. Na Europa frutifica sobretudo de maio a outubro, mais frequentemente em junho e julho. É comum e amplamente distribuído.",
+      "uses": "Não comestível. Algumas fontes indicam-no como comestível mas de pouco valor; é minúsculo e confunde-se facilmente com pequenos cogumelos castanhos tóxicos, como os do género Hebeloma, pelo que não deve ser colhido para comer.",
+      "confusion": "Marasmius oreades tem lâminas creme mais espaçadas, um pé coriáceo muito flexível e esporada branca; é comestível. Panaeolina foenisecii tem um chapéu mais escuro que seca em dois tons e lâminas castanho-escuras mosqueadas; é tóxico. Panaeolus papilionaceus tem um chapéu acinzentado campanulado e lâminas enegrecidas mosqueadas; não é comestível. Bolbitius titubans tem um chapéu viscoso, amarelo-gema e estriado e um pé muito frágil; não é comestível.",
+      "notes": "Procure a combinação de um pequeno chapéu ocre e liso na relva, lâminas castanhas, um pé fino e firme sem anel e esporada castanha. Muitos pequenos cogumelos de relvado são parecidos, por isso não o coma.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă mică și zveltă a pajiștilor, cu pălărie netedă, ocru până la brun-gălbuie, emisferică până la plată, lamele care trec de la deschise la brun-tutun și un picior subțire și ferm, fără inel. Crește pe gazon, pajiști, pășuni și dune, mai ales din mai până în octombrie. Nu merită culeasă și se confundă ușor cu ciuperci mici brune toxice.",
+      "cap": "Pălăria are 1–4 cm, la început emisferică, apoi convexă și în final plată, uneori cu un umbo jos și lat. Este ocru, ocru-gălbuie sau brun-miere, mai închisă pe vreme umedă, și se decolorează la uscare până la ocru-galben deschis sau culoarea pielii de căprioară. Suprafața este netedă, ușor vâscoasă când e umedă și nestriată; pălăriile tinere pot avea pe margine mici resturi albicioase de văl.",
+      "hymenium": "Lamelele sunt larg aderente până la ușor emarginate, moderat dese până la destul de rare, la tinerețe crem-pal până la cenușii, apoi brun-argilă până la brun-tutun, cu muchia mai deschisă.",
+      "stipe": "Piciorul are 3–8 cm lungime și 0,2–0,5 cm grosime; este cilindric, ferm, gălbui-pal până la ocru și fin până la grosier fibros, fără inel. Baza este adesea ușor îngroșată și poartă cordoane miceliene albe subțiri. Cu vârsta devine gol.",
+      "flesh": "Carnea este subțire, albicioasă până la ocru-pal și nu își schimbă culoarea la tăiere. Mirosul și gustul sunt făinoase sau neremarcabile.",
+      "sporePrint": "Sporeea este brună. Sporii sunt elipsoidali, netezi și cu perete gros, cu por germinativ, aproximativ 10–18 × 7–12 µm.",
+      "habitat": "Crește pe sol, în iarbă scurtă pe gazon, pajiști, pășuni, în parcuri, pe pajiști uscate, dune și margini de câmpuri și poteci, solitară sau în grupuri mici, pe soluri sărace sau bogate în azot, adesea nisipoase sau lutoase. În Europa fructifică mai ales din mai până în octombrie, cel mai des în iunie și iulie. Este comună și larg răspândită.",
+      "uses": "Necomestibilă. Unele surse o consideră comestibilă dar fără valoare; este mică și se confundă ușor cu ciuperci mici brune toxice, cum sunt cele din genul Hebeloma, așa că nu trebuie culeasă pentru consum.",
+      "confusion": "Buretele de rouă (Marasmius oreades) are lamele crem mai rare, picior tenace foarte flexibil și sporee albă; este comestibil. Panaeolina foenisecii are pălăria mai închisă care se usucă în două tonuri și lamele brun-închis pătate; este toxică. Panaeolus papilionaceus are pălăria cenușie campanulată și lamele negricioase pătate; nu este comestibilă. Bolbitius titubans are pălăria vâscoasă, galben-gălbenuș și striată și piciorul foarte fragil; nu este comestibilă.",
+      "notes": "Căutați combinația unei pălării mici, netede, ocru, în iarbă, lamele brune, picior subțire și ferm fără inel și sporee brună. Multe ciuperci mici de pajiște seamănă între ele, așa că nu o consumați.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Небольшой стройный гриб травянистых мест с гладкой охристой или желтовато-коричневой, полушаровидной, затем плоской шляпкой, пластинками, которые из светлых становятся табачно-коричневыми, и тонкой плотной ножкой без кольца. Растёт на газонах, лугах, пастбищах и дюнах, в основном с мая по октябрь. Собирать его не стоит, и его легко спутать с ядовитыми мелкими коричневыми грибами.",
+      "cap": "Шляпка 1–4 см в диаметре, сначала полушаровидная, затем выпуклая и наконец плоская, иногда с низким широким бугорком. Она охристая, жёлто-охристая или медово-коричневая, во влажную погоду темнее, а при подсыхании выцветает до светло-охристо-жёлтой или палевой. Поверхность гладкая, во влажном состоянии слегка клейкая, без бороздок; у молодых шляпок по краю бывают мелкие беловатые остатки покрывала.",
+      "hymenium": "Пластинки широко приросшие или слегка выемчатые, умеренно частые или довольно редкие, у молодых грибов светло-кремовые или сероватые, позже глинисто- или табачно-коричневые, с более светлым краем.",
+      "stipe": "Ножка длиной 3–8 см и толщиной 0,2–0,5 см, цилиндрическая, плотная, бледно-желтоватая или охристая, тонко- или грубоволокнистая, без кольца. Основание часто слегка утолщено и несёт тонкие белые мицелиальные тяжи. С возрастом ножка становится полой.",
+      "flesh": "Мякоть тонкая, беловатая или бледно-охристая, на срезе не меняет цвет. Запах и вкус мучнистые или невыраженные.",
+      "sporePrint": "Споровый порошок коричневый. Споры эллипсоидные, гладкие, толстостенные, с ростковой порой, около 10–18 × 7–12 мкм.",
+      "habitat": "Растёт на земле в низкой траве на газонах, лугах, пастбищах, в парках, на сухих лугах, дюнах, по краям полей и тропинок, одиночно или небольшими группами, на бедных и богатых азотом, часто песчаных или суглинистых почвах. В Европе плодоносит в основном с мая по октябрь, чаще всего в июне и июле. Обычный и широко распространённый вид.",
+      "uses": "Несъедобен. Некоторые источники называют его съедобным, но малоценным; он очень мелкий и легко путается с ядовитыми мелкими коричневыми грибами, например из рода Hebeloma, поэтому собирать его для еды не следует.",
+      "confusion": "Опёнок луговой (Marasmius oreades) имеет более редкие кремовые пластинки, жёсткую, очень гибкую ножку и белый споровый порошок; он съедобен. Panaeolina foenisecii имеет более тёмную шляпку, подсыхающую двухцветно, и пятнистые тёмно-коричневые пластинки; он ядовит. Panaeolus papilionaceus имеет сероватую колокольчатую шляпку и черноватые пятнистые пластинки; он несъедобен. Больбитий золотистый (Bolbitius titubans) имеет слизистую желточно-жёлтую бороздчатую шляпку и очень хрупкую ножку; он несъедобен.",
+      "notes": "Обращайте внимание на сочетание мелкой гладкой охристой шляпки в траве, коричневых пластинок, тонкой плотной ножки без кольца и коричневого спорового порошка. Многие мелкие луговые грибы похожи друг на друга, поэтому не ешьте его.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sk": {
+      "description": "Malá, štíhla huba trávnatých miest s hladkým okrovým až žltohnedým, polguľovitým až plochým klobúkom, lupeňmi, ktoré sa menia zo svetlých na tabakovohnedé, a tenkým, pevným hlúbikom bez prsteňa. Rastie na trávnikoch, lúkach, pasienkoch a dunách, najmä od mája do októbra. Nestojí za zber a ľahko sa zamení s jedovatými drobnými hnedými hubami.",
+      "cap": "Klobúk má 1–4 cm, najprv je polguľovitý, potom klenutý a nakoniec plochý, niekedy s nízkym širokým hrbolčekom. Je okrový, žltookrový alebo medovohnedý, za vlhka tmavší, a vysychaním bledne do svetlookrovožltej až žltkastej. Povrch je hladký, za vlhka mierne lepkavý a neryhovaný; mladé klobúky môžu mať na okraji drobné belavé zvyšky závoja.",
+      "hymenium": "Lupene sú široko pripojené až mierne vykrojené, stredne husté až redšie, v mladosti svetlokrémové až sivasté, neskôr hlinito- až tabakovohnedé, so svetlejším ostrím.",
+      "stipe": "Hlúbik je 3–8 cm dlhý a 0,2–0,5 cm hrubý, valcovitý, pevný, svetložltkastý až okrový, jemne až hrubo vláknitý, bez prsteňa. Báza je často mierne zhrubnutá a nesie tenké biele myceliové vlákna. Starnutím dutie.",
+      "flesh": "Dužina je tenká, belavá až svetlookrová a na reze nemení farbu. Vôňa a chuť sú múčne alebo nevýrazné.",
+      "sporePrint": "Výtrusný prach je hnedý. Výtrusy sú elipsoidné, hladké, hrubostenné s klíčnym pórom, asi 10–18 × 7–12 µm.",
+      "habitat": "Rastie na zemi v nízkej tráve na trávnikoch, lúkach, pasienkoch, v parkoch, na suchých trávnatých plochách, dunách a pozdĺž okrajov polí a ciest, jednotlivo alebo v malých skupinách, na chudobných aj živinami bohatých, často piesočnatých alebo hlinitých pôdach. V Európe rastie najmä od mája do októbra, najčastejšie v júni a júli. Je hojná a rozšírená.",
+      "uses": "Nejedlá. Niektoré zdroje ju uvádzajú ako jedlú, no málo hodnotnú; je drobná a ľahko sa zamení s jedovatými drobnými hnedými hubami, napríklad s druhmi rodu Hebeloma, preto ju nezbierajte na jedenie.",
+      "confusion": "Tanečnica poľná (Marasmius oreades) má redšie krémové lupene, húževnatý, veľmi pružný hlúbik a biely výtrusný prach; je jedlá. Holohlávka otavová (Panaeolina foenisecii) má tmavší klobúk, ktorý vysychá dvojfarebne, a škvrnité tmavohnedé lupene; je jedovatá. Zvoncovec obyčajný (Panaeolus papilionaceus) má sivastý zvoncovitý klobúk a černasté škvrnité lupene; je nejedlý. Hnojovec žltý (Bolbitius titubans) má slizký, žĺtkovožltý, ryhovaný klobúk a veľmi krehký hlúbik; je nejedlý.",
+      "notes": "Hľadajte kombináciu malého hladkého okrového klobúka v tráve, hnedých lupeňov, tenkého pevného hlúbika bez prsteňa a hnedého výtrusného prachu. Mnohé drobné trávne huby vyzerajú podobne, preto ju nejedzte.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Agrocybe-pediades/polnicka-polgulovita/polnicka-polokulovita/ID881",
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "poľnička polguľovitá"
+    },
+    "sl": {
+      "description": "Majhna, vitka goba travnatih površin z gladkim okrastim do rumenorjavim, polkroglastim do ploskim klobukom, lističi, ki iz svetlih postanejo tobačno rjavi, in tankim, čvrstim betom brez obročka. Raste na tratah, travnikih, pašnikih in sipinah, večinoma od maja do oktobra. Ni vredna nabiranja in jo zlahka zamenjamo s strupenimi majhnimi rjavimi gobami.",
+      "cap": "Klobuk meri 1–4 cm, sprva je polkroglast, nato izbočen in nazadnje ploski, včasih z nizko, široko grbico. Je okrast, rumenookrast ali medeno rjav, v vlažnem vremenu temnejši, ko se suši, pa zbledi do svetlo okrasto rumene ali usnjene barve. Površina je gladka, v vlažnem lahno lepljiva in ni progasta; mladi klobuki imajo lahko na robu drobne belkaste ostanke zastiralca.",
+      "hymenium": "Lističi so široko priraščeni do rahlo izrezani, srednje gosti do redkejši, v mladosti svetlo kremni do sivkasti, pozneje ilovnato do tobačno rjavi, s svetlejšo rezino.",
+      "stipe": "Bet je 3–8 cm dolg in 0,2–0,5 cm debel, valjast, čvrst, svetlo rumenkast do okrast, drobno do grobo vlaknat, brez obročka. Osnova je pogosto rahlo odebeljena in ima tanke bele micelijske nitke. S starostjo postane votel.",
+      "flesh": "Meso je tanko, belkasto do svetlo okrasto in na prerezu ne spremeni barve. Vonj in okus sta močnata ali neizrazita.",
+      "sporePrint": "Trosni prah je rjav. Trosi so elipsoidni, gladki, debelostenski s kalilno odprtino, približno 10–18 × 7–12 µm.",
+      "habitat": "Raste na tleh v nizki travi na tratah, travnikih, pašnikih, v parkih, na suhih travnikih, sipinah ter ob robovih njiv in poti, posamič ali v majhnih skupinah, na revnih in s hranili bogatih, pogosto peščenih ali ilovnatih tleh. V Evropi plodi večinoma od maja do oktobra, najpogosteje junija in julija. Je pogosta in razširjena.",
+      "uses": "Neužitna. Nekateri viri jo navajajo kot užitno, a manj vredno; je drobna in jo zlahka zamenjamo s strupenimi majhnimi rjavimi gobami, na primer z vrstami rodu Hebeloma, zato je ne nabirajte za jed.",
+      "confusion": "Dišeča sehlica (Marasmius oreades) ima redkejše kremne lističe, žilav, zelo upogljiv bet in bel trosni prah; je užitna. Panaeolina foenisecii ima temnejši klobuk, ki se suši dvobarvno, in lisaste temno rjave lističe; je strupena. Pisani govnar (Panaeolus papilionaceus) ima sivkast zvonast klobuk in črnikaste lisaste lističe; je neužiten. Olivnorumeni smetiščar (Bolbitius titubans) ima sluzast, rumenjakasto rumen, progast klobuk in zelo krhek bet; je neužiten.",
+      "notes": "Iščite kombinacijo majhnega gladkega okrastega klobuka v travi, rjavih lističev, tankega čvrstega beta brez obročka in rjavega trosnega prahu. Veliko drobnih travniških gob je podobnih, zato je ne jejte.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "luskobetna njivnica"
+    },
+    "sr": {
+      "description": "Мала, витка гљива травнатих површина са глатким окерастим до жутомрким, полулоптастим до пљоснатим шеширом, листићима који од светлих постају дуванскомрки и танком, чврстом дршком без прстена. Расте на травњацима, ливадама, пашњацима и динама, углавном од маја до октобра. Није вредна брања и лако се замени са отровним малим мрким гљивама.",
+      "cap": "Шешир је широк 1–4 cm, у почетку полулоптаст, затим испупчен и на крају пљоснат, понекад са ниском, широком грбицом. Окераст је, жутоокераст или медено мрк, по влажном времену тамнији, а сушењем бледи до светле окерастожуте боје. Површина је глатка, по влази благо лепљива и није пругаста; млади шешири могу на ободу имати ситне беличасте остатке овоја.",
+      "hymenium": "Листићи су широко прирасли до благо урезани, средње густи до ређи, у младости светлокрем до сивкасти, касније глинасто до дуванскомрки, са светлијим оштрицама.",
+      "stipe": "Дршка је дуга 3–8 cm и дебела 0,2–0,5 cm, ваљкаста, чврста, светложућкаста до окераста, фино до грубо влакнаста, без прстена. Основа је често благо задебљана и носи танке беле мицелијске нити. Старењем постаје шупља.",
+      "flesh": "Месо је танко, беличасто до светлоокерасто и на пресеку не мења боју. Мирис и укус су брашнасти или неизражени.",
+      "sporePrint": "Отисак спора је мрк. Споре су елипсоидне, глатке, дебелих зидова са клициним отвором, око 10–18 × 7–12 µm.",
+      "habitat": "Расте на земљи у ниској трави на травњацима, ливадама, пашњацима, у парковима, на сувим травњацима, динама и дуж ивица њива и путева, појединачно или у малим групама, на сиромашним и хранљивим, често песковитим или иловастим земљиштима. У Европи плодоноси углавном од маја до октобра, најчешће у јуну и јулу. Честа је и распрострањена.",
+      "uses": "Нејестива. Неки извори је наводе као јестиву, али мале вредности; ситна је и лако се замени са отровним малим мрким гљивама, на пример врстама рода Hebeloma, па је не треба брати за јело.",
+      "confusion": "Вилин клинчић (Marasmius oreades) има ређе крем листиће, жилаву, веома савитљиву дршку и бео отисак спора; јестив је. Panaeolina foenisecii има тамнији шешир који се суши двобојно и пегаве тамномрке листиће; отровна је. Panaeolus papilionaceus има сивкаст звонаст шешир и црнкасте пегаве листиће; нејестив је. Златна смећарка (Bolbitius titubans) има слузав, жуманцетожут, пругаст шешир и веома крхку дршку; нејестива је.",
+      "notes": "Тражите комбинацију малог глатког окерастог шешира у трави, мрких листића, танке чврсте дршке без прстена и мрког отиска спора. Многе ситне травне гљиве изгледају слично, па је немојте јести.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten, slank svamp på gräsmarker med slät, ockrafärgad till gulbrun, halvklotformad till platt hatt, skivor som går från ljusa till tobaksbruna och en tunn, fast fot utan ring. Den växer på gräsmattor, ängar, betesmarker och dyner, mest från maj till oktober. Den är inte värd att plocka och förväxlas lätt med giftiga små bruna svampar.",
+      "cap": "Hatten är 1–4 cm bred, först halvklotformad, sedan välvd och till sist platt, ibland med en låg, bred puckel. Den är ockrafärgad, gulockra eller honungsbrun, mörkare i fuktigt väder, och bleknar vid uttorkning till ljust ockragul eller läderfärgad. Ytan är slät, lätt klibbig i fuktigt tillstånd och inte strimmig; unga hattar kan ha små vitaktiga slöjrester i kanten.",
+      "hymenium": "Skivorna är brett fastvuxna till svagt urnupna, måttligt täta till ganska glesa, som unga ljust krämfärgade till gråaktiga, senare lerbruna till tobaksbruna, med ljusare egg.",
+      "stipe": "Foten är 3–8 cm lång och 0,2–0,5 cm tjock, cylindrisk, fast, blekt gulaktig till ockra och fint till grovt trådig, utan ring. Basen är ofta något uppsvälld och har tunna vita mycelsträngar. Med åldern blir den ihålig.",
+      "flesh": "Köttet är tunt, vitaktigt till blekt ockra och ändrar inte färg i snitt. Lukt och smak är mjöliga eller obestämda.",
+      "sporePrint": "Sporpulvret är brunt. Sporerna är ellipsoida, släta och tjockväggiga med groningspor, omkring 10–18 × 7–12 µm.",
+      "habitat": "Den växer på marken i kort gräs på gräsmattor, ängar, betesmarker, i parker, på torrängar, dyner och längs åker- och stigkanter, ensam eller i små grupper, på både näringsfattig och näringsrik, ofta sandig eller lerig jord. I Europa fruktifierar den främst från maj till oktober, oftast i juni och juli. Den är vanlig och allmänt utbredd.",
+      "uses": "Inte ätlig. Vissa källor anger den som ätlig men av ringa värde; den är liten och förväxlas lätt med giftiga små bruna svampar som fränskivlingar, så den bör inte plockas för att ätas.",
+      "confusion": "Nejlikbrosking (Marasmius oreades) har glesare krämfärgade skivor, en seg, mycket böjlig fot och vitt sporpulver; den är ätlig. Slåtterbroking (Panaeolina foenisecii) har en mörkare hatt som torkar tvåfärgad och fläckiga mörkbruna skivor; den är giftig. Gråbroking (Panaeolus papilionaceus) har en gråaktig klockformad hatt och svartaktiga fläckiga skivor; den är oätlig. Guldskivling (Bolbitius titubans) har en slemmig, äggulegul, strimmig hatt och en mycket ömtålig fot; den är oätlig.",
+      "notes": "Leta efter kombinationen av en liten slät ockrafärgad hatt i gräs, bruna skivor, en tunn fast fot utan ring och brunt sporpulver. Många små gräsmarkssvampar liknar varandra, så den ska inte ätas.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Gul_%C3%A5kerskivling",
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "gul åkerskivling"
+    },
+    "tr": {
+      "description": "Çimenlik yerlerde yetişen, düz, aşı boyası ile sarımsı kahverengi, yarım küre biçiminden düze dönen şapkalı, açık renkten tütün kahvesine dönen solungaçlı ve ince, sert, halkasız saplı küçük, narin bir mantar. Çimenlerde, çayırlarda, meralarda ve kumullarda, çoğunlukla mayıstan ekime kadar yetişir. Toplamaya değmez ve zehirli küçük kahverengi mantarlarla kolayca karıştırılır.",
+      "cap": "Şapka 1–4 cm genişliğindedir; önce yarım küre, sonra dışbükey ve sonunda düz olur, bazen alçak, geniş bir tümseği vardır. Aşı boyası, sarımsı aşı boyası veya bal kahverengisidir, nemliyken daha koyudur ve kurudukça açık aşı boyası sarısına veya güderi rengine solar. Yüzeyi düzdür, nemliyken hafif yapışkandır ve çizgili değildir; genç şapkaların kenarında küçük beyazımsı örtü kalıntıları olabilir.",
+      "hymenium": "Solungaçlar geniş bitişikten hafif oyuklu bitişiğe kadar, orta sık ile oldukça seyrek arasıdır; gençken açık krem ile grimsi, sonra kil kahverengisi ile tütün kahverengisi olur, kenarları daha açıktır.",
+      "stipe": "Sap 3–8 cm uzunluğunda ve 0,2–0,5 cm kalınlığındadır; silindirik, sert, soluk sarımsı ile aşı boyası arası ve ince ile kaba lifli olup halkasızdır. Tabanı çoğunlukla hafif kalınlaşmıştır ve ince beyaz miselyum iplikleri taşır. Yaşlandıkça içi boşalır.",
+      "flesh": "Etli kısım incedir, beyazımsı ile soluk aşı boyası arasıdır ve kesildiğinde renk değiştirmez. Koku ve tadı unsu ya da belirsizdir.",
+      "sporePrint": "Spor izi kahverengidir. Sporlar elipsoit, düz ve kalın çeperli olup çimlenme gözeneklidir, yaklaşık 10–18 × 7–12 µm.",
+      "habitat": "Toprakta, çimenlerde, çayırlarda, meralarda, parklarda, kuru çayırlarda, kumullarda ve tarla ile patika kenarlarındaki kısa otlar arasında, tek tek veya küçük gruplar halinde, besince fakir ya da azotça zengin, çoğunlukla kumlu veya tınlı topraklarda yetişir. Avrupa'da çoğunlukla mayıstan ekime kadar, en sık haziran ve temmuzda meyve verir. Yaygın ve geniş yayılışlı bir türdür.",
+      "uses": "Yenmez. Bazı kaynaklar yenebilir ancak değersiz olduğunu belirtir; çok küçüktür ve Hebeloma cinsi gibi zehirli küçük kahverengi mantarlarla kolayca karıştırılır, bu yüzden yemek için toplanmamalıdır.",
+      "confusion": "Mıhbaşı mantarının (Marasmius oreades) daha seyrek krem renkli solungaçları, sert ve çok esnek bir sapı ve beyaz spor izi vardır; yenebilir. Panaeolina foenisecii'nin iki renkli kuruyan daha koyu bir şapkası ve benekli koyu kahverengi solungaçları vardır; zehirlidir. Panaeolus papilionaceus'un grimsi çan biçimli şapkası ve siyahımsı benekli solungaçları vardır; yenmez. Bolbitius titubans'ın sümüksü, yumurta sarısı renginde, çizgili şapkası ve çok kırılgan bir sapı vardır; yenmez.",
+      "notes": "Çimen içindeki küçük, düz, aşı boyası renkli şapka, kahverengi solungaçlar, ince sert halkasız sap ve kahverengi spor izinin birlikteliğine bakın. Birçok küçük çayır mantarı birbirine benzer, bu yüzden yemeyin.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Невеликий стрункий гриб трав'янистих місць із гладенькою вохристою або жовтувато-коричневою, напівкулястою, потім плоскою шапинкою, пластинками, що зі світлих стають тютюново-коричневими, і тонкою щільною ніжкою без кільця. Росте на газонах, луках, пасовищах і дюнах, переважно з травня по жовтень. Збирати його не варто, і його легко сплутати з отруйними дрібними коричневими грибами.",
+      "cap": "Шапинка 1–4 см у діаметрі, спочатку напівкуляста, потім опукла й нарешті плоска, іноді з низьким широким горбком. Вона вохриста, жовто-вохриста або медово-коричнева, у вологу погоду темніша, а підсихаючи вицвітає до світло-вохристо-жовтої або палевої. Поверхня гладенька, у вологому стані трохи клейка, без борозенок; у молодих шапинок по краю бувають дрібні білуваті залишки покривала.",
+      "hymenium": "Пластинки широко прирослі або злегка виїмчасті, помірно часті або досить рідкі, у молодих грибів світло-кремові або сіруваті, пізніше глинисто- або тютюново-коричневі, зі світлішим краєм.",
+      "stipe": "Ніжка завдовжки 3–8 см і завтовшки 0,2–0,5 см, циліндрична, щільна, блідо-жовтувата або вохриста, тонко- або грубоволокниста, без кільця. Основа часто трохи потовщена й має тонкі білі міцеліальні тяжі. З віком ніжка стає порожнистою.",
+      "flesh": "М'якуш тонкий, білуватий або блідо-вохристий, на зрізі не змінює кольору. Запах і смак борошнисті або невиразні.",
+      "sporePrint": "Спорова маса коричнева. Спори еліпсоїдні, гладенькі, товстостінні, з ростковою порою, близько 10–18 × 7–12 мкм.",
+      "habitat": "Росте на землі в низькій траві на газонах, луках, пасовищах, у парках, на сухих луках, дюнах, по краях полів і стежок, поодинці або невеликими групами, на бідних і багатих на азот, часто піщаних або суглинистих ґрунтах. У Європі плодоносить переважно з травня по жовтень, найчастіше в червні та липні. Звичайний і широко поширений вид.",
+      "uses": "Неїстівний. Деякі джерела називають його їстівним, але малоцінним; він дуже дрібний і легко плутається з отруйними дрібними коричневими грибами, наприклад з роду Hebeloma, тому збирати його для їжі не слід.",
+      "confusion": "Опеньок луговий (Marasmius oreades) має рідші кремові пластинки, жорстку, дуже гнучку ніжку й білу спорову масу; він їстівний. Panaeolina foenisecii має темнішу шапинку, що підсихає двоколірно, і плямисті темно-коричневі пластинки; він отруйний. Panaeolus papilionaceus має сірувату дзвоникоподібну шапинку й чорнуваті плямисті пластинки; він неїстівний. Больбітій золотистий (Bolbitius titubans) має слизьку жовтково-жовту борозенчасту шапинку й дуже крихку ніжку; він неїстівний.",
+      "notes": "Звертайте увагу на поєднання дрібної гладенької вохристої шапинки в траві, коричневих пластинок, тонкої щільної ніжки без кільця й коричневої спорової маси. Багато дрібних лучних грибів схожі між собою, тому не їжте його.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一種生於草地的小型纖細蕈類，菌蓋平滑，赭色至黃褐色，半球形至平展，菌褶由淺色變為菸草褐色，菌柄細而堅實，無菌環。生於草坪、草甸、牧場和沙丘，主要在5月至10月出現。不值得採集，且容易與有毒的小型褐色蕈類混淆。",
+      "cap": "菌蓋直徑1–4 cm，初為半球形，後呈凸鏡形，最終平展，有時具低而寬的突起。顏色為赭色、黃赭色或蜜褐色，潮濕時較深，乾燥後褪為淺赭黃色或淺黃褐色。表面平滑，濕時稍黏，無條紋；幼蓋邊緣有時殘留細小的白色菌幕碎片。",
+      "hymenium": "菌褶寬直生至稍彎生，稍密至稍稀，幼時淺奶油色至灰色，後變為黏土褐色至菸草褐色，褶緣色較淺。",
+      "stipe": "菌柄長3–8 cm，粗0.2–0.5 cm，圓柱形，堅實，淡黃色至赭色，具細至粗的纖維，無菌環。基部常稍膨大，並附有細白色菌索。老時中空。",
+      "flesh": "菌肉薄，白色至淡赭色，切開不變色。氣味和味道似麵粉或不明顯。",
+      "sporePrint": "孢子印褐色。孢子橢圓形，平滑，厚壁，具發芽孔，約10–18 × 7–12 µm。",
+      "habitat": "生於草坪、草甸、牧場、公園、乾草地、沙丘及田邊和小徑邊的矮草間地上，單生或小群生，見於貧瘠或富含氮的土壤，常為沙質或壤質土。在歐洲主要於5月至10月出菇，6月和7月最多。常見且分布廣泛。",
+      "uses": "不宜食用。有些資料稱其可食但價值低；它非常細小，容易與有毒的小型褐色蕈類（如Hebeloma屬）混淆，因此不應採來食用。",
+      "confusion": "硬柄小皮傘（Marasmius oreades）菌褶較稀，奶油色，菌柄堅韌而極有彈性，孢子印白色；可食。小孢疣孢灰斑褶菇（Panaeolina foenisecii）菌蓋較深，乾燥時呈兩種色調，菌褶為帶斑點的深褐色；有毒。蝶形花褶傘（Panaeolus papilionaceus）菌蓋灰色鐘形，菌褶黑色帶斑點；不可食用。搖晃糞傘（Bolbitius titubans）菌蓋黏滑，蛋黃色，有條紋，菌柄極易碎；不可食用。",
+      "notes": "注意以下特徵組合：草地中小而平滑的赭色菌蓋、褐色菌褶、無菌環的細而堅實菌柄以及褐色孢子印。許多草地小型蕈類相似，因此不要食用平田頭菇。",
+      "names": [],
+      "sourceUrls": [
+        "https://taicol.tw/taxon/t0033821",
+        "https://api.gbif.org/v1/species/9050242/vernacularNames"
+      ],
+      "label": "平田頭菇"
+    },
+    "zh-hans": {
+      "description": "一种生于草地的小型纤细蕈类，菌盖平滑，赭色至黄褐色，半球形至平展，菌褶由浅色变为烟草褐色，菌柄细而坚实，无菌环。生于草坪、草甸、牧场和沙丘，主要在5月至10月出现。不值得采集，且容易与有毒的小型褐色蕈类混淆。",
+      "cap": "菌盖直径1–4 cm，初为半球形，后呈凸镜形，最终平展，有时具低而宽的突起。颜色为赭色、黄赭色或蜜褐色，潮湿时较深，干燥后褪为浅赭黄色或浅黄褐色。表面平滑，湿时稍黏，无条纹；幼盖边缘有时残留细小的白色菌幕碎片。",
+      "hymenium": "菌褶宽直生至稍弯生，稍密至稍稀，幼时浅奶油色至灰色，后变为黏土褐色至烟草褐色，褶缘色较浅。",
+      "stipe": "菌柄长3–8 cm，粗0.2–0.5 cm，圆柱形，坚实，淡黄色至赭色，具细至粗的纤维，无菌环。基部常稍膨大，并附有细白色菌索。老时中空。",
+      "flesh": "菌肉薄，白色至淡赭色，切开不变色。气味和味道似面粉或不明显。",
+      "sporePrint": "孢子印褐色。孢子椭圆形，平滑，厚壁，具发芽孔，约10–18 × 7–12 µm。",
+      "habitat": "生于草坪、草甸、牧场、公园、干草地、沙丘及田边和小径边的矮草间地上，单生或小群生，见于贫瘠或富含氮的土壤，常为沙质或壤质土。在欧洲主要于5月至10月出菇，6月和7月最多。常见且分布广泛。",
+      "uses": "不宜食用。有些资料称其可食但价值低；它非常细小，容易与有毒的小型褐色蕈类（如Hebeloma属）混淆，因此不应采来食用。",
+      "confusion": "Marasmius oreades菌褶较稀，奶油色，菌柄坚韧而极有弹性，孢子印白色；可食。Panaeolina foenisecii菌盖较深，干燥时呈两种色调，菌褶为带斑点的深褐色；有毒。Panaeolus papilionaceus菌盖灰色钟形，菌褶黑色带斑点；不可食用。Bolbitius titubans菌盖黏滑，蛋黄色，有条纹，菌柄极易碎；不可食用。",
+      "notes": "注意以下特征组合：草地中小而平滑的赭色菌盖、褐色菌褶、无菌环的细而坚实菌柄以及褐色孢子印。许多草地小型蕈类相似，因此不要食用。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus pediades",
+      "author": "Fr.",
+      "year": 1821,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Naucoria pediades",
+      "author": "(Fr.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Simocybe pediades",
+      "author": "(Fr.) P. Karst.",
+      "year": 1879,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Nolanea pediades",
+      "author": "(Fr.) Sacc.",
+      "year": 1887,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Derminus pediades",
+      "author": "(Fr.) Bucholtz",
+      "year": 1897,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Agaricus semiorbicularis",
+      "author": "Bull.",
+      "year": 1789,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Naucoria semiorbicularis",
+      "author": "(Bull.) Quél.",
+      "year": 1875,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Simocybe semiorbicularis",
+      "author": "(Bull.) P. Karst.",
+      "year": 1879,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Hylophila semiorbicularis",
+      "author": "(Bull.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agrocybe semiorbicularis",
+      "author": "(Bull.) Fayod",
+      "year": 1889,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Derminus semiorbicularis",
+      "author": "(Bull.) J. Schröt.",
+      "year": 1889,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Pseudodeconica semiorbicularis",
+      "author": "(Bull.) Overeem",
+      "year": 1927,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus temulentus",
+      "author": "Fr.",
+      "year": 1821,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Naucoria temulenta",
+      "author": "(Fr.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Hylophila temulenta",
+      "author": "(Fr.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agrocybe temulenta",
+      "author": "(Fr.) P.D. Orton",
+      "year": 1960,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus arenicola",
+      "author": "Berk.",
+      "year": 1843,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Naucoria arenicola",
+      "author": "(Berk.) Sacc.",
+      "year": 1887,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agrocybe arenicola",
+      "author": "(Berk.) Singer",
+      "year": 1936,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Naucoria arenaria",
+      "author": "Peck",
+      "year": 1912,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agrocybe arenaria",
+      "author": "(Peck) Singer",
+      "year": 1978,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Naucoria subpediades",
+      "author": "Murrill",
+      "year": 1942,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agrocybe subpediades",
+      "author": "(Murrill) Watling",
+      "year": 1977,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 341,
+  "citation": "Annls Sci. Nat., Bot., sér. 7 9: 358 (1889)"
+},
+{
+  "name": "Cystodermella granulosa",
+  "author": "(Batsch) Harmaja",
+  "family": "Agaricaceae",
+  "genus": "Cystodermella",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Agaricaceae",
+    "Cystodermella"
+  ],
+  "summary": [
+    "Agaricales",
+    "Agaricaceae",
+    "Cystodermella"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "red",
+    "brown"
+  ],
+  "capFrom": 2.0,
+  "capTo": 5.0,
+  "stipeHeightFrom": 2.5,
+  "stipeHeightTo": 6.0,
+  "stipeThickFrom": 0.3,
+  "stipeThickTo": 0.6,
+  "fruitingFrom": 8,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "zrnivka obecná",
+    "da": "kliddet grynhat",
+    "de": "Rostroter Körnchenschirmling",
+    "en": "granular powdercap",
+    "et": "roostepunane pisisirmik",
+    "fi": "ruosteryhäkäs",
+    "fr": "cystoderme granuleux",
+    "hu": "rozsdás szemcsésgomba",
+    "ja": "ヒメオニタケ",
+    "lv": "rūsas graudcepurīte",
+    "nl": "bruine korrelhoed",
+    "no": "rødbrun grynhatt",
+    "pl": "ziarnóweczka gruzełkowata",
+    "ru": "цистодерма зернистая",
+    "sk": "zrnivka obyčajná",
+    "sl": "hrapavi zrnovec",
+    "sv": "rostbrun grynskivling"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=372404",
+      "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=372404",
+      "https://api.gbif.org/v1/species/2535164",
+      "https://www.wikidata.org/wiki/Q10657189",
+      "https://www.inaturalist.org/taxa/338133",
+      "https://en.wikipedia.org/wiki/Cystodermella_granulosa",
+      "https://www.nahuby.sk/atlas-hub/Cystodermella-granulosa/zrnivka-obycajna/zrnivka-obecna/ID812",
+      "https://www.myko.cz/myko-atlas/Cystodermella-granulosa/",
+      "https://www.mykoweb.com/CAF/PDF/FungaNordica/FungaNordica-Cystodermella.pdf",
+      "https://micologica-barakaldo.org/cystodermella-granulosa/",
+      "https://www.britmycolsoc.org.uk/resources/english-names"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Cystodermella-granulosa/",
+      "https://api.gbif.org/v1/species/2535164/vernacularNames"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/2535164/vernacularNames"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/2535164/vernacularNames"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/Roostepunane_pisisirmik"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/2535164/vernacularNames"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/2535164/vernacularNames"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Rozsd%C3%A1s_szemcs%C3%A9sgomba",
+      "https://api.gbif.org/v1/species/2535164/vernacularNames"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/2535164/vernacularNames"
+    ],
+    "ko": [],
+    "lt": [],
+    "lv": [
+      "https://api.gbif.org/v1/species/2535164/vernacularNames"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/2535164/vernacularNames",
+      "https://www.wikidata.org/wiki/Q10657189"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/2535164/vernacularNames"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Ziarn%C3%B3weczka_gruze%C5%82kowata",
+      "https://api.gbif.org/v1/species/2535164/vernacularNames"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D1%81%D1%82%D0%BE%D0%B4%D0%B5%D1%80%D0%BC%D0%B0_%D0%B7%D0%B5%D1%80%D0%BD%D0%B8%D1%81%D1%82%D0%B0%D1%8F",
+      "https://api.gbif.org/v1/species/2535164/vernacularNames"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Cystodermella-granulosa/zrnivka-obycajna/zrnivka-obecna/ID812",
+      "https://api.gbif.org/v1/species/2535164/vernacularNames"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/2535164/vernacularNames"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Rostbrun_grynskivling",
+      "https://api.gbif.org/v1/species/2535164/vernacularNames"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "added": "2026-12-12",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa_1.webp",
+      "author": "Claude PAGE",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/25/Cystodermella_granulosa.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa_2.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Cystodermella_granulosa_BG4_%282%29.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa_3.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cystodermella_granulosa_BG4_%281%29.JPG"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa_4.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/53717262/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa_5.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/754199128/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Cystodermella_granulosa_adrian_supplied.jpeg (from Adrian's ~/Downloads/'Cystodermella granulosa.jpeg' on the Mac, 780043 bytes), 1752×2336 RGB JPEG (3:4), SHA-256 7c483a06e7d0b721a352c425dfae7705b6666a9b79ea64102215f09771c59384, copied byte-for-byte, not regenerated or edited. It carries a cursive 'Gemini' mark at lower right (source x ≈ 1390–1510, y ≈ 2150–2195), wholly inside the standard centred 2:3 crop of 1556×2334 (x 98–1654, y 1–2335); all figures (x ≈ 160–1580) are inside the kept area, so nothing is cut. The crop is enlarged uniformly to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa_1.webp",
+      "author": "Claude PAGE",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Cystodermella_granulosa.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa_2.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Cystodermella_granulosa_BG4_%282%29.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa_3.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cystodermella_granulosa_BG4_%281%29.JPG"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa_4.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53717262/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Agaricaceae/Cystodermella_granulosa/Cystodermella_granulosa_5.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/754199128/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر غابات صغير ذو قبعة جافة بلون أحمر طوبي صدئ إلى بني محمر، مغطاة بكثافة بحبيبات دقيقة، وصفائح بيضاء متقاربة، وساق فاتحة في أعلاها ومكسوة في أسفلها بالغطاء الحبيبي الصدئ نفسه. ينمو بين الطحالب وفرشة الإبر، غالبًا من أغسطس إلى نوفمبر. وهو غير صالح للأكل ولا قيمة طهوية له.",
+      "cap": "يبلغ عرض القبعة ٢–٥ سم، تكون أولًا نصف كروية إلى محدبة، ثم محدبة مسطحة إلى منبسطة، وأحيانًا ذات حدبة منخفضة كليلة. لونها بني مصفر صدئ أو أحمر طوبي أو قرفي أو بني محمر، وغالبًا ما تكون أدكن في الوسط وأفتح نحو الحافة، ويبهت لونها في الشمس. سطحها جاف غير لامع وحبيبي بكثافة إلى ثؤلولي دقيق، وقد تنمحي الحبيبات مع التقدم في العمر. وتتدلى من الحافة غالبًا رقائق صغيرة بيضاء من بقايا الحجاب.",
+      "hymenium": "الصفائح متقاربة، ضيقة إلى متوسطة العرض، ملتصقة بالساق، وغالبًا مثلومة، بيضاء إلى كريمية شاحبة، وبينها صفائح قصيرة كثيرة.",
+      "stipe": "يبلغ طول الساق ٢٫٥–٦ سم وسمكها ٠٫٣–٠٫٦ سم، أسطوانية، مصمتة أولًا ثم لبية أو مجوفة. فوق منطقة حلقية ضعيفة سرعان ما تختفي تكون فاتحة، بيضاء إلى بلون اللحم ومغبرة بدقة؛ وتحتها تكون بنية صدئة مثل القبعة ومغطاة بحراشف حبيبية زغبية. ليس لها حلقة حقيقية دائمة.",
+      "flesh": "اللحم رقيق، أبيض إلى كريمي، بني مائل في الساق، ولا يتغير لونه عند القطع. الرائحة والطعم غير مميزين أو غير مستساغين قليلًا.",
+      "sporePrint": "بصمة الأبواغ بيضاء. الأبواغ إهليلجية إلى مستطيلة، ملساء وغير أميلويدية، بحجم ٣٫٥–٥ × ٢–٣ ميكرومتر تقريبًا. لا توجد على الصفائح أكياس عقيمة (سيستيدات).",
+      "habitat": "ينمو على الأرض بين الطحالب وفرشة الإبر والدبال، غالبًا في غابات الصنوبريات والغابات المختلطة، وكذلك على أطراف الغابات وبجوار الممرات والطرق وفي الأماكن العشبية. تنمو الأجسام الثمرية منفردة أو في مجموعات صغيرة، في أوروبا غالبًا من أغسطس إلى نوفمبر، وأكثرها في سبتمبر. وهو واسع الانتشار وشائع إلى حد ما.",
+      "uses": "غير صالح للأكل. تذكره بعض المصادر صالحًا للأكل وأخرى غير صالح؛ وهو صغير بلا قيمة طهوية، ولا ينبغي جمعه للأكل، لأن فطور الليبيوتا الصغيرة ذات الألوان المشابهة قاتلة.",
+      "confusion": "Phaeolepiota aurea أكبر بكثير، صفراء ذهبية إلى بنية برتقالية، ذات حلقة غشائية كبيرة دائمة وساق سميكة؛ وهي سامة. أما Echinoderma asperum فلها ثآليل بنية منتصبة مدببة على قبعة فاتحة، وصفائح حرة، وحلقة كبيرة متدلية؛ وهي سامة. أما Lepiota brunneoincarnata فلها حراشف مسطحة ليفية بنية نبيذية على قبعة بيضاء مائلة، وصفائح حرة، وساق مطوقة بأحزمة؛ وهي قاتلة. أما Cystodermella cinnabarina فعادة برتقالية وأكبر قليلًا، وCystoderma amianthinum صفراء مغرية.",
+      "notes": "ابحث عن اجتماع قبعة صغيرة جافة حبيبية بنية صدئة مع رقائق بيضاء من الحجاب على الحافة، وصفائح بيضاء متقاربة، وساق فاتحة في الأعلى وحبيبية في الأسفل، وبصمة أبواغ بيضاء. وقد لا يمكن تمييزه عن أقاربه القريبين إلا بالمجهر.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Малка горска гъба със суха, ръждиво тухленочервена до червеникавокафява шапка, гъсто покрита с фини зрънца, гъсти бели пластинки и пънче, светло горе и покрито долу със същата зърнеста ръждива обвивка. Расте сред мъх и иглолистна постилка, главно от август до ноември. Тя не е ядлива и няма кулинарна стойност.",
+      "cap": "Шапката е 2–5 cm, отначало полукълбовидна до изпъкнала, после плоско изпъкнала до разперена, понякога с нисък тъп хълмик. Тя е ръждиво жълтеникавокафява, тухленочервена, канелена или червеникавокафява, често по-тъмна в средата и по-светла към ръба, и избледнява на слънце. Повърхността е суха, матова и гъсто зърнеста до фино брадавичеста; зрънцата могат да се изтрият с възрастта. По ръба често висят малки белезникави люспици от було.",
+      "hymenium": "Пластинките са гъсти, тесни до умерено широки, прираснали, често с изрязване, бели до бледокремави, с много по-къси междинни пластинки.",
+      "stipe": "Пънчето е 2,5–6 cm дълго и 0,3–0,6 cm дебело, цилиндрично, отначало плътно, после с сърцевина или кухо. Над слаба, бързо изчезваща пръстеновидна зона е светло, белезникаво до телесно и фино брашнесто; под нея е ръждивокафяво като шапката и покрито със зърнести, люспести люспици. Истински постоянен пръстен липсва.",
+      "flesh": "Месото е тънко, белезникаво до кремаво, кафеникаво в пънчето, и не променя цвета си при разрязване. Миризмата и вкусът са незабележими или леко неприятни.",
+      "sporePrint": "Спорите на маса са бели. Спорите са елипсоидни до продълговати, гладки и неамилоидни, около 3,5–5 × 2–3 µm. Пластинките нямат цистиди.",
+      "habitat": "Расте на земята сред мъх, иглолистна постилка и хумус, главно в иглолистни и смесени гори, но и по горски покрайнини, край пътеки и пътища и на тревисти места. Плодните тела растат поединично или на малки групи, в Европа главно от август до ноември, най-често през септември. Широко разпространена и доста обикновена.",
+      "uses": "Неядлива. Някои източници я посочват като ядлива, други като неядлива; тя е малка, без кулинарна стойност, и не бива да се бере за храна, защото дребни сърнелки с подобни цветове са смъртоносно отровни.",
+      "confusion": "Phaeolepiota aurea е много по-голяма, златистожълта до оранжевокафява, с голям постоянен ципест пръстен и дебело пънче; тя е отровна. Echinoderma asperum има изправени заострени кафяви брадавици върху светла шапка, свободни пластинки и голям висящ пръстен; тя е отровна. Червено-кафявата сърнелка (Lepiota brunneoincarnata) има плоски влакнести виненокафяви люспи върху белезникава шапка, свободни пластинки и ивичесто пънче; тя е смъртоносно отровна. Cystodermella cinnabarina обикновено е оранжева и малко по-голяма, а Cystoderma amianthinum е охреножълта.",
+      "notes": "Търсете съчетанието от малка суха зърнеста ръждивокафява шапка с белезникави люспици от було по ръба, гъсти бели пластинки, пънче, светло горе и зърнесто долу, и бели спори на маса. От близките си роднини понякога може да се различи само под микроскоп.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Malá lesní houba se suchým, rezavě cihlově červeným až červenohnědým kloboukem hustě pokrytým jemnými zrnky, hustými bílými lupeny a třeněm, který je nahoře světlý a dole pokrytý stejným zrnitým rezavým povlakem. Roste v mechu a jehličí, hlavně od srpna do listopadu. Je nejedlá a kuchyňsky bezvýznamná.",
+      "cap": "Klobouk má 2–5 cm, nejprve polokulovitý až sklenutý, později ploše sklenutý až plochý, někdy s nízkým tupým hrbolem. Je rezavě žlutohnědý, cihlově červený, skořicový nebo červenohnědý, často ve středu tmavší a k okraji světlejší, na slunci bledne. Povrch je suchý, matný a hustě zrnitý až jemně bradavčitý; zrnka se stářím mohou setřít. Okraj bývá ověšený drobnými bělavými vločkami závoje.",
+      "hymenium": "Lupeny jsou husté, úzké až středně široké, připojené až přirostlé, často vykrojené, bílé až světle krémové, s četnými krátkými lupénky.",
+      "stipe": "Třeň je 2,5–6 cm dlouhý a 0,3–0,6 cm silný, válcovitý, nejprve plný, později vycpaný až dutý. Nad nevýraznou, brzy mizející prstenovou zónou je světlý, bělavý až masový a jemně pomoučený; pod ní je rezavě hnědý jako klobouk a pokrytý zrnitými, vločkatými šupinkami. Pravý trvalý prsten chybí.",
+      "flesh": "Dužnina je tenká, bělavá až krémová, v třeni nahnědlá, na řezu se nemění. Vůně a chuť jsou nevýrazné nebo slabě nepříjemné.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou elipsoidní až podlouhlé, hladké, neamyloidní, asi 3,5–5 × 2–3 µm. Cystidy na lupenech chybí.",
+      "habitat": "Roste na zemi v mechu, jehličí a humusu, hlavně v jehličnatých a smíšených lesích, ale i na okrajích lesů, u cest a na travnatých místech. Plodnice vyrůstají jednotlivě nebo v malých skupinách, v Evropě hlavně od srpna do listopadu, nejčastěji v září. Je rozšířená a dosti hojná.",
+      "uses": "Nejedlá. Některé zdroje ji uvádějí jako jedlou, jiné jako nejedlou; je drobná a kuchyňsky bezvýznamná a nemá se sbírat k jídlu, protože podobně zbarvené drobné bedly jsou smrtelně jedovaté.",
+      "confusion": "Bedlovnice zlatá (Phaeolepiota aurea) je mnohem větší, zlatožlutá až oranžově hnědá, s velkým trvalým blanitým prstenem a silným třeněm; je jedovatá. Bedla ostrošupinná (Echinoderma asperum) má na světlém klobouku vzpřímené špičaté hnědé bradavky, volné lupeny a velký převislý prsten; je jedovatá. Bedla hnědočervenavá (Lepiota brunneoincarnata) má na bělavém klobouku ploché vínově hnědé vláknité šupiny, volné lupeny a pásovaný třeň; je smrtelně jedovatá. Cystodermella cinnabarina je obvykle oranžová a o něco větší, Cystoderma amianthinum je okrově žlutá.",
+      "notes": "Hledejte kombinaci malého suchého zrnitého rezavě hnědého klobouku s bělavými vločkami závoje na okraji, hustých bílých lupenů, třeně světlého nahoře a zrnitého dole a bílého výtrusného prachu. Od blízce příbuzných druhů ji někdy odliší jen mikroskop.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Cystodermella-granulosa/",
+        "https://api.gbif.org/v1/species/2535164/vernacularNames"
+      ],
+      "label": "zrnivka obecná"
+    },
+    "da": {
+      "description": "En lille skovsvamp med tør, rustent teglrød til rødbrun hat, der er tæt dækket af fine korn, tætte hvide lameller og en stok, der er lys foroven og forneden beklædt med samme kornede, rustfarvede belægning. Den vokser mellem mos og nålestrøelse, især fra august til november. Den er uspiselig og uden kulinarisk værdi.",
+      "cap": "Hatten er 2–5 cm bred, først halvkugleformet til hvælvet, senere fladt hvælvet til udbredt, undertiden med en lav, stump puk. Den er rustent gulbrun, teglrød, kanelfarvet eller rødbrun, ofte mørkere i midten og lysere mod randen, og falmer i sollys. Overfladen er tør, mat og tæt kornet til fint vortet; kornene kan slides af med alderen. Randen bærer ofte små hvidlige sløråster.",
+      "hymenium": "Lamellerne er tætte, smalle til moderat brede, hæftede til tilvoksede, ofte udbugtede, hvide til blegt cremefarvede, med mange kortere mellemlameller.",
+      "stipe": "Stokken er 2,5–6 cm lang og 0,3–0,6 cm tyk, cylindrisk, først massiv, senere marvfyldt eller hul. Over en svag, snart forsvindende ringzone er den lys, hvidlig til kødfarvet og fint melet; nedenfor er den rustbrun som hatten og dækket af kornede, fnuggede skæl. En ægte, vedvarende ring mangler.",
+      "flesh": "Kødet er tyndt, hvidligt til cremefarvet, brunligt i stokken, og skifter ikke farve ved snit. Lugt og smag er uudprægede eller let ubehagelige.",
+      "sporePrint": "Sporestøvet er hvidt. Sporerne er ellipsoide til aflange, glatte og ikke-amyloide, omkring 3,5–5 × 2–3 µm. Lamellerne har ingen cystider.",
+      "habitat": "Den vokser på jorden mellem mos, nålestrøelse og humus, især i nåle- og blandskove, men også i skovbryn, langs stier og veje og på græssede steder. Frugtlegemerne kommer enkeltvis eller i små grupper, i Europa især fra august til november, hyppigst i september. Den er udbredt og ret almindelig.",
+      "uses": "Uspiselig. Nogle kilder angiver den som spiselig, andre som uspiselig; den er lille og uden kulinarisk værdi og bør ikke samles til spisning, fordi små parasolhatte med lignende farver er dødeligt giftige.",
+      "confusion": "Gyldenhat (Phaeolepiota aurea) er meget større, guldgul til orangebrun, med en stor, vedvarende hindeagtig ring og en tyk stok; den er giftig. Pigget parasolhat (Echinoderma asperum) har oprette, spidse brune vorter på en lys hat, frie lameller og en stor hængende ring; den er giftig. Brunrød parasolhat (Lepiota brunneoincarnata) har flade, vinbrune trævlede skæl på en hvidlig hat, frie lameller og en båndet stok; den er dødeligt giftig. Cystodermella cinnabarina er som regel orange og lidt større, og Cystoderma amianthinum er okkergul.",
+      "notes": "Se efter kombinationen af en lille, tør, kornet rustbrun hat med hvidlige sløråster i randen, tætte hvide lameller, en stok der er lys foroven og kornet forneden, og hvidt sporestøv. Fra nære slægtninge kan den undertiden kun skelnes med mikroskop.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535164/vernacularNames"
+      ],
+      "label": "kliddet grynhat"
+    },
+    "de": {
+      "description": "Ein kleiner Waldpilz mit trockenem, rostig ziegelrotem bis rotbraunem Hut, der dicht mit feinen Körnchen besetzt ist, gedrängten weißen Lamellen und einem Stiel, der oben hell und unten mit demselben körnigen, rostfarbenen Überzug bekleidet ist. Er wächst zwischen Moos und Nadelstreu, vor allem von August bis November. Er ist ungenießbar und kulinarisch bedeutungslos.",
+      "cap": "Der Hut ist 2–5 cm breit, zuerst halbkugelig bis gewölbt, dann flach gewölbt bis ausgebreitet, manchmal mit niedrigem, stumpfem Buckel. Er ist rostig gelbbraun, ziegelrot, zimtfarben oder rotbraun, oft in der Mitte dunkler und zum Rand heller, und blasst im Sonnenlicht aus. Die Oberfläche ist trocken, matt und dicht körnig bis fein warzig; die Körnchen können im Alter abgerieben sein. Am Rand hängen oft kleine weißliche Velumflocken.",
+      "hymenium": "Die Lamellen sind gedrängt, schmal bis mäßig breit, angeheftet bis angewachsen, oft ausgebuchtet, weiß bis blass cremefarben, mit vielen kürzeren Zwischenlamellen.",
+      "stipe": "Der Stiel ist 2,5–6 cm lang und 0,3–0,6 cm dick, zylindrisch, zuerst voll, später ausgestopft oder hohl. Oberhalb einer schwachen, bald verschwindenden Ringzone ist er hell, weißlich bis fleischfarben und fein bepudert; darunter ist er rostbraun wie der Hut und mit körnigen, flockigen Schüppchen bedeckt. Ein echter, bleibender Ring fehlt.",
+      "flesh": "Das Fleisch ist dünn, weißlich bis cremefarben, im Stiel bräunlich, und verfärbt sich im Schnitt nicht. Geruch und Geschmack sind unauffällig oder leicht unangenehm.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind ellipsoid bis länglich, glatt und inamyloid, etwa 3,5–5 × 2–3 µm. Zystiden fehlen an den Lamellen.",
+      "habitat": "Er wächst am Boden zwischen Moos, Nadelstreu und Humus, vor allem in Nadel- und Mischwäldern, aber auch an Waldrändern, an Wegen und Straßen und an grasigen Stellen. Die Fruchtkörper erscheinen einzeln oder in kleinen Gruppen, in Europa vor allem von August bis November, am häufigsten im September. Er ist verbreitet und ziemlich häufig.",
+      "uses": "Ungenießbar. Manche Quellen nennen ihn essbar, andere ungenießbar; er ist klein und kulinarisch bedeutungslos und sollte nicht zum Essen gesammelt werden, weil ähnlich gefärbte kleine Schirmlinge tödlich giftig sind.",
+      "confusion": "Der Goldfarbene Glimmerschüppling (Phaeolepiota aurea) ist viel größer, goldgelb bis orangebraun, mit großem, bleibendem häutigem Ring und dickem Stiel; er ist giftig. Der Spitzschuppige Stachel-Schirmling (Echinoderma asperum) hat aufrechte, spitze braune Warzen auf hellem Hut, freie Lamellen und einen großen hängenden Ring; er ist giftig. Der Fleischbräunliche Schirmling (Lepiota brunneoincarnata) hat flache, weinbraune faserige Schuppen auf weißlichem Hut, freie Lamellen und einen gebänderten Stiel; er ist tödlich giftig. Cystodermella cinnabarina ist meist orange und etwas größer, Cystoderma amianthinum ist ockergelb.",
+      "notes": "Achten Sie auf die Kombination aus kleinem, trockenem, körnigem, rostbraunem Hut mit weißlichen Velumflocken am Rand, gedrängten weißen Lamellen, einem oben hellen und unten körnigen Stiel und weißem Sporenpulver. Von nahen Verwandten unterscheidet ihn manchmal erst das Mikroskop.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535164/vernacularNames"
+      ],
+      "label": "Rostroter Körnchenschirmling"
+    },
+    "en": {
+      "description": "A small forest mushroom with a dry, rusty brick-red to reddish-brown cap densely covered in fine granules, crowded white gills, and a stem that is pale at the top and sheathed below in the same granular, rusty coating. It grows among moss and needle litter, mainly from August to November. It is inedible and of no culinary value.",
+      "cap": "The cap is 2–5 cm across, hemispherical to convex at first, then broadly convex to flattened, sometimes with a low blunt umbo. It is rusty tawny, brick-red, cinnamon or reddish brown, often darker at the centre and paler towards the margin, and it fades in sunlight. The surface is dry, matte and densely granular to finely warty; the granules may wear away with age. The margin is often hung with small whitish flakes of veil.",
+      "hymenium": "The gills are crowded, narrow to moderately broad, adnexed to adnate, often notched, white to pale cream, with many shorter gills between them.",
+      "stipe": "The stem is 2.5–6 cm long and 0.3–0.6 cm thick, cylindrical, solid at first and later stuffed or hollow. Above a slight, short-lived ring zone it is pale, whitish to flesh-coloured and finely powdered; below it is the same rusty brown as the cap and covered with granular, flaky scales. There is no true persistent ring.",
+      "flesh": "The flesh is thin and whitish to cream, a little brownish in the stem, and does not change colour when cut. The smell and taste are indistinct or slightly unpleasant.",
+      "sporePrint": "The spore print is white. The spores are ellipsoid to oblong, smooth and non-amyloid, about 3.5–5 × 2–3 µm. The gills have no cystidia.",
+      "habitat": "It grows on the ground among moss, needle litter and humus, mainly in coniferous and mixed forests, but also at forest edges, along paths and roads, and in grassy places. It fruits singly or in small groups, in Europe mainly from August to November, most often in September. It is widespread and fairly common.",
+      "uses": "Inedible. Some sources list it as edible, others as inedible; it is tiny and of no culinary value, and it should not be collected for the table because small dapperlings with similar colours are deadly.",
+      "confusion": "Golden bootleg (Phaeolepiota aurea) is much larger, golden yellow to orange-brown, with a large persistent membranous ring and a thick stem; it is poisonous. Freckled dapperling (Echinoderma asperum) has erect, pointed brown warts on a pale cap, free gills and a large hanging ring; it is poisonous. Deadly dapperling (Lepiota brunneoincarnata) has flat, wine-brown fibrous scales on a whitish cap, free gills and a banded stem; it is deadly. Cystodermella cinnabarina is usually orange and somewhat larger, and Cystoderma amianthinum is ochre-yellow.",
+      "notes": "Look for the combination of a small, dry, granular rusty-brown cap with whitish veil flakes at the margin, crowded white gills, a stem that is pale above and granular below, and a white spore print. Telling it from its close relatives can need a microscope.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=372404",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=372404",
+        "https://api.gbif.org/v1/species/2535164",
+        "https://www.wikidata.org/wiki/Q10657189",
+        "https://www.inaturalist.org/taxa/338133",
+        "https://en.wikipedia.org/wiki/Cystodermella_granulosa",
+        "https://www.nahuby.sk/atlas-hub/Cystodermella-granulosa/zrnivka-obycajna/zrnivka-obecna/ID812",
+        "https://www.myko.cz/myko-atlas/Cystodermella-granulosa/",
+        "https://www.mykoweb.com/CAF/PDF/FungaNordica/FungaNordica-Cystodermella.pdf",
+        "https://micologica-barakaldo.org/cystodermella-granulosa/",
+        "https://www.britmycolsoc.org.uk/resources/english-names"
+      ],
+      "label": "granular powdercap"
+    },
+    "es": {
+      "description": "Pequeña seta de bosque con sombrero seco, rojo ladrillo oxidado a pardo rojizo, densamente cubierto de finos gránulos, láminas apretadas blancas y un pie claro en la parte superior y revestido abajo con la misma capa granulosa de color óxido. Crece entre musgo y acículas, sobre todo de agosto a noviembre. No es comestible y carece de valor culinario.",
+      "cap": "El sombrero mide 2–5 cm, al principio hemisférico a convexo, luego plano-convexo a extendido, a veces con un mamelón bajo y obtuso. Es pardo amarillento oxidado, rojo ladrillo, canela o pardo rojizo, a menudo más oscuro en el centro y más claro hacia el margen, y se decolora al sol. La superficie es seca, mate y densamente granulosa a finamente verrugosa; los gránulos pueden desaparecer con la edad. El margen suele llevar pequeños copos blanquecinos del velo.",
+      "hymenium": "Las láminas son apretadas, estrechas a moderadamente anchas, adnadas, a menudo escotadas, blancas a crema pálido, con numerosas laminillas más cortas.",
+      "stipe": "El pie mide 2,5–6 cm de largo y 0,3–0,6 cm de grosor, cilíndrico, al principio macizo, luego relleno o hueco. Por encima de una zona anular débil y pronto desaparecida es claro, blanquecino a color carne y finamente pruinoso; por debajo es pardo óxido como el sombrero y cubierto de escamas granulosas y algodonosas. No tiene un anillo verdadero persistente.",
+      "flesh": "La carne es delgada, blanquecina a crema, parduzca en el pie, y no cambia de color al corte. Olor y sabor insignificantes o ligeramente desagradables.",
+      "sporePrint": "La esporada es blanca. Las esporas son elipsoidales a oblongas, lisas y no amiloides, de unos 3,5–5 × 2–3 µm. Las láminas no tienen cistidios.",
+      "habitat": "Crece en el suelo entre musgo, acículas y humus, sobre todo en bosques de coníferas y mixtos, pero también en lindes, junto a caminos y carreteras y en lugares herbosos. Los carpóforos crecen solitarios o en pequeños grupos, en Europa sobre todo de agosto a noviembre, con más frecuencia en septiembre. Está muy extendida y es bastante común.",
+      "uses": "No comestible. Algunas fuentes la consideran comestible y otras no; es pequeña, sin valor culinario, y no debe recolectarse para el consumo, porque pequeñas lepiotas de colores parecidos son mortales.",
+      "confusion": "Phaeolepiota aurea es mucho más grande, amarillo dorado a pardo anaranjado, con un gran anillo membranoso persistente y un pie grueso; es tóxica. Echinoderma asperum tiene verrugas pardas erguidas y puntiagudas sobre un sombrero claro, láminas libres y un gran anillo colgante; es tóxica. La lepiota mortal (Lepiota brunneoincarnata) tiene escamas planas, fibrosas, pardo vinoso sobre un sombrero blanquecino, láminas libres y un pie con bandas; es mortal. Cystodermella cinnabarina suele ser anaranjada y algo más grande, y Cystoderma amianthinum es amarillo ocre.",
+      "notes": "Busque la combinación de un sombrero pequeño, seco, granuloso, pardo óxido con copos blanquecinos del velo en el margen, láminas apretadas blancas, un pie claro arriba y granuloso abajo, y esporada blanca. A veces solo se distingue de sus parientes cercanos al microscopio.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Väike metsaseen kuiva, roostjalt tellispunase kuni punakaspruuni, peente teradega tihedalt kaetud kübaraga, tihedate valgete eoslehtedega ja jalaga, mis on ülaosas hele ja alaosas kaetud sama teralise roostevärvi kattega. Kasvab sambla ja okkavarise seas, peamiselt augustist novembrini. See ei ole söödav ega oma toiduväärtust.",
+      "cap": "Kübar on 2–5 cm lai, algul poolkerajas kuni kumer, hiljem lamedalt kumer kuni lame, vahel madala nüri küüruga. See on roostjalt kollakaspruun, tellispunane, kaneelpruun või punakaspruun, sageli keskelt tumedam ja serva poole heledam, ning tuhmub päikese käes. Pind on kuiv, matt ja tihedalt teraline kuni peenelt tüükaline; terad võivad vanemas eas maha kuluda. Serval ripub sageli väikesi valkjaid loori helbeid.",
+      "hymenium": "Eoslehed on tihedad, kitsad kuni keskmiselt laiad, kinnitunud, sageli väljalõikega, valged kuni kahvatukreemjad, nende vahel on palju lühemaid vahelehti.",
+      "stipe": "Jalg on 2,5–6 cm pikk ja 0,3–0,6 cm jäme, silindriline, algul täidisega, hiljem säsine või õõnes. Nõrga, peagi kaduva rõngavööndi kohal on see hele, valkjas kuni lihavärvi ja peenelt jahune; selle all on see kübara sarnaselt roostepruun ja kaetud teraliste, helbeliste soomustega. Tõelist püsivat rõngast ei ole.",
+      "flesh": "Viljaliha on õhuke, valkjas kuni kreemjas, jalas pruunikas, ega muuda lõikel värvi. Lõhn ja maitse on tähelepandamatud või kergelt ebameeldivad.",
+      "sporePrint": "Eoste kogum on valge. Eosed on ellipsoidsed kuni piklikud, siledad ja mitteamüloidsed, umbes 3,5–5 × 2–3 µm. Eoslehtedel tsüstiide ei ole.",
+      "habitat": "Kasvab maas sambla, okkavarise ja huumuse seas, peamiselt okas- ja segametsades, aga ka metsaservadel, radade ja teede ääres ning rohustunud kohtades. Viljakehad kasvavad üksikult või väikeste rühmadena, Euroopas peamiselt augustist novembrini, kõige sagedamini septembris. See on laialt levinud ja üsna sage.",
+      "uses": "Ei ole söödav. Mõned allikad peavad seda söödavaks, teised mittesöödavaks; see on väike ja toiduväärtuseta ning seda ei tohi söögiks korjata, sest sarnase värvusega väikesed sirmikud on surmavalt mürgised.",
+      "confusion": "Kuldmampel (Phaeolepiota aurea) on palju suurem, kuldkollane kuni oranžikaspruun, suure püsiva kileja rõnga ja jämeda jalaga; see on mürgine. Püramiid-soomussirmik (Echinoderma asperum) on heleda kübaraga, millel on püstised teravad pruunid tüükad, vabade eoslehtede ja suure rippuva rõngaga; see on mürgine. Lepiota brunneoincarnata on valkja kübaraga, millel on lamedad veinpruunid kiulised soomused, vabade eoslehtede ja vöödilise jalaga; see on surmavalt mürgine. Cystodermella cinnabarina on tavaliselt oranž ja veidi suurem ning Cystoderma amianthinum on ookerkollane.",
+      "notes": "Otsi kombinatsiooni: väike, kuiv, teraline roostepruun kübar, mille serval on valkjaid loori helbeid, tihedad valged eoslehed, ülaosas hele ja alaosas teraline jalg ning valge eoste kogum. Lähisugulastest saab seda vahel eristada ainult mikroskoobiga.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Roostepunane_pisisirmik"
+      ],
+      "label": "roostepunane pisisirmik"
+    },
+    "fa": {
+      "description": "قارچ جنگلی کوچکی با کلاهک خشک به رنگ قرمز آجری زنگاری تا قهوه‌ای مایل به قرمز که با دانه‌های ریز به‌طور فشرده پوشیده شده است، تیغه‌های سفید فشرده و پایه‌ای که در بالا روشن و در پایین با همان پوشش دانه‌دار زنگاری پوشیده است. در میان خزه و لاشبرگ سوزنی، بیشتر از اوت تا نوامبر می‌روید. خوراکی نیست و ارزش آشپزی ندارد.",
+      "cap": "کلاهک ۲–۵ سانتی‌متر پهنا دارد، ابتدا نیم‌کروی تا محدب و سپس محدب پهن تا گسترده است و گاهی برآمدگی کوتاه و کندی دارد. رنگ آن قهوه‌ای مایل به زرد زنگاری، قرمز آجری، دارچینی یا قهوه‌ای مایل به قرمز است، اغلب در وسط تیره‌تر و به سمت حاشیه روشن‌تر، و در آفتاب رنگ می‌بازد. سطح آن خشک، مات و به‌طور فشرده دانه‌دار تا ریززگیل‌دار است؛ دانه‌ها ممکن است با افزایش سن ساییده شوند. از حاشیه اغلب پولک‌های کوچک سفیدفام بقایای پرده آویزان است.",
+      "hymenium": "تیغه‌ها فشرده، باریک تا نسبتاً پهن، چسبیده به پایه و اغلب دندانه‌دار، سفید تا کرم کم‌رنگ هستند و میان آن‌ها تیغه‌های کوتاه‌تر فراوانی وجود دارد.",
+      "stipe": "پایه ۲٫۵–۶ سانتی‌متر طول و ۰٫۳–۰٫۶ سانتی‌متر ضخامت دارد، استوانه‌ای است، ابتدا توپر و سپس مغزدار یا توخالی. بالای ناحیه حلقوی ضعیفی که زود ناپدید می‌شود روشن، سفیدفام تا گوشتی‌رنگ و ریزگردآلود است؛ پایین آن مانند کلاهک قهوه‌ای زنگاری و پوشیده از فلس‌های دانه‌دار و کرکی است. حلقه واقعی و ماندگار ندارد.",
+      "flesh": "گوشت نازک، سفیدفام تا کرم، در پایه قهوه‌ای‌فام است و در برش تغییر رنگ نمی‌دهد. بو و مزه نامشخص یا کمی ناخوشایند است.",
+      "sporePrint": "اثر هاگ سفید است. هاگ‌ها بیضوی تا کشیده، صاف و غیرآمیلوئیدی، حدود ۳٫۵–۵ × ۲–۳ میکرومتر هستند. تیغه‌ها سیستیدیوم ندارند.",
+      "habitat": "روی زمین در میان خزه، لاشبرگ سوزنی و هوموس، بیشتر در جنگل‌های سوزنی‌برگ و آمیخته، و همچنین در حاشیه جنگل، کنار کوره‌راه‌ها و جاده‌ها و در جاهای علفزار می‌روید. اندام‌های بارده به‌صورت تکی یا در گروه‌های کوچک، در اروپا بیشتر از اوت تا نوامبر و بیش از همه در سپتامبر ظاهر می‌شوند. گسترده و نسبتاً رایج است.",
+      "uses": "خوراکی نیست. برخی منابع آن را خوراکی و برخی غیرخوراکی می‌دانند؛ کوچک و بدون ارزش آشپزی است و نباید برای خوردن چیده شود، زیرا قارچ‌های کوچک لپیوتا با رنگ‌های مشابه کشنده‌اند.",
+      "confusion": "Phaeolepiota aurea بسیار بزرگ‌تر، زرد طلایی تا قهوه‌ای نارنجی است و حلقه غشایی بزرگ و ماندگار و پایه‌ای ضخیم دارد؛ سمی است. Echinoderma asperum روی کلاهک روشن زگیل‌های قهوه‌ای راست و نوک‌تیز، تیغه‌های آزاد و حلقه‌ای بزرگ و آویخته دارد؛ سمی است. Lepiota brunneoincarnata روی کلاهک سفیدفام فلس‌های تخت، رشته‌ای و قهوه‌ای شرابی، تیغه‌های آزاد و پایه‌ای کمربندی دارد؛ کشنده است. Cystodermella cinnabarina معمولاً نارنجی و کمی بزرگ‌تر است و Cystoderma amianthinum زرد اُخرایی است.",
+      "notes": "به ترکیب این ویژگی‌ها توجه کنید: کلاهک کوچک، خشک، دانه‌دار و قهوه‌ای زنگاری با پولک‌های سفیدفام پرده در حاشیه، تیغه‌های سفید فشرده، پایه‌ای روشن در بالا و دانه‌دار در پایین، و اثر هاگ سفید. گاهی تنها با میکروسکوپ می‌توان آن را از خویشاوندان نزدیکش جدا کرد.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Pieni metsäsieni, jolla on kuiva, ruosteisen tiilenpunainen tai punaruskea, hienojen jyvästen tiheästi peittämä lakki, tiheät valkoiset heltat ja jalka, joka on yläosastaan vaalea ja alaosastaan saman jyväisen, ruosteenvärisen peitteen verhoama. Se kasvaa sammalen ja neulaskarikkeen seassa, pääasiassa elokuusta marraskuuhun. Se ei ole syötävä eikä sillä ole ruoka-arvoa.",
+      "cap": "Lakki on 2–5 cm leveä, aluksi puolipallomainen tai kupera, myöhemmin loivasti kupera tai levinnyt, joskus matalan tylpän kyttyrän kanssa. Se on ruosteisen kellanruskea, tiilenpunainen, kanelinruskea tai punaruskea, usein keskeltä tummempi ja reunaa kohti vaaleampi, ja haalistuu auringossa. Pinta on kuiva, himmeä ja tiheästi jyväinen tai hienosti nystyinen; jyväset voivat kulua pois vanhetessa. Reunassa riippuu usein pieniä vaaleita verhon hiutaleita.",
+      "hymenium": "Heltat ovat tiheät, kapeat tai kohtalaisen leveät, kiinnittyneet, usein lovettuneet, valkoiset tai vaalean kermanväriset, ja niiden välissä on monia lyhyempiä välihelttoja.",
+      "stipe": "Jalka on 2,5–6 cm pitkä ja 0,3–0,6 cm paksu, lieriömäinen, aluksi täyteinen, myöhemmin ydinteinen tai ontto. Heikon, pian katoavan rengasvyöhykkeen yläpuolella se on vaalea, valkoinen tai lihanvärinen ja hienosti jauhoinen; sen alapuolella se on lakin tavoin ruosteenruskea ja jyväisten, hiutalemaisten suomujen peittämä. Varsinaista pysyvää rengasta ei ole.",
+      "flesh": "Malto on ohut, valkoinen tai kermanvärinen, jalassa ruskehtava, eikä muuta väriään leikattaessa. Haju ja maku ovat mitäänsanomattomat tai hieman epämiellyttävät.",
+      "sporePrint": "Itiöpöly on valkoinen. Itiöt ovat ellipsoidisia tai pitkulaisia, sileitä ja amyloidittomia, noin 3,5–5 × 2–3 µm. Heltoissa ei ole kystidejä.",
+      "habitat": "Se kasvaa maassa sammalen, neulaskarikkeen ja humuksen seassa, pääasiassa havu- ja sekametsissä, mutta myös metsänreunoilla, polkujen ja teiden varsilla ja ruohoisilla paikoilla. Itiöemät kasvavat yksittäin tai pieninä ryhminä, Euroopassa pääasiassa elokuusta marraskuuhun, useimmiten syyskuussa. Se on yleinen ja laajalle levinnyt.",
+      "uses": "Ei syötävä. Jotkin lähteet mainitsevat sen syötäväksi, toiset syötäväksi kelpaamattomaksi; se on pieni eikä sillä ole ruoka-arvoa, eikä sitä pidä kerätä syötäväksi, koska samanväriset pienet ukonsienet ovat tappavan myrkyllisiä.",
+      "confusion": "Kultasieni (Phaeolepiota aurea) on paljon suurempi, kullankeltainen tai oranssinruskea, ja sillä on suuri pysyvä kalvomainen rengas ja paksu jalka; se on myrkyllinen. Piikkiukonsieni (Echinoderma asperum) on vaalealakkinen, ja lakissa on pystyjä, teräviä ruskeita nystyjä; sillä on vapaat heltat ja suuri riippuva rengas; se on myrkyllinen. Myrkkyukonsieni (Lepiota brunneoincarnata) on vaalealakkinen, ja lakissa on litteitä viininruskeita säikeisiä suomuja; sillä on vapaat heltat ja vyöhykkeinen jalka; se on tappavan myrkyllinen. Cystodermella cinnabarina on yleensä oranssi ja hieman suurempi, ja Cystoderma amianthinum on okrankeltainen.",
+      "notes": "Etsi yhdistelmää: pieni, kuiva, jyväinen ruosteenruskea lakki, jonka reunassa on vaaleita verhon hiutaleita, tiheät valkoiset heltat, yläosastaan vaalea ja alaosastaan jyväinen jalka sekä valkoinen itiöpöly. Lähisukulaisista sen voi joskus erottaa vain mikroskoopilla.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535164/vernacularNames"
+      ],
+      "label": "ruosteryhäkäs"
+    },
+    "fr": {
+      "description": "Petit champignon forestier au chapeau sec, rouge brique rouillé à brun rougeâtre, densément couvert de fines granulations, aux lames serrées blanches et au pied clair en haut et revêtu en bas du même revêtement granuleux couleur rouille. Il pousse parmi les mousses et les aiguilles, surtout d'août à novembre. Il n'est pas comestible et n'a aucun intérêt culinaire.",
+      "cap": "Le chapeau mesure 2–5 cm, d'abord hémisphérique à convexe, puis plan-convexe à étalé, parfois avec un mamelon bas et obtus. Il est brun-jaune rouillé, rouge brique, cannelle ou brun rougeâtre, souvent plus foncé au centre et plus pâle vers la marge, et pâlit au soleil. La surface est sèche, mate et densément granuleuse à finement verruqueuse ; les granules peuvent s'effacer avec l'âge. La marge porte souvent de petits flocons blanchâtres de voile.",
+      "hymenium": "Les lames sont serrées, étroites à moyennement larges, adnées, souvent échancrées, blanches à crème pâle, avec de nombreuses lamelles plus courtes.",
+      "stipe": "Le pied mesure 2,5–6 cm de long et 0,3–0,6 cm d'épaisseur, cylindrique, d'abord plein, puis farci ou creux. Au-dessus d'une zone annulaire faible et vite disparue, il est clair, blanchâtre à couleur chair et finement pruineux ; en dessous, il est brun rouille comme le chapeau et couvert de squamules granuleuses et floconneuses. Il n'y a pas de véritable anneau persistant.",
+      "flesh": "La chair est mince, blanchâtre à crème, brunâtre dans le pied, et ne change pas de couleur à la coupe. Odeur et saveur insignifiantes ou légèrement désagréables.",
+      "sporePrint": "La sporée est blanche. Les spores sont ellipsoïdes à oblongues, lisses et non amyloïdes, d'environ 3,5–5 × 2–3 µm. Les lames n'ont pas de cystides.",
+      "habitat": "Il pousse au sol parmi les mousses, les aiguilles et l'humus, surtout dans les forêts de conifères et mixtes, mais aussi en lisière, au bord des chemins et des routes et dans les endroits herbeux. Les carpophores poussent isolés ou en petits groupes, en Europe surtout d'août à novembre, le plus souvent en septembre. Il est répandu et assez commun.",
+      "uses": "Non comestible. Certaines sources le disent comestible, d'autres non ; il est petit, sans intérêt culinaire, et ne doit pas être récolté pour la consommation, car de petites lépiotes de couleurs semblables sont mortelles.",
+      "confusion": "La pholiote dorée (Phaeolepiota aurea) est beaucoup plus grande, jaune doré à brun orangé, avec un grand anneau membraneux persistant et un pied épais ; elle est toxique. Echinoderma asperum a des verrues brunes dressées et pointues sur un chapeau clair, des lames libres et un grand anneau pendant ; elle est toxique. La lépiote brun-incarnat (Lepiota brunneoincarnata) a des squames plates, fibrilleuses, brun vineux sur un chapeau blanchâtre, des lames libres et un pied chiné ; elle est mortelle. Cystodermella cinnabarina est généralement orange et un peu plus grande, et Cystoderma amianthinum est jaune ocre.",
+      "notes": "Recherchez la combinaison d'un petit chapeau sec, granuleux, brun rouille avec des flocons blanchâtres de voile à la marge, de lames serrées blanches, d'un pied clair en haut et granuleux en bas, et d'une sporée blanche. Il ne se distingue parfois de ses proches parents qu'au microscope.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535164/vernacularNames"
+      ],
+      "label": "cystoderme granuleux"
+    },
+    "he": {
+      "description": "פטרייה יערית קטנה בעלת כובע יבש בצבע אדום-לבנה חלוד עד חום-אדמדם, המכוסה בצפיפות בגרגירים דקים, למלים צפופים לבנים ורגל בהירה בחלקה העליון ומכוסה בחלקה התחתון באותו כיסוי גרגירי בצבע חלודה. היא גדלה בין טחב ומצע מחטים, בעיקר מאוגוסט עד נובמבר. היא אינה ראויה למאכל ואין לה ערך קולינרי.",
+      "cap": "הכובע ברוחב 2–5 ס\"מ, תחילה חצי-כדורי עד קמור, אחר כך קמור-שטוח עד פרוש, לעיתים עם בליטה נמוכה ועמומה. צבעו חום-צהבהב חלוד, אדום-לבנה, קינמוני או חום-אדמדם, לרוב כהה יותר במרכז ובהיר יותר לכיוון השוליים, והוא דוהה באור השמש. פני הכובע יבשים, עמומים ומגורגרים בצפיפות עד יבלוליים בעדינות; הגרגירים עלולים להישחק עם הגיל. בשוליים תלויים לעיתים קרובות פתיתים לבנבנים קטנים של המעטה.",
+      "hymenium": "הלמלים צפופים, צרים עד רחבים במידה בינונית, מחוברים לרגל, לעיתים קרובות עם מפרצת, לבנים עד קרם חיוור, ויש ביניהם למלים קצרים רבים.",
+      "stipe": "הרגל באורך 2.5–6 ס\"מ ובעובי 0.3–0.6 ס\"מ, גלילית, תחילה מלאה ואחר כך ספוגית או חלולה. מעל אזור טבעת חלש ונעלם במהרה היא בהירה, לבנבנה עד בצבע בשר ומאובקת בעדינות; מתחתיו היא חומה-חלודה כמו הכובע ומכוסה בקשקשים גרגיריים ופתיתיים. אין לה טבעת אמיתית קבועה.",
+      "flesh": "הבשר דק, לבנבן עד קרם, חומחם ברגל, ואינו משנה צבע בחיתוך. הריח והטעם אינם בולטים או מעט לא נעימים.",
+      "sporePrint": "אבקת הנבגים לבנה. הנבגים אליפסואידיים עד מאורכים, חלקים ולא עמילואידיים, כ-3.5–5 × 2–3 מיקרומטר. אין ציסטידות על הלמלים.",
+      "habitat": "היא גדלה על הקרקע בין טחב, מצע מחטים וחומוס, בעיקר ביערות מחטניים ומעורבים, אך גם בשולי יער, לאורך שבילים ודרכים ובמקומות עשבוניים. גופי הפרי גדלים בודדים או בקבוצות קטנות, באירופה בעיקר מאוגוסט עד נובמבר, לרוב בספטמבר. היא נפוצה ושכיחה למדי.",
+      "uses": "אינה ראויה למאכל. יש מקורות המציינים אותה כמאכל ואחרים כבלתי ראויה למאכל; היא קטנה וחסרת ערך קולינרי, ואין ללקוט אותה למאכל, משום שמטריניות קטנות בצבעים דומים קטלניות.",
+      "confusion": "Phaeolepiota aurea גדולה בהרבה, צהובה-זהובה עד חומה-כתומה, עם טבעת קרומית גדולה וקבועה ורגל עבה; היא רעילה. ל-Echinoderma asperum יש יבלות חומות זקופות ומחודדות על כובע בהיר, למלים חופשיים וטבעת גדולה ותלויה; היא רעילה. למטרינית ארגמנית (Lepiota brunneoincarnata) יש קשקשים שטוחים, סיביים, בצבע חום-יין על כובע לבנבן, למלים חופשיים ורגל מפוספסת בחגורות; היא קטלנית. Cystodermella cinnabarina בדרך כלל כתומה וגדולה מעט יותר, ו-Cystoderma amianthinum צהובה-אוכרה.",
+      "notes": "חפשו את השילוב של כובע קטן, יבש, מגורגר וחום-חלוד עם פתיתים לבנבנים של המעטה בשוליים, למלים צפופים לבנים, רגל בהירה למעלה ומגורגרת למטה, ואבקת נבגים לבנה. לעיתים ניתן להבחין בינה לבין קרובותיה רק במיקרוסקופ.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक छोटा वन मशरूम, जिसकी टोपी सूखी, जंग जैसी ईंट-लाल से लालिमा लिए भूरी होती है और महीन दानों से घनी ढकी रहती है, गलफड़े घने और सफ़ेद होते हैं, और डंठल ऊपर हल्के रंग का तथा नीचे उसी दानेदार जंग-रंगी परत से ढका होता है। यह काई और सुई-पत्तियों के कूड़े के बीच, मुख्यतः अगस्त से नवंबर तक उगता है। यह खाने योग्य नहीं है और इसका पाक-मूल्य नहीं है।",
+      "cap": "टोपी 2–5 सेमी चौड़ी होती है, पहले अर्धगोलाकार से उत्तल, फिर चपटी-उत्तल से फैली हुई, कभी-कभी नीचे कुंद उभार के साथ। इसका रंग जंग जैसा पीला-भूरा, ईंट-लाल, दालचीनी या लालिमा लिए भूरा होता है, अक्सर बीच में गहरा और किनारे की ओर हल्का, और धूप में फीका पड़ जाता है। सतह सूखी, मैट और घनी दानेदार से महीन मस्सेदार होती है; उम्र के साथ दाने घिस सकते हैं। किनारे पर अक्सर आवरण के छोटे सफ़ेद-से गुच्छे लटकते हैं।",
+      "hymenium": "गलफड़े घने, सँकरे से मध्यम चौड़े, डंठल से जुड़े, अक्सर खाँचेदार, सफ़ेद से हल्के क्रीम रंग के होते हैं, और उनके बीच कई छोटे गलफड़े होते हैं।",
+      "stipe": "डंठल 2.5–6 सेमी लंबा और 0.3–0.6 सेमी मोटा, बेलनाकार, पहले ठोस और बाद में गूदेदार या खोखला होता है। एक कमज़ोर, जल्दी मिटने वाले छल्ला-क्षेत्र के ऊपर यह हल्का, सफ़ेद-सा से मांस-रंगी और महीन चूर्णी होता है; उसके नीचे यह टोपी की तरह जंग-भूरा और दानेदार, रोएँदार शल्कों से ढका होता है। इसमें कोई वास्तविक स्थायी छल्ला नहीं होता।",
+      "flesh": "गूदा पतला, सफ़ेद-सा से क्रीम, डंठल में भूरा-सा होता है और काटने पर रंग नहीं बदलता। गंध और स्वाद साधारण या हल्के अप्रिय होते हैं।",
+      "sporePrint": "बीजाणु छाप सफ़ेद होती है। बीजाणु दीर्घवृत्ताकार से लंबूतरे, चिकने और अमाइलॉइड-रहित, लगभग 3.5–5 × 2–3 µm होते हैं। गलफड़ों पर सिस्टीडिया नहीं होते।",
+      "habitat": "यह ज़मीन पर काई, सुई-पत्तियों के कूड़े और ह्यूमस के बीच, मुख्यतः शंकुधारी और मिश्रित वनों में, साथ ही वन-किनारों, पगडंडियों और सड़कों के किनारे और घास वाली जगहों पर उगता है। फलकाय अकेले या छोटे समूहों में, यूरोप में मुख्यतः अगस्त से नवंबर तक, सबसे अधिक सितंबर में निकलते हैं। यह व्यापक रूप से फैला और काफ़ी आम है।",
+      "uses": "खाने योग्य नहीं। कुछ स्रोत इसे खाद्य और कुछ अखाद्य बताते हैं; यह छोटा है, इसका पाक-मूल्य नहीं है, और इसे खाने के लिए नहीं तोड़ना चाहिए, क्योंकि मिलते-जुलते रंगों वाले छोटे लेपियोटा जानलेवा होते हैं।",
+      "confusion": "Phaeolepiota aurea बहुत बड़ा, सुनहरा-पीला से नारंगी-भूरा होता है, इसका बड़ा, स्थायी झिल्लीदार छल्ला और मोटा डंठल होता है; यह विषैला है। Echinoderma asperum की हल्की टोपी पर सीधे, नुकीले भूरे मस्से, मुक्त गलफड़े और बड़ा लटकता छल्ला होता है; यह विषैला है। Lepiota brunneoincarnata की सफ़ेद-सी टोपी पर चपटे, रेशेदार, वाइन-भूरे शल्क, मुक्त गलफड़े और पट्टीदार डंठल होता है; यह जानलेवा है। Cystodermella cinnabarina आमतौर पर नारंगी और थोड़ा बड़ा होता है, और Cystoderma amianthinum गेरुआ-पीला होता है।",
+      "notes": "इन लक्षणों के मेल को देखें: किनारे पर आवरण के सफ़ेद-से गुच्छों वाली छोटी, सूखी, दानेदार, जंग-भूरी टोपी, घने सफ़ेद गलफड़े, ऊपर हल्का और नीचे दानेदार डंठल, और सफ़ेद बीजाणु छाप। निकट संबंधियों से इसे कभी-कभी केवल सूक्ष्मदर्शी से ही अलग किया जा सकता है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Mala šumska gljiva sa suhim, hrđavo ciglastocrvenim do crvenosmeđim šeširom gusto prekrivenim sitnim zrncima, gustim bijelim listićima i stručkom koji je gore svijetao, a dolje obavijen istom zrnatom hrđavom prevlakom. Raste među mahovinom i iglicama, uglavnom od kolovoza do studenoga. Nije jestiva i nema kulinarsku vrijednost.",
+      "cap": "Šešir je širok 2–5 cm, isprva polukuglast do konveksan, poslije široko konveksan do ravan, ponekad s niskom tupom grbicom. Hrđavo žućkastosmeđ je, ciglastocrven, cimetast ili crvenosmeđ, često tamniji u sredini i svjetliji prema rubu, a na suncu blijedi. Površina je suha, mat i gusto zrnata do sitno bradavičasta; zrnca se starenjem mogu otrti. Rub je često obrubljen sitnim bjelkastim pahuljicama ovoja.",
+      "hymenium": "Listići su gusti, uski do srednje široki, prirasli do usječeni, bijeli do svijetlo krem, s mnogo kraćih listića između njih.",
+      "stipe": "Stručak je dug 2,5–6 cm i debeo 0,3–0,6 cm, valjkast, isprva pun, poslije spužvast ili šupalj. Iznad slabe, brzo nestajuće prstenaste zone svijetao je, bjelkast do boje mesa i sitno napršen; ispod nje hrđavosmeđ je kao šešir i prekriven zrnatim, pahuljastim ljuskicama. Pravi trajni prsten nema.",
+      "flesh": "Meso je tanko, bjelkasto do krem, u stručku smećkasto i ne mijenja boju na prerezu. Miris i okus su neizraženi ili blago neugodni.",
+      "sporePrint": "Otisak spora je bijel. Spore su elipsoidne do duguljaste, glatke, neamiloidne, oko 3,5–5 × 2–3 µm. Na listićima nema cistida.",
+      "habitat": "Raste na tlu među mahovinom, iglicama i humusom, uglavnom u crnogoričnim i mješovitim šumama, ali i na rubovima šuma, uz putove i na travnatim mjestima. Plodišta rastu pojedinačno ili u malim skupinama, u Europi uglavnom od kolovoza do studenoga, najčešće u rujnu. Rasprostranjena je i prilično česta.",
+      "uses": "Nije jestiva. Neki izvori navode da je jestiva, drugi da nije; sitna je i bez kulinarske vrijednosti i ne treba je brati za jelo jer su slično obojene male sunčanice smrtno otrovne.",
+      "confusion": "Zlatna štitarka (Phaeolepiota aurea) mnogo je veća, zlatnožuta do narančastosmeđa, s velikim trajnim opnastim prstenom i debelim stručkom; otrovna je. Trnovača (Echinoderma asperum) ima na svijetlom šeširu uspravne, šiljaste smeđe bradavice, slobodne listiće i velik viseći prsten; otrovna je. Mesnatosmeđa štitarka (Lepiota brunneoincarnata) ima na bjelkastom šeširu plosnate, vinskosmeđe vlaknaste ljuske, slobodne listiće i prugast stručak; smrtno je otrovna. Cystodermella cinnabarina obično je narančasta i nešto veća, a Cystoderma amianthinum je okeržuta.",
+      "notes": "Tražite kombinaciju malog, suhog, zrnatog hrđavosmeđeg šešira s bjelkastim pahuljicama ovoja na rubu, gustih bijelih listića, stručka svijetlog gore i zrnatog dolje te bijelog otiska spora. Od bliskih srodnica ponekad je razlikuje tek mikroskop.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Kis erdei gomba száraz, rozsdás téglavörös–vörösbarna, apró szemcsékkel sűrűn borított kalappal, sűrű fehér lemezekkel és tönkkel, amely felül világos, alul pedig ugyanazzal a szemcsés, rozsdaszínű burokkal fedett. Moha és tűavar között nő, főleg augusztustól novemberig. Nem ehető, és konyhai értéke nincs.",
+      "cap": "A kalap 2–5 cm széles, eleinte félgömb alakú–domború, később laposan domború–kiterült, néha alacsony, tompa púppal. Rozsdás sárgásbarna, téglavörös, fahéjszínű vagy vörösbarna, gyakran a közepén sötétebb és a széle felé világosabb, napfényen kifakul. Felszíne száraz, matt és sűrűn szemcsés–finoman szemölcsös; a szemcsék idővel lekophatnak. A szélén gyakran apró fehéres burokpelyhek csüngenek.",
+      "hymenium": "A lemezek sűrűk, keskenyek–közepesen szélesek, tönkhöz nőttek, gyakran kicsípettek, fehérek–halvány krémszínűek, sok rövidebb féllemezzel.",
+      "stipe": "A tönk 2,5–6 cm hosszú és 0,3–0,6 cm vastag, hengeres, eleinte tömör, később belül tömött vagy üreges. Egy gyenge, hamar eltűnő gallérzóna felett világos, fehéres–hússzínű és finoman deres; alatta a kalaphoz hasonlóan rozsdabarna, és szemcsés, pelyhes pikkelykék borítják. Valódi, tartós gallérja nincs.",
+      "flesh": "A hús vékony, fehéres–krémszínű, a tönkben barnás, vágásra nem színeződik. Szaga és íze jellegtelen vagy kissé kellemetlen.",
+      "sporePrint": "A spórapor fehér. A spórák ellipszoidok–megnyúltak, simák és nem amiloidok, kb. 3,5–5 × 2–3 µm. A lemezeken nincsenek cisztidák.",
+      "habitat": "A talajon nő moha, tűavar és humusz között, főleg tűlevelű és elegyes erdőkben, de erdőszéleken, ösvények és utak mentén és füves helyeken is. A termőtestek magányosan vagy kis csoportokban nőnek, Európában főleg augusztustól novemberig, leggyakrabban szeptemberben. Elterjedt és meglehetősen gyakori.",
+      "uses": "Nem ehető. Egyes források ehetőnek, mások nem ehetőnek tartják; kicsi, konyhai értéke nincs, és nem szabad étkezési célra gyűjteni, mert a hasonló színű kis őzlábgombák halálosan mérgezők.",
+      "confusion": "A szemcsés aranygomba (Phaeolepiota aurea) sokkal nagyobb, aranysárga–narancsbarna, nagy, tartós hártyás gallérral és vastag tönkkel; mérgező. A tüskés őzlábgomba (Echinoderma asperum) világos kalapján felálló, hegyes barna szemölcsök vannak, lemezei szabadok, gallérja nagy és lecsüngő; mérgező. A húsbarnás őzlábgomba (Lepiota brunneoincarnata) fehéres kalapján lapos, szálas, borbarna pikkelyek vannak, lemezei szabadok, tönkje övezett; halálosan mérgező. A Cystodermella cinnabarina általában narancsszínű és valamivel nagyobb, a Cystoderma amianthinum pedig okkersárga.",
+      "notes": "Keresse a következők együttesét: kicsi, száraz, szemcsés, rozsdabarna kalap fehéres burokpelyhekkel a szélén, sűrű fehér lemezek, felül világos és alul szemcsés tönk, valamint fehér spórapor. Közeli rokonaitól néha csak mikroszkóppal különíthető el.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Rozsd%C3%A1s_szemcs%C3%A9sgomba",
+        "https://api.gbif.org/v1/species/2535164/vernacularNames"
+      ],
+      "label": "rozsdás szemcsésgomba"
+    },
+    "id": {
+      "description": "Jamur hutan kecil dengan tudung kering berwarna merah bata berkarat hingga cokelat kemerahan yang rapat tertutup butiran halus, bilah putih yang rapat, dan tangkai yang pucat di bagian atas serta berlapis bawahnya dengan lapisan berbutir berwarna karat yang sama. Tumbuh di antara lumut dan serasah daun jarum, terutama dari Agustus hingga November. Jamur ini tidak dapat dimakan dan tidak bernilai kuliner.",
+      "cap": "Tudung berukuran 2–5 cm, mula-mula setengah bulat hingga cembung, kemudian cembung datar hingga terbentang, kadang dengan tonjolan rendah yang tumpul. Warnanya cokelat kekuningan berkarat, merah bata, kayu manis, atau cokelat kemerahan, sering lebih gelap di tengah dan lebih pucat ke arah tepi, dan memudar di bawah sinar matahari. Permukaannya kering, kusam, dan rapat berbutir hingga berkutil halus; butirannya dapat terkikis seiring umur. Di tepinya sering tergantung serpihan kecil keputihan sisa selubung.",
+      "hymenium": "Bilah rapat, sempit hingga agak lebar, melekat pada tangkai, sering bertakik, putih hingga krem pucat, dengan banyak bilah pendek di antaranya.",
+      "stipe": "Tangkai panjangnya 2,5–6 cm dan tebalnya 0,3–0,6 cm, silindris, mula-mula padat lalu berisi empulur atau berongga. Di atas zona cincin yang lemah dan cepat hilang, tangkai pucat, keputihan hingga berwarna daging dan bertepung halus; di bawahnya berwarna cokelat karat seperti tudung dan tertutup sisik berbutir dan berbulu halus. Tidak ada cincin sejati yang menetap.",
+      "flesh": "Dagingnya tipis, keputihan hingga krem, kecokelatan di tangkai, dan tidak berubah warna saat dipotong. Bau dan rasanya tidak khas atau agak tidak enak.",
+      "sporePrint": "Cetakan sporanya putih. Spora berbentuk elipsoid hingga lonjong, halus, dan tidak amiloid, sekitar 3,5–5 × 2–3 µm. Bilah tidak memiliki sistidia.",
+      "habitat": "Tumbuh di tanah di antara lumut, serasah daun jarum, dan humus, terutama di hutan konifer dan hutan campuran, tetapi juga di tepi hutan, di sepanjang jalan setapak dan jalan, serta di tempat berumput. Tubuh buah tumbuh soliter atau dalam kelompok kecil, di Eropa terutama dari Agustus hingga November, paling sering pada bulan September. Jamur ini tersebar luas dan cukup umum.",
+      "uses": "Tidak dapat dimakan. Sebagian sumber menyebutnya dapat dimakan dan sebagian lain tidak; jamur ini kecil, tidak bernilai kuliner, dan tidak boleh dipetik untuk dimakan, karena jamur Lepiota kecil dengan warna serupa mematikan.",
+      "confusion": "Phaeolepiota aurea jauh lebih besar, kuning keemasan hingga cokelat jingga, dengan cincin bermembran besar yang menetap dan tangkai tebal; jamur ini beracun. Echinoderma asperum memiliki kutil cokelat tegak dan runcing pada tudung pucat, bilah bebas, dan cincin besar yang menggantung; jamur ini beracun. Lepiota brunneoincarnata memiliki sisik pipih berserat berwarna cokelat anggur pada tudung keputihan, bilah bebas, dan tangkai bersabuk; jamur ini mematikan. Cystodermella cinnabarina biasanya jingga dan sedikit lebih besar, sedangkan Cystoderma amianthinum berwarna kuning oker.",
+      "notes": "Perhatikan kombinasi tudung kecil, kering, berbutir, cokelat karat dengan serpihan keputihan sisa selubung di tepinya, bilah putih yang rapat, tangkai yang pucat di atas dan berbutir di bawah, serta cetakan spora putih. Kadang jamur ini hanya dapat dibedakan dari kerabat dekatnya dengan mikroskop.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Piccolo fungo di bosco con cappello asciutto, rosso mattone rugginoso fino a bruno rossastro, densamente coperto di fini granuli, lamelle fitte bianche e un gambo chiaro in alto e rivestito in basso dello stesso rivestimento granuloso color ruggine. Cresce tra muschio e aghi, soprattutto da agosto a novembre. Non è commestibile e non ha valore culinario.",
+      "cap": "Il cappello misura 2–5 cm, dapprima emisferico a convesso, poi piano-convesso a disteso, talvolta con un umbone basso e ottuso. È bruno-giallastro rugginoso, rosso mattone, cannella o bruno rossastro, spesso più scuro al centro e più chiaro verso il margine, e sbiadisce al sole. La superficie è asciutta, opaca e densamente granulosa a finemente verrucosa; i granuli possono scomparire con l'età. Il margine porta spesso piccoli fiocchi biancastri del velo.",
+      "hymenium": "Le lamelle sono fitte, strette a moderatamente larghe, adnate, spesso smarginate, bianche a crema pallido, con numerose lamellule più corte.",
+      "stipe": "Il gambo misura 2,5–6 cm di lunghezza e 0,3–0,6 cm di spessore, cilindrico, dapprima pieno, poi midolloso o cavo. Sopra una debole zona anulare presto scomparsa è chiaro, biancastro a color carne e finemente pruinoso; sotto è bruno ruggine come il cappello e coperto di squamette granulose e fioccose. Non c'è un vero anello persistente.",
+      "flesh": "La carne è sottile, biancastra a crema, brunastra nel gambo, e non cambia colore al taglio. Odore e sapore insignificanti o leggermente sgradevoli.",
+      "sporePrint": "La sporata è bianca. Le spore sono ellissoidali a oblunghe, lisce e non amiloidi, di circa 3,5–5 × 2–3 µm. Le lamelle non hanno cistidi.",
+      "habitat": "Cresce a terra tra muschio, aghi e humus, soprattutto in boschi di conifere e misti, ma anche ai margini dei boschi, lungo sentieri e strade e in luoghi erbosi. I carpofori crescono isolati o in piccoli gruppi, in Europa soprattutto da agosto a novembre, più spesso a settembre. È diffuso e abbastanza comune.",
+      "uses": "Non commestibile. Alcune fonti lo indicano come commestibile, altre no; è piccolo, privo di valore culinario, e non va raccolto per il consumo, perché piccole lepiote di colori simili sono mortali.",
+      "confusion": "Il fungo dei Pirenei (Phaeolepiota aurea) è molto più grande, giallo oro a bruno arancio, con un grande anello membranoso persistente e un gambo spesso; è tossico. Echinoderma asperum ha verruche brune erette e appuntite su un cappello chiaro, lamelle libere e un grande anello pendulo; è tossica. La lepiota bruno-incarnata (Lepiota brunneoincarnata) ha squame piatte, fibrillose, bruno vinoso su un cappello biancastro, lamelle libere e un gambo zebrato; è mortale. Cystodermella cinnabarina è di solito arancione e un po' più grande, e Cystoderma amianthinum è giallo ocra.",
+      "notes": "Cercate la combinazione di un piccolo cappello asciutto, granuloso, bruno ruggine con fiocchi biancastri del velo al margine, lamelle fitte bianche, un gambo chiaro in alto e granuloso in basso, e sporata bianca. Talvolta si distingue dai parenti stretti solo al microscopio.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "小型の森のきのこで、傘は乾いた錆びたレンガ色から赤褐色で、細かい粒に密に覆われる。ひだは密で白く、柄は上部が淡色、下部は傘と同じ粒状の錆色の被膜に覆われる。コケや針葉樹の落ち葉の間に、主に8月から11月に発生する。食用にならず、食材としての価値はない。",
+      "cap": "傘は径2–5 cm、初め半球形から饅頭形、のち平らな饅頭形から開いた形になり、ときに低く鈍い突起がある。色は錆びた黄褐色、レンガ色、肉桂色または赤褐色で、しばしば中央が濃く縁に向かって淡く、日光で退色する。表面は乾いて艶がなく、密に粒状から細かいいぼ状で、粒は古くなるとすり落ちることがある。縁にはしばしば白っぽい小さな被膜の破片が垂れ下がる。",
+      "hymenium": "ひだは密で、狭いかやや広く、直生し、しばしば湾生し、白色から淡いクリーム色で、多数の短いひだを交える。",
+      "stipe": "柄は長さ2.5–6 cm、太さ0.3–0.6 cm、円柱形で、初め中実、のち髄状または中空になる。弱くすぐ消える環帯より上は淡色、白っぽいか肉色で細かい粉状、その下は傘と同じ錆褐色で、粒状・綿くず状の小鱗片に覆われる。本当の永続的なつばはない。",
+      "flesh": "肉は薄く、白っぽいかクリーム色、柄では褐色を帯び、切っても変色しない。におい・味は特徴がないか、やや不快。",
+      "sporePrint": "胞子紋は白色。胞子は楕円形から長楕円形、平滑で非アミロイド、約3.5–5 × 2–3 µm。ひだにシスチジアはない。",
+      "habitat": "地上のコケ、針葉樹の落ち葉、腐植の間に生え、主に針葉樹林や混交林に見られるが、林縁、小道や道路沿い、草地にも出る。子実体は単生または小さな群れで、ヨーロッパでは主に8月から11月、最も多いのは9月である。広く分布し、かなり普通に見られる。",
+      "uses": "食用にならない。食用とする資料も不食とする資料もあるが、小さく食材としての価値はない。似た色の小型のキツネノカラカサ類には猛毒のものがあるので、食用に採るべきではない。",
+      "confusion": "コガネタケ（Phaeolepiota aurea）ははるかに大きく、金黄色から橙褐色で、大きく永続する膜質のつばと太い柄をもつ。有毒である。オニタケ（Echinoderma asperum）は淡色の傘に直立した尖った褐色のいぼがあり、ひだは離生し、大きく垂れ下がるつばがある。有毒である。クリイロカラカサタケ（Lepiota brunneoincarnata）は白っぽい傘に平たい繊維状のワイン褐色の鱗片があり、ひだは離生し、柄には帯状の模様がある。猛毒である。Cystodermella cinnabarinaは通常橙色でやや大きく、Cystoderma amianthinumは黄土色である。",
+      "notes": "縁に白っぽい被膜の破片がある小さく乾いた粒状の錆褐色の傘、密な白いひだ、上部が淡色で下部が粒状の柄、白い胞子紋という組み合わせに注目する。近縁種とは顕微鏡でしか区別できないこともある。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535164/vernacularNames"
+      ],
+      "label": "ヒメオニタケ"
+    },
+    "ko": {
+      "description": "작은 숲 버섯으로, 갓은 건조하고 녹슨 벽돌색에서 적갈색이며 미세한 알갱이로 빽빽하게 덮여 있다. 주름살은 빽빽하고 흰색이며, 대는 위쪽이 연한 색이고 아래쪽은 같은 알갱이 모양의 녹슨 색 피막으로 덮여 있다. 이끼와 침엽수 낙엽 사이에서 주로 8월부터 11월까지 발생한다. 식용이 아니며 요리 가치가 없다.",
+      "cap": "갓은 지름 2–5 cm로, 처음에는 반구형에서 볼록형이고 나중에는 편평한 볼록형에서 펼쳐진 형태가 되며, 때로 낮고 둔한 돌기가 있다. 녹슨 황갈색, 벽돌색, 계피색 또는 적갈색이며, 흔히 가운데가 더 짙고 가장자리 쪽으로 연하며, 햇빛에 바랜다. 표면은 건조하고 광택이 없으며 빽빽하게 알갱이 모양에서 미세한 사마귀 모양이고, 알갱이는 오래되면 닳아 없어질 수 있다. 가장자리에는 흔히 흰색을 띤 작은 피막 조각이 매달려 있다.",
+      "hymenium": "주름살은 빽빽하고, 좁거나 보통 폭이며, 바른주름살로 흔히 홈파진주름살이고, 흰색에서 연한 크림색이며, 짧은 주름살이 많이 섞여 있다.",
+      "stipe": "대는 길이 2.5–6 cm, 굵기 0.3–0.6 cm, 원통형이며, 처음에는 속이 차 있다가 나중에 해면질이거나 속이 빈다. 약하고 곧 사라지는 턱받이 흔적 위쪽은 연한 색, 흰색에서 살색이며 미세한 가루 모양이고, 그 아래는 갓처럼 녹슨 갈색이며 알갱이 모양의 솜털 같은 인편으로 덮여 있다. 진정한 영구적 턱받이는 없다.",
+      "flesh": "살은 얇고 흰색에서 크림색이며 대에서는 갈색을 띠고, 자르면 색이 변하지 않는다. 냄새와 맛은 특징이 없거나 약간 불쾌하다.",
+      "sporePrint": "포자문은 흰색이다. 포자는 타원형에서 긴 타원형이고 매끈하며 비아밀로이드이고, 약 3.5–5 × 2–3 µm이다. 주름살에 낭상체가 없다.",
+      "habitat": "땅 위의 이끼, 침엽수 낙엽, 부식질 사이에서 자라며, 주로 침엽수림과 혼합림에서 나지만 숲 가장자리, 오솔길과 도로변, 풀밭에서도 난다. 자실체는 홀로 또는 작은 무리로 나며, 유럽에서는 주로 8월부터 11월까지, 가장 많이는 9월에 발생한다. 널리 분포하며 꽤 흔하다.",
+      "uses": "식용이 아니다. 식용이라는 자료도 있고 식용 불가라는 자료도 있지만, 작고 요리 가치가 없으며, 비슷한 색의 작은 갓버섯류 중에는 치명적인 독버섯이 있으므로 식용으로 채취해서는 안 된다.",
+      "confusion": "턱받이금버섯(Phaeolepiota aurea)은 훨씬 크고 황금색에서 주황갈색이며, 크고 영구적인 막질 턱받이와 굵은 대가 있다. 독버섯이다. Echinoderma asperum은 연한 색 갓에 곧게 선 뾰족한 갈색 사마귀가 있고, 끝붙은주름살과 크게 늘어진 턱받이가 있다. 독버섯이다. 밤색고리갓버섯(Lepiota brunneoincarnata)은 흰색을 띤 갓에 납작한 섬유질의 포도주빛 갈색 인편이 있고, 끝붙은주름살과 띠무늬가 있는 대가 있다. 맹독성이다. Cystodermella cinnabarina는 보통 주황색이고 조금 더 크며, Cystoderma amianthinum은 황토색이다.",
+      "notes": "가장자리에 흰색 피막 조각이 있는 작고 건조한 알갱이 모양의 녹슨 갈색 갓, 빽빽한 흰색 주름살, 위쪽은 연하고 아래쪽은 알갱이 모양인 대, 흰색 포자문의 조합을 살펴보라. 가까운 근연종과는 때로 현미경으로만 구별할 수 있다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Nedidelis miško grybas sausa, rūdžiai plytų raudona iki rausvai rudos kepurėle, tankiai padengta smulkiais grūdeliais, tankiais baltais lakšteliais ir koteliu, kuris viršuje šviesus, o apačioje padengtas ta pačia grūdėta rūdžių spalvos danga. Auga tarp samanų ir spyglių paklotės, daugiausia nuo rugpjūčio iki lapkričio. Jis nevalgomas ir neturi kulinarinės vertės.",
+      "cap": "Kepurėlė 2–5 cm skersmens, iš pradžių pusrutulio formos iki išgaubtos, vėliau plokščiai išgaubta iki ištiestos, kartais su žemu buku gumbu. Ji rūdžiai gelsvai ruda, plytų raudona, cinamoninė ar rausvai ruda, dažnai viduryje tamsesnė ir link krašto šviesesnė, saulėje blunka. Paviršius sausas, matinis ir tankiai grūdėtas iki smulkiai karpuoto; grūdeliai su amžiumi gali nusitrinti. Ant krašto dažnai kabo smulkūs balsvi šydo kuokšteliai.",
+      "hymenium": "Lakšteliai tankūs, siauri iki vidutiniškai plačių, prisitvirtinę, dažnai išlenkti, balti iki blyškiai kreminių, su daug trumpesnių tarpinių lakštelių.",
+      "stipe": "Kotas 2,5–6 cm ilgio ir 0,3–0,6 cm storio, cilindriškas, iš pradžių pilnaviduris, vėliau su šerdimi ar tuščiaviduris. Virš silpnos, greitai nykstančios žiedo zonos jis šviesus, balsvas iki kūno spalvos ir smulkiai miltuotas; žemiau rūdžių rudas kaip kepurėlė ir padengtas grūdėtais, kuokštuotais žvyneliais. Tikro išliekančio žiedo nėra.",
+      "flesh": "Trama plona, balsva iki kreminės, kote rusvoka, perpjauta spalvos nekeičia. Kvapas ir skonis neišsiskiriantys arba šiek tiek nemalonūs.",
+      "sporePrint": "Sporų masė balta. Sporos elipsoidinės iki pailgų, lygios ir neamiloidinės, apie 3,5–5 × 2–3 µm. Lakšteliai cistidžių neturi.",
+      "habitat": "Auga ant žemės tarp samanų, spyglių paklotės ir humuso, daugiausia spygliuočių ir mišriuose miškuose, bet ir miško pakraščiuose, prie takų ir kelių bei žolėtose vietose. Vaisiakūniai auga pavieniui arba nedidelėmis grupėmis, Europoje daugiausia nuo rugpjūčio iki lapkričio, dažniausiai rugsėjį. Jis plačiai paplitęs ir gana dažnas.",
+      "uses": "Nevalgomas. Kai kurie šaltiniai jį laiko valgomu, kiti nevalgomu; jis mažas, be kulinarinės vertės, ir jo nereikėtų rinkti maistui, nes panašių spalvų smulkios žvynabudės yra mirtinai nuodingos.",
+      "confusion": "Auksuotoji smulkiažvynė (Phaeolepiota aurea) daug didesnė, aukso geltonumo iki oranžiškai rudos, su dideliu išliekančiu plėviniu žiedu ir storu kotu; ji nuodinga. Smailiažvynė žvynabudėlė (Echinoderma asperum) turi stačias, smailias rudas karpas ant šviesios kepurėlės, laisvus lakštelius ir didelį nukarusį žiedą; ji nuodinga. Rudarausvė žvynabudėlė (Lepiota brunneoincarnata) turi plokščius, vynine ruda spalva pluoštuotus žvynelius ant balsvos kepurėlės, laisvus lakštelius ir juostuotą kotą; ji mirtinai nuodinga. Cystodermella cinnabarina paprastai oranžinė ir šiek tiek didesnė, o Cystoderma amianthinum ochros geltonumo.",
+      "notes": "Ieškokite požymių derinio: maža, sausa, grūdėta rūdžių ruda kepurėlė su balsvais šydo kuokšteliais ant krašto, tankūs balti lakšteliai, viršuje šviesus ir apačioje grūdėtas kotas bei balta sporų masė. Nuo artimų giminaičių jį kartais galima atskirti tik mikroskopu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lv": {
+      "description": "Neliela meža sēne ar sausu, rūsganu ķieģeļsarkanu līdz sarkanbrūnu cepurīti, ko blīvi klāj smalki graudiņi, blīvām baltām lapiņām un kātiņu, kas augšdaļā ir gaišs, bet apakšdaļā klāts ar tādu pašu graudainu rūsas krāsas pārklājumu. Aug starp sūnām un skuju nobirām, galvenokārt no augusta līdz novembrim. Tā nav ēdama un tai nav kulinārās vērtības.",
+      "cap": "Cepurīte ir 2–5 cm plata, sākumā puslodes formas līdz izliekta, vēlāk lēzeni izliekta līdz izplesta, dažreiz ar zemu, strupu pauguriņu. Tā ir rūsgani dzeltenbrūna, ķieģeļsarkana, kanēļbrūna vai sarkanbrūna, bieži vidū tumšāka un uz malu gaišāka, saulē izbalē. Virsma ir sausa, matēta un blīvi graudaina līdz smalki kārpaina; graudiņi ar vecumu var noberzties. Pie malas bieži karājas sīkas bālganas plīvura pārslas.",
+      "hymenium": "Lapiņas ir blīvas, šauras līdz vidēji platas, piestiprinātas, bieži izrobotas, baltas līdz bāli krēmkrāsas, ar daudzām īsākām starplapiņām.",
+      "stipe": "Kātiņš ir 2,5–6 cm garš un 0,3–0,6 cm resns, cilindrisks, sākumā pilns, vēlāk ar serdi vai dobs. Virs vājas, drīz izzūdošas gredzena zonas tas ir gaišs, bālgans līdz miesas krāsā un smalki miltains; zem tās tas ir rūsganbrūns kā cepurīte un klāts ar graudainām, pārslainām zvīņiņām. Īsta, paliekoša gredzena nav.",
+      "flesh": "Mīkstums ir plāns, bālgans līdz krēmkrāsas, kātiņā brūngans, griezumā krāsu nemaina. Smarža un garša neizteiksmīga vai nedaudz nepatīkama.",
+      "sporePrint": "Sporu masa ir balta. Sporas ir elipsoīdas līdz iegarenas, gludas un neamiloīdas, apmēram 3,5–5 × 2–3 µm. Lapiņām nav cistīdu.",
+      "habitat": "Aug uz zemes starp sūnām, skuju nobirām un trūdvielām, galvenokārt skuju un jauktos mežos, bet arī meža malās, gar takām un ceļiem un zālainās vietās. Augļķermeņi aug pa vienam vai nelielās grupās, Eiropā galvenokārt no augusta līdz novembrim, visbiežāk septembrī. Tā ir plaši izplatīta un diezgan bieža.",
+      "uses": "Neēdama. Daži avoti to uzskata par ēdamu, citi par neēdamu; tā ir maza, bez kulinārās vērtības, un to nevajadzētu vākt ēšanai, jo līdzīgas krāsas sīkas sardzenes ir nāvējoši indīgas.",
+      "confusion": "Zelta brūnsardzene (Phaeolepiota aurea) ir daudz lielāka, zeltaini dzeltena līdz oranžbrūna, ar lielu, paliekošu plēvainu gredzenu un resnu kātiņu; tā ir indīga. Smailzvīņu saulsardzene (Echinoderma asperum) uz gaišas cepurītes ir stāvas, smailas brūnas kārpas, brīvas lapiņas un liels nokarens gredzens; tā ir indīga. Lepiota brunneoincarnata uz bālganas cepurītes ir plakanas, vīnbrūnas šķiedrainas zvīņas, brīvas lapiņas un joslains kātiņš; tā ir nāvējoši indīga. Cystodermella cinnabarina parasti ir oranža un nedaudz lielāka, bet Cystoderma amianthinum ir okerdzeltena.",
+      "notes": "Meklējiet pazīmju kopumu: maza, sausa, graudaina rūsganbrūna cepurīte ar bālganām plīvura pārslām pie malas, blīvas baltas lapiņas, augšdaļā gaišs un apakšdaļā graudains kātiņš un balta sporu masa. No tuviem radiniekiem to dažreiz var atšķirt tikai ar mikroskopu.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535164/vernacularNames"
+      ],
+      "label": "rūsas graudcepurīte"
+    },
+    "nl": {
+      "description": "Een kleine bospaddenstoel met een droge, roestig steenrode tot roodbruine hoed die dicht bezet is met fijne korreltjes, dicht opeenstaande witte plaatjes en een steel die boven licht is en onder bekleed met dezelfde korrelige, roestkleurige laag. Hij groeit tussen mos en naaldstrooisel, vooral van augustus tot november. Hij is oneetbaar en culinair waardeloos.",
+      "cap": "De hoed is 2–5 cm breed, eerst halfbolvormig tot gewelfd, later vlak gewelfd tot uitgespreid, soms met een lage, stompe bult. Hij is roestig geelbruin, steenrood, kaneelkleurig of roodbruin, vaak in het midden donkerder en naar de rand lichter, en verbleekt in de zon. Het oppervlak is droog, mat en dicht korrelig tot fijn wrattig; de korreltjes kunnen met de leeftijd afslijten. Aan de rand hangen vaak kleine witachtige velumvlokjes.",
+      "hymenium": "De plaatjes staan dicht, zijn smal tot matig breed, aangehecht tot aangegroeid, vaak uitgebocht, wit tot bleekcrème, met veel kortere tussenplaatjes.",
+      "stipe": "De steel is 2,5–6 cm lang en 0,3–0,6 cm dik, cilindrisch, eerst vol, later opgevuld of hol. Boven een zwakke, snel verdwijnende ringzone is hij licht, witachtig tot vleeskleurig en fijn bepoederd; daaronder is hij roestbruin als de hoed en bedekt met korrelige, vlokkige schubjes. Een echte blijvende ring ontbreekt.",
+      "flesh": "Het vlees is dun, witachtig tot crème, in de steel bruinachtig, en verkleurt niet bij doorsnijden. Geur en smaak zijn onopvallend of licht onaangenaam.",
+      "sporePrint": "De sporenprint is wit. De sporen zijn ellipsoïde tot langwerpig, glad en niet-amyloïde, ongeveer 3,5–5 × 2–3 µm. De plaatjes hebben geen cystiden.",
+      "habitat": "Hij groeit op de grond tussen mos, naaldstrooisel en humus, vooral in naald- en gemengde bossen, maar ook langs bosranden, paden en wegen en op grazige plekken. De vruchtlichamen verschijnen alleen of in kleine groepjes, in Europa vooral van augustus tot november, het vaakst in september. Hij is wijdverspreid en vrij algemeen.",
+      "uses": "Oneetbaar. Sommige bronnen noemen hem eetbaar, andere oneetbaar; hij is klein en culinair waardeloos en mag niet voor consumptie worden verzameld, omdat kleine parasolzwammen met vergelijkbare kleuren dodelijk giftig zijn.",
+      "confusion": "De Goudhoed (Phaeolepiota aurea) is veel groter, goudgeel tot oranjebruin, met een grote blijvende vliezige ring en een dikke steel; hij is giftig. De Spitsschubbige parasolzwam (Echinoderma asperum) heeft rechtopstaande, spitse bruine wratten op een lichte hoed, vrije plaatjes en een grote hangende ring; hij is giftig. De Gegordelde parasolzwam (Lepiota brunneoincarnata) heeft platte, wijnbruine vezelige schubben op een witachtige hoed, vrije plaatjes en een gegordelde steel; hij is dodelijk giftig. Cystodermella cinnabarina is meestal oranje en iets groter, en Cystoderma amianthinum is okergeel.",
+      "notes": "Let op de combinatie van een kleine, droge, korrelige roestbruine hoed met witachtige velumvlokjes aan de rand, dicht opeenstaande witte plaatjes, een steel die boven licht en onder korrelig is, en een witte sporenprint. Van naaste verwanten is hij soms alleen met een microscoop te onderscheiden.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535164/vernacularNames",
+        "https://www.wikidata.org/wiki/Q10657189"
+      ],
+      "label": "bruine korrelhoed"
+    },
+    "no": {
+      "description": "En liten skogssopp med tørr, rustent teglrød til rødbrun hatt som er tett dekket av fine korn, tette hvite skiver og en stilk som er lys øverst og nederst kledd med det samme kornete, rustfargede belegget. Den vokser blant mose og barstrø, særlig fra august til november. Den er uspiselig og uten kulinarisk verdi.",
+      "cap": "Hatten er 2–5 cm bred, først halvkuleformet til hvelvet, senere flatt hvelvet til utbredt, noen ganger med en lav, butt pukkel. Den er rustent gulbrun, teglrød, kanelfarget eller rødbrun, ofte mørkere i midten og lysere mot kanten, og bleikner i sollys. Overflaten er tørr, matt og tett kornet til fint vortet; kornene kan slites av med alderen. Kanten bærer ofte små hvitaktige sløredrester.",
+      "hymenium": "Skivene er tette, smale til middels brede, tilheftet til tilvokst, ofte utbuktet, hvite til blekt kremfargede, med mange kortere mellomskiver.",
+      "stipe": "Stilken er 2,5–6 cm lang og 0,3–0,6 cm tykk, sylindrisk, først massiv, senere margfylt eller hul. Over en svak, snart forsvinnende ringsone er den lys, hvitaktig til kjøttfarget og fint melet; nedenfor er den rustbrun som hatten og dekket av kornete, fnokkete skjell. En ekte, varig ring mangler.",
+      "flesh": "Kjøttet er tynt, hvitaktig til kremfarget, brunaktig i stilken, og skifter ikke farge i snitt. Lukt og smak er uutpregede eller svakt ubehagelige.",
+      "sporePrint": "Sporepulveret er hvitt. Sporene er ellipsoide til avlange, glatte og ikke-amyloide, omtrent 3,5–5 × 2–3 µm. Skivene har ingen cystider.",
+      "habitat": "Den vokser på bakken blant mose, barstrø og humus, særlig i bar- og blandingsskog, men også i skogkanter, langs stier og veier og på grasdekte steder. Fruktlegemene vokser enkeltvis eller i små grupper, i Europa særlig fra august til november, oftest i september. Den er utbredt og ganske vanlig.",
+      "uses": "Uspiselig. Noen kilder oppgir den som spiselig, andre som uspiselig; den er liten og uten kulinarisk verdi og bør ikke plukkes til mat, fordi små parasollsopper med lignende farger er dødelig giftige.",
+      "confusion": "Gullskjellsopp (Phaeolepiota aurea) er mye større, gullgul til oransjebrun, med en stor, varig hinneaktig ring og en tykk stilk; den er giftig. Stor skjellparasollsopp (Echinoderma asperum) har oppstående, spisse brune vorter på en lys hatt, frie skiver og en stor hengende ring; den er giftig. Lepiota brunneoincarnata har flate, vinbrune trevlete skjell på en hvitaktig hatt, frie skiver og en båndet stilk; den er dødelig giftig. Cystodermella cinnabarina er som regel oransje og litt større, og Cystoderma amianthinum er okergul.",
+      "notes": "Se etter kombinasjonen av en liten, tørr, kornet rustbrun hatt med hvitaktige sløredrester i kanten, tette hvite skiver, en stilk som er lys øverst og kornet nederst, og hvitt sporepulver. Fra nære slektninger kan den noen ganger bare skilles i mikroskop.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535164/vernacularNames"
+      ],
+      "label": "rødbrun grynhatt"
+    },
+    "pl": {
+      "description": "Niewielki grzyb leśny o suchym, rdzawoceglastym do czerwonobrązowego kapeluszu gęsto pokrytym drobnymi ziarenkami, gęstych białych blaszkach i trzonie jasnym u góry, a niżej okrytym takim samym ziarnistym, rdzawym nalotem. Rośnie wśród mchów i igliwia, głównie od sierpnia do listopada. Jest niejadalny i bez wartości kulinarnej.",
+      "cap": "Kapelusz ma 2–5 cm średnicy, początkowo półkulisty do wypukłego, później płasko wypukły do płaskiego, czasem z niskim tępym garbkiem. Jest rdzawopłowy, ceglastoczerwony, cynamonowy lub czerwonobrązowy, często ciemniejszy w środku i jaśniejszy ku brzegowi, na słońcu blednie. Powierzchnia jest sucha, matowa i gęsto ziarnista do drobno brodawkowatej; ziarenka z wiekiem mogą się ścierać. Brzeg często obwieszony drobnymi białawymi strzępkami osłony.",
+      "hymenium": "Blaszki są gęste, wąskie do średnio szerokich, przyrośnięte do zatokowato wyciętych, białe do jasnokremowych, z licznymi krótszymi blaszeczkami.",
+      "stipe": "Trzon ma 2,5–6 cm długości i 0,3–0,6 cm grubości, jest walcowaty, początkowo pełny, później watowaty lub pusty. Powyżej słabej, szybko zanikającej strefy pierścieniowej jest jasny, białawy do cielistego i delikatnie oprószony; poniżej ma rdzawobrązowy kolor kapelusza i jest pokryty ziarnistymi, kłaczkowatymi łuseczkami. Prawdziwego trwałego pierścienia brak.",
+      "flesh": "Miąższ jest cienki, białawy do kremowego, w trzonie brązowawy, po przekrojeniu nie zmienia barwy. Zapach i smak niewyraźne lub lekko nieprzyjemne.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są elipsoidalne do podłużnych, gładkie, nieamyloidalne, ok. 3,5–5 × 2–3 µm. Na blaszkach brak cystyd.",
+      "habitat": "Rośnie na ziemi wśród mchów, igliwia i próchnicy, głównie w lasach iglastych i mieszanych, ale także na skrajach lasów, przy drogach i w miejscach trawiastych. Owocniki wyrastają pojedynczo lub w małych grupach, w Europie głównie od sierpnia do listopada, najczęściej we wrześniu. Jest szeroko rozpowszechniony i dość częsty.",
+      "uses": "Niejadalny. Niektóre źródła podają go jako jadalny, inne jako niejadalny; jest drobny i bez wartości kulinarnej, a nie należy go zbierać do jedzenia, ponieważ podobnie ubarwione małe czubajeczki są śmiertelnie trujące.",
+      "confusion": "Aksamitkówka złota (Phaeolepiota aurea) jest znacznie większa, złotożółta do pomarańczowobrązowej, z dużym trwałym błoniastym pierścieniem i grubym trzonem; jest trująca. Jeżoskórka ostrołuskowa (Echinoderma asperum) ma na jasnym kapeluszu sterczące, spiczaste brązowe brodawki, wolne blaszki i duży zwisający pierścień; jest trująca. Czubajeczka brązowoczerwonawa (Lepiota brunneoincarnata) ma na białawym kapeluszu płaskie, winnobrązowe włókniste łuski, wolne blaszki i pasiasty trzon; jest śmiertelnie trująca. Cystodermella cinnabarina jest zwykle pomarańczowa i nieco większa, a Cystoderma amianthinum jest ochrowożółta.",
+      "notes": "Zwracaj uwagę na połączenie małego, suchego, ziarnistego, rdzawobrązowego kapelusza z białawymi strzępkami osłony na brzegu, gęstych białych blaszek, trzonu jasnego u góry i ziarnistego u dołu oraz białego wysypu zarodników. Od blisko spokrewnionych gatunków odróżnia ją czasem dopiero mikroskop.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Ziarn%C3%B3weczka_gruze%C5%82kowata",
+        "https://api.gbif.org/v1/species/2535164/vernacularNames"
+      ],
+      "label": "ziarnóweczka gruzełkowata"
+    },
+    "pt": {
+      "description": "Pequeno cogumelo de floresta com chapéu seco, vermelho-tijolo ferrugíneo a castanho-avermelhado, densamente coberto de finos grânulos, lâminas apertadas brancas e um pé claro na parte superior e revestido em baixo pela mesma camada granulosa cor de ferrugem. Cresce entre musgo e caruma, sobretudo de agosto a novembro. Não é comestível e não tem valor culinário.",
+      "cap": "O chapéu mede 2–5 cm, primeiro hemisférico a convexo, depois plano-convexo a expandido, por vezes com um umbo baixo e obtuso. É castanho-amarelado ferrugíneo, vermelho-tijolo, canela ou castanho-avermelhado, muitas vezes mais escuro no centro e mais claro para a margem, e desbota ao sol. A superfície é seca, baça e densamente granulosa a finamente verrugosa; os grânulos podem desaparecer com a idade. A margem tem muitas vezes pequenos flocos esbranquiçados do véu.",
+      "hymenium": "As lâminas são apertadas, estreitas a moderadamente largas, adnatas, muitas vezes chanfradas, brancas a creme-pálido, com numerosas lamélulas mais curtas.",
+      "stipe": "O pé mede 2,5–6 cm de comprimento e 0,3–0,6 cm de espessura, cilíndrico, primeiro cheio, depois medular ou oco. Acima de uma zona anelar fraca e logo desaparecida é claro, esbranquiçado a cor de carne e finamente pruinoso; abaixo é castanho-ferrugem como o chapéu e coberto de escamas granulosas e flocosas. Não tem um verdadeiro anel persistente.",
+      "flesh": "A carne é fina, esbranquiçada a creme, acastanhada no pé, e não muda de cor ao corte. Odor e sabor insignificantes ou ligeiramente desagradáveis.",
+      "sporePrint": "A esporada é branca. Os esporos são elipsoides a oblongos, lisos e não amiloides, com cerca de 3,5–5 × 2–3 µm. As lâminas não têm cistídios.",
+      "habitat": "Cresce no solo entre musgo, caruma e húmus, sobretudo em florestas de coníferas e mistas, mas também em orlas, junto a caminhos e estradas e em locais relvados. Os corpos frutíferos crescem isolados ou em pequenos grupos, na Europa sobretudo de agosto a novembro, com mais frequência em setembro. É amplamente distribuído e bastante comum.",
+      "uses": "Não comestível. Algumas fontes consideram-no comestível e outras não; é pequeno, sem valor culinário, e não deve ser apanhado para consumo, porque pequenas lepiotas de cores semelhantes são mortais.",
+      "confusion": "Phaeolepiota aurea é muito maior, amarelo-dourada a castanho-alaranjada, com um grande anel membranoso persistente e um pé grosso; é tóxica. Echinoderma asperum tem verrugas castanhas erguidas e pontiagudas sobre um chapéu claro, lâminas livres e um grande anel pendente; é tóxica. Lepiota brunneoincarnata tem escamas achatadas, fibrosas, castanho-vinosas sobre um chapéu esbranquiçado, lâminas livres e um pé com faixas; é mortal. Cystodermella cinnabarina é geralmente alaranjada e um pouco maior, e Cystoderma amianthinum é amarelo-ocre.",
+      "notes": "Procure a combinação de um chapéu pequeno, seco, granuloso, castanho-ferrugem com flocos esbranquiçados do véu na margem, lâminas apertadas brancas, um pé claro em cima e granuloso em baixo, e esporada branca. Por vezes só se distingue dos parentes próximos ao microscópio.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă mică de pădure cu pălărie uscată, roșu-cărămiziu ruginiu până la brun-roșcat, acoperită dens cu granule fine, lamele dese albe și un picior deschis la culoare sus și acoperit jos cu același înveliș granulos de culoarea ruginii. Crește printre mușchi și ace de conifere, mai ales din august până în noiembrie. Nu este comestibilă și nu are valoare culinară.",
+      "cap": "Pălăria are 2–5 cm, la început emisferică până la convexă, apoi plan-convexă până la întinsă, uneori cu un umbo jos și obtuz. Este brun-gălbuie ruginie, roșu-cărămiziu, scorțișorie sau brun-roșcată, adesea mai închisă la centru și mai deschisă spre margine, și se decolorează la soare. Suprafața este uscată, mată și dens granuloasă până la fin verucoasă; granulele pot dispărea cu vârsta. Marginea poartă adesea mici flocoane albicioase ale vălului.",
+      "hymenium": "Lamelele sunt dese, înguste până la moderat de late, aderente, adesea scobite, albe până la crem-pal, cu numeroase lamelule mai scurte.",
+      "stipe": "Piciorul are 2,5–6 cm lungime și 0,3–0,6 cm grosime, cilindric, la început plin, apoi măduvos sau gol. Deasupra unei zone inelare slabe, care dispare repede, este deschis, albicios până la culoarea cărnii și fin pruinos; dedesubt este brun-ruginiu ca pălăria și acoperit cu solzișori granuloși, flocoși. Nu are un inel adevărat persistent.",
+      "flesh": "Carnea este subțire, albicioasă până la crem, brunie în picior, și nu își schimbă culoarea la tăiere. Mirosul și gustul sunt nesemnificative sau ușor neplăcute.",
+      "sporePrint": "Sporii în masă sunt albi. Sporii sunt elipsoidali până la alungiți, netezi și neamiloizi, de aproximativ 3,5–5 × 2–3 µm. Lamelele nu au cistide.",
+      "habitat": "Crește pe sol printre mușchi, ace de conifere și humus, mai ales în păduri de conifere și mixte, dar și la liziere, pe marginea potecilor și drumurilor și în locuri ierboase. Corpurile fructifere cresc solitar sau în grupuri mici, în Europa mai ales din august până în noiembrie, cel mai des în septembrie. Este răspândită și destul de comună.",
+      "uses": "Necomestibilă. Unele surse o consideră comestibilă, altele nu; este mică, fără valoare culinară, și nu trebuie culeasă pentru consum, deoarece lepiote mici de culori asemănătoare sunt mortale.",
+      "confusion": "Phaeolepiota aurea este mult mai mare, galben-aurie până la brun-portocalie, cu un inel membranos mare, persistent, și un picior gros; este toxică. Echinoderma asperum are negi bruni erecți și ascuțiți pe o pălărie deschisă la culoare, lamele libere și un inel mare, atârnând; este toxică. Lepiota brunneoincarnata are solzi plați, fibroși, brun-vinii pe o pălărie albicioasă, lamele libere și un picior cu benzi; este mortală. Cystodermella cinnabarina este de obicei portocalie și ceva mai mare, iar Cystoderma amianthinum este galben-ocru.",
+      "notes": "Căutați combinația dintre o pălărie mică, uscată, granuloasă, brun-ruginie cu flocoane albicioase ale vălului pe margine, lamele dese albe, un picior deschis sus și granulos jos și spori albi în masă. Uneori se deosebește de rudele apropiate doar la microscop.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Небольшой лесной гриб с сухой ржаво-кирпично-красной или красновато-коричневой шляпкой, густо покрытой мелкими зёрнышками, частыми белыми пластинками и ножкой, светлой вверху и покрытой внизу тем же зернистым ржавым покровом. Растёт среди мха и хвойного опада, в основном с августа по ноябрь. Он несъедобен и кулинарной ценности не имеет.",
+      "cap": "Шляпка 2–5 см, сначала полушаровидная или выпуклая, затем плоско-выпуклая или распростёртая, иногда с низким тупым бугорком. Она ржаво-жёлто-коричневая, кирпично-красная, коричная или красновато-коричневая, часто темнее в центре и светлее к краю, на солнце выцветает. Поверхность сухая, матовая, густо зернистая или мелкобородавчатая; зёрнышки с возрастом могут стираться. На краю часто свисают мелкие беловатые хлопья покрывала.",
+      "hymenium": "Пластинки частые, узкие или умеренно широкие, приросшие, часто с выемкой, белые или бледно-кремовые, с многочисленными укороченными пластинками.",
+      "stipe": "Ножка 2,5–6 см длиной и 0,3–0,6 см толщиной, цилиндрическая, сначала сплошная, затем с мякотью внутри или полая. Выше слабой, быстро исчезающей кольцевой зоны она светлая, беловатая или телесная, тонко мучнистая; ниже ржаво-коричневая, как шляпка, и покрыта зернистыми хлопьевидными чешуйками. Настоящего постоянного кольца нет.",
+      "flesh": "Мякоть тонкая, беловатая или кремовая, в ножке буроватая, на срезе цвет не меняет. Запах и вкус невыразительные или слегка неприятные.",
+      "sporePrint": "Споровый порошок белый. Споры эллипсоидные или продолговатые, гладкие, неамилоидные, около 3,5–5 × 2–3 мкм. Цистид на пластинках нет.",
+      "habitat": "Растёт на земле среди мха, хвойного опада и гумуса, в основном в хвойных и смешанных лесах, а также на опушках, у троп и дорог и в травянистых местах. Плодовые тела растут поодиночке или небольшими группами, в Европе в основном с августа по ноябрь, чаще всего в сентябре. Широко распространён и довольно обычен.",
+      "uses": "Несъедобен. Одни источники называют его съедобным, другие несъедобным; он мелкий, кулинарной ценности не имеет, и собирать его в пищу не следует, потому что похожие по окраске мелкие лепиоты смертельно ядовиты.",
+      "confusion": "Phaeolepiota aurea гораздо крупнее, золотисто-жёлтая или оранжево-коричневая, с большим постоянным плёнчатым кольцом и толстой ножкой; она ядовита. Лепиота шероховатая (Echinoderma asperum) имеет торчащие острые коричневые бородавки на светлой шляпке, свободные пластинки и большое свисающее кольцо; она ядовита. Лепиота коричнево-красная (Lepiota brunneoincarnata) имеет плоские волокнистые винно-коричневые чешуйки на беловатой шляпке, свободные пластинки и опоясанную ножку; она смертельно ядовита. Cystodermella cinnabarina обычно оранжевая и немного крупнее, а Cystoderma amianthinum охристо-жёлтая.",
+      "notes": "Ищите сочетание небольшой сухой зернистой ржаво-коричневой шляпки с беловатыми хлопьями покрывала на краю, частых белых пластинок, ножки, светлой вверху и зернистой внизу, и белого спорового порошка. От близких родственников его иногда можно отличить только под микроскопом.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D1%81%D1%82%D0%BE%D0%B4%D0%B5%D1%80%D0%BC%D0%B0_%D0%B7%D0%B5%D1%80%D0%BD%D0%B8%D1%81%D1%82%D0%B0%D1%8F",
+        "https://api.gbif.org/v1/species/2535164/vernacularNames"
+      ],
+      "label": "цистодерма зернистая"
+    },
+    "sk": {
+      "description": "Malá lesná huba so suchým, hrdzavo tehlovočerveným až červenohnedým klobúkom husto pokrytým jemnými zrnkami, hustými bielymi lupeňmi a hlúbikom, ktorý je hore svetlý a dolu pokrytý rovnakým zrnitým hrdzavým povlakom. Rastie v machu a ihličí, hlavne od augusta do novembra. Je nejedlá a kuchynsky bezvýznamná.",
+      "cap": "Klobúk má 2–5 cm, najprv pologuľovitý až klenutý, neskôr plosko klenutý až plochý, niekedy s nízkym tupým hrbolčekom. Je hrdzavo žltohnedý, tehlovočervený, škoricový alebo červenohnedý, často v strede tmavší a k okraju svetlejší, na slnku bledne. Povrch je suchý, matný a husto zrnitý až jemne bradavičnatý; zrnká sa vekom môžu zotrieť. Okraj býva ovešaný drobnými belavými vločkami závoja.",
+      "hymenium": "Lupene sú husté, úzke až stredne široké, pripojené až prirastené, často vykrojené, biele až svetlo krémové, s početnými krátkymi lupienkami.",
+      "stipe": "Hlúbik je 2,5–6 cm dlhý a 0,3–0,6 cm hrubý, valcovitý, najprv plný, neskôr vypchatý až dutý. Nad nevýraznou, čoskoro miznúcou prsteňovou zónou je svetlý, belavý až mäsovoružový a jemne múčnatý; pod ňou je hrdzavohnedý ako klobúk a pokrytý zrnitými, vločkovitými šupinkami. Pravý trvalý prsteň chýba.",
+      "flesh": "Dužina je tenká, belavá až krémová, v hlúbiku nahnedlá, na reze sa nemení. Vôňa a chuť sú nevýrazné alebo slabo nepríjemné.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú elipsoidné až podlhovasté, hladké, neamyloidné, asi 3,5–5 × 2–3 µm. Cystidy na lupeňoch chýbajú.",
+      "habitat": "Rastie na zemi v machu, ihličí a humuse, hlavne v ihličnatých a zmiešaných lesoch, ale aj na okrajoch lesov, pri cestách a na trávnatých miestach. Plodnice rastú jednotlivo alebo v malých skupinách, v Európe hlavne od augusta do novembra, najčastejšie v septembri. Je rozšírená a pomerne hojná.",
+      "uses": "Nejedlá. Niektoré zdroje ju uvádzajú ako jedlú, iné ako nejedlú; je drobná a kuchynsky bezvýznamná a nemá sa zbierať na jedenie, pretože podobne sfarbené drobné bedličky sú smrteľne jedovaté.",
+      "confusion": "Zrnuľa zlatá (Phaeolepiota aurea) je oveľa väčšia, zlatožltá až oranžovohnedá, s veľkým trvalým blanitým prsteňom a hrubým hlúbikom; je jedovatá. Bedlička ostrošupinatá (Echinoderma asperum) má na svetlom klobúku vzpriamené špicaté hnedé bradavky, voľné lupene a veľký visiaci prsteň; je jedovatá. Bedlička hnedoružová (Lepiota brunneoincarnata) má na belavom klobúku ploché vínovohnedé vláknité šupiny, voľné lupene a pásikavý hlúbik; je smrteľne jedovatá. Cystodermella cinnabarina je obvykle oranžová a o niečo väčšia, Cystoderma amianthinum je okrovožltá.",
+      "notes": "Hľadajte kombináciu malého suchého zrnitého hrdzavohnedého klobúka s belavými vločkami závoja na okraji, hustých bielych lupeňov, hlúbika svetlého hore a zrnitého dolu a bieleho výtrusného prachu. Od blízko príbuzných druhov ju niekedy odlíši len mikroskop.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Cystodermella-granulosa/zrnivka-obycajna/zrnivka-obecna/ID812",
+        "https://api.gbif.org/v1/species/2535164/vernacularNames"
+      ],
+      "label": "zrnivka obyčajná"
+    },
+    "sl": {
+      "description": "Majhna gozdna goba s suhim, rjasto opečnato rdečim do rdečerjavim klobukom, gosto pokritim z drobnimi zrnci, gostimi belimi lističi in betom, ki je zgoraj svetel, spodaj pa prekrit z enako zrnato rjasto prevleko. Raste med mahom in iglicami, predvsem od avgusta do novembra. Je neužitna in brez kulinarične vrednosti.",
+      "cap": "Klobuk meri 2–5 cm, sprva je polkroglast do izbočen, pozneje široko izbočen do raven, včasih z nizko topo grbico. Je rjasto rumenkasto rjav, opečnato rdeč, cimetast ali rdečerjav, pogosto v sredini temnejši in proti robu svetlejši, na soncu zbledi. Površina je suha, motna in gosto zrnata do drobno bradavičasta; zrnca se s starostjo lahko obrišejo. Rob pogosto krasijo drobne belkaste krpice zastiralca.",
+      "hymenium": "Lističi so gosti, ozki do srednje široki, priraščeni do izrezani, beli do svetlo kremasti, z mnogimi krajšimi lističi vmes.",
+      "stipe": "Bet je dolg 2,5–6 cm in debel 0,3–0,6 cm, valjast, sprva poln, pozneje stržen ali votel. Nad šibkim, kmalu izginjajočim obročastim pasom je svetel, belkast do mesnate barve in drobno poprašen; pod njim je rjasto rjav kot klobuk in pokrit z zrnatimi, kosmičastimi luskicami. Pravega trajnega obročka nima.",
+      "flesh": "Meso je tanko, belkasto do kremasto, v betu rjavkasto in se na prerezu ne spremeni. Vonj in okus sta neizrazita ali rahlo neprijetna.",
+      "sporePrint": "Trosni prah je bel. Trosi so elipsoidni do podolgovati, gladki, neamiloidni, približno 3,5–5 × 2–3 µm. Na lističih ni cistid.",
+      "habitat": "Raste na tleh med mahom, iglicami in humusom, predvsem v iglastih in mešanih gozdovih, pa tudi na gozdnih robovih, ob poteh in na travnatih mestih. Trosnjaki rastejo posamič ali v majhnih skupinah, v Evropi predvsem od avgusta do novembra, najpogosteje septembra. Je razširjena in precej pogosta.",
+      "uses": "Neužitna. Nekateri viri jo navajajo kot užitno, drugi kot neužitno; je drobna in brez kulinarične vrednosti in je ne nabirajte za jed, ker so podobno obarvani majhni dežnički smrtno strupeni.",
+      "confusion": "Bleščava luskarica (Phaeolepiota aurea) je veliko večja, zlato rumena do oranžno rjava, z velikim trajnim kožnatim obročkom in debelim betom; je strupena. Hrapava trnovka (Echinoderma asperum) ima na svetlem klobuku pokončne, koničaste rjave bradavice, proste lističe in velik viseč obroček; je strupena. Mesnorjavi dežniček (Lepiota brunneoincarnata) ima na belkastem klobuku ploske, vinsko rjave vlaknate luske, proste lističe in pasast bet; je smrtno strupen. Cystodermella cinnabarina je navadno oranžna in nekoliko večja, Cystoderma amianthinum pa je okrasto rumena.",
+      "notes": "Iščite kombinacijo majhnega, suhega, zrnatega rjasto rjavega klobuka z belkastimi krpicami zastiralca na robu, gostih belih lističev, beta, ki je zgoraj svetel in spodaj zrnat, ter belega trosnega prahu. Od bližnjih sorodnic jo včasih loči le mikroskop.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2535164/vernacularNames"
+      ],
+      "label": "hrapavi zrnovec"
+    },
+    "sr": {
+      "description": "Мала шумска гљива са сувим, рђасто цигластоцрвеним до црвенкастомрким шеширом густо прекривеним ситним зрнцима, густим белим листићима и дршком која је горе светла, а доле обавијена истом зрнастом рђастом превлаком. Расте међу маховином и иглицама, углавном од августа до новембра. Није јестива и нема кулинарску вредност.",
+      "cap": "Шешир је широк 2–5 cm, у почетку полулоптаст до испупчен, касније широко испупчен до раван, понекад са ниском тупом грбицом. Рђасто жућкастомрк је, цигластоцрвен, циметаст или црвенкастомрк, често тамнији у средини и светлији према ободу, а на сунцу бледи. Површина је сува, мат и густо зрнаста до ситно брадавичаста; зрнца се с временом могу отрти. Обод је често обрубљен ситним беличастим пахуљицама овоја.",
+      "hymenium": "Листићи су густи, уски до средње широки, прирасли до урезани, бели до светло крем, са много краћих листића између њих.",
+      "stipe": "Дршка је дуга 2,5–6 cm и дебела 0,3–0,6 cm, ваљкаста, у почетку пуна, касније сунђераста или шупља. Изнад слабе, брзо нестајуће прстенасте зоне светла је, беличаста до боје меса и ситно напрашена; испод ње је рђастомрка као шешир и прекривена зрнастим, пахуљастим љуспицама. Прави трајни прстен нема.",
+      "flesh": "Месо је танко, беличасто до крем, у дршци мркоцрвенкасто и не мења боју на пресеку. Мирис и укус су неизражени или благо непријатни.",
+      "sporePrint": "Отисак спора је бео. Споре су елипсоидне до дугуљасте, глатке, неамилоидне, око 3,5–5 × 2–3 µm. На листићима нема цистида.",
+      "habitat": "Расте на земљи међу маховином, иглицама и хумусом, углавном у четинарским и мешовитим шумама, али и на рубовима шума, поред путева и на травнатим местима. Плодна тела расту појединачно или у малим групама, у Европи углавном од августа до новембра, најчешће у септембру. Распрострањена је и прилично честа.",
+      "uses": "Није јестива. Неки извори наводе да је јестива, други да није; ситна је и без кулинарске вредности и не треба је брати за јело јер су слично обојене мале сунчанице смртно отровне.",
+      "confusion": "Phaeolepiota aurea је много већа, златножута до наранџастомрка, са великим трајним опнастим прстеном и дебелом дршком; отровна је. Echinoderma asperum има на светлом шеширу усправне, шиљате мрке брадавице, слободне листиће и велики висећи прстен; отровна је. Lepiota brunneoincarnata има на беличастом шеширу пљоснате, винскомрке влакнасте љуспе, слободне листиће и пругасту дршку; смртно је отровна. Cystodermella cinnabarina је обично наранџаста и нешто већа, а Cystoderma amianthinum је окержута.",
+      "notes": "Тражите комбинацију малог, сувог, зрнастог рђастомрког шешира са беличастим пахуљицама овоја на ободу, густих белих листића, дршке која је горе светла а доле зрнаста и белог отиска спора. Од блиских сродница понекад је разликује тек микроскоп.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten skogssvamp med torr, rostigt tegelröd till rödbrun hatt som är tätt täckt av fina korn, täta vita skivor och en fot som är ljus upptill och nedtill klädd med samma korniga, rostfärgade beläggning. Den växer bland mossa och barrförna, främst från augusti till november. Den är oätlig och saknar kulinariskt värde.",
+      "cap": "Hatten är 2–5 cm bred, först halvklotformad till välvd, senare flackt välvd till utbredd, ibland med en låg, trubbig puckel. Den är rostigt gulbrun, tegelröd, kanelfärgad eller rödbrun, ofta mörkare i mitten och ljusare mot kanten, och bleknar i solljus. Ytan är torr, matt och tätt kornig till fint vårtig; kornen kan nötas bort med åldern. Kanten bär ofta små vitaktiga slöjrester.",
+      "hymenium": "Skivorna är täta, smala till måttligt breda, fastvuxna, ofta urnupna, vita till blekt krämfärgade, med många kortare mellanskivor.",
+      "stipe": "Foten är 2,5–6 cm lång och 0,3–0,6 cm tjock, cylindrisk, först massiv, senare märgfylld eller ihålig. Ovanför en svag, snart försvinnande ringzon är den ljus, vitaktig till köttfärgad och fint mjölig; nedanför är den rostbrun som hatten och täckt av korniga, flockiga fjäll. En äkta, kvarstående ring saknas.",
+      "flesh": "Köttet är tunt, vitaktigt till krämfärgat, brunaktigt i foten, och ändrar inte färg i snitt. Lukt och smak är obestämda eller svagt obehagliga.",
+      "sporePrint": "Sporpulvret är vitt. Sporerna är ellipsoida till avlånga, släta och icke-amyloida, omkring 3,5–5 × 2–3 µm. Skivorna saknar cystider.",
+      "habitat": "Den växer på marken bland mossa, barrförna och humus, främst i barr- och blandskog, men också i skogsbryn, längs stigar och vägar och på gräsbevuxna platser. Fruktkropparna växer ensamma eller i små grupper, i Europa främst från augusti till november, oftast i september. Den är utbredd och ganska vanlig.",
+      "uses": "Oätlig. Vissa källor anger den som ätlig, andra som oätlig; den är liten och saknar kulinariskt värde och bör inte plockas för att ätas, eftersom små fjällskivlingar med liknande färger är dödligt giftiga.",
+      "confusion": "Gyllenskivling (Phaeolepiota aurea) är mycket större, guldgul till orangebrun, med en stor, kvarstående hinnaktig ring och en tjock fot; den är giftig. Spärrfjällskivling (Echinoderma asperum) har upprätta, spetsiga bruna vårtor på en ljus hatt, fria skivor och en stor hängande ring; den är giftig. Bandad giftfjällskivling (Lepiota brunneoincarnata) har platta, vinbruna fibriga fjäll på en vitaktig hatt, fria skivor och en bandad fot; den är dödligt giftig. Cystodermella cinnabarina är oftast orange och något större, och Cystoderma amianthinum är ockragul.",
+      "notes": "Leta efter kombinationen av en liten, torr, kornig rostbrun hatt med vitaktiga slöjrester i kanten, täta vita skivor, en fot som är ljus upptill och kornig nedtill och vitt sporpulver. Från nära släktingar kan den ibland bara skiljas i mikroskop.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Rostbrun_grynskivling",
+        "https://api.gbif.org/v1/species/2535164/vernacularNames"
+      ],
+      "label": "rostbrun grynskivling"
+    },
+    "tr": {
+      "description": "Kuru, pas tonlu tuğla kırmızısı ile kırmızımsı kahverengi arasında değişen ve ince taneciklerle yoğun biçimde kaplı şapkası, sık beyaz lamelleri ve üstte açık renkli, altta aynı taneli pas renkli örtüyle kaplı sapı olan küçük bir orman mantarı. Yosun ve iğne yaprak döküntüsü arasında, çoğunlukla ağustostan kasıma kadar yetişir. Yenmez ve mutfak değeri yoktur.",
+      "cap": "Şapka 2–5 cm genişliktedir; önce yarım küre biçiminden dışbükeye, sonra düzce dışbükeyden yayvana döner, bazen alçak ve küt bir tümseği vardır. Pas tonlu sarımsı kahverengi, tuğla kırmızısı, tarçın rengi ya da kırmızımsı kahverengidir; genellikle ortası daha koyu, kenara doğru daha açıktır ve güneşte solar. Yüzeyi kuru, mat ve yoğun taneli ile ince siğilli arasındadır; tanecikler yaşla aşınabilir. Kenarında çoğu zaman küçük beyazımsı örtü kalıntıları sarkar.",
+      "hymenium": "Lameller sık, dar ile orta genişlikte, sapa bitişik, çoğu zaman oyuk, beyaz ile soluk krem renginde olup aralarında çok sayıda kısa lamel bulunur.",
+      "stipe": "Sap 2,5–6 cm uzunluğunda ve 0,3–0,6 cm kalınlığında, silindirik, önce dolu, sonra özlü ya da boştur. Zayıf ve çabuk kaybolan bir halka bölgesinin üstünde açık renkli, beyazımsı ile ten rengi arasında ve ince unludur; altında şapka gibi pas kahverengisidir ve taneli, pamuksu pulcuklarla kaplıdır. Gerçek, kalıcı bir halkası yoktur.",
+      "flesh": "Eti ince, beyazımsı ile krem arasında, sapta kahverengimsidir ve kesildiğinde renk değiştirmez. Kokusu ve tadı belirsiz ya da hafifçe hoş olmayandır.",
+      "sporePrint": "Spor izi beyazdır. Sporlar elipsoit ile uzunca arasında, düz ve amiloit olmayan, yaklaşık 3,5–5 × 2–3 µm boyutundadır. Lamellerde sistidya yoktur.",
+      "habitat": "Toprakta yosun, iğne yaprak döküntüsü ve humus arasında, çoğunlukla iğne yapraklı ve karışık ormanlarda, ama ayrıca orman kenarlarında, patika ve yol kenarlarında ve otlu yerlerde yetişir. Meyve gövdeleri tek tek ya da küçük gruplar halinde, Avrupa'da çoğunlukla ağustostan kasıma kadar, en sık eylülde çıkar. Yaygındır ve oldukça sık görülür.",
+      "uses": "Yenmez. Bazı kaynaklar onu yenebilir, bazıları yenmez olarak gösterir; küçüktür, mutfak değeri yoktur ve yemek için toplanmamalıdır, çünkü benzer renkli küçük Lepiota türleri öldürücü derecede zehirlidir.",
+      "confusion": "Phaeolepiota aurea çok daha büyüktür, altın sarısı ile turuncumsu kahverengi arasındadır, büyük ve kalıcı zarsı bir halkası ve kalın bir sapı vardır; zehirlidir. Echinoderma asperum açık renkli şapkası üzerinde dik ve sivri kahverengi siğillere, serbest lamellere ve büyük, sarkık bir halkaya sahiptir; zehirlidir. Ölümcül pullu mantar (Lepiota brunneoincarnata) beyazımsı şapkası üzerinde yassı, lifli, şarap kahverengisi pullara, serbest lamellere ve kuşaklı bir sapa sahiptir; öldürücü derecede zehirlidir. Cystodermella cinnabarina genellikle turuncudur ve biraz daha büyüktür, Cystoderma amianthinum ise koyu sarıdır.",
+      "notes": "Şu özelliklerin birlikteliğine bakın: kenarında beyazımsı örtü kalıntıları olan küçük, kuru, taneli, pas kahverengisi şapka, sık beyaz lameller, üstte açık renkli ve altta taneli sap ve beyaz spor izi. Yakın akrabalarından bazen ancak mikroskopla ayrılabilir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Невеликий лісовий гриб із сухим іржаво-цеглисто-червоним або червонувато-коричневим капелюшком, густо вкритим дрібними зернятками, частими білими пластинками та ніжкою, світлою вгорі й укритою внизу тим самим зернистим іржавим покривом. Росте серед моху та хвойного опаду, переважно з серпня по листопад. Він неїстівний і не має кулінарної цінності.",
+      "cap": "Капелюшок 2–5 см, спочатку напівкулястий або опуклий, потім плоско-опуклий або розпростертий, іноді з низьким тупим горбком. Він іржаво-жовто-коричневий, цеглисто-червоний, коричний або червонувато-коричневий, часто темніший у центрі та світліший до краю, на сонці вицвітає. Поверхня суха, матова, густо зерниста або дрібнобородавчаста; зернятка з віком можуть стиратися. На краю часто звисають дрібні білуваті пластівці покривала.",
+      "hymenium": "Пластинки часті, вузькі або помірно широкі, прирослі, часто з виїмкою, білі або блідо-кремові, з численними коротшими пластинками.",
+      "stipe": "Ніжка 2,5–6 см завдовжки і 0,3–0,6 см завтовшки, циліндрична, спочатку суцільна, потім із серцевиною або порожниста. Вище слабкої, швидко зникаючої кільцевої зони вона світла, білувата або тілесна, тонко борошниста; нижче іржаво-коричнева, як капелюшок, і вкрита зернистими пластівчастими лусочками. Справжнього постійного кільця немає.",
+      "flesh": "М'якуш тонкий, білуватий або кремовий, у ніжці буруватий, на зрізі колір не змінює. Запах і смак невиразні або злегка неприємні.",
+      "sporePrint": "Споровий порошок білий. Спори еліпсоїдні або видовжені, гладенькі, неамілоїдні, приблизно 3,5–5 × 2–3 мкм. Цистид на пластинках немає.",
+      "habitat": "Росте на землі серед моху, хвойного опаду та гумусу, переважно в хвойних і мішаних лісах, а також на узліссях, біля стежок і доріг та в трав'янистих місцях. Плодові тіла ростуть поодинці або невеликими групами, у Європі переважно з серпня по листопад, найчастіше у вересні. Поширений і досить звичайний.",
+      "uses": "Неїстівний. Одні джерела називають його їстівним, інші неїстівним; він дрібний, кулінарної цінності не має, і збирати його для їжі не слід, бо схожі за забарвленням дрібні лепіоти смертельно отруйні.",
+      "confusion": "Феолепіота золотиста (Phaeolepiota aurea) значно більша, золотисто-жовта або оранжево-коричнева, з великим постійним плівчастим кільцем і товстою ніжкою; вона отруйна. Echinoderma asperum має стирчачі гострі коричневі бородавки на світлому капелюшку, вільні пластинки та велике звисле кільце; вона отруйна. Лепіота коричнево-червонувата (Lepiota brunneoincarnata) має пласкі волокнисті винно-коричневі лусочки на білуватому капелюшку, вільні пластинки та поясчасту ніжку; вона смертельно отруйна. Cystodermella cinnabarina зазвичай помаранчева і трохи більша, а Cystoderma amianthinum вохряно-жовта.",
+      "notes": "Шукайте поєднання невеликого сухого зернистого іржаво-коричневого капелюшка з білуватими пластівцями покривала на краю, частих білих пластинок, ніжки, світлої вгорі й зернистої внизу, та білого спорового порошку. Від близьких родичів його іноді можна відрізнити лише під мікроскопом.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一種小型森林蕈菇，菌蓋乾燥，呈鏽紅磚色至紅褐色，密布細小顆粒；菌褶密集、白色；菌柄上部色淺，下部覆有與菌蓋相同的顆粒狀鏽色外被。生於苔蘚與針葉落葉層間，主要在八月至十一月出現。不可食用，亦無烹飪價值。",
+      "cap": "菌蓋直徑2–5 cm，初為半球形至凸鏡形，後呈平凸形至平展，有時具低而鈍的突起。呈鏽黃褐色、磚紅色、肉桂色或紅褐色，通常中央較深、向邊緣漸淺，日曬後褪色。表面乾燥、無光澤，密布顆粒至細小疣粒，顆粒隨年齡可能磨落。邊緣常懸垂白色的細小菌幕殘片。",
+      "hymenium": "菌褶密集，窄至中等寬，直生，常為彎生，白色至淡奶油色，間有許多較短的小菌褶。",
+      "stipe": "菌柄長2.5–6 cm，粗0.3–0.6 cm，圓柱形，初實心，後內部鬆軟或中空。在一條微弱且很快消失的環帶以上色淺，白色至肉色，具細粉；其下與菌蓋同為鏽褐色，覆有顆粒狀、絮狀小鱗片。沒有真正持久的菌環。",
+      "flesh": "菌肉薄，白色至奶油色，菌柄內帶褐色，切開後不變色。氣味與味道不明顯或略令人不快。",
+      "sporePrint": "孢子印白色。孢子橢圓形至長圓形，光滑，非澱粉質，約3.5–5 × 2–3 µm。菌褶上沒有囊狀體。",
+      "habitat": "生於地上的苔蘚、針葉落葉與腐殖質之間，主要見於針葉林和混交林，也見於林緣、小徑與道路旁及草地。子實體單生或小群生長，在歐洲主要於八月至十一月出現，以九月最多。分布廣泛，相當常見。",
+      "uses": "不可食用。有些資料稱其可食，有些稱其不可食；它體型小、無烹飪價值，不應採來食用，因為顏色相似的小型環柄菇類具有致命毒性。",
+      "confusion": "金褐傘（Phaeolepiota aurea）大得多，呈金黃色至橙褐色，具大型持久的膜質菌環和粗壯菌柄；有毒。銳鱗環柄菇（Echinoderma asperum）的淺色菌蓋上有直立而尖銳的褐色疣，菌褶離生，具大型下垂菌環；有毒。肉褐鱗環柄菇（Lepiota brunneoincarnata）的白色菌蓋上有扁平、纖維狀的酒褐色鱗片，菌褶離生，菌柄有環帶紋；劇毒致命。Cystodermella cinnabarina通常為橙色且略大，Cystoderma amianthinum則為赭黃色。",
+      "notes": "請留意以下特徵的組合：小而乾燥、具顆粒的鏽褐色菌蓋，邊緣有白色菌幕殘片；密集的白色菌褶；上部色淺、下部具顆粒的菌柄；以及白色孢子印。有時只能借助顯微鏡才能與近緣種區分。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh-hans": {
+      "description": "一种小型森林蕈菇，菌盖干燥，呈锈红砖色至红褐色，密布细小颗粒；菌褶密集、白色；菌柄上部色浅，下部覆有与菌盖相同的颗粒状锈色外被。生于苔藓与针叶落叶层间，主要在八月至十一月出现。不可食用，亦无烹饪价值。",
+      "cap": "菌盖直径2–5 cm，初为半球形至凸镜形，后呈平凸形至平展，有时具低而钝的突起。呈锈黄褐色、砖红色、肉桂色或红褐色，通常中央较深、向边缘渐浅，日晒后褪色。表面干燥、无光泽，密布颗粒至细小疣粒，颗粒随年龄可能磨落。边缘常悬垂白色的细小菌幕残片。",
+      "hymenium": "菌褶密集，窄至中等宽，直生，常为弯生，白色至淡奶油色，间有许多较短的小菌褶。",
+      "stipe": "菌柄长2.5–6 cm，粗0.3–0.6 cm，圆柱形，初实心，后内部松软或中空。在一条微弱且很快消失的环带以上色浅，白色至肉色，具细粉；其下与菌盖同为锈褐色，覆有颗粒状、絮状小鳞片。没有真正持久的菌环。",
+      "flesh": "菌肉薄，白色至奶油色，菌柄内带褐色，切开后不变色。气味与味道不明显或略令人不快。",
+      "sporePrint": "孢子印白色。孢子椭圆形至长圆形，光滑，非淀粉质，约3.5–5 × 2–3 µm。菌褶上没有囊状体。",
+      "habitat": "生于地上的苔藓、针叶落叶与腐殖质之间，主要见于针叶林和混交林，也见于林缘、小径与道路旁及草地。子实体单生或小群生长，在欧洲主要于八月至十一月出现，以九月最多。分布广泛，相当常见。",
+      "uses": "不可食用。有些资料称其可食，有些称其不可食；它体型小、无烹饪价值，不应采来食用，因为颜色相似的小型环柄菇类具有致命毒性。",
+      "confusion": "Phaeolepiota aurea大得多，呈金黄色至橙褐色，具大型持久的膜质菌环和粗壮菌柄；有毒。Echinoderma asperum的浅色菌盖上有直立而尖锐的褐色疣，菌褶离生，具大型下垂菌环；有毒。Lepiota brunneoincarnata的白色菌盖上有扁平、纤维状的酒褐色鳞片，菌褶离生，菌柄有环带纹；剧毒致命。Cystodermella cinnabarina通常为橙色且略大，Cystoderma amianthinum则为赭黄色。",
+      "notes": "请留意以下特征的组合：小而干燥、具颗粒的锈褐色菌盖，边缘有白色菌幕残片；密集的白色菌褶；上部色浅、下部具颗粒的菌柄；以及白色孢子印。有时只能借助显微镜才能与近缘种区分。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus granulosus",
+      "author": "Batsch",
+      "year": 1783,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Lepiota granulosa",
+      "author": "(Batsch) Gray",
+      "year": 1821,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Cystoderma granulosum",
+      "author": "(Batsch) Fayod",
+      "year": 1889,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Armillaria granosa",
+      "author": "(Batsch) Kauffman",
+      "year": 1923,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Armillaria granulosa",
+      "author": "(Batsch) Kauffman",
+      "year": 1923,
+      "rank": "species",
+      "type": "homotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 342,
+  "citation": "Karstenia 42(2): 46 (2002)"
 }
 ];

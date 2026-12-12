@@ -1428,5 +1428,11 @@ export const TAXA = {
   },
   Xerocomellus: {
     rank: "genus"
+  },
+  Agrocybe: {
+    rank: "genus"
+  },
+  Cystodermella: {
+    rank: "genus"
   }
 };
