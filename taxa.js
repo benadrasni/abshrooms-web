@@ -1437,5 +1437,8 @@ export const TAXA = {
   },
   Phellodon: {
     rank: "genus"
+  },
+  Imperator: {
+    rank: "genus"
   }
 };
