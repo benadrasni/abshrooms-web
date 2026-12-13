@@ -1687,6 +1687,18 @@ function mushroomText(species, lang) {
   };
 }
 
+// A vernacular such as hríb names several genera, so the Latin sits beside it.
+function genusCrumb(species, lang) {
+  var spoken = taxonLabel(species.genus, lang);
+  var title = spoken ? displayName(spoken, "", lang) : "";
+  var link = href("/genus/" + encodeURIComponent(species.genus), lang);
+  if (!title || fold(title) === fold(species.genus)) {
+    return '<a class="latin" href="' + link + '">' + esc(species.genus) + "</a>";
+  }
+  return '<a href="' + link + '">' + esc(title) +
+    ' <bdi dir="ltr">(<span class="latin">' + esc(species.genus) + "</span>)</bdi></a>";
+}
+
 function mushroomPage(lang, key) {
   var copy = t(lang);
   var species = findSpecies(key);
@@ -1695,7 +1707,6 @@ function mushroomPage(lang, key) {
   var spoken = speciesVernacular(species, lang);
   var familySpoken = taxonLabel(species.family, lang);
   var orderSpoken = taxonLabel(species.order, lang);
-  var genusSpoken = taxonLabel(species.genus, lang);
   var aka = (species.names && species.names[lang]) || [];
   var edible = species.edibility === "choice" || species.edibility === "edible" || species.edibility === "edible_with_caution";
   var heading = spoken
@@ -1709,7 +1720,7 @@ function mushroomPage(lang, key) {
         '<a href="' + href("/", lang) + '">' + esc(copy.nav) + "</a> · " +
         "<span>" + esc(orderSpoken ? displayName(orderSpoken, "", lang) : species.order) + "</span> · " +
         '<a href="' + href("/family/" + encodeURIComponent(species.family), lang) + '">' + esc(familySpoken ? displayName(familySpoken, "", lang) : species.family) + "</a> · " +
-        '<a' + (genusSpoken ? "" : ' class="latin"') + ' href="' + href("/genus/" + encodeURIComponent(species.genus), lang) + '">' + esc(genusSpoken ? displayName(genusSpoken, "", lang) : species.genus) + "</a> · " +
+        genusCrumb(species, lang) + " · " +
         '<span class="here latin">' + esc(species.name) + "</span>" +
       "</div>" +
       '<section class="spread">' +

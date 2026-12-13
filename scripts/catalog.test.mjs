@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { COPY, LANGS, CATALOG as siteCatalog, countLabel, parse, recordsLabel, resultsHtml, viewModel } from '../catalog.js';
+import { TAXA } from '../taxa.js';
 import { EN_GB, prefersBritishEnglish } from '../copy.js';
 import { CATALOG } from '../species.js';
 
@@ -346,6 +347,42 @@ test('a species page shows only the Latin name when there is no vernacular', () 
   assert.match(slovak.html, /<h1 class="common">hríb smrekový<\/h1>/);
   assert.match(slovak.html, /<div class="binomen latin">Boletus edulis <span class="author">/);
   assert.match(slovak.title, /^hríb smrekový \(Boletus edulis\) — /);
+});
+
+test('a species breadcrumb puts the Latin genus beside a shared vernacular', () => {
+  const slovak = viewModel({ lang: 'sk', view: 'mushroom', key: 'Boletus edulis', search: '' });
+  assert.match(
+    slovak.html,
+    /<a href="\/sk\/genus\/Boletus\/">hríb <bdi dir="ltr">\(<span class="latin">Boletus<\/span>\)<\/bdi><\/a>/
+  );
+  const english = viewModel({ lang: 'en', view: 'mushroom', key: 'Boletus edulis', search: '' });
+  assert.match(english.html, /<a class="latin" href="\/genus\/Boletus\/">Boletus<\/a>/);
+  assert.equal(english.html.includes('(Boletus)'), false);
+
+  const byVernacular = new Map();
+  for (const species of CATALOG) {
+    const label = TAXA[species.genus] && TAXA[species.genus].sk;
+    if (!label) continue;
+    if (!byVernacular.has(label)) byVernacular.set(label, new Set());
+    byVernacular.get(label).add(species.genus);
+  }
+  const shared = [...byVernacular.entries()].find(([, genera]) => genera.size > 1);
+  assert.ok(shared, 'a Slovak genus vernacular is shared');
+  for (const genus of shared[1]) {
+    const species = CATALOG.find((item) => item.genus === genus);
+    const page = viewModel({ lang: 'sk', view: 'mushroom', key: species.name, search: '' });
+    const crumb = page.html.slice(page.html.indexOf('<div class="crumb">'), page.html.indexOf('</div>', page.html.indexOf('<div class="crumb">')) + 6);
+    assert.ok(crumb.includes(`(<span class="latin">${genus}</span>)`), species.name);
+  }
+
+  const bare = CATALOG.find((species) => !(TAXA[species.genus] && TAXA[species.genus].sk));
+  assert.ok(bare, 'a genus has no Slovak vernacular');
+  const barePage = viewModel({ lang: 'sk', view: 'mushroom', key: bare.name, search: '' });
+  assert.match(
+    barePage.html,
+    new RegExp(`<a class="latin" href="/sk/genus/${encodeURIComponent(bare.genus)}/">${bare.genus}</a>`)
+  );
+  assert.equal(barePage.html.includes(`(${bare.genus})`), false);
 });
 
 test('a species page shows the plate and photo credits stored on the record', () => {
