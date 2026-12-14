@@ -1054,7 +1054,8 @@ export const TAXA = {
     rank: "genus"
   },
   Aureoboletus: {
-    rank: "genus"
+    rank: "genus",
+    sk: "zlatohríb"
   },
   Strobilomyces: {
     rank: "genus"
@@ -1216,7 +1217,8 @@ export const TAXA = {
     sk: "drevnatec"
   },
   Suillellus: {
-    rank: "genus"
+    rank: "genus",
+    sk: "hríb"
   },
   Cyanoboletus: {
     rank: "genus"

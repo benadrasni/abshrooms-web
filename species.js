@@ -355946,5 +355946,1786 @@ export const CATALOG = [
     }
   ],
   "reserved": false
+},
+{
+  "id": 356,
+  "name": "Lactarius chrysorrheus",
+  "author": "Fr.",
+  "citation": "Epicrisis Systematis Mycologici: 342 (1838) [1836–1838]",
+  "family": "Russulaceae",
+  "genus": "Lactarius",
+  "order": "Russulales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Russulales",
+    "Russulaceae",
+    "Lactarius"
+  ],
+  "summary": [
+    "Russulales",
+    "Russulaceae",
+    "Lactarius"
+  ],
+  "edibility": "poisonous",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "yellow",
+    "red",
+    "brown"
+  ],
+  "capFrom": 3.0,
+  "capTo": 10.0,
+  "stipeHeightFrom": 3.0,
+  "stipeHeightTo": 8.0,
+  "stipeThickFrom": 0.9,
+  "stipeThickTo": 2.0,
+  "fruitingFrom": 7,
+  "fruitingTo": 11,
+  "label": {
+    "en": "yellowdrop milkcap",
+    "sk": "rýdzik žltomliečny",
+    "bg": "жълтееща млечница",
+    "cs": "ryzec zlatomléčný",
+    "de": "Goldflüssiger Milchling",
+    "et": "kuldpiimane riisikas",
+    "fi": "rikkirousku",
+    "fr": "lactaire à lait jaunissant",
+    "hu": "sárgulótejű tejelőgomba",
+    "ja": "キチチタケ",
+    "ko": "노란젖버섯",
+    "lt": "auksiaspalvis grūzdas",
+    "nl": "Zwavelmelkzwam",
+    "pl": "mleczaj złocisty",
+    "ro": "lăptucă cu lapte gălbui",
+    "ru": "груздь золотисто-жёлтый",
+    "sl": "zlatosočna mlečnica",
+    "uk": "хрящ-молочник золотисто-жовтий"
+  },
+  "names": {
+    "en": [
+      "yellow milkcap"
+    ],
+    "et": [
+      "kollasepiimane riisikas"
+    ]
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=233874",
+        "detail": "233874"
+      },
+      {
+        "group": "name",
+        "name": "Species Fungorum",
+        "href": "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=233874",
+        "detail": "233874"
+      },
+      {
+        "group": "name",
+        "name": "MycoBank",
+        "href": "https://www.mycobank.org/page/Name%20details%20page/233874"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248610",
+        "detail": "5248610"
+      },
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.checklistbank.org/dataset/3LR/taxon/3RRQ8"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_chrysorrheus"
+      },
+      {
+        "group": "name",
+        "name": "Wikidata",
+        "href": "https://www.wikidata.org/wiki/Q1530713"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Lactarius_chrysorrheus"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/lactarius-chrysorrheus.php"
+      },
+      {
+        "group": "text",
+        "name": "MushroomExpert",
+        "href": "https://www.mushroomexpert.com/lactarius_chrysorrheus.html"
+      },
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Lactarius&espece=chrysorrheus"
+      },
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Lactarius-chrysorrheus/"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Goldfl%C3%BCssiger_Milchling",
+        "detail": "German"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://et.wikipedia.org/wiki/Kuldpiimane_riisikas",
+        "detail": "Estonian"
+      }
+    ],
+    "bg": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://bg.wikipedia.org/wiki/%D0%96%D1%8A%D0%BB%D1%82%D0%B5%D0%B5%D1%89%D0%B0_%D0%BC%D0%BB%D0%B5%D1%87%D0%BD%D0%B8%D1%86%D0%B0",
+        "detail": "Bulgarian"
+      }
+    ],
+    "cs": [
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Lactarius-chrysorrheus/"
+      }
+    ],
+    "de": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Goldfl%C3%BCssiger_Milchling",
+        "detail": "German"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_chrysorrheus"
+      }
+    ],
+    "et": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://et.wikipedia.org/wiki/Kuldpiimane_riisikas",
+        "detail": "Estonian"
+      }
+    ],
+    "fi": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fi.wikipedia.org/wiki/Rikkirousku",
+        "detail": "Finnish"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_chrysorrheus"
+      }
+    ],
+    "fr": [
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Lactarius&espece=chrysorrheus"
+      }
+    ],
+    "hu": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/S%C3%A1rgul%C3%B3tej%C5%B1_tejel%C5%91gomba",
+        "detail": "Hungarian"
+      }
+    ],
+    "ja": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%81%E3%83%81%E3%82%BF%E3%82%B1",
+        "detail": "Japanese"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_chrysorrheus"
+      }
+    ],
+    "ko": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ko.wikipedia.org/wiki/%EB%85%B8%EB%9E%80%EC%A0%96%EB%B2%84%EC%84%AF",
+        "detail": "Korean"
+      }
+    ],
+    "lt": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://lt.wikipedia.org/wiki/Auksiaspalvis_gr%C5%ABzdas",
+        "detail": "Lithuanian"
+      }
+    ],
+    "nl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Zwavelmelkzwam",
+        "detail": "Dutch"
+      }
+    ],
+    "pl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Mleczaj_z%C5%82ocisty",
+        "detail": "Polish"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_chrysorrheus"
+      }
+    ],
+    "pt": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pt.wikipedia.org/wiki/Lactarius_chrysorrheus",
+        "detail": "Portuguese"
+      }
+    ],
+    "ro": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ro.wikipedia.org/wiki/Lactarius_chrysorrheus",
+        "detail": "Romanian"
+      }
+    ],
+    "ru": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D1%83%D0%B7%D0%B4%D1%8C_%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%B8%D1%81%D1%82%D0%BE-%D0%B6%D1%91%D0%BB%D1%82%D1%8B%D0%B9",
+        "detail": "Russian"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_chrysorrheus"
+      }
+    ],
+    "sl": [
+      {
+        "group": "text",
+        "name": "Gobe.si",
+        "href": "https://www.gobe.si/Gobe/LactariusChrysorrheus"
+      }
+    ],
+    "sv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Lactarius_chrysorrheus",
+        "detail": "Swedish"
+      }
+    ],
+    "uk": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://uk.wikipedia.org/wiki/%D0%A5%D1%80%D1%8F%D1%89-%D0%BC%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%B8%D1%81%D1%82%D0%BE-%D0%B6%D0%BE%D0%B2%D1%82%D0%B8%D0%B9",
+        "detail": "Ukrainian"
+      }
+    ]
+  },
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_chrysorrheus/Lactarius_chrysorrheus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_chrysorrheus/Lactarius_chrysorrheus@400.webp",
+  "plateCredit": {
+    "author": "Gemini",
+    "license": "Generated with Gemini",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_chrysorrheus/Lactarius_chrysorrheus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_chrysorrheus/Lactarius_chrysorrheus_1.webp",
+      "author": "HenkvD",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Paddenstoelen_Renswoude_(4).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_chrysorrheus/Lactarius_chrysorrheus_2.webp",
+      "author": "A.Aguilera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chrysorrheus.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_chrysorrheus/Lactarius_chrysorrheus_3.webp",
+      "author": "Zonda Grattus",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lact.chry.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_chrysorrheus/Lactarius_chrysorrheus_4.webp",
+      "author": "Fabien Piednoir",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lactarius_chrysorrheus_3316223.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_chrysorrheus/Lactarius_chrysorrheus_5.webp",
+      "author": "Fabien Piednoir",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lactarius_chrysorrheus_3316224.jpg"
+    }
+  ],
+  "added": "2026-12-14",
+  "text": {
+    "en": {
+      "description": "A small to medium-sized ectomycorrhizal agaric fruiting scattered or in large troops on the ground under oaks in warm broadleaf and mixed woodlands. Widespread and common across Europe from Scandinavia to the Mediterranean, it also occurs in North Africa and in oak forests of eastern North America.",
+      "cap": "3–10 cm across, broadly convex to almost hemispherical with an inrolled, sometimes faintly fibrillose margin when young, soon flattening and becoming shallowly depressed to slightly funnel-shaped with a sharp, hairless, often wavy or lobed edge. Smooth or finely roughened, matte when dry and slightly greasy or glossy in wet weather, pale salmon-pink, rosy, or yellowish-ochre to pale cinnamon with darker concentric zones and watery blotches.",
+      "hymenium": "Crowded, thin, adnate to slightly decurrent gills, creamy white to pale yellowish or pinkish-buff, staining bright yellow where bruised or cut without developing reddish spots. Basidia are clavate, 4-spored, and 30–50 × 8.5–11 µm, accompanied by numerous fusiform to subulate cheilomacrocystidia (45–65 × 5–9 µm) and fusiform to slightly clavate pleuromacrocystidia (45–90 × 7–12 µm).",
+      "stipe": "3–8 cm tall and 0.9–2 cm thick, cylindrical or slightly swollen towards the base, dry, smooth and without potholes, initially whitish and pruinose, later cream to pale buff with a faint salmon-pink flush on the lower half and sometimes brownish staining at the base. Firm when young, soon becoming hollow, with no ring.",
+      "flesh": "Firm and white, rapidly turning bright sulphur-yellow when cut due to the copious latex. The latex is white at first but turns vivid sulphur-yellow within 5–15 seconds on exposure to air, and reacts orange with potassium hydroxide (KOH), while the cap surface turns yellowish to pale olive with KOH. Odour indistinct or faintly fruity; taste initially mild, then quickly bitter and sharply acrid.",
+      "sporePrint": "Creamy white with a faint salmon-pink tinge (about 2a on the Romagnesi scale). Spores are subglobose to broadly ellipsoid, 6–9 × 5–7 µm (averaging 6.4–8.0 × 5.7–6.3 µm, Q = 1.1–1.3), ornamented with amyloid warts and ridges 0.4–1.0 µm high forming an incomplete to nearly complete reticulum, with a more or less inamyloid hilar plage.",
+      "habitat": "Ectomycorrhizal primarily with oaks (Quercus) in warm, light broadleaf and mixed woodlands on acidic to calcareous soils, fruiting scattered or in abundant groups among dry leaf litter; occasionally reported under other hardwoods and rarely under pines. Fruits from July to November in temperate regions, extending through February in Mediterranean areas.",
+      "uses": "Poisonous and inedible. Its intensely bitter, acrid taste makes it unpalatable, and consumption causes acute gastrointestinal symptoms that persist even after thorough cooking.",
+      "confusion": "Lactarius deliciosus and related saffron milkcaps grow under conifers and exude carrot-orange latex rather than white latex that turns sulphur-yellow. Lactarius quietus also fruits under oaks, but has a duller reddish-brown cap and unchanging creamy-white latex. Lactarius decipiens occurs with oak and hornbeam and has yellowing latex, but is smaller with an unzoned fleshy-brown cap and slower colour change. Lactarius torminosus grows with birch, has a densely shaggy cap margin, and produces unchanging white latex. Lactarius tabidus inhabits damp acidic woods under birch and alder with paler, slower-yellowing latex, while Lactarius porninsis grows under larch and has unchanging white latex. In North America, Lactarius maculatipes shares oak habitat and yellowing latex but has a nearly white cap and yellowish potholes on the stipe, and Lactarius vinaceorufescens associates with conifers, has a redder cap, and develops reddish spots on the gills.",
+      "notes": "In bright sunlight, tiny sulphur-yellow droplets of latex on gills nicked by woodland animals or insects often make the fruit bodies stand out against dry oak leaves even when the pale salmon caps blend into the litter. Although not formally assessed globally, it is listed as threatened in parts of its northern European range such as Estonia."
+    },
+    "ar": {
+      "description": "فطر صفائحي صغير إلى متوسط الحجم، يعيش في علاقة تكافل جذري فطري خارجي، ويثمر متفرقًا أو في مجموعات كبيرة على الأرض تحت أشجار البلوط في الغابات عريضة الأوراق والمختلطة الدافئة. وهو واسع الانتشار وشائع في جميع أنحاء أوروبا من الدول الإسكندنافية إلى البحر الأبيض المتوسط، كما يوجد في شمال أفريقيا وفي غابات البلوط بشرق أمريكا الشمالية.",
+      "cap": "يبلغ قطر القبعة ٣–١٠ سم، وتكون محدبة عريضة إلى شبه نصف كروية مع حافة ملتفة نحو الداخل وقليلة اللييفات أحيانًا في الصغر، ثم سرعان ما تتسطح وتصبح مقعرة قليلًا إلى شبه قمعية ذات حافة حادة ملساء غير مشعرة وغالبًا ما تكون متموجة أو مفصصة. سطحها أملس أو خشن قليلًا، مطفي عند الجفاف وزيتي أو لامع قليلًا في الطقس الرطب، ولونها وردي سلموني شاحب أو وردي أو أصفر مغري إلى قرفي باهت مع حلقات متحدة المركز أغمق لونًا وبقع مائية.",
+      "hymenium": "الصفائح مزدحمة ورقيقة، متصلة بالساق أو منحدرة قليلًا عليها، ولونها أبيض كريمي إلى أصفر شاحب أو بيج وردي، وتتلون بالأصفر الفاقع عند الخدش أو القطع دون أن تظهر عليها بقع محمرة. الدعامات هراوية الشكل، رباعية الأبواغ، بأبعاد ٣٠–٥٠ × ٨٫٥–١١ ميكرومتر، وترافقها خلايا عقيمة هامشية كبيرة مغزلية إلى مخرزية الشكل (٤٥–٦٥ × ٥–٩ ميكرومتر) وخلايا عقيمة جانبية كبيرة مغزلية إلى هراوية قليلًا (٤٥–٩٠ × ٧–١٢ ميكرومتر).",
+      "stipe": "الساق بطول ٣–٨ سم وسمك ٠٫٩–٢ سم، أسطوانية أو منتفخة قليلًا نحو القاعدة، جافة وملساء وخالية من الحفر الصغيرة، تكون مبيضة ومغطاة بطبقة دقيقة كالغبار في البداية، ثم تصبح كريمية إلى بيج شاحب مع مسحة وردية سلمونية خفيفة في النصف السفلي، وأحيانًا تتلون بالبني عند القاعدة. تكون متماسكة في الصغر ثم سرعان ما تصبح مجوفة، ولا تحتوي على حلقة.",
+      "flesh": "اللحم متماسك وأبيض، وسرعان ما يتحول إلى الأصفر الكبريتي الزاهي عند القطع بسبب العصارة اللبنية الغزيرة. تكون العصارة اللبنية بيضاء في البداية، لكنها تتحول إلى أصفر كبريتي فاقع خلال ٥–١٥ ثانية عند تعرضها للهواء، وتتفاعل بلون برتقالي مع هيدروكسيد البوتاسيوم (KOH)، بينما يتحول سطح القبعة إلى أصفر أو زيتوني شاحب مع هيدروكسيد البوتاسيوم. الرائحة غير مميزة أو فاكهية خفيفة؛ والطعم معتدل في البداية، ثم يصبح سريعًا مرًا ولاذعًا بشدة.",
+      "sporePrint": "طبعة الأبواغ بيضاء كريمية ذات مسحة وردية سلمونية خفيفة (نحو ٢a على مقياس رومانييزي). الأبواغ شبه كروية إلى بيضوية عريضة، بأبعاد ٦–٩ × ٥–٧ ميكرومتر (بمتوسط ٦٫٤–٨٫٠ × ٥٫٧–٦٫٣ ميكرومتر، ونسبة الطول إلى العرض Q = ١٫١–١٫٣)، مزخرفة بثآليل وحواف نشوية بارتفاع ٠٫٤–١٫٠ ميكرومتر تشكل شبكة غير مكتملة إلى شبه مكتملة، مع منطقة سُرّية غير نشوية تقريبًا.",
+      "habitat": "يعيش في علاقة تكافل جذري فطري خارجي بصورة رئيسية مع أشجار البلوط (Quercus) في الغابات عريضة الأوراق والمختلطة الدافئة والمضيئة على الترب الحمضية إلى الكلسية، ويثمر متفرقًا أو في مجموعات وفيرة بين الأوراق المتساقطة الجافة؛ وقد سُجّل أحيانًا تحت أشجار عريضة الأوراق أخرى ونادرًا تحت أشجار الصنوبر. يثمر من يوليو إلى نوفمبر في المناطق المعتدلة، ويمتد حتى فبراير في مناطق البحر الأبيض المتوسط.",
+      "uses": "سام وغير صالح للأكل. طعمه المر واللاذع بشدة يجعله غير مستساغ، ويسبب تناوله أعراضًا معدية معوية حادة تستمر حتى بعد الطهي الجيد.",
+      "confusion": "ينمو Lactarius deliciosus والأنواع القريبة ذات العصارة البرتقالية تحت الصنوبريات وتفرز عصارة برتقالية بلون الجزر بدلًا من العصارة البيضاء التي تتحول إلى الأصفر الكبريتي. يثمر Lactarius quietus أيضًا تحت البلوط، لكن قبعته بنية محمرة باهتة أكثر وعصارته بيضاء كريمية لا يتغير لونها. يوجد Lactarius decipiens مع البلوط والشرد وله عصارة تصفر، لكنه أصغر حجمًا وقبعته بنية لحمية غير مخططة بحلقات وتغير لونه أبطأ. ينمو Lactarius torminosus مع البتولا، وله حافة قبعة كثيفة الوبر وعصارة بيضاء لا يتغير لونها. يعيش Lactarius tabidus في الغابات الحمضية الرطبة تحت البتولا والنغت بعصارة أفتح وأبطأ اصفرارًا، بينما ينمو Lactarius porninsis تحت الأرزية بعصارة بيضاء ثابتة اللون. وفي أمريكا الشمالية، يشاركه Lactarius maculatipes موطن البلوط والعصارة التي تصفر لكن قبعته شبه بيضاء وعلى ساقه حفر صغيرة مصفرة، أما Lactarius vinaceorufescens فيرتبط بالصنوبريات وله قبعة أكثر احمرارًا وتظهر على صفائحه بقع محمرة.",
+      "notes": "في ضوء الشمس الساطع، غالبًا ما تجعل قطيرات العصارة اللبنية الصفراء الكبريتية الدقيقة على الصفائح التي خدشتها حيوانات الغابة أو الحشرات الأجسام الثمرية واضحة فوق أوراق البلوط الجافة حتى عندما تمتزج القبعات السلمونية الشاحبة بفرش الأوراق. وعلى الرغم من عدم تقييمه رسميًا على المستوى العالمي، فإنه مُدرج ضمن الأنواع المهددة في أجزاء من نطاقه بشمال أوروبا مثل إستونيا."
+    },
+    "bg": {
+      "description": "Малка до средно едра ектомикоризна пластинчеста гъба, плододаваща поединично или на големи групи върху почвата под дъбове в топли широколистни и смесени гори. Широко разпространена и обичайна в цяла Европа от Скандинавия до Средиземноморието, среща се също в Северна Африка и в дъбовите гори на източна Северна Америка.",
+      "cap": "Гуглата е широка 3–10 cm, в младост широко изпъкнала до почти полукълбовидна с подвит, понякога слабо влакнест ръб, скоро се разперва и става плитко вдлъбната до слабо фуниевидна с остър, гол, често вълнообразен или нарязан ръб. Повърхността е гладка или фино грапава, матова в сухо време и леко мазна или лъскава при влага, бледо сьомговорозова, розова или жълтеникавоохрена до бледо канелена с по-тъмни концентрични зони и воднисти петна.",
+      "hymenium": "Ламелите са гъсти, тънки, прираснали до слабо низбягващи, кремавобели до бледожълтеникави или розовоохрени, като при нараняване или срязване се оцветяват ярко жълто, без да образуват червеникави петна. Базидиите са бухалковидни, 4-спорови, с размери 30–50 × 8,5–11 µm, придружени от многобройни вретеновидни до шиловидни хейломакроцистидии (45–65 × 5–9 µm) и вретеновидни до слабо бухалковидни плевромакроцистидии (45–90 × 7–12 µm).",
+      "stipe": "Пънчето е високо 3–8 cm и дебело 0,9–2 cm, цилиндрично или леко удебелено към основата, сухо, гладко и без трапчинки, отначало белезникаво и с фин налеп, по-късно кремаво до бледоохрено със слаб сьомговорозов оттенък в долната половина и понякога с кафеникави петна в основата. Плътно в младост, скоро става кухо, без пръстен.",
+      "flesh": "Месото е плътно и бяло, като при разрязване бързо пожълтява в ярко сярножълто заради обилния млечен сок. Млечният сок отначало е бял, но на въздух за 5–15 секунди става ярко сярножълт и реагира оранжево с калиева основа (KOH), докато повърхността на гуглата става жълтеникава до бледомаслинена с KOH. Миризмата е неясна или слабо плодова; вкусът отначало е мек, после бързо става горчив и силно лютив.",
+      "sporePrint": "Споровият прашец е кремавобял със слаб сьомговорозов оттенък (около 2a по скалата на Романези). Спорите са почти кълбовидни до широко елипсовидни, 6–9 × 5–7 µm (средно 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), орнаментирани с амилоидни брадавички и гребени с височина 0,4–1,0 µm, образуващи непълна до почти пълна мрежа, с повече или по-малко неамилоидно хиларно петно.",
+      "habitat": "Ектомикоризен вид предимно с дъбове (Quercus) в топли, светли широколистни и смесени гори на кисели до варовити почви, плододаващ разпръснато или на изобилни групи сред сухата листна постилка; понякога се съобщава под други широколистни дървета и рядко под борове. Плододава от юли до ноември в умерените райони, а в средиземноморските области — до февруари.",
+      "uses": "Отровна и неядлива. Силно горчивият и лютив вкус я прави негодна за консумация, а изяждането ѝ предизвиква остри стомашно-чревни симптоми, които не изчезват дори след старателна термична обработка.",
+      "confusion": "Lactarius deliciosus и сродните му видове растат под иглолистни дървета и отделят морковенооранжев млечен сок вместо бял сок, който пожълтява в сярножълто. Lactarius quietus също плододава под дъбове, но има по-матово червеникавокафява гугла и неизменящ се кремавобял млечен сок. Lactarius decipiens се среща с дъб и габър и има пожълтяващ млечен сок, но е по-дребен, с незонирана меснокафява гугла и по-бавна промяна на цвета. Lactarius torminosus расте с бреза, има гъсто влакнест ръб на гуглата и отделя неизменящ се бял млечен сок. Lactarius tabidus обитава влажни кисели гори под бреза и елша и има по-блед, по-бавно пожълтяващ млечен сок, докато Lactarius porninsis расте под лиственица и отделя неизменящ се бял сок. В Северна Америка Lactarius maculatipes споделя дъбовото местообитание и пожълтяващия сок, но има почти бяла гугла и жълтеникави трапчинки по пънчето, а Lactarius vinaceorufescens е свързан с иглолистни дървета, има по-червеникава гугла и образува червеникави петна по ламелите.",
+      "notes": "На ярка слънчева светлина дребните сярножълти капки млечен сок по ламелите, наранени от горски животни или насекоми, често правят плодните тела лесно забележими сред сухите дъбови листа, дори когато бледорозовите гугли се сливат с постилката. Макар да не е официално оценен в световен мащаб, видът е включен като застрашен в части от северноевропейския си ареал, например в Естония."
+    },
+    "cs": {
+      "description": "Malá až středně velká ektomykorhizní lupenatá houba, která plodí roztroušeně nebo ve velkých skupinách na zemi pod duby v teplých listnatých a smíšených lesích. Je rozšířená a hojná po celé Evropě od Skandinávie po Středomoří, vyskytuje se také v severní Africe a v dubových lesích východní části Severní Ameriky.",
+      "cap": "3–10 cm v průměru, v mládí široce sklenutý až téměř polokulovitý s podvinutým, někdy slabě vláknitým okrajem, brzy se rozprostírá a stává se mělce vmáčklým až mírně nálevkovitým s ostrým, lysým, často zvlněným nebo laločnatým okrajem. Povrch je hladký nebo jemně zdrsněný, za sucha matný a za vlhka lehce mastný nebo lesklý, světle lososově růžový, narůžovělý nebo žlutookrový až světle skořicový s tmavšími soustřednými kruhy a vodnatými skvrnami.",
+      "hymenium": "Lupeny jsou husté, tenké, přirostlé až mírně sbíhavé, krémově bílé až světle nažloutlé nebo narůžověle okrové, po poranění či otlačení se zbarvují jasně žlutě bez tvorby načervenalých skvrn. Bazidie jsou kyjovité, čtyřvýtrusé, 30–50 × 8,5–11 µm, doprovázené četnými vřetenovitými až šídlovitými cheilomakrocystidami (45–65 × 5–9 µm) a vřetenovitými až mírně kyjovitými pleuromakrocystidami (45–90 × 7–12 µm).",
+      "stipe": "3–8 cm vysoký a 0,9–2 cm tlustý, válcovitý nebo směrem k bázi mírně rozšířený, suchý, hladký a bez jamek, zpočátku bělavý a ojíněný, později krémový až světle okrový se slabým lososově růžovým nádechem v dolní polovině a někdy s nahnědlými skvrnami na bázi. V mládí je pevný, brzy dutý, bez prstenu.",
+      "flesh": "Pevná a bílá, na řezu se vlivem hojného mléka rychle zbarvuje jasně sírově žlutě. Mléko je zpočátku bílé, avšak na vzduchu se během 5–15 sekund mění v sytě sírově žluté a s hydroxidem draselným (KOH) reaguje oranžově, zatímco pokožka klobouku se s KOH zbarvuje nažloutle až světle olivově. Vůně je nevýrazná nebo slabě ovocná; chuť je zpočátku mírná, brzy však hořká a ostře palčivá.",
+      "sporePrint": "Krémově bílý se slabým lososově růžovým nádechem (přibližně 2a na Romagnesiho stupnici). Výtrusy jsou téměř kulovité až široce elipsoidní, 6–9 × 5–7 µm (průměrně 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), s ornamentikou tvořenou amyloidními bradavkami a hřebínky vysokými 0,4–1,0 µm, které vytvářejí neúplnou až téměř úplnou síťku, a s více či méně neamyloidní hilární ploškou.",
+      "habitat": "Tvoří ektomykorhizu především s duby (Quercus) v teplých, světlých listnatých a smíšených lesích na kyselých až vápnitých půdách, kde roste roztroušeně nebo v početných skupinách v suchém listí; příležitostně je uváděna i pod jinými listnáči a vzácně pod borovicemi. Plodí od července do listopadu v mírném pásmu, ve středomořských oblastech až do února.",
+      "uses": "Jedovatá a nejedlá houba. Její silně hořká a palčivá chuť ji činí nepoživatelnou a požití vyvolává akutní trávicí potíže, které přetrvávají i po důkladné tepelné úpravě.",
+      "confusion": "Ryzec pravý (Lactarius deliciosus) a příbuzné druhy s oranžovým mlékem rostou pod jehličnany a roní mrkvově oranžové mléko místo bílého mléka, které se mění na sírově žluté. Ryzec dubový (Lactarius quietus) plodí rovněž pod duby, má však matnější červenohnědý klobouk a neměnící se krémově bílé mléko. Ryzec klamný (Lactarius decipiens) se vyskytuje pod duby a habry a má žloutnoucí mléko, je však menší, s nezonovaným masově hnědým kloboukem a pomalejší barevnou změnou. Ryzec kravský (Lactarius torminosus) roste pod břízami, má hustě chlupatý okraj klobouku a roní neměnící se bílé mléko. Lactarius tabidus obývá vlhké kyselé lesy pod břízami a olšemi a má světlejší, pomaleji žloutnoucí mléko, zatímco ryzec modřínový (Lactarius porninsis) roste pod modříny a má neměnící se bílé mléko. V Severní Americe sdílí dubová stanoviště a žloutnoucí mléko Lactarius maculatipes, má však téměř bílý klobouk a nažloutlé jamky na třeni, a Lactarius vinaceorufescens se váže na jehličnany, má červenější klobouk a na lupenech tvoří načervenalé skvrny.",
+      "notes": "Na jasném slunci drobné sírově žluté kapky mléka na lupenech poškozených lesními živočichy nebo hmyzem často prozradí plodnice v suchém dubovém listí, i když světle lososové klobouky splývají s opadem. Ačkoli druh nebyl globálně formálně vyhodnocen, v částech svého severoevropského areálu, například v Estonsku, je veden jako ohrožený."
+    },
+    "da": {
+      "description": "En lille til mellemstor ektomykorrhizadannende bladhat, som vokser spredt eller i store grupper på jorden under eg i varme løv- og blandingsskove. Den er udbredt og almindelig i Europa fra Skandinavien til Middelhavsområdet og forekommer også i Nordafrika samt i egeskove i det østlige Nordamerika.",
+      "cap": "3–10 cm bred, som ung bredt hvælvet til næsten halvkugleformet med indrullet, undertiden svagt fibret rand, snart affladet og svagt nedtrykt til let tragtformet med en skarp, glat, ofte bølget eller lappet rand. Glat eller fint ru, mat i tørt vejr og let fedtet eller blank i fugtigt vejr, blegt lakserosa, rosa eller gullig okker til blegt kanelbrun med mørkere koncentriske zoner og vandede pletter.",
+      "hymenium": "Tætsiddende, tynde, tilvoksede til svagt nedløbende lameller, cremehvide til blegt gullige eller rosaokker, som ved tryk eller snit farves klart gule uden at danne rødlige pletter. Basidierne er kølleformede, 4-sporede og 30–50 × 8,5–11 µm, ledsaget af talrige tenformede til sylformede cheilomakrocystider (45–65 × 5–9 µm) og tenformede til let kølleformede pleuromakrocystider (45–90 × 7–12 µm).",
+      "stipe": "3–8 cm høj og 0,9–2 cm tyk, cylindrisk eller let opsvulmet mod basis, tør, glat og uden gruber, først hvidlig og dugget, senere cremefarvet til blegt okker med et svagt lakserosa skær på den nederste halvdel og undertiden brunlige pletter ved basis. Fast som ung, men bliver snart hul, uden ring.",
+      "flesh": "Fast og hvidt, farves hurtigt klart svovlgult ved gennemskæring på grund af den rigelige mælkesaft. Mælkesaften er først hvid, men bliver inden for 5–15 sekunder kraftigt svovlgul ved luftens påvirkning og reagerer orange med kaliumhydroxid (KOH), mens hatoverfladen bliver gullig til blegt olivenfarvet med KOH. Lugt utydelig eller svagt frugtig; smag først mild, men hurtigt bitter og skarpt brændende.",
+      "sporePrint": "Cremehvidt med et svagt lakserosa skær (omkring 2a på Romagnesi-skalaen). Sporerne er næsten kuglerunde til bredt ellipsoidiske, 6–9 × 5–7 µm (i gennemsnit 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), ornamenterede med amyloide vorter og lister på 0,4–1,0 µm i højden, som danner et ufuldstændigt til næsten fuldstændigt netværk, med en mere eller mindre inamyloid hilarplet.",
+      "habitat": "Ektomykorrhizadannende hovedsageligt med eg (Quercus) i varme, lyse løv- og blandingsskove på sur til kalkrig bund, voksende spredt eller i talrige grupper i tørt løvfald; lejlighedsvis fundet under andre løvtræer og sjældent under fyr. Frugtlegemerne fremkommer fra juli til november i tempererede egne og helt frem til februar i Middelhavsområdet.",
+      "uses": "Giftig og uspiselig. Den kraftigt bitre og skarpe smag gør den uspiselig, og indtagelse medfører akutte mave-tarm-symptomer, som varer ved selv efter grundig tilberedning.",
+      "confusion": "Lactarius deliciosus og nærtstående arter vokser under nåletræer og udskiller gulerodsorange mælkesaft frem for hvid mælkesaft, der bliver svovlgul. Lactarius quietus vokser ligeledes under eg, men har en mere mat rødbrun hat og uforanderligt cremehvid mælkesaft. Lactarius decipiens forekommer med eg og avnbøg og har gulnende mælkesaft, men er mindre med en uzoneret kødfarvet brun hat og langsommere farveskift. Lactarius torminosus vokser med birk, har en tæt lodden hatrand og uforanderligt hvid mælkesaft. Lactarius tabidus lever i fugtige, sure skove under birk og el med blegere, langsommere gulnende mælkesaft, mens Lactarius porninsis vokser under lærk og har uforanderligt hvid mælkesaft. I Nordamerika deler Lactarius maculatipes egevoksestedet og den gulnende mælkesaft, men har en næsten hvid hat og gullige gruber på stokken, mens Lactarius vinaceorufescens er knyttet til nåletræer, har en rødere hat og får rødlige pletter på lamellerne.",
+      "notes": "I skarpt sollys gør bittesmå svovlgule dråber af mælkesaft på lameller, der er gnavet i af skovdyr eller insekter, ofte frugtlegemerne lette at få øje på mod tørre egeblade, selv når de blegt laksefarvede hatte falder i ét med løvdækket. Selv om arten ikke er formelt vurderet globalt, er den opført som truet i dele af sit nordeuropæiske udbredelsesområde, såsom Estland."
+    },
+    "de": {
+      "description": "Ein kleiner bis mittelgroßer, ektomykorrhizabildender Lamellenpilz, der zerstreut oder in großen Gruppen auf dem Boden unter Eichen in warmen Laub- und Mischwäldern fruktifiziert. Er ist in ganz Europa von Skandinavien bis zum Mittelmeerraum weit verbreitet und häufig und kommt auch in Nordafrika sowie in Eichenwäldern des östlichen Nordamerikas vor.",
+      "cap": "3–10 cm breit, jung breit gewölbt bis fast halbkugelig mit eingerolltem, zuweilen schwach faserigem Rand, bald verflachend und flach vertieft bis leicht trichterförmig mit scharfem, kahlem, oft welligem oder gelapptem Rand. Die Oberfläche ist glatt oder fein angeraut, trocken matt und bei feuchter Witterung leicht fettig oder glänzend, blass lachsrosa, rosa oder gelblichocker bis blass zimtfarben mit dunkleren konzentrischen Zonen und wässrigen Flecken.",
+      "hymenium": "Die Lamellen stehen gedrängt, sind dünn, angewachsen bis leicht herablaufend, cremeweiß bis blass gelblich oder rosaocker und verfärben sich bei Verletzung oder Druck leuchtend gelb, ohne rötliche Flecken zu bilden. Die Basidien sind keulig, viersporig und 30–50 × 8,5–11 µm groß, begleitet von zahlreichen spindeligen bis pfriemlichen Cheilomakrozystiden (45–65 × 5–9 µm) sowie spindeligen bis leicht keuligen Pleuromakrozystiden (45–90 × 7–12 µm).",
+      "stipe": "3–8 cm hoch und 0,9–2 cm dick, zylindrisch oder zur Basis hin leicht verdickt, trocken, glatt und ohne Grübchen, anfangs weißlich und bereift, später cremefarben bis blass ockerlich mit schwachem lachsrosa Anflug in der unteren Hälfte und mitunter bräunlicher Verfärbung an der Basis. Jung fest, bald hohl, ohne Ring.",
+      "flesh": "Fest und weiß, verfärbt sich im Anschnitt durch die reichliche Milch rasch leuchtend schwefelgelb. Die Milch ist zunächst weiß, färbt sich jedoch an der Luft innerhalb von 5–15 Sekunden lebhaft schwefelgelb und reagiert mit Kalilauge (KOH) orange, während die Hutoberfläche mit KOH gelblich bis blass oliv reagiert. Der Geruch ist unauffällig oder schwach fruchtig; der Geschmack anfangs mild, dann rasch bitter und scharf brennend.",
+      "sporePrint": "Cremeweiß mit schwachem lachsrosa Ton (etwa 2a auf der Romagnesi-Skala). Die Sporen sind fast kugelig bis breit ellipsoid, 6–9 × 5–7 µm (im Mittel 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), mit 0,4–1,0 µm hohen amyloiden Warzen und Graten ornamentiert, die ein unvollständiges bis nahezu vollständiges Netz bilden, sowie einem mehr oder weniger inamyloiden Hilarfleck.",
+      "habitat": "Ektomykorrhizabildend vor allem mit Eichen (Quercus) in warmen, lichten Laub- und Mischwäldern auf sauren bis kalkhaltigen Böden, wo er zerstreut oder in zahlreichen Gruppen in trockener Laubstreu fruktifiziert; gelegentlich auch unter anderen Laubbäumen und selten unter Kiefern gemeldet. Fruchtkörper erscheinen in gemäßigten Regionen von Juli bis November, im Mittelmeerraum bis in den Februar hinein.",
+      "uses": "Giftig und ungenießbar. Sein intensiv bitterer, scharfer Geschmack macht ihn ungenießbar, und der Verzehr führt zu akuten Magen-Darm-Beschwerden, die auch nach gründlichem Garen bestehen bleiben.",
+      "confusion": "Der Edel-Reizker (Lactarius deliciosus) und verwandte Reizker wachsen unter Nadelbäumen und sondern karottenorange Milch ab statt weißer Milch, die schwefelgelb anläuft. Der Eichen-Milchling (Lactarius quietus) fruktifiziert ebenfalls unter Eichen, hat jedoch einen trüberen rotbraunen Hut und unveränderliche cremeweiße Milch. Der Schwefel-Milchling (Lactarius decipiens) kommt bei Eiche und Hainbuche vor und besitzt gilbende Milch, ist aber kleiner, hat einen ungezonten fleischbraunen Hut und verfärbt sich langsamer. Der Birken-Reizker (Lactarius torminosus) wächst bei Birke, hat einen dicht zottigen Hutrand und unveränderliche weiße Milch. Der Flatter-Milchling (Lactarius tabidus) besiedelt feuchte, saure Wälder unter Birke und Erle mit blasserer, langsamer gilbender Milch, während der Lärchen-Milchling (Lactarius porninsis) unter Lärche wächst und unveränderliche weiße Milch hat. In Nordamerika teilt Lactarius maculatipes den Eichenstandort und die gilbende Milch, hat jedoch einen nahezu weißen Hut und gelbliche Grübchen am Stiel, und Lactarius vinaceorufescens ist an Nadelbäume gebunden, hat einen röteren Hut und bildet rötliche Flecken an den Lamellen.",
+      "notes": "Bei hellem Sonnenlicht lassen winzige schwefelgelbe Milchtröpfchen an Lamellen, die von Waldtieren oder Insekten angeknabbert wurden, die Fruchtkörper oft deutlich gegen trockenes Eichenlaub hervortreten, selbst wenn die blass lachsfarbenen Hüte mit der Streu verschmelzen. Obwohl die Art global nicht formell bewertet wurde, gilt sie in Teilen ihres nordeuropäischen Verbreitungsgebiets, etwa in Estland, als gefährdet."
+    },
+    "es": {
+      "description": "Seta de láminas ectomicorrícica, de tamaño pequeño a mediano, que fructifica dispersa o en grandes grupos sobre el suelo bajo robles y encinas en bosques cálidos de frondosas y mixtos. Ampliamente distribuida y común en toda Europa, desde Escandinavia hasta el Mediterráneo, también aparece en el norte de África y en los robledales del este de Norteamérica.",
+      "cap": "De 3–10 cm de diámetro, anchamente convexo a casi hemisférico con el margen enrollado y a veces débilmente fibriloso de joven, pronto extendido y de ligeramente deprimido a algo infundibuliforme, con el borde agudo, glabro y a menudo ondulado o lobulado. Superficie lisa o finamente rugosa, mate en tiempo seco y ligeramente untuosa o brillante en tiempo húmedo, de color rosa salmón pálido, rosado o amarillo ocráceo a canela pálido, con zonas concéntricas más oscuras y manchas acuosas.",
+      "hymenium": "Láminas apretadas, finas, adnatas a ligeramente decurrentes, de color blanco crema a amarillento pálido o crema rosado, que se manchan de amarillo vivo al rozarlas o cortarlas sin formar manchas rojizas. Los basidios son claviformes, tetraspóricos, de 30–50 × 8,5–11 µm, acompañados de numerosos queilomacrocistidios fusiformes a subulados (45–65 × 5–9 µm) y pleuromacrocistidios fusiformes a ligeramente claviformes (45–90 × 7–12 µm).",
+      "stipe": "Pie de 3–8 cm de altura y 0,9–2 cm de grosor, cilíndrico o ligeramente engrosado hacia la base, seco, liso y sin escrobículos, inicialmente blanquecino y pruinoso, luego crema a ocre pálido con un ligero matiz rosa salmón en la mitad inferior y a veces manchas parduzcas en la base. Firme de joven, pronto hueco, sin anillo.",
+      "flesh": "Firme y blanca, vira rápidamente a amarillo azufre vivo al corte debido al abundante látex. El látex es blanco al principio, pero se vuelve amarillo azufre vivo en 5–15 segundos en contacto con el aire y reacciona de color naranja con hidróxido potásico (KOH), mientras que la superficie del sombrero vira a amarillento o verde oliva pálido con KOH. Olor indistinto o débilmente afrutado; sabor inicialmente suave, luego rápidamente amargo y muy acre.",
+      "sporePrint": "Blanco crema con un ligero matiz rosa salmón (alrededor de 2a en la escala de Romagnesi). Esporas subglobosas a anchamente elipsoides, de 6–9 × 5–7 µm (media de 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), ornamentadas con verrugas y crestas amiloides de 0,4–1,0 µm de altura que forman un retículo incompleto a casi completo, con una placa hilar más o menos inamiloide.",
+      "habitat": "Ectomicorrícica principalmente con especies de Quercus (robles y encinas) en bosques cálidos y claros de frondosas y mixtos, sobre suelos ácidos a calcáreos, fructificando dispersa o en grupos abundantes entre la hojarasca seca; citada ocasionalmente bajo otras frondosas y raramente bajo pinos. Fructifica de julio a noviembre en regiones templadas, prolongándose hasta febrero en áreas mediterráneas.",
+      "uses": "Tóxica y no comestible. Su sabor intensamente amargo y acre la hace incomestible, y su consumo provoca síntomas gastrointestinales agudos que persisten incluso tras una cocción prolongada.",
+      "confusion": "El níscalo (Lactarius deliciosus) y especies afines de látex anaranjado crecen bajo coníferas y exudan látex naranja zanahoria en lugar de látex blanco que vira a amarillo azufre. Lactarius quietus también fructifica bajo robles y encinas, pero presenta un sombrero pardo rojizo más apagado y látex blanco crema inmutable. Lactarius decipiens aparece con robles y carpes y tiene látex amarilleante, pero es más pequeño, con sombrero pardo carne sin zonar y cambio de color más lento. Lactarius torminosus crece con abedules, tiene el margen del sombrero densamente lanoso y produce látex blanco inmutable. Lactarius tabidus habita bosques ácidos húmedos bajo abedules y alisos con látex más pálido y de amarilleo más lento, mientras que Lactarius porninsis crece bajo alerces y tiene látex blanco inmutable. En Norteamérica, Lactarius maculatipes comparte el hábitat de robledal y el látex amarilleante, pero posee un sombrero casi blanco y escrobículos amarillentos en el pie, y Lactarius vinaceorufescens se asocia a coníferas, tiene un sombrero más rojo y desarrolla manchas rojizas en las láminas.",
+      "notes": "A plena luz del sol, las diminutas gotitas de látex amarillo azufre sobre las láminas mordisqueadas por animales del bosque o insectos hacen que los carpóforos destaquen sobre las hojas secas de roble incluso cuando los sombreros rosa salmón pálido se confunden con la hojarasca. Aunque no ha sido evaluada formalmente a escala global, figura como amenazada en partes de su área de distribución del norte de Europa, como Estonia."
+    },
+    "et": {
+      "description": "Väike kuni keskmise suurusega ektomükoriisat moodustav lehikseen, mis kasvab hajusalt või suurte rühmadena maapinnal tammede all soojades leht- ja segametsades. Liik on laialt levinud ja sage kogu Euroopas Skandinaaviast Vahemere maadeni ning esineb ka Põhja-Aafrikas ja Põhja-Ameerika idaosa tammikutes.",
+      "cap": "3–10 cm lai, noorelt laialt kumer kuni peaaegu poolkerajas, sissepoole keerdunud ja vahel nõrgalt kiulise servaga, peagi lamenev ning madalalt nõgus kuni veidi lehterjas terava, palja, sageli lainelise või hõlmise servaga. Sile või peenelt kare, kuivalt matt ja niiske ilmaga kergelt rasvane või läikiv, kahvatult lõheroosa, roosakas või kollakasooker kuni kahvatult kaneelipruun tumedamate kontsentriliste vöötide ja vesiste laikudega.",
+      "hymenium": "Tihedad, õhukesed, külgekasvanud kuni veidi laskuvad eoslehed, kreemikasvalged kuni kahvatukollakad või roosakasookrid, mis muutuvad muljumisel või lõikamisel erekollaseks ilma punakate laikude tekketa. Basiidiumid on nuikujulised, 4-eoselised ja 30–50 × 8,5–11 µm, koos rohkete käävjate kuni naaskeljate heilomakrotsüstiidide (45–65 × 5–9 µm) ning käävjate kuni kergelt nuikujuliste pleuromakrotsüstiididega (45–90 × 7–12 µm).",
+      "stipe": "3–8 cm pikk ja 0,9–2 cm jäme, silinderjas või aluse suunas veidi paksenev, kuiv, sile ja lohkudeta, esialgu valkjas ja härmatisega, hiljem kreemikas kuni kahvatuooker nõrga lõheroosa varjundiga alumisel poolel ning vahel pruunikate laikudega alusel. Noorelt tihke, muutub peagi õõnsaks, rõngata.",
+      "flesh": "Tihke ja valge, muutudes lõikamisel rikkaliku piimmahla tõttu kiiresti ereväävelkollaseks. Piimmahl on algul valge, kuid muutub õhu käes 5–15 sekundiga kirkalt väävelkollaseks ja reageerib kaaliumhüdroksiidiga (KOH) oranžiks, samas kui kübara pind muutub KOH-ga kollakaks kuni kahvatult oliivroheliseks. Lõhn ebamäärane või nõrgalt puuviljane; maitse algul mahe, seejärel kiiresti mõru ja teravalt kibe.",
+      "sporePrint": "Kreemikasvalge nõrga lõheroosa varjundiga (umbes 2a Romagnesi skaalal). Eosed on peaaegu kerajad kuni laialt ellipsoidsed, 6–9 × 5–7 µm (keskmiselt 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), kaetud 0,4–1,0 µm kõrguste amüloidsete näsade ja harjadega, mis moodustavad mittetäieliku kuni peaaegu täieliku võrgustiku, enam-vähem mitte-amüloidse hilaarse alaga.",
+      "habitat": "Moodustab ektomükoriisat peamiselt tammedega (Quercus) soojades valgusküllastes leht- ja segametsades happelistel kuni lubjarikastel muldadel, kasvades hajusalt või arvukate rühmadena kuiva lehekõdu seas; harva täheldatud ka teiste lehtpuude ja üksikutel juhtudel mändide all. Viljakehad ilmuvad parasvöötmes juulist novembrini, Vahemere piirkonnas kuni veebruarini.",
+      "uses": "Mürgine ja mittesöödav. Tugevalt mõru ja kibe maitse muudab seene söödamatuks ning tarbimine põhjustab ägedaid seedetrakti vaevusi, mis püsivad ka pärast põhjalikku kuumtöötlemist.",
+      "confusion": "Lactarius deliciosus ja selle lähiliigid kasvavad okaspuude all ning eritavad porgandioranži piimmahla, mitte väävelkollaseks muutuvat valget piimmahla. Lactarius quietus kasvab samuti tammede all, kuid sellel on tuhmim punakaspruun kübar ja muutumatu kreemikasvalge piimmahl. Lactarius decipiens esineb tamme ja valgepöögiga ning sellel on kollaseks muutuv piimmahl, kuid see on väiksem, vöötideta lihapruuni kübara ja aeglasema värvimuutusega. Lactarius torminosus kasvab kase all, sellel on tihedalt karvane kübaraserv ja muutumatu valge piimmahl. Lactarius tabidus kasvab niisketes happelistes metsades kase ja lepa all kahvatuma, aeglasemalt kollaseks muutuva piimmahlaga, samas kui Lactarius porninsis kasvab lehise all ja sellel on muutumatu valge piimmahl. Põhja-Ameerikas jagab Lactarius maculatipes tammikute kasvukohta ja kollaseks muutuvat piimmahla, kuid sellel on peaaegu valge kübar ja kollakad lohud jalal, ning Lactarius vinaceorufescens on seotud okaspuudega, punasema kübaraga ja tekitab eoslehtedele punakaid laike.",
+      "notes": "Erksas päikesevalguses muudavad metsloomade või putukate näksitud eoslehtedele ilmuvad pisikesed väävelkollased piimmahlatilgad viljakehad kuivade tammelehtede taustal sageli hästi märgatavaks isegi siis, kui kahvatud lõheroosad kübarad kõduga ühte sulavad. Kuigi liiki ei ole ülemaailmselt ametlikult hinnatud, on see osa Põhja-Euroopa levila riikides, näiteks Eestis, arvatud ohustatud liikide hulka."
+    },
+    "fa": {
+      "description": "قارچی تیغه‌دار و اکتومیکوریز با اندازهٔ کوچک تا متوسط که به صورت پراکنده یا در دسته‌های بزرگ روی زمین و زیر درختان بلوط در جنگل‌های پهن‌برگ و مختلط گرم می‌روید. این گونه در سراسر اروپا از اسکاندیناوی تا مدیترانه گسترده و فراوان است و در شمال آفریقا و جنگل‌های بلوط شرق آمریکای شمالی نیز یافت می‌شود.",
+      "cap": "کلاهک به قطر ۳–۱۰ سانتی‌متر است و در جوانی پهن و محدب تا تقریباً نیم‌کروی با لبه‌ای به داخل خمیده و گاهی اندکی رشته‌ای است، اما به زودی پهن می‌شود و به شکل کم‌عمق فرورفته تا کمی قیفی با لبه‌ای تیز، بی‌مو و اغلب موج‌دار یا لبه‌دار درمی‌آید. سطح آن صاف یا اندکی زبر، در هوای خشک مات و در هوای مرطوب کمی چرب یا براق است و به رنگ صورتی سالمونی کم‌رنگ، گلی یا زرد اخرایی تا دارچینی کمرنگ با نوارهای متحدالمرکز تیره‌تر و لکه‌های آبکی دیده می‌شود.",
+      "hymenium": "تیغه‌ها متراکم، نازک و چسبیده به ساقه تا اندکی فرورونده روی آن هستند، به رنگ سفید کرمی تا زرد کم‌رنگ یا نخودی صورتی که در محل آسیب یا برش بدون ایجاد لکه‌های قرمز، به رنگ زرد روشن درمی‌آیند. بازیدی‌ها گرزمانند، ۴هاگه و به ابعاد ۳۰–۵۰ × ۸٫۵–۱۱ میکرومتر هستند و همراه با کیلماکروسیستیدی‌های فراوان دوکی تا درفشی (۴۵–۶۵ × ۵–۹ میکرومتر) و پلوروماکروسیستیدی‌های دوکی تا اندکی گرزمانند (۴۵–۹۰ × ۷–۱۲ میکرومتر) دیده می‌شوند.",
+      "stipe": "ساقه ۳–۸ سانتی‌متر بلندا و ۰٫۹–۲ سانتی‌متر ضخامت دارد، استوانه‌ای یا در نزدیکی پایه اندکی متورم، خشک، صاف و بدون فرورفتگی‌های حفره‌ای است؛ در ابتدا مایل به سفید و گردآلود و سپس کرمی تا نخودی کمرنگ با ته‌رنگ صورتی سالمونی محو در نیمهٔ پایینی است و گاهی در پایه لکه‌های قهوه‌ای می‌گیرد. در جوانی سفت است اما به زودی توخالی می‌شود و حلقه ندارد.",
+      "flesh": "گوشت سفت و سفید است و به دلیل شیرابهٔ فراوان، هنگام برش به سرعت به رنگ زرد گوگردی روشن درمی‌آید. شیرابه در ابتدا سفید است اما در تماس با هوا طی ۵–۱۵ ثانیه به زرد گوگردی تند تبدیل می‌شود و با هیدروکسید پتاسیم (KOH) واکنش نارنجی می‌دهد، در حالی که سطح کلاهک با KOH به زرد تا زیتونی کم‌رنگ تغییر رنگ می‌دهد. بو نامشخص یا اندکی میوه‌ای است؛ مزه در ابتدا ملایم و سپس به سرعت تلخ و بسیار تند و گس می‌شود.",
+      "sporePrint": "نقش هاگ سفید کرمی با ته‌رنگ صورتی سالمونی محو است (حدود ۲a در مقیاس رومانیزی). هاگ‌ها تقریباً کروی تا بیضوی پهن و به ابعاد ۶–۹ × ۵–۷ میکرومتر (به طور میانگین ۶٫۴–۸٫۰ × ۵٫۷–۶٫۳ میکرومتر، Q = ۱٫۱–۱٫۳) هستند و با زگیل‌ها و تیغه‌های آمیلوئیدی به ارتفاع ۰٫۴–۱٫۰ میکرومتر پوشیده شده‌اند که شبکه‌ای ناقص تا تقریباً کامل می‌سازند و دارای ناحیهٔ نافی کم‌وبیش غیرآمیلوئیدی هستند.",
+      "habitat": "عمدتاً با درختان بلوط (Quercus) همزیستی اکتومیکوریز دارد و در جنگل‌های گرم و روشن پهن‌برگ و مختلط روی خاک‌های اسیدی تا آهکی به صورت پراکنده یا در گروه‌های پرشمار میان برگ‌ریزان خشک می‌روید؛ گاهی زیر دیگر درختان پهن‌برگ و به ندرت زیر کاج‌ها نیز گزارش شده است. در مناطق معتدل از ژوئیه تا نوامبر و در مناطق مدیترانه‌ای تا فوریه میوه‌دهی می‌کند.",
+      "uses": "سمی و غیرخوراکی است. مزهٔ بسیار تلخ و تند آن باعث ناخوشایندی می‌شود و مصرف آن علائم حاد گوارشی ایجاد می‌کند که حتی پس از پخت کامل نیز باقی می‌مانند.",
+      "confusion": "گونهٔ Lactarius deliciosus و گونه‌های نزدیک آن زیر سوزنی‌برگان می‌رویند و به جای شیرابهٔ سفید که به زرد گوگردی تبدیل می‌شود، شیرابهٔ نارنجی هویجی ترشح می‌کنند. Lactarius quietus نیز زیر بلوط می‌روید، اما کلاهکی قهوه‌ای مایل به قرمز و کدرتر و شیرابهٔ سفید کرمی بدون تغییر رنگ دارد. Lactarius decipiens با بلوط و ممرز همزیستی دارد و شیرابه‌اش زرد می‌شود، اما کوچک‌تر است و کلاهک قهوه‌ای گوشتی بدون نوار و تغییر رنگ کندتری دارد. Lactarius torminosus با درخت توس همراه است، لبهٔ کلاهک آن بسیار پرمو است و شیرابهٔ سفید بدون تغییر رنگ تولید می‌کند. Lactarius tabidus در جنگل‌های اسیدی و مرطوب زیر توس و توسکا می‌روید و شیرابه‌ای کم‌رنگ‌تر با زردشدن کندتر دارد، در حالی که Lactarius porninsis زیر سیاه‌کاج می‌روید و شیرابهٔ سفید بدون تغییر رنگ دارد. در آمریکای شمالی، Lactarius maculatipes زیستگاه بلوط و شیرابهٔ زردشوندهٔ مشابهی دارد اما کلاهک آن تقریباً سفید است و روی ساقه فرورفتگی‌های زردرنگ دارد، و Lactarius vinaceorufescens با سوزنی‌برگان همراه است، کلاهکی قرمزتر دارد و روی تیغه‌های آن لکه‌های قرمز ایجاد می‌شود.",
+      "notes": "در نور مستقیم خورشید، قطره‌های ریز زرد گوگردی شیرابه روی تیغه‌هایی که جانوران جنگلی یا حشرات خراش داده‌اند، اغلب باعث می‌شوند اندام‌های بارده میان برگ‌های خشک بلوط به چشم بیایند، حتی زمانی که کلاهک‌های صورتی سالمونی کمرنگ با برگ‌ریزان هم‌رنگ می‌شوند. هرچند این گونه به صورت رسمی در سطح جهانی ارزیابی نشده است، در بخش‌هایی از گسترهٔ شمال اروپا از جمله استونی در فهرست گونه‌های در معرض تهدید قرار دارد."
+    },
+    "fi": {
+      "description": "Pieni tai keskikokoinen ektomykorritsainen helttasieni, joka kasvaa yksittäin tai suurina ryhminä maassa tammien alla lämpimissä lehti- ja sekametsissä. Laji on laajalle levinnyt ja yleinen Euroopassa Skandinaviasta Välimeren alueelle, ja sitä esiintyy myös Pohjois-Afrikassa sekä itäisen Pohjois-Amerikan tammimetsissä.",
+      "cap": "3–10 cm leveä, nuorena leveän kupera tai lähes puolipallomainen ja sisäänkiertyneeltä reunaltaan toisinaan heikosti säikeinen, pian laakeneva ja keskeltä matalasti kuoppaantunut tai hieman suppilomainen, reunaltaan terävä, kalju ja usein aaltoileva tai liuskainen. Pinta on sileä tai hienon karhea, kuivana himmeä ja kostealla säällä hieman rasvainen tai kiiltävä, väriltään vaalean lohenpunainen, ruusunpunertava tai kellanokra aina vaalean kanelinruskeaan, ja siinä on tummempia samankeskisiä vöitä sekä vetisiä laikkuja.",
+      "hymenium": "Tiheät, ohuet, tasatyviset tai hieman johteiset heltat, kermanvalkoiset tai vaaleankellertävät taikka punertavan okrat, ja ne värjäytyvät vioittuessaan tai leikattaessa kirkkaankeltaisiksi ilman punertavia laikkuja. Basidit ovat nuijamaisia, 4-itiöisiä ja 30–50 × 8,5–11 µm, ja niiden joukossa on runsaasti sukkulamaisia tai äimämäisiä keilomakrokystidejä (45–65 × 5–9 µm) sekä sukkulamaisia tai hieman nuijamaisia pleuromakrokystidejä (45–90 × 7–12 µm).",
+      "stipe": "3–8 cm korkea ja 0,9–2 cm paksu, tasapaksu tai tyveä kohti hieman paksuuntuva, kuiva, sileä ja täplätön ilman kuoppia, aluksi valkeahko ja härmäinen, myöhemmin kermanvärinen tai vaalean okranvärinen, alaosastaan heikosti lohenpunaisen sävyinen ja tyveltään toisinaan ruskehtavalaikkuinen. Nuorena kiinteä, pian ontoksi muuttuva, renkaaton.",
+      "flesh": "Kiinteää ja valkoista, mutta värjäytyy leikkauspinnasta nopeasti kirkkaan rikinkeltaiseksi runsaan maitiaisnesteen vuoksi. Maitiaisneste on aluksi valkoista, mutta muuttuu ilmassa 5–15 sekunnissa kirkkaan rikinkeltaiseksi ja reagoi kaliumhydroksidin (KOH) kanssa oranssiksi, kun taas lakin pinta muuttuu KOH:lla kellertäväksi tai vaalean oliivinväriseksi. Tuoksu on heikko tai miedon hedelmäinen; maku on aluksi mieto, mutta nopeasti karvas ja polttavan kirpeä.",
+      "sporePrint": "Kermanvalkoinen ja heikosti lohenpunaiseen vivahtava (noin 2a Romagnesin asteikolla). Itiöt ovat lähes pallomaisia tai leveän ellipsoidimaisia, 6–9 × 5–7 µm (keskimäärin 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), pinnaltaan 0,4–1,0 µm korkeiden amyloidien nystyjen ja harjanteiden kirjomia, jotka muodostavat epätäydellisen tai lähes täydellisen verkkokuvion; hilaarialue on jokseenkin inamyloidi.",
+      "habitat": "Ektomykorritsainen pääasiassa tammien (Quercus) kanssa lämpimissä, valoisissa lehti- ja sekametsissä happamilla ja kalkkipitoisilla mailla, kasvaen yksittäin tai runsaina ryhminä kuivan lehtikarikkeen seassa; satunnaisesti tavattu muiden lehtipuiden ja harvoin mäntyjen alta. Itiöemiä kasvaa lauhkeilla alueilla heinäkuusta marraskuuhun ja Välimeren alueella aina helmikuuhun asti.",
+      "uses": "Myrkyllinen ja syötäväksi kelpaamaton. Voimakkaan karvas ja kirpeä maku tekee siitä syömäkelvottoman, ja nauttiminen aiheuttaa äkillisiä ruoansulatuskanavan oireita, jotka eivät häviä edes huolellisessa kypsennyksessä.",
+      "confusion": "Lactarius deliciosus ja sen lähilajit kasvavat havupuiden alla ja erittävät porkkananoranssia maitiaisnestettä valkoisen, rikinkeltaiseksi muuttuvan nesteen sijaan. Lactarius quietus kasvaa myös tammien alla, mutta sen lakki on himmeämmän punaruskea ja kermanvalkoinen maitiaisneste pysyy muuttumattomana. Lactarius decipiens esiintyy tammen ja valkopyökin seurassa ja sen maitiaisneste kellastuu, mutta se on pienempi, sen lihanruskea lakki on vyöhykkeetön ja värinmuutos on hitaampi. Lactarius torminosus kasvaa koivun alla, sen lakin reuna on tiheän karvainen ja valkoinen maitiaisneste ei muutu. Lactarius tabidus kasvaa kosteissa happamissa metsissä koivun ja lepän alla, ja sen maitiaisneste on vaaleampaa ja kellastuu hitaammin, kun taas Lactarius porninsis kasvaa lehtikuusen alla ja sen valkoinen maitiaisneste pysyy muuttumattomana. Pohjois-Amerikassa Lactarius maculatipes jakaa tammikasvupaikan ja kellastuvan maitiaisnesteen, mutta sillä on lähes valkoinen lakki ja kellertäviä kuoppia jalassa, ja Lactarius vinaceorufescens kasvaa havupuiden seurassa, on lakiltaan punaisempi ja saa punertavia laikkuja helttoihin.",
+      "notes": "Kirkkaassa auringonvalossa metsäneläinten tai hyönteisten vioittamille heltoille nousevat pienet rikinkeltaiset maitiaisnestepisarat saavat itiöemät usein erottumaan kuivien tammenlehtien joukosta, vaikka vaalean lohenpunaiset lakit sulautuisivat karikkeeseen. Vaikka lajia ei ole arvioitu maailmanlaajuisesti, se on luokiteltu uhanalaiseksi osassa pohjoiseurooppalaista levinneisyysaluettaan, kuten Virossa."
+    },
+    "fr": {
+      "description": "Champignon lamellé ectomycorhizien de taille petite à moyenne, fructifiant de façon dispersée ou en grandes troupes au sol sous les chênes dans les forêts feuillues et mixtes chaudes. Répandu et commun dans toute l'Europe, de la Scandinavie au bassin méditerranéen, il est également présent en Afrique du Nord ainsi que dans les chênaies de l'est de l'Amérique du Nord.",
+      "cap": "De 3–10 cm de diamètre, largement convexe à presque hémisphérique avec une marge enroulée, parfois finement fibrilleuse chez le jeune, s'étalant rapidement puis légèrement déprimé à subinfundibuliforme, à marge aiguë, glabre, souvent ondulée ou lobée. Surface lisse ou finement rugueuse, mate par temps sec et légèrement grasse ou brillante par temps humide, rose saumon pâle, rosée ou jaune ocracé à cannelle pâle, marquée de zones concentriques plus sombres et de taches aqueuses.",
+      "hymenium": "Lames serrées, minces, adnées à légèrement décurrentes, blanc crème à jaunâtre pâle ou chamois rosé, se tachant de jaune vif au froissement ou à la coupe sans développer de taches rougeâtres. Les basides sont clavées, tétrasporiques, de 30–50 × 8,5–11 µm, accompagnées de nombreuses cheilomacrocystides fusiformes à subulées (45–65 × 5–9 µm) et de pleuromacrocystides fusiformes à légèrement clavées (45–90 × 7–12 µm).",
+      "stipe": "Pied de 3–8 cm de hauteur sur 0,9–2 cm d'épaisseur, cylindrique ou légèrement renflé vers la base, sec, lisse et sans scrobicules, d'abord blanchâtre et pruineux, puis crème à chamois pâle avec un léger reflet rose saumon dans la moitié inférieure et parfois des taches brunâtres à la base. Ferme chez le jeune, il devient rapidement creux et ne porte pas d'anneau.",
+      "flesh": "Ferme et blanche, virant rapidement au jaune soufre vif à la coupe sous l'effet du lait abondant. Le lait est blanc au début, mais tourne au jaune soufre vif en 5–15 secondes à l'air et réagit en orangé à la potasse (KOH), tandis que la cuticule du chapeau devient jaunâtre à olivâtre pâle au KOH. Odeur indistincte ou faiblement fruitée ; saveur d'abord douce, puis rapidement amère et vivement âcre.",
+      "sporePrint": "Blanc crème avec une légère nuance rose saumon (environ 2a sur l'échelle de Romagnesi). Les spores sont subglobuleuses à largement ellipsoïdes, de 6–9 × 5–7 µm (en moyenne 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), ornées de verrues et de crêtes amyloïdes hautes de 0,4–1,0 µm formant un réseau incomplet à presque complet, avec une plage hilaire plus ou moins inamyloïde.",
+      "habitat": "Ectomycorhizien principalement avec les chênes (Quercus) dans les bois feuillus et mixtes chauds et clairs, sur sols acides à calcaires, fructifiant dispersé ou en groupes abondants dans la litière sèche de feuilles ; signalé occasionnellement sous d'autres feuillus et rarement sous les pins. Il fructifie de juillet à novembre dans les régions tempérées, et jusqu'en février en zone méditerranéenne.",
+      "uses": "Toxique et non comestible. Sa saveur intensément amère et âcre le rend immangeable, et sa consommation provoque des troubles gastro-intestinaux aigus qui persistent même après une cuisson prolongée.",
+      "confusion": "Le lactaire délicieux (Lactarius deliciosus) et les espèces voisines à lait orangé poussent sous les conifères et exsudent un lait orange carotte plutôt qu'un lait blanc virant au jaune soufre. Le lactaire tranquille (Lactarius quietus) fructifie également sous les chênes, mais présente un chapeau brun rougeâtre plus terne et un lait blanc crème immuable. Lactarius decipiens pousse sous les chênes et les charmes avec un lait jaunissant, mais il est plus petit, possède un chapeau brun carné non zoné et change de couleur plus lentement. Le lactaire à toison (Lactarius torminosus) vient sous les bouleaux, présente une marge fortement barbue et produit un lait blanc immuable. Lactarius tabidus fréquente les bois acides humides sous bouleaux et aulnes avec un lait plus pâle jaunissant lentement, tandis que le lactaire du mélèze (Lactarius porninsis) pousse sous les mélèzes et possède un lait blanc immuable. En Amérique du Nord, Lactarius maculatipes partage les chênaies et le lait jaunissant, mais a un chapeau presque blanc et des scrobicules jaunâtres sur le pied, et Lactarius vinaceorufescens est associé aux conifères, a un chapeau plus rouge et développe des taches rougeâtres sur les lames.",
+      "notes": "En plein soleil, de minuscules gouttelettes de lait jaune soufre sur les lames entamées par les animaux forestiers ou les insectes rendent souvent les fructifications bien visibles sur les feuilles sèches de chêne, même lorsque les chapeaux rose saumon pâle se fondent dans la litière. Bien que l'espèce n'ait pas fait l'objet d'une évaluation globale formelle, elle est classée comme menacée dans certaines parties de son aire nord-européenne, notamment en Estonie."
+    },
+    "he": {
+      "description": "פטריית דפים אקטומיקוריזית קטנה עד בינונית הגדלה בפיזור או בקבוצות גדולות על הקרקע תחת אלונים ביערות רחבי-עלים ומעורבים חמימים. היא נפוצה ושכיחה ברחבי אירופה מסקנדינביה ועד הים התיכון, ומופיעה גם בצפון אפריקה וביערות אלון במזרח צפון אמריקה.",
+      "cap": "קוטר הכובע 3–10 ס\"מ, קמור רחב עד כמעט חצי-כדורי עם שוליים מקופלים פנימה ולעיתים סיביים קלות בצעירותו, מתיישר במהרה והופך שקוע רדוד עד מעט משפכי עם שפה חדה, חלקה משערות ולעיתים גלית או אונתית. פני השטח חלקים או מחוספסים עדינות, עמומים ביובש ושמנוניים קלות או מבריקים במזג אוויר רטוב; הצבע ורוד-סלמון חיוור, ורדרד או אוכרה-צהבהב עד קינמון חיוור עם טבעות קונצנטריות כהות יותר וכתמים מימיים.",
+      "hymenium": "הדפים צפופים, דקים, מחוברים לרגל עד גולשים קלות עליה, בצבע לבן-קרמי עד צהבהב חיוור או בז'-ורדרד, ומכתימים בצהוב בוהק במקומות פגועים או חתוכים מבלי לפתח כתמים אדמדמים. הבסידיות בצורת אלה, בעלות 4 נבגים וגודלן 30–50 × 8.5–11 מיקרומטר, ומלוות בכיולומקרוציסטידיות רבות בצורת כישור עד מרצע (45–65 × 5–9 מיקרומטר) ובפלאורומקרוציסטידיות בצורת כישור עד מעט אלה (45–90 × 7–12 מיקרומטר).",
+      "stipe": "הרגל בגובה 3–8 ס\"מ ובעובי 0.9–2 ס\"מ, גלילית או מתרחבת קלות כלפי הבסיס, יבשה, חלקה וללא גומות, בתחילה לבנבנה ומאובקת ובהמשך בצבע קרם עד בז' חיוור עם סומק ורוד-סלמון עדין במחצית התחתונה ולעיתים הכתמה חומה בבסיס. מוצקה בצעירותה, הופכת במהרה חלולה, ללא טבעת.",
+      "flesh": "הבשר מוצק ולבן, והופך במהירות לצהוב-גופרית בוהק בחתך בשל שפע המוהל החלבי. המוהל לבן בתחילה אך הופך לצהוב-גופרית עז בתוך 5–15 שניות בחשיפה לאוויר, ומגיב בצבע כתום עם אשלגן הידרוקסידי (KOH), בעוד פני הכובע הופכים לצהבהבים עד זית חיוור במגע עם KOH. הריח לא מובחן או פירותי קלות; הטעם עדין בתחילה, ואז הופך במהירות למר וחריף מאוד.",
+      "sporePrint": "הדפס הנבגים לבן-קרמי עם גוון ורוד-סלמון עדין (כ-2a בסולם רומניאזי). הנבגים כדוריים למחצה עד אליפסואידיים רחבים, בגודל 6–9 × 5–7 מיקרומטר (בממוצע 6.4–8.0 × 5.7–6.3 מיקרומטר, Q = 1.1–1.3), מעוטרים ביבלות וברכסים עמילניים בגובה 0.4–1.0 מיקרומטר היוצרים רשת חלקית עד כמעט שלמה, עם אזור טבורי שאינו עמילני פחות או יותר.",
+      "habitat": "יוצרת אקטומיקוריזה בעיקר עם אלונים (Quercus) ביערות רחבי-עלים ומעורבים חמימים ומוארים על קרקעות חומציות עד גירניות, וגדלה בפיזור או בקבוצות שופעות בתוך נשורת עלים יבשה; דווחה לעיתים גם תחת עצים רחבי-עלים אחרים ולעיתים נדירות תחת אורנים. מניבה גופי פרי מיולי עד נובמבר באזורים ממוזגים, ועד פברואר באזורים ים-תיכוניים.",
+      "uses": "רעילה ולא למאכל. טעמה המר והחריף מאוד הופך אותה לבלתי אכילה, ואכילתה גורמת לתסמינים חריפים במערכת העיכול שאינם נעלמים גם לאחר בישול יסודי.",
+      "confusion": "המין Lactarius deliciosus ומינים קרובים גדלים תחת מחטניים ומפרישים מוהל כתום-גזר ולא מוהל לבן ההופך לצהוב-גופרית. גם Lactarius quietus גדל תחת אלונים, אך כובעו חום-אדמדם עמום יותר ומוהלו הלבן-קרמי אינו משנה את צבעו. Lactarius decipiens גדל עם אלון וקרפינוס ומוהלו מצהיב, אך הוא קטן יותר, כובעו חום-בשרי ללא טבעות ושינוי הצבע איטי יותר. Lactarius torminosus גדל עם שדר, שולי כובעו שעירים בצפיפות ומוהלו הלבן אינו משנה צבע. Lactarius tabidus גדל ביערות חומציים לחים תחת שדר ואלנוס עם מוהל חיוור יותר המצהיב לאט יותר, ואילו Lactarius porninsis גדל תחת ארזית ומוהלו הלבן אינו משתנה. בצפון אמריקה, Lactarius maculatipes חולק בית גידול של אלונים ומוהל מצהיב אך כובעו כמעט לבן וברגלו גומות צהבהבות, ואילו Lactarius vinaceorufescens קשור למחטניים, כובעו אדום יותר ועל דפיו מתפתחים כתמים אדמדמים.",
+      "notes": "באור שמש בהיר, טיפות זעירות בצבע צהוב-גופרית של מוהל על דפים שנפצעו על ידי חיות יער או חרקים מבליטות לעיתים קרובות את גופי הפרי על רקע עלי אלון יבשים, גם כאשר הכובעים הוורודים-סלמוניים החיוורים נטמעים בנשורת העלים. אף שלא הוערכה רשמית ברמה העולמית, היא רשומה כמין מאוים בחלקים מתפוצתה בצפון אירופה, כגון אסטוניה."
+    },
+    "hi": {
+      "description": "एक छोटा से मध्यम आकार का बाह्यकवकमूलीय गिल्स वाला मशरूम, जो गर्म चौड़ी पत्ती वाले और मिश्रित वनों में ओक के पेड़ों के नीचे जमीन पर बिखरे हुए या बड़े समूहों में उगता है। यह स्कैंडिनेविया से भूमध्यसागरीय क्षेत्र तक पूरे यूरोप में व्यापक और सामान्य है, और उत्तरी अफ्रीका तथा पूर्वी उत्तरी अमेरिका के ओक वनों में भी पाया जाता है।",
+      "cap": "टोपी का व्यास 3–10 cm होता है; युवा अवस्था में यह चौड़ी उत्तल से लगभग अर्धगोलाकार होती है और इसका किनारा अंदर की ओर मुड़ा हुआ तथा कभी-कभी हल्का रेशेदार होता है, जो जल्द ही चपटा होकर उथला धंसा हुआ से हल्का कीपाकार हो जाता है और किनारा तीखा, रोमहीन, अक्सर लहरदार या पालियुक्त होता है। सतह चिकनी या हल्की खुरदरी, सूखने पर धुंधली और गीले मौसम में थोड़ी चिकनी या चमकदार होती है; रंग हल्का सैल्मन-गुलाबी, गुलाबी या पीला-गेरुआ से हल्का दालचीनी जैसा होता है, जिस पर गहरे संकेन्द्री वलय और पानी जैसे धब्बे होते हैं।",
+      "hymenium": "गिल्स घने, पतले, डंठल से जुड़े हुए से हल्के नीचे की ओर फैले हुए होते हैं, जिनका रंग क्रीमी सफेद से हल्का पीला या गुलाबी-बफ होता है, और चोट लगने या कटने पर बिना लाल धब्बे बने चमकीले पीले पड़ जाते हैं। बेसिडिया गदाकार, 4-बीजाणु वाले और 30–50 × 8.5–11 µm आकार के होते हैं, जिनके साथ अनेक तर्कुरूपी से सूच्याकार काइलोमैक्रोसिस्टिडिया (45–65 × 5–9 µm) और तर्कुरूपी से हल्के गदाकार प्लूरोमैक्रोसिस्टिडिया (45–90 × 7–12 µm) पाए जाते हैं।",
+      "stipe": "डंठल 3–8 cm लंबा और 0.9–2 cm मोटा, बेलनाकार या आधार की ओर थोड़ा फूला हुआ, सूखा, चिकना और गड्ढों से रहित होता है; शुरू में सफेद और हल्के चूर्णिल आवरण वाला, बाद में क्रीम से हल्का बफ हो जाता है जिसके निचले हिस्से पर हल्की सैल्मन-गुलाबी आभा होती है और कभी-कभी आधार पर भूरे दाग पड़ जाते हैं। युवा अवस्था में ठोस रहता है, जल्द ही खोखला हो जाता है, और इसमें वलय नहीं होता।",
+      "flesh": "गूदा ठोस और सफेद होता है, जो प्रचुर दूधिया रस के कारण काटने पर तेजी से चमकीले गंधक-पीले रंग में बदल जाता है। दूधिया रस पहले सफेद होता है, लेकिन हवा के संपर्क में आने के 5–15 सेकंड के भीतर चटख गंधक-पीला हो जाता है और पोटैशियम हाइड्रॉक्साइड (KOH) के साथ नारंगी प्रतिक्रिया देता है, जबकि टोपी की सतह KOH के साथ पीली से हल्की जैतूनी हो जाती है। गंध अस्पष्ट या हल्की फल जैसी होती है; स्वाद पहले हल्का, फिर जल्दी ही कड़वा और तीखा चरपरा हो जाता है।",
+      "sporePrint": "बीजाणु छाप क्रीमी सफेद होती है जिसमें हल्की सैल्मन-गुलाबी झलक रहती है (रोमाग्नेसी पैमाने पर लगभग 2a)। बीजाणु उपगोलाकार से चौड़े दीर्घवृत्ताकार, 6–9 × 5–7 µm (औसतन 6.4–8.0 × 5.7–6.3 µm, Q = 1.1–1.3) होते हैं, जो 0.4–1.0 µm ऊंचे एमिलॉयड मस्सों और उभारों से सजे होते हैं और एक अपूर्ण से लगभग पूर्ण जालिका बनाते हैं, तथा इनमें लगभग अनएमिलॉयड हायलर प्लेज होता है।",
+      "habitat": "यह मुख्य रूप से गर्म, खुले चौड़ी पत्ती वाले और मिश्रित वनों में अम्लीय से चूनेदार मिट्टी पर ओक (Quercus) के साथ बाह्यकवकमूलीय संबंध बनाता है, और सूखे गिरे पत्तों के बीच बिखरे हुए या प्रचुर समूहों में उगता है; कभी-कभी अन्य चौड़ी पत्ती वाले पेड़ों और दुर्लभ रूप से चीड़ के नीचे भी दर्ज किया गया है। शीतोष्ण क्षेत्रों में जुलाई से नवंबर तक फलता है, और भूमध्यसागरीय क्षेत्रों में फरवरी तक दिखाई देता है।",
+      "uses": "विषाक्त और अखाद्य। इसका अत्यंत कड़वा और तीखा स्वाद इसे खाने योग्य नहीं रहने देता, और इसके सेवन से तीव्र जठरांत्र संबंधी लक्षण उत्पन्न होते हैं जो अच्छी तरह पकाने के बाद भी बने रहते हैं।",
+      "confusion": "Lactarius deliciosus और संबंधित नारंगी रस वाले मशरूम शंकुधारी पेड़ों के नीचे उगते हैं और सफेद से गंधक-पीले होने वाले रस के बजाय गाजर जैसा नारंगी रस निकालते हैं। Lactarius quietus भी ओक के नीचे उगता है, लेकिन इसकी टोपी अधिक फीकी लाल-भूरी होती है और इसका क्रीमी-सफेद रस रंग नहीं बदलता। Lactarius decipiens ओक और हॉर्नबीम के साथ उगता है और इसका रस पीला पड़ता है, पर यह छोटा होता है, इसकी मांसल-भूरी टोपी पर संकेन्द्री वलय नहीं होते और रंग परिवर्तन धीमा होता है। Lactarius torminosus बर्च के साथ उगता है, इसकी टोपी का किनारा घने रोएंदार होता है और इसका सफेद रस रंग नहीं बदलता। Lactarius tabidus बर्च और एल्डर के नीचे नम अम्लीय वनों में उगता है और इसका रस अधिक हल्का व धीमे पीला पड़ता है, जबकि Lactarius porninsis लार्च के नीचे उगता है और इसका सफेद रस अपरिवर्तित रहता है। उत्तरी अमेरिका में, Lactarius maculatipes ओक के आवास और पीले पड़ने वाले रस में समान है, लेकिन इसकी टोपी लगभग सफेद होती है और डंठल पर पीले गड्ढे होते हैं, जबकि Lactarius vinaceorufescens शंकुधारी पेड़ों से जुड़ा होता है, इसकी टोपी अधिक लाल होती है और गिल्स पर लाल धब्बे पड़ जाते हैं।",
+      "notes": "तेज धूप में, वन्य जीवों या कीड़ों द्वारा खरोंचे गए गिल्स पर दूधिया रस की नन्हीं गंधक-पीली बूंदें अक्सर फलनकाय को सूखे ओक के पत्तों के बीच अलग से उभार देती हैं, भले ही हल्की सैल्मन रंग की टोपियां पत्तों के ढेर में घुलमिल जाएं। यद्यपि इसका वैश्विक स्तर पर औपचारिक मूल्यांकन नहीं हुआ है, लेकिन एस्टोनिया जैसे उत्तरी यूरोपीय वितरण क्षेत्र के कुछ हिस्सों में इसे संकटग्रस्त के रूप में सूचीबद्ध किया गया है।"
+    },
+    "hr": {
+      "description": "Mala do srednje velika ektomikorizna lističarka koja plodonosi pojedinačno ili u velikim skupinama na tlu pod hrastovima u toplim bjelogoričnim i mješovitim šumama. Široko je rasprostranjena i česta diljem Europe od Skandinavije do Sredozemlja, a javlja se i u sjevernoj Africi te u hrastovim šumama istočne Sjeverne Amerike.",
+      "cap": "Klobuk je promjera 3–10 cm, u mladosti široko ispupčen do gotovo polukuglast s podvinutim, ponekad slabo vlaknastim rubom, ubrzo se izravnava i postaje plitko udubljen do blago ljevkast s oštrim, golim, često valovitim ili režnjastim rubom. Glatka ili fino hrapava površina je bez sjaja po suhom vremenu, a blago masna ili sjajna po vlažnom, blijedo lososovoružičaste, ružičaste ili žućkastookerne do blijedo cimetaste boje s tamnijim koncentričnim zonama i vodenastim mrljama.",
+      "hymenium": "Listići su gusti, tanki, prirasli do blago silazni, kremastobijeli do blijedožućkasti ili ružičastookerni, a na mjestima ozljede ili prereza boje se jarko žuto bez pojave crvenkastih mrlja. Bazidiji su batinasti, s 4 spore, veličine 30–50 × 8,5–11 µm, uz brojne vretenaste do šiljaste heilomakrocistide (45–65 × 5–9 µm) i vretenaste do blago batinaste pleuromakrocistide (45–90 × 7–12 µm).",
+      "stipe": "Stručak je visok 3–8 cm i debeo 0,9–2 cm, valjkast ili blago zadebljan prema osnovi, suh, gladak i bez jamica, isprva bjelkast i naprašen, kasnije kremast do blijedookerni s blagim lososovoružičastim daškom u donjoj polovici i ponekad smećkastim mrljama pri osnovi. U mladosti je čvrst, ubrzo postaje šupalj, bez prstena.",
+      "flesh": "Meso je čvrsto i bijelo, a na prerezu brzo poprima jarko sumpornožutu boju zbog obilnog mliječnog soka. Mliječni sok je isprva bijel, ali na zraku u roku od 5–15 sekundi postaje živo sumpornožut i reagira narančasto s kalijevim hidroksidom (KOH), dok površina klobuka s KOH-om postaje žućkasta do blijedomaslinasta. Miris je neizražen ili slabo voćni; okus je isprva blag, a zatim brzo gorak i oštro ljut.",
+      "sporePrint": "Otisak spora je kremastobijel s blagim lososovoružičastim tonom (oko 2a na Romagnesijevoj ljestvici). Spore su gotovo kuglaste do široko elipsoidne, 6–9 × 5–7 µm (u prosjeku 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), ukrašene amiloidnim bradavicama i grebenima visine 0,4–1,0 µm koji tvore nepotpunu do gotovo potpunu mrežu, s više-manje neamiloidnim hilarnim poljem.",
+      "habitat": "Ektomikorizna vrsta ponajprije s hrastovima (Quercus) u toplim, svijetlim bjelogoričnim i mješovitim šumama na kiselim do vapnenačkim tlima, gdje plodonosi pojedinačno ili u obilnim skupinama među suhim lišćem; povremeno se bilježi pod drugim listačama i rijetko pod borovima. Plodonosi od srpnja do studenoga u umjerenim područjima, a u sredozemnim krajevima sve do veljače.",
+      "uses": "Otrovna i nejestiva. Izrazito gorak i ljut okus čini je neukusnom, a konzumacija izaziva akutne probavne smetnje koje ne nestaju ni nakon temeljite termičke obrade.",
+      "confusion": "Lactarius deliciosus i srodne vrste rastu pod crnogoricom i luče mrkvastonarančasti mliječni sok umjesto bijelog soka koji postaje sumpornožut. Lactarius quietus također plodonosi pod hrastovima, ali ima zagasitije crvenkastosmeđi klobuk i nepromjenjiv kremastobijeli mliječni sok. Lactarius decipiens raste uz hrast i grab i ima sok koji žuti, ali je manji, s nezoniranim mesnatosmeđim klobukom i sporijom promjenom boje. Lactarius torminosus raste uz brezu, ima gusto čupav rub klobuka i luči nepromjenjiv bijeli mliječni sok. Lactarius tabidus nastanjuje vlažne kisele šume pod brezom i johom te ima bljeđi mliječni sok koji sporije žuti, dok Lactarius porninsis raste pod arišem i ima nepromjenjiv bijeli sok. U Sjevernoj Americi Lactarius maculatipes dijeli hrastovo stanište i sok koji žuti, ali ima gotovo bijeli klobuk i žućkaste jamice na stručku, dok je Lactarius vinaceorufescens vezan uz crnogoricu, ima crveniji klobuk i razvija crvenkaste mrlje na listićima.",
+      "notes": "Na jakoj sunčevoj svjetlosti sićušne sumpornožute kapljice mliječnog soka na listićima koje su oštetile šumske životinje ili kukci često čine plodna tijela uočljivima na suhom hrastovom lišću čak i kada se blijedo lososovoružičasti klobuci stapaju s steljom. Iako nije formalno procijenjena na globalnoj razini, vrsta je navedena kao ugrožena u dijelovima svog sjevernoeuropskog areala, primjerice u Estoniji."
+    },
+    "hu": {
+      "description": "Kis vagy közepes termetű, ektomikorrhizás lemezes gomba, amely egyesével vagy nagy csoportokban nő a talajon tölgyek alatt meleg lomberdőkben és vegyes erdőkben. Európa-szerte elterjedt és gyakori Skandináviától a Földközi-tenger vidékéig, emellett Észak-Afrikában és Észak-Amerika keleti részének tölgyeseiben is előfordul.",
+      "cap": "3–10 cm átmérőjű, fiatalon szélesen domború vagy majdnem félgömb alakú, begöngyölt, olykor gyengén szálas széllel, majd hamar kiterül és sekélyen benyomottá vagy enyhén tölcséressé válik, éles, csupasz, gyakran hullámos vagy karéjos peremmel. Felülete sima vagy finoman érdes, szárazon matt, nedves időben enyhén zsíros vagy fényes; színe halvány lazacrózsaszín, rózsás vagy sárgás okker, egészen a halvány fahéjbarnáig, sötétebb koncentrikus zónákkal és vizenyős foltokkal.",
+      "hymenium": "Sűrűn álló, vékony, tönkhöz nőtt vagy kissé lefutó lemezek, krémfehértől a halványsárgás vagy rózsás okker árnyalatig, sérülésre vagy vágásra élénksárgára színeződnek vöröses foltok megjelenése nélkül. A bazídiumok bunkósak, 4-spórásak, 30–50 × 8,5–11 µm méretűek, számos orsótól ár alakúig terjedő keilomakrocisztídával (45–65 × 5–9 µm) és orsó alakútól kissé bunkósig változó pleuromakrocisztídával (45–90 × 7–12 µm).",
+      "stipe": "3–8 cm magas és 0,9–2 cm vastag, hengeres vagy a töve felé kissé megvastagodott, száraz, sima és gödröcskék nélküli; eleinte fehéres és deres, később krémszínű vagy halvány okker, alsó felén gyenge lazacrózsaszín árnyalattal, tövénél néha barnás foltokkal. Fiatalon tömör, hamar üregessé válik, gallérja nincs.",
+      "flesh": "Kemény és fehér, vágásra a bőséges tejnedv miatt gyorsan élénk kénsárgára színeződik. A tejnedv kezdetben fehér, de levegőn 5–15 másodperc alatt élénk kénsárgává válik, és kálium-hidroxiddal (KOH) narancssárga reakciót ad, míg a kalap bőre KOH hatására sárgássá vagy halvány olívszínűvé válik. Szaga nem jellegzetes vagy gyengén gyümölcsös; íze eleinte enyhe, majd gyorsan keserű és égetően csípős.",
+      "sporePrint": "Krémfehér, halvány lazacrózsaszín árnyalattal (a Romagnesi-skálán körülbelül 2a). A spórák csaknem gömbölyűek vagy szélesen ellipszoidok, 6–9 × 5–7 µm (átlagosan 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), 0,4–1,0 µm magas amiloid szemölcsökkel és taréjokkal díszítettek, amelyek hiányos vagy csaknem teljes hálózatot alkotnak, többé-kevésbé inamiloid hiláris folttal.",
+      "habitat": "Főként tölgyekkel (Quercus) alkot ektomikorrhizát meleg, világos lomberdőkben és vegyes erdőkben, savanyútól meszes talajokon, egyesével vagy bőséges csoportokban a száraz avarrétegben; alkalomszerűen más lombos fák, ritkán fenyők alól is jelezték. Termőtestei a mérsékelt égövben júliustól novemberig, a mediterrán térségben februárig jelennek meg.",
+      "uses": "Mérgező és nem ehető. Erősen keserű, csípős íze miatt élvezhetetlen, fogyasztása pedig heveny gyomor-bélrendszeri tüneteket okoz, amelyek alapos hőkezelés után sem szűnnek meg.",
+      "confusion": "A Lactarius deliciosus és rokon fajai fenyők alatt nőnek, és répanarancs tejnedvet eresztenek a kénsárgára színeződő fehér tejnedv helyett. A Lactarius quietus szintén tölgyek alatt terem, de kalapja tompább vörösesbarna, krémfehér tejnedve pedig nem változtatja a színét. A Lactarius decipiens tölgy és gyertyán alatt fordul elő, tejnedve szintén sárgul, de kisebb termetű, zónázatlan húsbarna kalapú és lassabban színeződik el. A Lactarius torminosus nyír alatt nő, kalapjának pereme sűrűn bozontos, fehér tejnedve pedig változatlan marad. A Lactarius tabidus nedves, savanyú talajú erdőkben él nyír és éger alatt halványabb, lassabban sárguló tejnedvvel, míg a Lactarius porninsis vörösfenyő alatt terem és fehér tejnedve nem változik. Észak-Amerikában a Lactarius maculatipes szintén tölgyesekben él és sárguló tejnedvű, de kalapja majdnem fehér és tönkjén sárgás gödröcskék láthatók, míg a Lactarius vinaceorufescens fenyőkhöz kötődik, kalapja vörösebb, lemezein pedig vöröses foltok jelennek meg.",
+      "notes": "Erős napfényben az erdei állatok vagy rovarok által megsebzett lemezeken megjelenő apró, kénsárga tejnedvcseppek gyakran jól láthatóvá teszik a termőtesteket a száraz tölgylevelek között, még akkor is, ha a halvány lazacszínű kalapok beleolvadnak az avarba. Bár globálisan nincs hivatalosan értékelve, észak-európai elterjedési területének egyes részein, például Észtországban veszélyeztetettként tartják nyilván."
+    },
+    "id": {
+      "description": "Jamur berlamela ektomikoriza berukuran kecil hingga sedang yang berbuah terpencar atau dalam kelompok besar di tanah di bawah pohon ek pada hutan berdaun lebar dan hutan campuran yang hangat. Tersebar luas dan umum di seluruh Eropa dari Skandinavia hingga Mediterania, spesies ini juga ditemukan di Afrika Utara serta di hutan ek Amerika Utara bagian timur.",
+      "cap": "Tudung berdiameter 3–10 cm, saat muda cembung lebar hingga hampir setengah bola dengan tepi menggulung ke dalam dan terkadang berserabut halus, segera memipih lalu menjadi agak cekung hingga sedikit berbentuk corong dengan tepi tajam, gundul, dan sering bergelombang atau berlobus. Permukaannya halus atau sedikit kasar, buram saat kering dan agak berminyak atau mengilap saat cuaca basah, berwarna merah muda salmon pucat, kemerahan, atau kuning oker hingga cokelat kayu manis pucat dengan zona konsentris lebih gelap serta bercak berair.",
+      "hymenium": "Lamela rapat, tipis, melekat (adnat) hingga agak menurun ke tangkai (dekuren), berwarna putih krem hingga kekuningan pucat atau krem kemerahan, berubah menjadi kuning cerah bila memar atau terpotong tanpa membentuk bercak kemerahan. Basidium berbentuk gada, berspora 4, berukuran 30–50 × 8,5–11 µm, disertai banyak keilomakrosistidium berbentuk gelendong hingga meruncing (45–65 × 5–9 µm) serta pleuromakrosistidium berbentuk gelendong hingga agak menggada (45–90 × 7–12 µm).",
+      "stipe": "Tangkai setinggi 3–8 cm dan tebal 0,9–2 cm, silindris atau sedikit membesar ke arah pangkal, kering, halus, dan tanpa lekukan, mula-mula keputihan dan berserbuk halus, kemudian krem hingga cokelat kekuningan pucat dengan semburat merah muda salmon samar di bagian bawah dan terkadang bernoda kecokelatan di pangkal. Padat saat muda, segera menjadi berongga, tanpa cincin.",
+      "flesh": "Daging padat dan putih, cepat berubah menjadi kuning belerang cerah saat dipotong karena getah yang melimpah. Getahnya mula-mula putih tetapi berubah menjadi kuning belerang terang dalam 5–15 detik saat terkena udara, dan bereaksi jingga dengan kalium hidroksida (KOH), sedangkan permukaan tudung berubah menjadi kekuningan hingga zaitun pucat dengan KOH. Baunya tidak khas atau samar seperti buah; rasanya mula-mula tawar, lalu cepat menjadi pahit dan sangat pedas.",
+      "sporePrint": "Jejak spora putih krem dengan semburat merah muda salmon samar (sekitar 2a pada skala Romagnesi). Spora hampir bulat hingga elipsoid lebar, 6–9 × 5–7 µm (rata-rata 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), berornamen kutil dan bubungan amiloid setinggi 0,4–1,0 µm yang membentuk jejaring tidak lengkap hingga hampir lengkap, dengan area hilar yang kurang lebih tidak amiloid.",
+      "habitat": "Ektomikoriza terutama dengan pohon ek (Quercus) di hutan berdaun lebar dan hutan campuran yang hangat dan terang pada tanah asam hingga berkapur, berbuah terpencar atau dalam kelompok melimpah di antara serasah daun kering; sesekali dilaporkan di bawah pohon berdaun lebar lain dan jarang di bawah pinus. Berbuah dari Juli hingga November di wilayah beriklim sedang, dan berlangsung hingga Februari di kawasan Mediterania.",
+      "uses": "Beracun dan tidak dapat dimakan. Rasanya yang sangat pahit dan pedas membuatnya tidak enak dimakan, dan konsumsinya menyebabkan gejala saluran pencernaan akut yang tetap bertahan meskipun telah dimasak secara menyeluruh.",
+      "confusion": "Lactarius deliciosus dan spesies kerabatnya tumbuh di bawah pohon konifer dan mengeluarkan getah jingga wortel, bukan getah putih yang berubah menjadi kuning belerang. Lactarius quietus juga berbuah di bawah ek, tetapi memiliki tudung cokelat kemerahan yang lebih kusam dan getah putih krem yang tidak berubah warna. Lactarius decipiens tumbuh bersama ek dan hornbeam serta memiliki getah yang menguning, tetapi ukurannya lebih kecil dengan tudung cokelat daging tanpa zona dan perubahan warna yang lebih lambat. Lactarius torminosus tumbuh bersama birch, memiliki tepi tudung berbulu lebat, dan menghasilkan getah putih yang tidak berubah warna. Lactarius tabidus menghuni hutan asam yang lembap di bawah birch dan alder dengan getah lebih pucat yang menguning lebih lambat, sedangkan Lactarius porninsis tumbuh di bawah larch dan memiliki getah putih yang tidak berubah warna. Di Amerika Utara, Lactarius maculatipes berbagi habitat ek dan getah yang menguning, tetapi memiliki tudung hampir putih serta lekukan kekuningan pada tangkai, sedangkan Lactarius vinaceorufescens berasosiasi dengan konifer, memiliki tudung lebih merah, dan membentuk bercak kemerahan pada lamela.",
+      "notes": "Di bawah sinar matahari cerah, tetesan kecil getah kuning belerang pada lamela yang tergores hewan hutan atau serangga sering membuat tubuh buahnya tampak mencolok di atas daun ek kering, meskipun tudungnya yang berwarna salmon pucat menyatu dengan serasah. Meskipun belum dinilai secara resmi di tingkat global, spesies ini tercatat terancam di sebagian wilayah sebaran Eropa utaranya, seperti di Estonia."
+    },
+    "it": {
+      "description": "Fungo a lamelle ectomicorrizico, di taglia piccola o media, che fruttifica sparso o in grandi gruppi sul terreno sotto querce in boschi caldi di latifoglie e misti. Diffuso e comune in tutta Europa dalla Scandinavia al Mediterraneo, è presente anche in Nord Africa e nei querceti del Nord America orientale.",
+      "cap": "3–10 cm di diametro, largamente convesso fino a quasi emisferico con margine involuto, talvolta finemente fibrilloso da giovane, presto spianato e da leggermente depresso a un po' imbutiforme con bordo acuto, glabro, spesso ondulato o lobato. Superficie liscia o finemente ruvida, opaca con tempo asciutto e leggermente untuosa o lucida con l'umidità, rosa salmone pallido, rosata o giallo-ocra fino a cannella pallido, con zone concentriche più scure e macchie acquose.",
+      "hymenium": "Lamelle fitte, sottili, adnate o leggermente decorrenti, bianco crema fino a giallastro pallido o camoscio rosato, che si macchiano di giallo vivo allo sfregamento o al taglio senza sviluppare macchie rossastre. I basidi sono clavati, tetrasporici, di 30–50 × 8,5–11 µm, accompagnati da numerosi cheilomacrocistidi fusiformi o subulati (45–65 × 5–9 µm) e pleuromacrocistidi fusiformi o leggermente clavati (45–90 × 7–12 µm).",
+      "stipe": "Gambo alto 3–8 cm e spesso 0,9–2 cm, cilindrico o leggermente ingrossato verso la base, asciutto, liscio e privo di scrobicoli, inizialmente biancastro e pruinoso, poi crema fino a camoscio pallido con una lieve sfumatura rosa salmone nella metà inferiore e talvolta macchie brunastre alla base. Sodo da giovane, diventa presto cavo, privo di anello.",
+      "flesh": "Soda e bianca, vira rapidamente al giallo zolfo vivo al taglio per effetto del latice abbondante. Il latice è inizialmente bianco, ma vira al giallo zolfo intenso entro 5–15 secondi a contatto con l'aria e reagisce all'arancione con idrossido di potassio (KOH), mentre la superficie del cappello vira al giallastro o verde oliva pallido con KOH. Odore indistinto o leggermente fruttato; sapore inizialmente mite, poi rapidamente amaro e nettamente acre.",
+      "sporePrint": "Bianco crema con una lieve sfumatura rosa salmone (circa 2a sulla scala di Romagnesi). Spore subglobose fino a largamente ellissoidali, 6–9 × 5–7 µm (in media 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), ornamentate da verruche e creste amiloidi alte 0,4–1,0 µm che formano un reticolo incompleto fino a quasi completo, con una plaga ilare più o meno inamiloide.",
+      "habitat": "Ectomicorrizico principalmente con querce (Quercus) in boschi caldi e luminosi di latifoglie e misti su suoli da acidi a calcarei, fruttificando sparso o in gruppi abbondanti tra la lettiera secca di foglie; segnalato occasionalmente sotto altre latifoglie e raramente sotto pini. Fruttifica da luglio a novembre nelle regioni temperate, estendendosi fino a febbraio nelle aree mediterranee.",
+      "uses": "Velenoso e non commestibile. Il sapore intensamente amaro e acre lo rende immangiabile e il consumo provoca sintomi gastrointestinali acuti che persistono anche dopo una cottura prolungata.",
+      "confusion": "Lactarius deliciosus e le specie affini a latice arancione crescono sotto conifere ed essudano latice color carota anziché latice bianco che vira al giallo zolfo. Lactarius quietus fruttifica anch'esso sotto querce, ma ha un cappello bruno-rossastro più opaco e latice bianco crema immutabile. Lactarius decipiens cresce con quercia e carpino e ha latice ingiallente, ma è più piccolo, con cappello bruno carnicino non zonato e viraggio più lento. Lactarius torminosus cresce con la betulla, presenta un margine del cappello densamente villoso e produce latice bianco immutabile. Lactarius tabidus popola boschi acidi umidi sotto betulla e ontano con latice più pallido e ingiallimento più lento, mentre Lactarius porninsis cresce sotto larice e ha latice bianco immutabile. In Nord America, Lactarius maculatipes condivide l'habitat di querceto e il latice ingiallente ma ha un cappello quasi bianco e scrobicoli giallastri sul gambo, mentre Lactarius vinaceorufescens è associato alle conifere, ha un cappello più rosso e sviluppa macchie rossastre sulle lamelle.",
+      "notes": "In pieno sole, minuscole goccioline di latice giallo zolfo sulle lamelle intaccate da animali selvatici o insetti rendono spesso i corpi fruttiferi ben visibili sulle foglie secche di quercia anche quando i cappelli rosa salmone pallido si confondono con la lettiera. Sebbene non sia stato valutato formalmente a livello globale, è indicato come minacciato in parti del suo areale nordeuropeo, come l'Estonia."
+    },
+    "ja": {
+      "description": "温暖な広葉樹林や混交林のナラ類の下の地面に、散生または大きな群れをつくって発生する小型から中型の外生菌根性のハラタケ類です。スカンジナビアから地中海沿岸にかけてヨーロッパ全域に広く普通に見られるほか、北アフリカや北米東部のナラ林にも分布します。",
+      "cap": "傘の直径は3〜10 cmで、幼菌時は広いまんじゅう形からほぼ半球形で縁は内側に巻き、ときにわずかに繊維状ですが、まもなく平らに開き、中央が浅くくぼむかやや漏斗状になり、縁は鋭く無毛でしばしば波打つか裂けます。表面は平滑または細かくざらつき、乾くとつやがなく、湿時はわずかに脂ぎるか光沢があります。色は淡いサーモンピンク、バラ色、または黄土色から淡いシナモン色で、より濃い同心円状の環紋と水浸状の斑紋が入ります。",
+      "hymenium": "ひだは密で薄く、直生からやや垂生し、クリーム白色から淡黄色または淡桃褐色で、傷ついたり切られたりすると赤褐色の斑点をつくることなく鮮やかな黄色に変色します。担子器はこん棒形で4胞子性、30〜50 × 8.5〜11 µmあり、多数の紡錘形から錐形の縁シスチジア（45〜65 × 5〜9 µm）および紡錘形からややこん棒形の側シスチジア（45〜90 × 7〜12 µm）を伴います。",
+      "stipe": "柄は高さ3〜8 cm、太さ0.9〜2 cmで、円柱形または基部に向かってわずかに太くなり、乾いて平滑であばた状のくぼみはありません。初めは白っぽく粉状ですが、のちにクリーム色から淡黄褐色となり、下半部に淡いサーモンピンク色を帯び、ときに基部が褐色を帯びます。幼時は充実していますがまもなく中空になり、つばはありません。",
+      "flesh": "肉は硬く白色で、多量の乳液のため切ると急速に鮮やかな硫黄色に変わります。乳液は初め白色ですが、空気に触れると5〜15秒以内に鮮やかな硫黄色へ変化し、水酸化カリウム（KOH）で橙色に反応します。また、傘の表面はKOHで黄色から淡オリーブ色に変わります。においは不明瞭かかすかにフルーティーで、味は初め穏やかですが、すぐに苦くなり強い辛味が出ます。",
+      "sporePrint": "胞子紋はわずかにサーモンピンク色を帯びたクリーム白色（ロマニェジ尺度でおよそ2a）です。胞子は類球形から広楕円形で、6〜9 × 5〜7 µm（平均6.4〜8.0 × 5.7〜6.3 µm、Q = 1.1〜1.3）、高さ0.4〜1.0 µmのアミロイド性のいぼと隆起が不完全からほぼ完全な網目模様を形成し、ほぼ非アミロイド性の臍部平滑域をもちます。",
+      "habitat": "酸性から石灰質の土壌にある温暖で明るい広葉樹林や混交林で、主にナラ類（Quercus）と外生菌根を形成し、乾いた落ち葉の間から散生または多数群生します。まれに他の広葉樹やマツ類の下でも報告されています。温帯では7月から11月にかけて発生し、地中海地域では2月頃まで続きます。",
+      "uses": "有毒で不食です。強烈な苦味と辛味があるため食用に適さず、摂取すると十分に加熱調理しても消えない急性の胃腸症状を引き起こします。",
+      "confusion": "Lactarius deliciosusやその近縁種は針葉樹の下に発生し、硫黄色に変わる白色乳液ではなくニンジン橙色の乳液を出します。Lactarius quietusもナラ類の下に発生しますが、傘はよりくすんだ赤褐色で、クリーム白色の乳液は変色しません。Lactarius decipiensはナラ類やシデ類の下に発生して乳液が黄変しますが、より小型で傘は環紋のない肉褐色であり、変色も緩やかです。Lactarius torminosusはカバノキ類と共生し、傘の縁に長い毛が密生し、白色の乳液は変色しません。Lactarius tabidusはカバノキ類やハンノキ類の下の湿った酸性林に発生し、乳液はより淡く黄変も遅い一方、Lactarius porninsisはカラマツ類の下に発生し白色の乳液は変色しません。北米では、Lactarius maculatipesがナラ林と黄変する乳液を共有しますが傘がほぼ白色で柄に黄色っぽいくぼみがあり、Lactarius vinaceorufescensは針葉樹と共生し、傘がより赤くひだに赤褐色の斑点が生じます。",
+      "notes": "強い日差しの下では、森の動物や昆虫にかじられたひだににじみ出た微小な硫黄色の乳液の滴によって、淡いサーモン色の傘が落ち葉に紛れていても子実体が乾いたナラの落ち葉の上で目立つことがあります。地球規模での公式評価はまだ行われていませんが、エストニアなど北ヨーロッパの分布域の一部では絶滅危惧種として掲載されています。"
+    },
+    "ko": {
+      "description": "따뜻한 활엽수림과 혼효림의 참나무류 아래 땅에서 흩어져 나거나 큰 무리를 이루어 발생하는 소형에서 중형의 외생균근성 주름버섯입니다. 스칸디나비아에서 지중해 연안에 이르기까지 유럽 전역에 널리 흔하게 분포하며, 북아프리카와 북아메리카 동부의 참나무 숲에서도 자랍니다.",
+      "cap": "갓은 지름 3–10 cm로, 어릴 때는 넓은 볼록형에서 거의 반구형이며 가장자리가 안쪽으로 말리고 때로 미세한 섬유질이 있으나, 곧 편평해지고 가운데가 얕게 오목하거나 약간 깔때기 모양이 되며 가장자리는 날카롭고 털이 없으며 흔히 물결 모양이거나 갈라집니다. 표면은 매끄럽거나 미세하게 거칠며, 건조할 때는 광택이 없고 습할 때는 약간 기름지거나 윤기가 납니다. 색은 연한 연어분홍색, 장밋빛, 또는 황토색에서 연한 계피색이며 더 짙은 동심원상 고리무늬와 물에 젖은 듯한 얼룩이 있습니다.",
+      "hymenium": "주름살은 빽빽하고 얇으며 대에 붙은형에서 약간 내린형이고, 크림빛 흰색에서 연한 노란색 또는 분홍빛 담황갈색이며 상처가 나거나 잘리면 붉은 반점 없이 선명한 노란색으로 변합니다. 담자기는 곤봉형이고 4포자성이며 크기는 30–50 × 8.5–11 µm이고, 방추형에서 송곳형의 연낭상체(45–65 × 5–9 µm)와 방추형에서 약한 곤봉형의 측낭상체(45–90 × 7–12 µm)가 다수 동반됩니다.",
+      "stipe": "대는 높이 3–8 cm, 굵기 0.9–2 cm로 원통형이거나 밑동 쪽으로 약간 굵어지며, 건조하고 매끄러우며 오목한 반점이 없습니다. 처음에는 희끄무레하고 가루가 덮인 듯하지만, 나중에는 크림색에서 연한 담황갈색이 되고 아래쪽 절반에 은은한 연어분홍빛이 돌며 때로 밑동이 갈색으로 변색됩니다. 어릴 때는 단단하나 곧 속이 비며 턱받이는 없습니다.",
+      "flesh": "살은 단단하고 희며, 풍부한 유액 때문에 자르면 빠르게 선명한 유황노란색으로 변합니다. 유액은 처음에 희지만 공기에 노출되면 5–15초 이내에 선명한 유황노란색으로 변하고 수산화칼륨(KOH)과 반응하면 주황색을 띠며, 갓 표면은 KOH에 노란색에서 연한 올리브색으로 변합니다. 냄새는 뚜렷하지 않거나 은은한 과일 향이 나며, 맛은 처음에 순하다가 곧바로 쓰고 매우 맵습니다.",
+      "sporePrint": "포자문은 은은한 연어분홍빛이 감도는 크림빛 흰색(로마네지 척도 기준 약 2a)입니다. 포자는 아구형에서 넓은 타원형으로 6–9 × 5–7 µm(평균 6.4–8.0 × 5.7–6.3 µm, Q = 1.1–1.3)이며, 높이 0.4–1.0 µm의 아밀로이드성 사마귀와 능선이 불완전하거나 거의 완전한 그물무늬를 이루고, 대체로 비아밀로이드성인 제점 평활부를 지닙니다.",
+      "habitat": "산성에서 석회질 토양에 이르는 따뜻하고 밝은 활엽수림과 혼효림에서 주로 참나무류(Quercus)와 외생균근을 형성하며 마른 낙엽 사이에 흩어져 나거나 풍성한 무리를 이루어 자랍니다. 때때로 다른 활엽수 아래에서도 보고되며 드물게 소나무류 아래에서도 발견됩니다. 온대 지역에서는 7월부터 11월까지 발생하며, 지중해 지역에서는 2월까지 이어집니다.",
+      "uses": "독버섯이며 식용 부적합합니다. 강렬하게 쓰고 매운맛 때문에 먹기 어려우며, 섭취 시 충분히 익혀 조리한 뒤에도 사라지지 않는 급성 위장 장애를 일으킵니다.",
+      "confusion": "Lactarius deliciosus와 관련 종들은 침엽수 아래에서 자라며 유황노란색으로 변하는 흰색 유액 대신 당근빛 주황색 유액이 나옵니다. Lactarius quietus도 참나무 아래에서 자라지만 갓이 더 칙칙한 적갈색이고 크림빛 흰색 유액의 색이 변하지 않습니다. Lactarius decipiens는 참나무 및 서어나무류와 함께 자라며 유액이 노랗게 변하지만, 크기가 더 작고 고리무늬 없는 살색 갈색 갓을 가지며 변색 속도가 더 느립니다. Lactarius torminosus는 자작나무류와 함께 자라며 갓 가장자리에 털이 빽빽하고 흰색 유액이 변색되지 않습니다. Lactarius tabidus는 자작나무와 오리나무 아래 습한 산성 숲에서 자라며 유액이 더 옅고 천천히 노랗게 변하는 반면, Lactarius porninsis는 낙엽송 아래에서 자라며 흰색 유액이 변색되지 않습니다. 북아메리카에서는 Lactarius maculatipes가 참나무 서식지와 노랗게 변하는 유액을 공유하지만 갓이 거의 희고 대에 노르스름한 오목한 무늬가 있으며, Lactarius vinaceorufescens는 침엽수와 공생하고 갓이 더 붉으며 주름살에 붉은 반점이 생깁니다.",
+      "notes": "밝은 햇빛 아래에서는 숲의 동물이나 곤충이 갉아먹은 주름살 위에 맺힌 미세한 유황노란색 유액 방울 덕분에, 연한 연어색 갓이 낙엽에 섞여 잘 보이지 않을 때도 마른 참나무 낙엽 위에서 자실체가 눈에 잘 띕니다. 전 세계 차원의 공식 평가는 이루어지지 않았으나, 에스토니아 등 북유럽 분포 지역의 일부에서는 위협종으로 등재되어 있습니다."
+    },
+    "lt": {
+      "description": "Nedidelis arba vidutinio dydžio ektomikorizinis lakštabudinis grybas, augantis pavieniui arba gausiomis grupėmis ant žemės po ąžuolais šiltuose lapuočių ir mišriuose miškuose. Jis plačiai paplitęs ir dažnas Europoje nuo Skandinavijos iki Viduržemio jūros regiono, taip pat aptinkamas Šiaurės Afrikoje ir rytinės Šiaurės Amerikos ąžuolynuose.",
+      "cap": "3–10 cm skersmens, jauna plačiai išgaubta iki beveik pusrutuliškos su užlenktu, kartais švelniai plaušuotu kraštu, netrukus išsiskleidžianti ir tampanti sekliai įdubusi iki kiek piltuviškos su aštriu, pliku, dažnai banguotu ar skiautėtu kraštu. Lygi arba smulkiai šiurkšti, sausa matinė, o drėgnu oru kiek riebaluota ar blizgi, blyškiai lašišinė, rausva arba gelsvai ochrinė iki blyškiai cinamoninės spalvos su tamsesnėmis koncentrinėmis zonomis ir vandeningomis dėmėmis.",
+      "hymenium": "Tankūs, ploni, priaugę arba kiek nuaugtiniai lakšteliai, kreminės baltos iki blyškiai gelsvos ar rausvai ochrinės spalvos, pažeisti ar perpjauti nusidažantys ryškiai geltonai be rausvų dėmių. Bazidijos buožiškos, ketursporės, 30–50 × 8,5–11 µm dydžio, greta gausių verpstiškų arba yliškų cheilomakrocistidžių (45–65 × 5–9 µm) ir verpstiškų iki kiek buožiškų pleuromakrocistidžių (45–90 × 7–12 µm).",
+      "stipe": "3–8 cm aukščio ir 0,9–2 cm storio, cilindriškas arba kiek sustorėjęs link pagrindo, sausas, lygus ir be duobučių, iš pradžių balsvas ir apšerkšnijęs, vėliau kreminis iki blyškiai ochrinio su švelniu lašišiniu atspalviu apatinėje dalyje ir kartais rusvomis dėmėmis ties pagrindu. Jaunas tvirtas, netrukus pasidaro tuščiaviduris, be žiedo.",
+      "flesh": "Tvirta ir balta trama, perpjauta greitai tampanti ryškiai sieros geltonumo dėl gausių pieniškų sulčių. Pieniškos sultys iš pradžių baltos, bet ore per 5–15 sekundžių nusidažo ryškiai sieros geltonai ir su kalio hidroksidu (KOH) reaguoja oranžine spalva, o kepurėlės paviršius su KOH tampa gelsvas iki blyškiai alyvuogių spalvos. Kvapas neryškus arba švelniai vaisinis; skonis iš pradžių švelnus, bet greitai tampa kartus ir aštriai deginantis.",
+      "sporePrint": "Kreminės baltos spalvos su švelniu lašišiniu atspalviu (apie 2a pagal Romagnesi skalę). Sporos beveik rutuliškos arba plačiai elipsoidiškos, 6–9 × 5–7 µm (vidutiniškai 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), padengtos 0,4–1,0 µm aukščio amiloidinėmis karpelėmis ir briaunelėmis, sudarančiomis nepilną arba beveik pilną tinklelį, su daugiau ar mažiau neamiloidine hiliarine dėme.",
+      "habitat": "Ektomikorizinis grybas, daugiausia sudarantis mikorizę su ąžuolais (Quercus) šiltuose, šviesiuose lapuočių ir mišriuose miškuose rūgščiuose ir kalkinguose dirvožemiuose, augantis pavieniui arba gausiomis grupėmis sausoje lapų paklotėje; kartais aptinkamas po kitais lapuočiais ir retai po pušimis. Vaisiakūniai auga nuo liepos iki lapkričio vidutinio klimato juostoje, o Viduržemio jūros regione – iki vasario.",
+      "uses": "Nuodingas ir nevalgomas. Dėl itin kartaus ir aštraus skonio yra nevalgomas, o suvartotas sukelia ūmius virškinamojo trakto sutrikimus, kurie išlieka net ir kruopščiai termiškai apdorojus.",
+      "confusion": "Lactarius deliciosus ir giminingos rūšys auga po spygliuočiais ir išskiria morkų oranžinės spalvos pieniškas sultis, o ne baltas, kurios tampa sieros geltonumo. Lactarius quietus taip pat auga po ąžuolais, tačiau turi blankesnę rausvai rudą kepurėlę ir spalvos nekeičiančias kreminės baltos spalvos pieniškas sultis. Lactarius decipiens auga su ąžuolais ir skroblais bei turi geltonėjančias sultis, tačiau yra mažesnis, su nezoniška kūno spalvos ruda kepurėle ir lėtesniu spalvos kitimu. Lactarius torminosus auga su beržais, turi tankiai gauruotą kepurėlės kraštą ir spalvos nekeičiančias baltas pieniškas sultis. Lactarius tabidus gyvena drėgnuose rūgščiuose miškuose po beržais ir alksniais, o jo sultys blyškesnės ir geltonėja lėčiau, tuo tarpu Lactarius porninsis auga po maumedžiais ir turi spalvos nekeičiančias baltas sultis. Šiaurės Amerikoje Lactarius maculatipes dalijasi ąžuolynų augaviete ir geltonėjančiomis sultimis, tačiau turi beveik baltą kepurėlę ir gelsvas duobutes ant koto, o Lactarius vinaceorufescens siejasi su spygliuočiais, turi raudonesnę kepurėlę ir ant lakštelių sudaro rausvas dėmes.",
+      "notes": "Ryškioje saulės šviesoje mažyčiai sieros geltonumo pieniškų sulčių lašeliai ant miško gyvūnų ar vabzdžių pažeistų lakštelių dažnai išryškina vaisiakūnius sausų ąžuolo lapų fone, net kai blyškiai lašišinės kepurėlės susilieja su paklote. Nors pasauliniu mastu rūšis oficialiai neįvertinta, dalyje savo Šiaurės Europos arealo, pavyzdžiui, Estijoje, ji priskiriama prie nykstančių."
+    },
+    "lv": {
+      "description": "Neliela līdz vidēja lieluma ektomikorizas lapiņu sēne, kas aug izkliedēti vai lielās grupās uz zemes zem ozoliem siltos lapkoku un jauktos mežos. Tā ir plaši izplatīta un bieža Eiropā no Skandināvijas līdz Vidusjūras reģionam, kā arī sastopama Ziemeļāfrikā un Ziemeļamerikas austrumu daļas ozolu mežos.",
+      "cap": "3–10 cm plata, jaunībā plati izliekta līdz gandrīz puslodes veida ar ieritinātu, reizēm vāji šķiedrainu malu, drīz izplešas un kļūst sekli ieliekta līdz viegli piltuvveida ar asu, kailu, bieži viļņotu vai daivainu malu. Gluda vai smalki raupja, sausā laikā matēta un mitrā laikā viegli taukaina vai spīdīga, bāli lašrozā, sārta vai dzeltenīgi okera līdz bāli kanēļbrūna ar tumšākām koncentriskām zonām un ūdeņainiem plankumiem.",
+      "hymenium": "Ciešas, plānas, pieaugušas līdz nedaudz nolaidenas lapiņas, krēmbaltas līdz bāli dzeltenīgas vai sārtokera, iespieduma vai griezuma vietās krāsojas koši dzeltenas bez sārtiem plankumiem. Bazīdijas ir vālesveida, 4-sporu un 30–50 × 8,5–11 µm lielas, kopā ar daudzām vārpstveida līdz īlenveida heilomakrocistīdām (45–65 × 5–9 µm) un vārpstveida līdz viegli vālesveida pleiromakrocistīdām (45–90 × 7–12 µm).",
+      "stipe": "3–8 cm gara un 0,9–2 cm resna, cilindriska vai pie pamatnes nedaudz paresnināta, sausa, gluda un bez bedrītēm, sākotnēji bālgana un apsarmota, vēlāk krēmkrāsas līdz bāli okera ar vāju lašrozā nokrāsu apakšējā pusē un reizēm brūnganiem plankumiem pie pamatnes. Jaunībā cieta, drīz kļūst doba, bez gredzena.",
+      "flesh": "Ciets un balts mīkstums, griezumā ātri krāsojas koši sērdzeltens bagātīgās piensulas dēļ. Piensula sākumā ir balta, bet gaisā 5–15 sekunžu laikā kļūst koši sērdzeltena un ar kālija hidroksīdu (KOH) reaģē oranži, savukārt cepurītes virsma ar KOH kļūst dzeltenīga līdz bāli olīvzaļa. Smarža nenoteikta vai vāji augļaina; garša sākumā maiga, pēc tam ātri kļūst rūgta un asi dedzinoša.",
+      "sporePrint": "Krēmbalts ar vāju lašrozā nokrāsu (aptuveni 2a pēc Romagnezi skalas). Sporas ir gandrīz lodveida līdz plati elipsoidālas, 6–9 × 5–7 µm (vidēji 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), ar 0,4–1,0 µm augstām amiloīdām kārpiņām un valnīšiem, kas veido nepilnīgu līdz gandrīz pilnīgu tīklojumu, ar vairāk vai mazāk neamiloīdu hilāro laukumu.",
+      "habitat": "Veido ektomikorizu galvenokārt ar ozoliem (Quercus) siltos, gaišos lapkoku un jauktos mežos skābās līdz kaļķainās augsnēs, aug izkliedēti vai bagātīgās grupās sausā lapu nobirā; reizēm konstatēta zem citiem lapkokiem un reti zem priedēm. Augļķermeņi parādās no jūlija līdz novembrim mērenajā joslā un līdz februārim Vidusjūras reģionā.",
+      "uses": "Indīga un neēdama. Spēcīgi rūgtā un asā garša padara to neēdamu, un lietošana uzturā izraisa akūtus gremošanas trakta traucējumus, kas saglabājas pat pēc rūpīgas termiskās apstrādes.",
+      "confusion": "Lactarius deliciosus un radniecīgās sugas aug zem skujkokiem un izdala burkānoranžu piensulu, nevis baltu piensulu, kas kļūst sērdzeltena. Lactarius quietus arī aug zem ozoliem, taču tai ir blāvāka sarkanbrūna cepurīte un nemainīgi krēmbalta piensula. Lactarius decipiens sastopama ar ozolu un skābardi un tai ir dzeltējoša piensula, taču tā ir mazāka, ar nezonētu miesasbrūnu cepurīti un lēnāku krāsas maiņu. Lactarius torminosus aug ar bērzu, tai ir biezi pūkaina cepurītes mala un nemainīgi balta piensula. Lactarius tabidus apdzīvo mitrus, skābus mežus zem bērziem un alkšņiem ar bālāku, lēnāk dzeltējošu piensulu, savukārt Lactarius porninsis aug zem lapeglēm un tai ir nemainīgi balta piensula. Ziemeļamerikā Lactarius maculatipes dala ozolu biotopu un dzeltējošo piensulu, taču tai ir gandrīz balta cepurīte un dzeltenīgas bedrītes uz kātiņa, bet Lactarius vinaceorufescens saistās ar skujkokiem, tai ir sarkanāka cepurīte un uz lapiņām veidojas sarkanīgi plankumi.",
+      "notes": "Spilgtā saules gaismā sīki sērdzelteni piensulas pilieni uz meža dzīvnieku vai kukaiņu iebojātām lapiņām bieži liek augļķermeņiem izcelties uz sausu ozola lapu fona, pat ja bāli laškrāsas cepurītes saplūst ar nobirām. Lai gan globāli suga nav oficiāli novērtēta, daļā tās Ziemeļeiropas izplatības areāla, piemēram, Igaunijā, tā iekļauta apdraudēto sugu sarakstā."
+    },
+    "nl": {
+      "description": "Een kleine tot middelgrote ectomycorrhizavormende plaatjeszwam die verspreid of in grote groepen op de grond onder eiken groeit in warme loof- en gemengde bossen. De soort is wijdverbreid en algemeen in Europa van Scandinavië tot het Middellandse Zeegebied, en komt ook voor in Noord-Afrika en in eikenbossen in het oosten van Noord-Amerika.",
+      "cap": "3–10 cm breed, in jonge toestand breed gewelfd tot bijna halfbolvormig met een ingerolde, soms zwak vezelige rand, al snel vlakker wordend en ondiep ingedrukt tot licht trechtervormig met een scherpe, kale, vaak golvende of gelobde rand. Glad of fijn ruw, droog mat en bij vochtig weer licht vettig of glanzend, bleek zalmroze, roze of geelachtig oker tot bleek kaneelkleurig met donkerdere concentrische zones en waterige vlekken.",
+      "hymenium": "Dicht opeenstaande, dunne, aangehechte tot zwak aflopende plaatjes, roomwit tot bleek geelachtig of rozig okerkleurig, bij kneuzing of doorsnijden heldergeel verkleurend zonder roodachtige vlekken te vormen. De basidiën zijn knotsvormig, 4-sporig en 30–50 × 8,5–11 µm groot, vergezeld van talrijke spoelvormige tot priemvormige cheilomacrocystiden (45–65 × 5–9 µm) en spoelvormige tot zwak knotsvormige pleuromacrocystiden (45–90 × 7–12 µm).",
+      "stipe": "3–8 cm lang en 0,9–2 cm dik, cilindrisch of naar de basis iets verdikt, droog, glad en zonder putjes, aanvankelijk witachtig en berijpt, later roomkleurig tot bleek oker met een zwakke zalmroze zweem op de onderste helft en soms bruinachtige vlekken aan de basis. Jong stevig, al snel hol wordend, zonder ring.",
+      "flesh": "Stevig en wit, bij doorsnijden snel helder zwavelgeel verkleurend door het overvloedige melksap. Het melksap is aanvankelijk wit, maar kleurt aan de lucht binnen 5–15 seconden fel zwavelgeel en reageert oranje met kaliumhydroxide (KOH), terwijl het hoedoppervlak met KOH geelachtig tot bleek olijfkleurig wordt. Geur onopvallend of zwak fruitig; smaak eerst mild, maar snel bitter en scherp brandend.",
+      "sporePrint": "Roomwit met een zwakke zalmroze tint (ongeveer 2a op de schaal van Romagnesi). De sporen zijn bijna bolvormig tot breed ellipsoïdisch, 6–9 × 5–7 µm (gemiddeld 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), bezet met amyloïde wratten en kammen van 0,4–1,0 µm hoog die een onvolledig tot bijna volledig netwerk vormen, met een min of meer inamyloïde hilaire vlek.",
+      "habitat": "Ectomycorrhizavormend, voornamelijk met eiken (Quercus) in warme, lichte loof- en gemengde bossen op zure tot kalkrijke bodems, verspreid of in rijke groepen tussen droog bladstrooisel; af en toe gemeld onder ander loofhout en zelden onder dennen. Vruchtlichamen verschijnen van juli tot november in gematigde streken en tot in februari in het Middellandse Zeegebied.",
+      "uses": "Giftig en niet eetbaar. De sterk bittere, scherpe smaak maakt de paddenstoel oneetbaar, en consumptie veroorzaakt acute maag-darmklachten die ook na grondig verhitten blijven optreden.",
+      "confusion": "Lactarius deliciosus en verwante soorten groeien onder naaldbomen en scheiden worteloranje melksap af in plaats van wit melksap dat zwavelgeel verkleurt. Lactarius quietus groeit eveneens onder eiken, maar heeft een doffere roodbruine hoed en onveranderlijk roomwit melksap. Lactarius decipiens komt voor bij eik en haagbeuk en heeft vergelend melksap, maar is kleiner met een ongezoneerde vleesbruine hoed en een tragere kleurverandering. Lactarius torminosus groeit bij berk, heeft een dicht ruig behaarde hoedrand en produceert onveranderlijk wit melksap. Lactarius tabidus bewoont vochtige, zure bossen onder berk en els met bleker, langzamer vergelend melksap, terwijl Lactarius porninsis onder lariks groeit en onveranderlijk wit melksap heeft. In Noord-Amerika deelt Lactarius maculatipes de eikenstandplaats en het vergelende melksap, maar heeft een bijna witte hoed en geelachtige putjes op de steel, en Lactarius vinaceorufescens leeft bij naaldbomen, heeft een rodere hoed en vormt roodachtige vlekken op de plaatjes.",
+      "notes": "In fel zonlicht zorgen piepkleine zwavelgele druppeltjes melksap op plaatjes die door bosdieren of insecten zijn aangevreten ervoor dat de vruchtlichamen opvallen tussen droge eikenbladeren, zelfs wanneer de bleke zalmroze hoeden wegvallen tegen het strooisel. Hoewel de soort wereldwijd niet formeel is beoordeeld, staat zij in delen van haar Noord-Europese verspreidingsgebied, zoals Estland, als bedreigd te boek."
+    },
+    "no": {
+      "description": "En liten til middels stor ektomykorrhizadannende skivesopp som vokser spredt eller i store grupper på bakken under eik i varme løv- og blandingsskoger. Den er vidt utbredt og vanlig i Europa fra Skandinavia til Middelhavsområdet, og forekommer også i Nord-Afrika og i eikeskoger i det østlige Nord-Amerika.",
+      "cap": "3–10 cm bred, som ung bredt hvelvet til nesten halvkuleformet med innrullet, av og til svakt fibret kant, snart utflatet og grunt nedsenket til svakt traktformet med en skarp, glatt, ofte bølget eller fliket kant. Glatt eller fint ru, matt i tørt vær og lett fettet eller blank i fuktig vær, blekt lakserosa, rosa eller gulaktig oker til blekt kanelbrun med mørkere konsentriske soner og vannete flekker.",
+      "hymenium": "Tettstilte, tynne, tilvokste til svakt nedløpende skiver, kremhvite til blekt gulaktige eller rosaoker, som farges klart gule ved trykk eller snitt uten å få rødlige flekker. Basidiene er kølleformede, 4-sporede og 30–50 × 8,5–11 µm, ledsaget av tallrike spoleformede til sylformede cheilomakrocystider (45–65 × 5–9 µm) og spoleformede til svakt kølleformede pleuromakrocystider (45–90 × 7–12 µm).",
+      "stipe": "3–8 cm høy og 0,9–2 cm tykk, sylindrisk eller svakt oppsvulmet mot basis, tørr, glatt og uten groper, først hvitaktig og dugget, senere kremfarget til blekt oker med et svakt lakserosa skjær på nedre halvdel og av og til brunlige flekker ved basis. Fast som ung, men blir snart hul, uten ring.",
+      "flesh": "Fast og hvitt, som raskt blir klart svovelgult ved gjennomsnitt på grunn av den rikelige melkesaften. Melkesaften er hvit til å begynne med, men skifter i løpet av 5–15 sekunder til kraftig svovelgul i kontakt med luft og reagerer oransje med kaliumhydroksid (KOH), mens hattoverflaten blir gulaktig til blekt olivenfarget med KOH. Lukt utydelig eller svakt fruktaktig; smak først mild, deretter raskt bitter og skarpt brennende.",
+      "sporePrint": "Kremhvitt med et svakt lakserosa skjær (omtrent 2a på Romagnesis skala). Sporene er nesten kulerunde til bredt ellipsoide, 6–9 × 5–7 µm (i gjennomsnitt 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), ornamenterte med amyloide vorter og lister på 0,4–1,0 µm i høyden som danner et ufullstendig til nesten fullstendig nettverk, med en mer eller mindre inamyloid hilarflekk.",
+      "habitat": "Ektomykorrhizadannende hovedsakelig med eik (Quercus) i varme, lyse løv- og blandingsskoger på sur til kalkrik jord, voksende spredt eller i rike grupper i tørt løvstrø; av og til rapportert under andre løvtrær og sjelden under furu. Fruktlegemene kommer fra juli til november i tempererte strøk, og helt til februar i Middelhavsområdet.",
+      "uses": "Giftig og ikke matsopp. Den sterkt bitre og skarpe smaken gjør den uspiselig, og inntak gir akutte mage- og tarmsymptomer som vedvarer selv etter grundig varmebehandling.",
+      "confusion": "Lactarius deliciosus og nærstående arter vokser under bartrær og skiller ut gulrotfarget oransje melkesaft i stedet for hvit melkesaft som blir svovelgul. Lactarius quietus vokser også under eik, men har en mattere rødbrun hatt og uforanderlig kremhvit melkesaft. Lactarius decipiens vokser med eik og agnbøk og har gulnende melkesaft, men er mindre med en usonert kjøttbrun hatt og langsommere fargeskifte. Lactarius torminosus vokser med bjørk, har en tett lodden hattekant og produserer uforanderlig hvit melkesaft. Lactarius tabidus lever i fuktige, sure skoger under bjørk og or med blekere melkesaft som gulner saktere, mens Lactarius porninsis vokser under lerk og har uforanderlig hvit melkesaft. I Nord-Amerika deler Lactarius maculatipes eikevoksestedet og den gulnende melkesaften, men har en nesten hvit hatt og gulaktige groper på stilken, mens Lactarius vinaceorufescens er knyttet til bartrær, har en rødere hatt og får rødlige flekker på skivene.",
+      "notes": "I skarpt sollys gjør bitte små svovelgule dråper av melkesaft på skiver som har fått merker etter skogsdyr eller insekter ofte at fruktlegemene skiller seg tydelig ut mot tørre eikeblader, selv når de blekt laksefargede hattene går i ett med strølaget. Selv om arten ikke er formelt vurdert globalt, er den oppført som truet i deler av sitt nordeuropeiske utbredelsesområde, slik som i Estland."
+    },
+    "pl": {
+      "description": "Mały do średniej wielkości grzyb blaszkowy i ektomikoryzowy, owocnikujący w rozproszeniu lub w dużych grupach na ziemi pod dębami w ciepłych lasach liściastych i mieszanych. Jest szeroko rozpowszechniony i pospolity w całej Europie od Skandynawii po basen Morza Śródziemnego, występuje również w Afryce Północnej oraz w lasach dębowych wschodniej części Ameryki Północnej.",
+      "cap": "Średnicy 3–10 cm, za młodu szeroko wypukły do niemal półkulistego z podwiniętym, niekiedy delikatnie włóknistym brzegiem, szybko rozpościerający się i stający się płytko wklęsły do lekko lejkowatego, z ostrym, nagim, często falistym lub klapowanym brzegiem. Powierzchnia gładka lub drobno chropowata, podczas suszy matowa, a w wilgotną pogodę lekko tłustawa lub błyszcząca, bladołososioworóżowa, różowawa lub żółtoochrowa do bladocynamonowej, z ciemniejszymi koncentrycznymi pręgami i wodnistymi plamami.",
+      "hymenium": "Blaszki gęste, cienkie, przyrośnięte do lekko zbiegających, kremowobiałe do bladożółtawych lub różowawoochrowych, po uszkodzeniu lub uciśnięciu przebarwiające się na jasnożółto bez powstawania czerwonawych plam. Podstawki maczugowate, czterozarodnikowe, o wymiarach 30–50 × 8,5–11 µm, z licznymi wrzecionowatymi do szydłowatych cheilomakrocystydami (45–65 × 5–9 µm) oraz wrzecionowatymi do lekko maczugowatych pleuromakrocystydami (45–90 × 7–12 µm).",
+      "stipe": "Wysokości 3–8 cm i grubości 0,9–2 cm, walcowaty lub lekko rozszerzony ku podstawie, suchy, gładki i bez jamek, początkowo białawy i oszroniony, później kremowy do bladoochrowego z delikatnym łososioworóżowym odcieniem w dolnej połowie, a czasem z brązowawymi przebarwieniami u podstawy. Za młodu jędrny, szybko staje się pusty, bez pierścienia.",
+      "flesh": "Jędrny i biały, po przekrojeniu szybko przebarwiający się na jasno siarkowożółto pod wpływem obfitego mleczka. Mleczko jest początkowo białe, lecz na powietrzu w ciągu 5–15 sekund zmienia barwę na intensywnie siarkowożółtą i reaguje pomarańczowo z wodorotlenkiem potasu (KOH), podczas gdy powierzchnia kapelusza barwi się pod wpływem KOH na żółtawo do bladooliwkowego. Zapach niewyraźny lub słabo owocowy; smak początkowo łagodny, lecz szybko gorzki i ostro piekący.",
+      "sporePrint": "Kremowobiały z lekkim łososioworóżowym odcieniem (około 2a w skali Romagnesiego). Zarodniki niemal kuliste do szeroko elipsoidalnych, 6–9 × 5–7 µm (średnio 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), z ornamentacją z amyloidalnych brodawek i grzbietów wysokości 0,4–1,0 µm tworzących niepełną do niemal pełnej siateczkę, z mniej lub bardziej nieamyloidalną łysinką.",
+      "habitat": "Tworzy ektomikoryzę przede wszystkim z dębami (Quercus) w ciepłych, widnych lasach liściastych i mieszanych na glebach od kwaśnych po wapienne, owocnikując pojedynczo lub w obfitych grupach w suchej ściółce liściastej; sporadycznie notowany także pod innymi drzewami liściastymi, a rzadko pod sosnami. Owocniki pojawiają się od lipca do listopada w strefie umiarkowanej, natomiast w rejonie Morza Śródziemnego aż do lutego.",
+      "uses": "Grzyb trujący i niejadalny. Jego intensywnie gorzki i piekący smak czyni go niezdatnym do spożycia, a zjedzenie wywołuje ostre dolegliwości żołądkowo-jelitowe, które utrzymują się nawet po dokładnej obróbce termicznej.",
+      "confusion": "Mleczaj rydz (Lactarius deliciosus) i pokrewne gatunki o pomarańczowym mleczku rosną pod drzewami iglastymi i wydzielają marchewkowopomarańczowe mleczko zamiast białego mleczka zmieniającego barwę na siarkowożółtą. Mleczaj dębowy (Lactarius quietus) również owocnikuje pod dębami, ale ma bardziej matowy czerwonobrązowy kapelusz i niezmienne kremowobiałe mleczko. Lactarius decipiens występuje pod dębami i grabami oraz ma żółknące mleczko, jest jednak mniejszy, ma niepręgowany mięsistobrązowy kapelusz i wolniej zmienia barwę. Mleczaj wełnianka (Lactarius torminosus) rośnie pod brzozami, ma gęsto kosmaty brzeg kapelusza i wytwarza niezmienne białe mleczko. Lactarius tabidus zasiedla wilgotne kwaśne lasy pod brzozami i olszami, wydzielając bledsze i wolniej żółknące mleczko, natomiast mleczaj modrzewiowy (Lactarius porninsis) rośnie pod modrzewiami i ma niezmienne białe mleczko. W Ameryce Północnej siedliska dębowe i żółknące mleczko dzieli z nim Lactarius maculatipes, który ma jednak niemal biały kapelusz i żółtawe jamki na trzonie, a Lactarius vinaceorufescens związany jest z drzewami iglastymi, ma czerwieńszy kapelusz i tworzy czerwonawe plamy na blaszkach.",
+      "notes": "W pełnym słońcu drobne siarkowożółte krople mleczka na blaszkach uszkodzonych przez leśne zwierzęta lub owady często sprawiają, że owocniki wyraźnie wyróżniają się na tle suchych liści dębowych, nawet gdy bladołososiowe kapelusze wtapiają się w ściółkę. Choć gatunek nie został formalnie oceniony w skali globalnej, w części swojego północnoeuropejskiego zasięgu, na przykład w Estonii, figuruje jako zagrożony."
+    },
+    "pt": {
+      "description": "Cogumelo lamelado ectomicorrízico, de porte pequeno a médio, que frutifica disperso ou em grandes grupos no solo sob carvalhos em bosques quentes de folhosas e mistos. Amplamente distribuído e comum em toda a Europa, da Escandinávia ao Mediterrâneo, ocorre também no Norte de África e em carvalhais do leste da América do Norte.",
+      "cap": "3–10 cm de diâmetro, largamente convexo a quase hemisférico, com margem enrolada e por vezes ligeiramente fibrilhosa quando jovem, achatando-se rapidamente e tornando-se pouco deprimido a ligeiramente afunilado, com bordo agudo, glabro e frequentemente ondulado ou lobado. Superfície lisa ou finamente rugosa, mate em tempo seco e ligeiramente gordurosa ou brilhante em tempo húmido, rosa-salmão pálido, rosada ou amarelo-ocre a canela-pálido, com zonas concêntricas mais escuras e manchas aquosas.",
+      "hymenium": "Lâminas apertadas, finas, adnatas a ligeiramente decorrentes, branco-creme a amarelado-pálido ou camurça-rosado, manchando-se de amarelo vivo ao toque ou ao corte sem formar manchas avermelhadas. Os basídios são claviformes, tetraspóricos, com 30–50 × 8,5–11 µm, acompanhados por numerosos queilomacrocistídios fusiformes a subulados (45–65 × 5–9 µm) e pleuromacrocistídios fusiformes a ligeiramente claviformes (45–90 × 7–12 µm).",
+      "stipe": "Estipe com 3–8 cm de altura e 0,9–2 cm de espessura, cilíndrico ou ligeiramente alargado para a base, seco, liso e sem escrobículos, inicialmente esbranquiçado e pruinoso, depois creme a ocre-pálido com um ligeiro tom rosa-salmão na metade inferior e por vezes manchas acastanhadas na base. Firme quando jovem, torna-se rapidamente oco e não apresenta anel.",
+      "flesh": "Firme e branca, mudando rapidamente para amarelo-enxofre vivo ao corte devido ao látex abundante. O látex é inicialmente branco, mas torna-se amarelo-enxofre vivo em 5–15 segundos em contacto com o ar e reage a laranja com hidróxido de potássio (KOH), enquanto a superfície do chapéu fica amarelada a verde-azeitona pálido com KOH. Odor indistinto ou ligeiramente frutado; sabor inicialmente suave, mas rapidamente amargo e fortemente acre.",
+      "sporePrint": "Branco-creme com um ligeiro matiz rosa-salmão (cerca de 2a na escala de Romagnesi). Esporos subglobosos a largamente elipsoides, de 6–9 × 5–7 µm (em média 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), ornamentados com verrugas e cristas amiloides de 0,4–1,0 µm de altura que formam um retículo incompleto a quase completo, com uma placa hilar mais ou menos inamiloide.",
+      "habitat": "Ectomicorrízico sobretudo com carvalhos (Quercus) em bosques quentes e luminosos de folhosas e mistos, em solos ácidos a calcários, frutificando disperso ou em grupos abundantes entre a folhada seca; ocasionalmente assinalado sob outras folhosas e raramente sob pinheiros. Frutifica de julho a novembro nas regiões temperadas, prolongando-se até fevereiro nas zonas mediterrânicas.",
+      "uses": "Venenoso e não comestível. O seu sabor intensamente amargo e acre torna-o impalatável, e o consumo provoca sintomas gastrointestinais agudos que persistem mesmo após cozedura prolongada.",
+      "confusion": "Lactarius deliciosus e espécies afins de látex alaranjado crescem sob coníferas e exsudam látex cor de cenoura em vez de látex branco que vira para amarelo-enxofre. Lactarius quietus também frutifica sob carvalhos, mas apresenta um chapéu castanho-avermelhado mais baço e látex branco-creme imutável. Lactarius decipiens ocorre com carvalho e carpino e possui látex amarelante, mas é menor, com chapéu castanho-cárneo sem zonas e mudança de cor mais lenta. Lactarius torminosus cresce com bétulas, tem a margem do chapéu densamente pilosa e produz látex branco imutável. Lactarius tabidus habita bosques ácidos húmidos sob bétulas e amieiros, com látex mais pálido e amarelecimento mais lento, enquanto Lactarius porninsis cresce sob lariços e tem látex branco imutável. Na América do Norte, Lactarius maculatipes partilha o habitat de carvalhal e o látex amarelante, mas apresenta um chapéu quase branco e escrobículos amarelados no estipe, e Lactarius vinaceorufescens associa-se a coníferas, tem um chapéu mais vermelho e desenvolve manchas avermelhadas nas lâminas.",
+      "notes": "Sob luz solar direta, minúsculas gotículas de látex amarelo-enxofre nas lâminas mordiscadas por animais silvestres ou insetos fazem frequentemente os carpóforos destacar-se entre as folhas secas de carvalho, mesmo quando os chapéus rosa-salmão pálido se confundem com a folhada. Embora não tenha sido avaliado formalmente à escala global, encontra-se listado como ameaçado em partes da sua área de distribuição no norte da Europa, como a Estónia."
+    },
+    "ro": {
+      "description": "O ciupercă ectomicorizică cu lamele, de talie mică spre medie, care fructifică dispersat sau în grupuri mari pe sol, sub stejari, în păduri calde de foioase și de amestec. Răspândită și comună în toată Europa, din Scandinavia până în regiunea mediteraneană, apare și în Africa de Nord, precum și în pădurile de stejar din estul Americii de Nord.",
+      "cap": "Are 3–10 cm în diametru, fiind la început larg convexă până la aproape emisferică, cu marginea răsfrântă spre interior și uneori slab fibriloasă, aplatizându-se curând și devenind ușor adâncită până la slab în formă de pâlnie, cu marginea ascuțită, glabră, adesea ondulată sau lobată. Suprafața este netedă sau fin rugoasă, mată pe vreme uscată și ușor unsuroasă sau lucioasă pe vreme umedă, de culoare roz-somon pal, rozalie sau galben-ocru spre scorțișoriu deschis, cu zone concentrice mai închise și pete apoase.",
+      "hymenium": "Lamelele sunt dese, subțiri, adnate până la ușor decurente, alb-crem până la gălbui pal sau ocru-rozaliu, pătându-se în galben intens acolo unde sunt lovite sau tăiate, fără a dezvolta pete roșiatice. Bazidiile sunt clavate, cu 4 spori, măsurând 30–50 × 8,5–11 µm, însoțite de numeroase cheilomacrocistide fusiforme până la subulate (45–65 × 5–9 µm) și pleuromacrocistide fusiforme până la ușor clavate (45–90 × 7–12 µm).",
+      "stipe": "Piciorul are 3–8 cm înălțime și 0,9–2 cm grosime, este cilindric sau ușor îngroșat spre bază, uscat, neted și fără adâncituri, inițial albicios și pruinos, apoi crem până la bej pal cu o ușoară tentă roz-somon în jumătatea inferioară și uneori cu pete brunii la bază. Este ferm în tinerețe, devenind curând gol pe dinăuntru, fără inel.",
+      "flesh": "Carnea este fermă și albă, devenind rapid galben-sulf intens la tăiere datorită latexului abundent. Latexul este inițial alb, dar se colorează în galben-sulf viu în 5–15 secunde la contactul cu aerul și reacționează portocaliu cu hidroxidul de potasiu (KOH), în timp ce suprafața pălăriei devine gălbuie până la oliv pal cu KOH. Mirosul este indistinct sau slab fructat; gustul este inițial blând, apoi rapid amar și puternic iute.",
+      "sporePrint": "Amprenta sporală este alb-crem, cu o ușoară nuanță roz-somon (aproximativ 2a pe scara Romagnesi). Sporii sunt subglobuloși până la larg elipsoidali, 6–9 × 5–7 µm (în medie 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), ornamentați cu veruci și creste amiloide înalte de 0,4–1,0 µm care formează o rețea incompletă până la aproape completă, cu o plajă hilară mai mult sau mai puțin neamiloidă.",
+      "habitat": "Specie ectomicorizică în principal cu stejari (Quercus) în păduri calde și luminoase de foioase și de amestec, pe soluri acide până la calcaroase, fructificând dispersat sau în grupuri abundente printre frunzele uscate; ocazional semnalată sub alte foioase și rar sub pini. Fructifică din iulie până în noiembrie în regiunile temperate, prelungindu-se până în februarie în zonele mediteraneene.",
+      "uses": "Otrăvitoare și necomestibilă. Gustul său intens amar și iute o face necomestibilă, iar consumul provoacă simptome gastrointestinale acute care persistă chiar și după o gătire temeinică.",
+      "confusion": "Lactarius deliciosus și speciile înrudite cresc sub conifere și exsudă latex portocaliu-morcov, nu latex alb care se îngălbenește sulfuriu. Lactarius quietus fructifică de asemenea sub stejari, dar are pălăria brun-roșcată mai ternă și latex alb-crem neschimbător. Lactarius decipiens apare sub stejar și carpen și are latex care se îngălbenește, dar este mai mic, cu pălărie brun-cărnie nezonată și viraj de culoare mai lent. Lactarius torminosus crește sub mesteacăn, are marginea pălăriei dens păroasă și produce latex alb neschimbător. Lactarius tabidus populează păduri umede și acide sub mesteacăn și arin, cu latex mai palid care se îngălbenește mai încet, în timp ce Lactarius porninsis crește sub larice și are latex alb neschimbător. În America de Nord, Lactarius maculatipes împarte habitatul de stejar și latexul care se îngălbenește, dar are pălăria aproape albă și adâncituri gălbui pe picior, iar Lactarius vinaceorufescens este asociat cu coniferele, are pălăria mai roșiatică și dezvoltă pete roșiatice pe lamele.",
+      "notes": "În lumina puternică a soarelui, picăturile minuscule de latex galben-sulf de pe lamelele ciupite de animalele de pădure sau de insecte fac adesea ca corpurile de fructificație să iasă în evidență pe frunzele uscate de stejar, chiar și atunci când pălăriile roz-somon pal se confundă cu litiera. Deși nu a fost evaluată formal la nivel global, specia figurează ca amenințată în anumite părți ale arealului său nord-european, cum ar fi Estonia."
+    },
+    "ru": {
+      "description": "Небольшой или средних размеров эктомикоризный пластинчатый гриб, плодоносящий рассеянно или большими группами на почве под дубами в тёплых лиственных и смешанных лесах. Широко распространён и обычен по всей Европе от Скандинавии до Средиземноморья, встречается также в Северной Африке и в дубовых лесах восточной части Северной Америки.",
+      "cap": "Шляпка диаметром 3–10 см, в молодости широковыпуклая до почти полушаровидной с подвёрнутым, иногда слабо волокнистым краем, вскоре расправляется и становится неглубоко вдавленной до слегка воронковидной с острым, голым, часто волнистым или лопастным краем. Поверхность гладкая или мелкошероховатая, матовая в сухую погоду и слегка сальная или блестящая во влажную, бледно-лососёво-розовая, розоватая или желтовато-охристая до бледно-коричной с более тёмными концентрическими зонами и водянистыми пятнами.",
+      "hymenium": "Пластинки частые, тонкие, приросшие до слегка нисходящих, кремово-белые до бледно-желтоватых или розовато-охристых, на местах повреждений или срезов окрашиваются в ярко-жёлтый цвет без образования красноватых пятен. Базидии булавовидные, 4-споровые, 30–50 × 8,5–11 мкм, сопровождаются многочисленными веретеновидными или шиловидными хейломакроцистидами (45–65 × 5–9 мкм) и веретеновидными до слегка булавовидных плевромакроцистидами (45–90 × 7–12 мкм).",
+      "stipe": "Ножка высотой 3–8 см и толщиной 0,9–2 см, цилиндрическая или слегка расширенная к основанию, сухая, гладкая и без ямок, сначала беловатая и с мучнистым налётом, позднее кремовая до бледно-охристой со слабым лососёво-розовым оттенком в нижней половине и иногда буроватыми пятнами у основания. В молодости плотная, вскоре становится полой, без кольца.",
+      "flesh": "Мякоть плотная и белая, на срезе быстро становится ярко-серно-жёлтой из-за обильного млечного сока. Млечный сок сначала белый, но на воздухе за 5–15 секунд приобретает яркий серно-жёлтый цвет и даёт оранжевую реакцию с гидроксидом калия (KOH), тогда как поверхность шляпки от KOH становится желтоватой до бледно-оливковой. Запах невыраженный или слабо фруктовый; вкус сначала мягкий, затем быстро становится горьким и резко едким.",
+      "sporePrint": "Споровый порошок кремово-белый со слабым лососёво-розовым оттенком (около 2a по шкале Романези). Споры почти шаровидные до широкоэллипсоидных, 6–9 × 5–7 мкм (в среднем 6,4–8,0 × 5,7–6,3 мкм, Q = 1,1–1,3), орнаментированы амилоидными бородавками и гребнями высотой 0,4–1,0 мкм, образующими неполную или почти полную сетку, с более или менее неамилоидным хилярным пятном.",
+      "habitat": "Эктомикоризный вид преимущественно с дубами (Quercus) в тёплых светлых лиственных и смешанных лесах на почвах от кислых до известковых, плодоносящий рассеянно или обильными группами среди сухого листового опада; изредка отмечается под другими лиственными породами и редко под соснами. Плодоносит с июля по ноябрь в умеренных областях, а в средиземноморских районах — до февраля.",
+      "uses": "Ядовитый и несъедобный. Из-за резко горького и едкого вкуса непригоден в пищу, а употребление вызывает острые желудочно-кишечные симптомы, которые сохраняются даже после тщательной кулинарной обработки.",
+      "confusion": "Lactarius deliciosus и родственные виды растут под хвойными деревьями и выделяют морковно-оранжевый млечный сок вместо белого, окрашивающегося в серно-жёлтый цвет. Lactarius quietus также плодоносит под дубами, но имеет более тусклую красновато-коричневую шляпку и неизменяющийся кремово-белый млечный сок. Lactarius decipiens встречается с дубом и грабом и имеет желтеющий млечный сок, но отличается меньшими размерами, незональной мясисто-коричневой шляпкой и более медленным изменением окраски. Lactarius torminosus растёт с берёзой, имеет густо-мохнатый край шляпки и выделяет неизменяющийся белый сок. Lactarius tabidus обитает во влажных кислых лесах под берёзой и ольхой и имеет более бледный, медленнее желтеющий млечный сок, тогда как Lactarius porninsis растёт под лиственницей и выделяет неизменяющийся белый сок. В Северной Америке Lactarius maculatipes разделяет дубовые местообитания и желтеющий млечный сок, но имеет почти белую шляпку и желтоватые ямки на ножке, а Lactarius vinaceorufescens связан с хвойными породами, обладает более красной шляпкой и образует красноватые пятна на пластинках.",
+      "notes": "На ярком солнце крошечные серно-жёлтые капли млечного сока на пластинках, повреждённых лесными животными или насекомыми, нередко делают плодовые тела заметными на сухих дубовых листьях, даже когда бледно-лососёвые шляпки сливаются с подстилкой. Хотя вид официально не оценивался на глобальном уровне, он числится среди уязвимых в некоторых частях своего североевропейского ареала, например в Эстонии."
+    },
+    "sk": {
+      "description": "Malá až stredne veľká ektomykorízna lupeňovitá huba, ktorá rastie roztrúsene alebo vo veľkých skupinách na zemi pod dubmi v teplých listnatých a zmiešaných lesoch. Je rozšírená a hojná po celej Európe od Škandinávie po Stredomorie, vyskytuje sa aj v severnej Afrike a v dubových lesoch východnej časti Severnej Ameriky.",
+      "cap": "3–10 cm široký, za mladi široko klenutý až takmer polguľovitý s podvinutým, niekedy slabo vláknitým okrajom, čoskoro sa rozprestiera a býva plytko vtlačený až mierne lievikovitý s ostrým, holým, často zvlneným alebo laločnatým okrajom. Povrch je hladký alebo jemne zdrsnený, za sucha matný a za vlhka mierne mastný alebo lesklý, bledolososovo ružový, ružovkastý alebo žltookrý až bledoškoricový s tmavšími sústrednými kruhmi a vodnatými škvrnami.",
+      "hymenium": "Lupene sú husté, tenké, prirastené až krátko zbiehavé, krémovobiele až bledožltkasté alebo ružovkasto okrové, po poranení alebo otlačení sa farbia jasnožlto bez tvorby červenkastých škvŕn. Bazídiá sú kyjakovité, štvorvýtrusné, veľké 30–50 × 8,5–11 µm, sprevádzané početnými vretenovitými až šidlovitými cheilomakrocystidami (45–65 × 5–9 µm) a vretenovitými až mierne kyjakovitými pleuromakrocystidami (45–90 × 7–12 µm).",
+      "stipe": "3–8 cm vysoký a 0,9–2 cm hrubý, valcovitý alebo smerom k báze mierne zhrubnutý, suchý, hladký a bez jamiek, spočiatku belavý a oinovatený, neskôr krémový až bledo okrový so slabým lososovoružovým nádychom v dolnej polovici a niekedy s hnedastými škvrnami na báze. Za mladi je pevný, čoskoro dutý, bez prsteňa.",
+      "flesh": "Pevná a biela, na reze sa vplyvom výdatného mlieka rýchlo farbí jasno sírovožlto. Mlieko je najprv biele, no na vzduchu sa v priebehu 5–15 sekúnd mení na výrazne sírovožlté a s hydroxidom draselným (KOH) reaguje oranžovo, zatiaľ čo povrch klobúka sa po pôsobení KOH sfarbuje do žltkasta až bledoolivova. Vôňa je nevýrazná alebo slabo ovocná; chuť je spočiatku mierna, vzápätí však horká a ostro štipľavá.",
+      "sporePrint": "Krémovobiely so slabým lososovoružovým nádychom (približne 2a na Romagnesiho stupnici). Výtrusy sú takmer guľovité až široko elipsoidné, 6–9 × 5–7 µm (v priemere 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), s ornamentikou tvorenou amyloidnými bradavkami a hrebienkami vysokými 0,4–1,0 µm, ktoré vytvárajú neúplnú až takmer úplnú sieťku, a s viac-menej neamyloidnou hilárnou plôškou.",
+      "habitat": "Tvorí ektomykorízu predovšetkým s dubmi (Quercus) v teplých, svetlých listnatých a zmiešaných lesoch na kyslých až vápnitých pôdach, kde rastie roztrúsene alebo v početných skupinách v suchom lístí; príležitostne sa uvádza aj pod inými listnáčmi a zriedkavo pod borovicami. Plodnice sa objavujú od júla do novembra v miernom pásme, v stredomorských oblastiach až do februára.",
+      "uses": "Jedovatá a nejedlá huba. Jej intenzívne horká a štipľavá chuť ju robí nepožívateľnou a konzumácia spôsobuje akútne tráviace ťažkosti, ktoré pretrvávajú aj po dôkladnej tepelnej úprave.",
+      "confusion": "Rýdzik pravý (Lactarius deliciosus) a príbuzné druhy s oranžovým mliekom rastú pod ihličnanmi a ronia mrkvovooranžové mlieko namiesto bieleho mlieka, ktoré sa mení na sírovožlté. Rýdzik dubový (Lactarius quietus) rastie taktiež pod dubmi, má však matnejší červenohnedý klobúk a nemeniace sa krémovobiele mlieko. Rýdzik klamný (Lactarius decipiens) sa vyskytuje pod dubmi a hrabmi a má žltnúce mlieko, je však menší, s nezonovaným mäsovohnedým klobúkom a pomalšou zmenou farby. Rýdzik kravský (Lactarius torminosus) rastie pod brezami, má husto chlpatý okraj klobúka a roní nemeniace sa biele mlieko. Lactarius tabidus obýva vlhké kyslé lesy pod brezami a jelšami a má bledšie, pomalšie žltnúce mlieko, zatiaľ čo rýdzik smrekovcový (Lactarius porninsis) rastie pod smrekovcami a má nemeniace sa biele mlieko. V Severnej Amerike zdieľa dubové stanovištia a žltnúce mlieko Lactarius maculatipes, má však takmer biely klobúk a žltkasté jamky na hlúbiku, a Lactarius vinaceorufescens sa viaže na ihličnany, má červenší klobúk a na lupeňoch tvorí červenkasté škvrny.",
+      "notes": "Na priamom slnku drobné sírovožlté kvapky mlieka na lupeňoch poškodených lesnými živočíchmi alebo hmyzom často prezradia plodnice v suchom dubovom lístí, aj keď bledolososové klobúky splývajú s podkladom. Hoci druh nebol globálne formálne vyhodnotený, v častiach severnej Európy, napríklad v Estónsku, je zaradený medzi ohrozené druhy."
+    },
+    "sl": {
+      "description": "Majhna do srednje velika ektomikorizna lističarka, ki uspeva posamično ali v velikih skupinah na tleh pod hrasti v toplih listnatih in mešanih gozdovih. Razširjena in pogosta je po vsej Evropi od Skandinavije do Sredozemlja, pojavlja pa se tudi v severni Afriki in v hrastovih gozdovih vzhodne Severne Amerike.",
+      "cap": "Klobuk ima premer 3–10 cm, v mladosti je široko izbočen do skoraj polkroglast s podvihanim, včasih rahlo vlaknatim robom, kmalu se zravna in postane plitvo udrt do rahlo lijakast z ostrim, golim, pogosto valovitim ali krpastim robom. Površina je gladka ali fino hrapava, v suhem vremenu brez leska in v vlažnem rahlo mastna ali sijoča, bledo lososovorožnata, rožnata ali rumenkastookrasta do bledo cimetova s temnejšimi koncentričnimi kolobarji in vodenimi lisami.",
+      "hymenium": "Lističi so gosti, tanki, prirasli do rahlo porasli po betu, kremasto beli do bledo rumenkasti ali rožnatookrasti, na poškodovanih ali prerezanih mestih pa se obarvajo živo rumeno, ne da bi nastale rdečkaste lise. Bazidiji so kijasti, 4-trosni, veliki 30–50 × 8,5–11 µm, spremljajo pa jih številne vretenaste do šilaste heilomakrocistide (45–65 × 5–9 µm) in vretenaste do rahlo kijaste plevromakrocistide (45–90 × 7–12 µm).",
+      "stipe": "Bet je visok 3–8 cm in debel 0,9–2 cm, valjast ali rahlo odebeljen proti dnišču, suh, gladek in brez jamic, sprva belkast in poprhnjen, pozneje kremast do bledo okrast z rahlim lososovorožnatim nadihom v spodnji polovici in včasih rjavkastimi lisami v dnišču. V mladosti je čvrst, kmalu postane votel, brez obročka.",
+      "flesh": "Meso je čvrsto in belo, na prerezu pa se zaradi obilnega mlečka hitro obarva živo žveplenorumeno. Mleček je sprva bel, na zraku pa v 5–15 sekundah postane živo žveplenorumen in s kalijevim hidroksidom (KOH) reagira oranžno, medtem ko površina klobuka s KOH postane rumenkasta do bledo olivna. Vonj je neizrazit ali rahlo saden; okus je sprva blag, nato hitro grenak in ostro pekoč.",
+      "sporePrint": "Trosni prah je kremasto bel z rahlim lososovorožnatim odtenkom (okoli 2a po Romagnesijevi lestvici). Trosi so skoraj kroglasti do široko elipsoidni, 6–9 × 5–7 µm (v povprečju 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), okrašeni z amiloidnimi bradavicami in grebeni, visokimi 0,4–1,0 µm, ki tvorijo nepopolno do skoraj popolno mrežo, z bolj ali manj neamiloidnim hilarnim poljem.",
+      "habitat": "Ektomikorizna vrsta predvsem s hrasti (Quercus) v toplih, svetlih listnatih in mešanih gozdovih na kislih do apnenčastih tleh, kjer uspeva razpršeno ali v bogatih skupinah med suhim listjem; občasno jo najdemo pod drugimi listavci in redko pod bori. Raste od julija do novembra v zmernem pasu, na sredozemskih območjih pa vse do februarja.",
+      "uses": "Strupena in neužitna. Zaradi izrazito grenkega in pekočega okusa je neužitna, zaužitje pa povzroča akutne prebavne težave, ki ne izginejo niti po temeljiti toplotni obdelavi.",
+      "confusion": "Lactarius deliciosus in sorodne vrste rastejo pod iglavci ter izločajo korenčkovo oranžen mleček namesto belega mlečka, ki postane žveplenorumen. Lactarius quietus prav tako raste pod hrasti, vendar ima bolj zamolklo rdečkastorjav klobuk in nespremenljiv kremasto bel mleček. Lactarius decipiens uspeva pod hrastom in gabrom ter ima mleček, ki rumeni, vendar je manjši, z nekolobarjastim mesnatorjavim klobukom in počasnejšo spremembo barve. Lactarius torminosus raste pod brezo, ima gosto kosmat rob klobuka in izloča nespremenljiv bel mleček. Lactarius tabidus uspeva v vlažnih kislih gozdovih pod brezo in jelšo z bledejšim, počasneje rumenečim mlečkom, medtem ko Lactarius porninsis raste pod macesnom in ima nespremenljiv bel mleček. V Severni Ameriki si Lactarius maculatipes deli hrastovo rastišče in rumeneči mleček, vendar ima skoraj bel klobuk in rumenkaste jamice na betu, Lactarius vinaceorufescens pa je vezan na iglavce, ima bolj rdeč klobuk in razvije rdečkaste lise na lističih.",
+      "notes": "Na močni sončni svetlobi drobne žveplenorumene kapljice mlečka na lističih, ki so jih poškodovale gozdne živali ali žuželke, pogosto naredijo trosnjake opazne na suhem hrastovem listju, tudi kadar se bledo lososovorožnati klobuki zlijejo s steljo. Čeprav vrsta na svetovni ravni ni bila uradno ocenjena, je v delih svojega severnoevropskega območja razširjenosti, na primer v Estoniji, uvrščena med ogrožene."
+    },
+    "sr": {
+      "description": "Мала до средње велика ектомикоризна листићарка која плодоноси појединачно или у великим групама на тлу под храстовима у топлим листопадним и мешовитим шумама. Широко је распрострањена и честа широм Европе од Скандинавије до Средоземља, а јавља се и у северној Африци, као и у храстовим шумама источне Северне Америке.",
+      "cap": "Шешир је пречника 3–10 cm, у младости широко испупчен до готово полулоптаст са подвијеним, понекад слабо влакнастим ободом, убрзо се исправља и постаје плитко удубљен до благо левкаст са оштрим, голим, често таласастим или режњевитим ободом. Површина је глатка или фино храпава, без сјаја по сувом времену и благо масна или сјајна по влажном, бледо лососоружичасте, ружичасте или жућкастоокер до бледо циметасте боје са тамнијим концентричним зонама и воденастим мрљама.",
+      "hymenium": "Листићи су густи, танки, прирасли до благо силазни, кремастобели до бледожућкасти или ружичастоокер, а на местима повреде или пресека боје се јарко жуто без појаве црвенкастих мрља. Базидије су батинасте, са 4 споре, димензија 30–50 × 8,5–11 µm, праћене бројним вретенастим до шиљастим хеиломакроцистидама (45–65 × 5–9 µm) и вретенастим до благо батинастим плеуромакроцистидама (45–90 × 7–12 µm).",
+      "stipe": "Дршка је висока 3–8 cm и дебела 0,9–2 cm, ваљкаста или благо задебљана ка основи, сува, глатка и без јамица, испрва беличаста и прашњава, касније кремаста до бледоокер са благим лососоружичастим дашком у доњој половини и понекад смеђкастим мрљама у основи. Чврста у младости, убрзо постаје шупља, без прстена.",
+      "flesh": "Месо је чврсто и бело, а на пресеку брзо поприма јарко сумпорножуту боју због обилног млечног сока. Млечни сок је испрва бео, али на ваздуху за 5–15 секунди постаје живо сумпорножут и реагује наранџасто са калијум-хидроксидом (KOH), док површина шешира са KOH-ом постаје жућкаста до бледомаслинаста. Мирис је неизражен или слабо воћни; укус је испрва благ, затим брзо горак и оштро љут.",
+      "sporePrint": "Отисак спора је кремастобео са благим лососоружичастим тоном (око 2a на Ромањезијевој скали). Споре су готово лоптасте до широко елипсоидне, 6–9 × 5–7 µm (у просеку 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), орнаментисане амилоидним брадавицама и гребенима висине 0,4–1,0 µm који образују непотпуну до готово потпуну мрежу, са више-мање неамилоидним хиларним пољем.",
+      "habitat": "Ектомикоризна врста првенствено са храстовима (Quercus) у топлим, светлим листопадним и мешовитим шумама на киселим до кречњачким земљиштима, где плодоноси појединачно или у обилним групама међу сувим лишћем; повремено се бележи под другим лишћарима и ретко под боровима. Плодоноси од јула до новембра у умереним пределима, а у средоземним областима све до фебруара.",
+      "uses": "Отровна и нејестива. Изразито горак и љут укус чини је неукусном, а конзумирање изазива акутне гастроинтестиналне симптоме који не нестају ни након темељне термичке обраде.",
+      "confusion": "Lactarius deliciosus и сродне врсте расту под четинарима и луче шаргарепастонаранџаст млечни сок уместо белог сока који постаје сумпорножут. Lactarius quietus такође плодоноси под храстовима, али има загаситије црвенкастосмеђ шешир и непроменљив кремастобео млечни сок. Lactarius decipiens се јавља уз храст и граб и има сок који жути, али је мањи, са незонираним меснатосмеђим шеширом и споријом променом боје. Lactarius torminosus расте уз брезу, има густо чупав обод шешира и лучи непроменљив бео млечни сок. Lactarius tabidus насељава влажне киселе шуме под брезом и јовом и има блеђи млечни сок који спорије жути, док Lactarius porninsis расте под аришем и има непроменљив бео сок. У Северној Америци Lactarius maculatipes дели храстово станиште и сок који жути, али има готово бео шешир и жућкасте јамице на дршци, док је Lactarius vinaceorufescens везан за четинаре, има црвенији шешир и развија црвенкасте мрље на листићима.",
+      "notes": "На јакој сунчевој светлости сићушне сумпорножуте капљице млечног сока на листићима које су оштетиле шумске животиње или инсекти често чине плодна тела уочљивим на сувом храстовом лишћу чак и када се бледо лососоружичасти шешири стапају са стељом. Иако није формално процењена на глобалном нивоу, врста је наведена као угрожена у деловима свог северноевропског ареала, на пример у Естонији."
+    },
+    "sv": {
+      "description": "En liten till medelstor ektomykorrhizabildande skivling som växer spridd eller i stora grupper på marken under ek i varma löv- och blandskogar. Den är vitt utbredd och vanlig i Europa från Skandinavien till Medelhavsområdet, och förekommer även i Nordafrika samt i ekskogar i östra Nordamerika.",
+      "cap": "3–10 cm bred, som ung brett välvd till nästan halvklotformad med inrullad, ibland svagt trådig kant, snart utbredd och grunt nedtryckt till svagt trattformad med en skarp, kal, ofta vågig eller flikig kant. Slät eller fint ojämn, matt i torrt väder och lätt fet eller glänsande i fuktigt väder, blekt laxrosa, rosa eller gulaktigt ockra till blekt kanelbrun med mörkare koncentriska zoner och vattniga fläckar.",
+      "hymenium": "Tätsittande, tunna, vidväxta till svagt nedlöpande skivor, gräddvita till blekt gulaktiga eller rosaockra, som färgas klart gula vid tryck eller snitt utan att få rödaktiga fläckar. Basidierna är klubblika, 4-sporiga och 30–50 × 8,5–11 µm, åtföljda av talrika spolformade till sylformade cheilomakrocystider (45–65 × 5–9 µm) och spolformade till lätt klubblika pleuromakrocystider (45–90 × 7–12 µm).",
+      "stipe": "3–8 cm hög och 0,9–2 cm tjock, cylindrisk eller svagt uppsvälld mot basen, torr, slät och utan gropar, till en början vitaktig och pudrad, senare gräddfärgad till blekt ockra med en svag laxrosa ton på den nedre halvan och ibland brunaktiga fläckar vid basen. Fast som ung, snart ihålig, utan ring.",
+      "flesh": "Fast och vitt, som snabbt blir klart svavelgult vid snitt på grund av den rikliga mjölksaften. Mjölksaften är först vit men skiftar inom 5–15 sekunder till starkt svavelgul i kontakt med luft och reagerar orange med kaliumhydroxid (KOH), medan hattytan blir gulaktig till blekt olivfärgad med KOH. Lukt otydlig eller svagt fruktig; smak först mild, därefter snabbt bitter och skarpt brännande.",
+      "sporePrint": "Gräddvitt med en svag laxrosa ton (omkring 2a på Romagnesis skala). Sporerna är nästan klotrunda till brett ellipsoida, 6–9 × 5–7 µm (i genomsnitt 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3), ornamenterade med amyloida vårtor och åsar, 0,4–1,0 µm höga, som bildar ett ofullständigt till nästan fullständigt nätverk, med en mer eller mindre inamyloid hilarfläck.",
+      "habitat": "Ektomykorrhizabildande främst med ek (Quercus) i varma, ljusa löv- och blandskogar på sur till kalkrik mark, växande spridd eller i rikliga grupper bland torra löv; ibland rapporterad under andra lövträd och sällsynt under tall. Fruktkropparna uppträder från juli till november i tempererade områden och ända in i februari i Medelhavsområdet.",
+      "uses": "Giftig och oätlig. Den intensivt bittra och skarpa smaken gör den oätlig, och förtäring orsakar akuta mag- och tarmsymtom som kvarstår även efter noggrann tillagning.",
+      "confusion": "Lactarius deliciosus och närstående arter växer under barrträd och avger morotsorange mjölksaft i stället för vit mjölksaft som gulnar svavelgult. Lactarius quietus växer också under ek, men har en mattare rödbrun hatt och oföränderligt gräddvit mjölksaft. Lactarius decipiens förekommer med ek och avenbok och har gulnande mjölksaft, men är mindre med en ozonerad köttbrun hatt och långsammare färgskifte. Lactarius torminosus växer med björk, har en tätt raggig hattkant och oföränderligt vit mjölksaft. Lactarius tabidus lever i fuktiga, sura skogar under björk och al med blekare, långsammare gulnande mjölksaft, medan Lactarius porninsis växer under lärk och har oföränderligt vit mjölksaft. I Nordamerika delar Lactarius maculatipes ekväxtplatsen och den gulnande mjölksaften, men har en nästan vit hatt och gulaktiga gropar på foten, medan Lactarius vinaceorufescens hör till barrträd, har en rödare hatt och får rödaktiga fläckar på skivorna.",
+      "notes": "I starkt solljus gör pyttesmå svavelgula droppar av mjölksaft på skivor som skadats av skogsdjur eller insekter ofta att fruktkropparna syns tydligt mot torra eklöv, även när de blekt laxfärgade hattarna smälter in i förnan. Även om arten inte är formellt bedömd globalt är den listad som hotad i delar av sitt nordeuropeiska utbredningsområde, till exempel i Estland."
+    },
+    "tr": {
+      "description": "Sıcak geniş yapraklı ve karışık ormanlarda meşelerin altında, toprakta dağınık hâlde veya büyük gruplar oluşturarak meyve veren küçük ila orta boylu, ektomikorizal, lamelli bir mantardır. İskandinavya'dan Akdeniz'e kadar Avrupa genelinde yaygın ve sıktır; ayrıca Kuzey Afrika'da ve doğu Kuzey Amerika'nın meşe ormanlarında da görülür.",
+      "cap": "Şapka 3–10 cm çapındadır; gençken genişçe dışbükeyden neredeyse yarım küre biçimine kadar değişir ve kenarı içe kıvrık, bazen hafif liflidir; kısa sürede düzleşerek sığ çukurlu veya hafif huni biçimli bir hâl alır, kenarı keskin, tüysüz, çoğunlukla dalgalı veya lopludur. Yüzeyi pürüzsüz ya da ince pürüzlü, kuru havada mat, nemli havada hafif yağlı veya parlaktır; soluk somon pembesi, pembemsi ya da sarımsı okra renginden soluk tarçın rengine değişir ve üzerinde daha koyu eşmerkezli kuşaklar ile sulu lekeler bulunur.",
+      "hymenium": "Lameller sık, ince, sapa genişçe tutunmuş (adnat) ile hafifçe sapa doğru inen (dekürent) arasındadır; krem beyazından soluk sarımsı veya pembemsi bej rengine değişir, zedelendiğinde veya kesildiğinde kırmızımsı lekeler oluşturmadan parlak sarıya döner. Bazidiyumlar lobut biçimli, 4 sporlu ve 30–50 × 8,5–11 µm boyutlarındadır; bunlara çok sayıda iğsi ila biz biçimli keilomakrosistidyum (45–65 × 5–9 µm) ve iğsi ila hafif lobut biçimli plöromakrosistidyum (45–90 × 7–12 µm) eşlik eder.",
+      "stipe": "Sap 3–8 cm uzunluğunda ve 0,9–2 cm kalınlığındadır; silindirik veya tabana doğru hafif şişkin, kuru, pürüzsüz ve çukursuzdur; başlangıçta beyazımsı ve pudralı, daha sonra kremden soluk beje döner, alt yarısında hafif somon pembesi bir ton ve bazen tabanında kahverengimsi lekelenme görülür. Gençken serttir, kısa sürede içi boşalır; yüzüğü yoktur.",
+      "flesh": "Etli kısım sert ve beyazdır, bol sütlü özsuyu nedeniyle kesildiğinde hızla parlak kükürt sarısına döner. Süt başlangıçta beyazdır ancak hava ile temas ettiğinde 5–15 saniye içinde canlı kükürt sarısına dönüşür ve potasyum hidroksit (KOH) ile turuncu tepkime verir; şapka yüzeyi ise KOH ile sarımsıdan soluk zeytin yeşiline döner. Koku belirsiz veya hafif meyvemsidir; tadı başlangıçta hafif, ardından hızla acı ve keskin biçimde yakıcıdır.",
+      "sporePrint": "Spor izi hafif somon pembesi tonlu krem beyazdır (Romagnesi ölçeğinde yaklaşık 2a). Sporlar neredeyse küreselden geniş elipsoide kadar değişir, 6–9 × 5–7 µm (ortalama 6,4–8,0 × 5,7–6,3 µm, Q = 1,1–1,3) boyutlarındadır; 0,4–1,0 µm yüksekliğinde amiloid siğiller ve eksik ila neredeyse tam bir ağ oluşturan sırtlarla süslüdür, hilar bölgesi az çok inamiloiddir.",
+      "habitat": "Asidik ila kireçli topraklardaki sıcak, aydınlık geniş yapraklı ve karışık ormanlarda başlıca meşelerle (Quercus) ektomikorizal ilişki kurar ve kuru yaprak döküntüsü arasında dağınık veya bol gruplar hâlinde meyve verir; zaman zaman diğer geniş yapraklı ağaçların altında ve nadiren çamların altında da bildirilmiştir. Ilıman bölgelerde temmuzdan kasıma kadar, Akdeniz bölgelerinde ise şubat ayına kadar meyve verir.",
+      "uses": "Zehirli ve yenmez. Aşırı acı ve yakıcı tadı tüketilmesini imkânsız kılar; yenmesi, iyice pişirilse bile geçmeyen akut mide-bağırsak belirtilerine yol açar.",
+      "confusion": "Lactarius deliciosus ve akraba türler iğne yapraklı ağaçların altında yetişir ve kükürt sarısına dönen beyaz süt yerine havuç turuncusu süt salgılar. Lactarius quietus da meşe altında yetişir ancak daha mat kızılımsı kahverengi bir şapkaya ve renk değiştirmeyen krem beyaz süte sahiptir. Lactarius decipiens meşe ve gürgen altında bulunur ve sararan sütü vardır, fakat daha küçüktür, kuşaksız et kahverengisi şapkalıdır ve renk değişimi daha yavaştır. Lactarius torminosus huş ağaçlarıyla yetişir, yoğun tüylü bir şapka kenarına sahiptir ve renk değiştirmeyen beyaz süt salgılar. Lactarius tabidus huş ve kızılağaç altındaki nemli asidik ormanlarda bulunur ve daha soluk, daha yavaş sararan süte sahiptir; Lactarius porninsis ise melez ağacı altında yetişir ve renk değiştirmeyen beyaz süt salgılar. Kuzey Amerika'da Lactarius maculatipes meşe yaşam alanını ve sararan sütü paylaşır ancak neredeyse beyaz bir şapkaya ve sapta sarımsı çukurlara sahiptir; Lactarius vinaceorufescens ise iğne yapraklılarla ilişkilidir, daha kırmızı bir şapkası vardır ve lamellerinde kırmızımsı lekeler gelişir.",
+      "notes": "Parlak güneş ışığında, orman hayvanları veya böcekler tarafından zedelenmiş lamellerdeki minik kükürt sarısı süt damlacıkları, soluk somon rengi şapkalar yaprak örtüsüne karışsa bile mantarların kuru meşe yaprakları arasında kolayca fark edilmesini sağlar. Küresel ölçekte resmî olarak değerlendirilmemiş olsa da, Estonya gibi Kuzey Avrupa yayılış alanının bazı bölümlerinde tehdit altında olarak listelenmiştir."
+    },
+    "uk": {
+      "description": "Невеликий або середнього розміру ектомікоризний пластинчастий гриб, що плодоносить розсіяно або великими групами на ґрунті під дубами в теплих листяних і мішаних лісах. Широко поширений і звичайний по всій Європі від Скандинавії до Середземномор'я, трапляється також у Північній Африці та в дубових лісах сходу Північної Америки.",
+      "cap": "Шапинка діаметром 3–10 см, у молодому віці широкоопукла до майже напівкулястої із загорнутим, іноді слабковолокнистим краєм, незабаром розпростирається і стає неглибоко втиснутою до злегка лійкоподібної з гострим, голим, часто хвилястим або лопатевим краєм. Поверхня гладенька або дрібношорстка, матова в суху погоду й злегка масна або блискуча у вологу, блідо-лососево-рожева, рожевувата або жовтувато-вохриста до блідо-коричної з темнішими концентричними зонами та водянистими плямами.",
+      "hymenium": "Пластинки густі, тонкі, прирослі до злегка збіжних, кремово-білі до блідо-жовтуватих або рожевувато-вохристих, на місцях ушкоджень чи зрізів забарвлюються в яскраво-жовтий колір без утворення червонуватих плям. Базидії булавоподібні, 4-спорові, 30–50 × 8,5–11 мкм, супроводжуються численними веретеноподібними до шилоподібних хейломакроцистидами (45–65 × 5–9 мкм) та веретеноподібними до злегка булавоподібних плевромакроцистидами (45–90 × 7–12 мкм).",
+      "stipe": "Ніжка заввишки 3–8 см і завтовшки 0,9–2 см, циліндрична або злегка потовщена до основи, суха, гладенька і без ямок, спочатку білувата й припорошена, пізніше кремова до блідо-вохристої зі слабким лососево-рожевим відтінком у нижній половині та іноді буруватими плямами біля основи. У молодому віці щільна, незабаром стає порожнистою, без кільця.",
+      "flesh": "М'якуш щільний і білий, на зрізі швидко набуває яскраво-сірчано-жовтого забарвлення через рясний молочний сік. Молочний сік спочатку білий, але на повітрі за 5–15 секунд стає яскраво-сірчано-жовтим і дає оранжеву реакцію з гідроксидом калію (KOH), тоді як поверхня шапинки від KOH стає жовтуватою до блідо-оливкової. Запах невиразний або слабко фруктовий; смак спочатку м'який, потім швидко стає гірким і різко їдким.",
+      "sporePrint": "Споровий порошок кремово-білий зі слабким лососево-рожевим відтінком (приблизно 2a за шкалою Романезі). Спори майже кулясті до широко-еліпсоїдних, 6–9 × 5–7 мкм (у середньому 6,4–8,0 × 5,7–6,3 мкм, Q = 1,1–1,3), орнаментовані амілоїдними бородавками й гребенями заввишки 0,4–1,0 мкм, що утворюють неповну або майже повну сітку, з більш-менш неамілоїдною хілярною плямою.",
+      "habitat": "Ектомікоризний вид переважно з дубами (Quercus) у теплих світлих листяних і мішаних лісах на ґрунтах від кислих до вапнякових, що плодоносить розсіяно або рясними групами серед сухого опалого листя; зрідка трапляється під іншими листяними деревами і дуже рідко під соснами. Плодоносить з липня до листопада в помірних регіонах, а в середземноморських областях — до лютого.",
+      "uses": "Отруйний і неїстівний. Через різко гіркий і їдкий смак непридатний до вживання, а споживання спричиняє гострі шлунково-кишкові симптоми, що не зникають навіть після ретельної термічної обробки.",
+      "confusion": "Lactarius deliciosus і споріднені види ростуть під хвойними деревами й виділяють морквяно-оранжевий молочний сік замість білого, який жовтіє до сірчано-жовтого. Lactarius quietus також плодоносить під дубами, але має тьмянішу червонувато-коричневу шапинку та незмінний кремово-білий молочний сік. Lactarius decipiens трапляється під дубом і грабом та має молочний сік, що жовтіє, але є меншим, із незональною м'ясисто-коричневою шапинкою та повільнішою зміною кольору. Lactarius torminosus росте під березою, має густо-волохатий край шапинки й виділяє незмінний білий сік. Lactarius tabidus населяє вологі кислі ліси під березою та вільхою і має блідіший молочний сік, який жовтіє повільніше, тоді як Lactarius porninsis росте під модриною та виділяє незмінний білий сік. У Північній Америці Lactarius maculatipes поділяє дубові місцезростання й жовтіючий сік, але має майже білу шапинку та жовтуваті ямки на ніжці, а Lactarius vinaceorufescens пов'язаний із хвойними деревами, має червонішу шапинку та утворює червонуваті плями на пластинках.",
+      "notes": "На яскравому сонці дрібні сірчано-жовті краплі молочного соку на пластинках, надгризених лісовими тваринами чи комахами, часто роблять плодові тіла помітними на сухому дубовому листі, навіть коли блідо-лососеві шапинки зливаються з підстилкою. Хоча вид офіційно не оцінювався на глобальному рівні, він занесений до переліку видів під загрозою в окремих частинах свого північноєвропейського ареалу, зокрема в Естонії."
+    },
+    "zh": {
+      "description": "一種小型至中型的外生菌根傘菌，散生或成大群生長於溫暖闊葉林與混交林中櫟樹下的地面。廣泛且常見於自斯堪地那維亞至地中海的歐洲各地，亦分布於北非及北美洲東部的櫟樹林。",
+      "cap": "菌蓋直徑3–10 cm，幼時寬凸鏡形至近半球形，邊緣內捲且有時略具細絲，不久平展並呈淺凹至略漏斗形，邊緣銳利、無毛，常呈波狀或淺裂。表面平滑或微粗糙，乾燥時無光澤，潮濕時略帶油光或光澤，呈淡鮭魚粉紅、玫瑰色或黃赭色至淡肉桂色，具較深色的同心環紋與水漬狀斑塊。",
+      "hymenium": "菌褶密而薄，直生至略延生，呈乳白色至淡黃色或粉紅淺黃褐色，碰傷或切開處呈鮮黃色，不會出現帶紅色的斑點。擔子棒狀，4孢子，30–50 × 8.5–11 µm，並伴有多數紡錘形至鑽形的褶緣大囊狀體（45–65 × 5–9 µm）與紡錘形至略棒狀的褶側大囊狀體（45–90 × 7–12 µm）。",
+      "stipe": "菌柄高3–8 cm，粗0.9–2 cm，圓柱形或向基部略膨大，乾燥、平滑且無凹坑，初呈微白色並具粉霜，後轉為乳白色至淡淺黃褐色，下半部略帶鮭魚粉紅暈色，基部有時染褐色。幼時堅實，不久變為中空，無菌環。",
+      "flesh": "菌肉堅實呈白色，切開後因乳汁豐富而迅速轉為鮮硫黃色。乳汁初為白色，暴露於空氣中5–15秒內即轉為鮮明硫黃色，遇氫氧化鉀（KOH）呈橘色反應，而菌蓋表面遇KOH則轉為微黃至淡橄欖色。氣味不明顯或略帶果香；味道初時溫和，旋即轉苦且具強烈辛辣味。",
+      "sporePrint": "孢子印乳白色，略帶鮭魚粉紅調（羅馬涅西色標約2a）。孢子近球形至寬橢圓形，6–9 × 5–7 µm（平均6.4–8.0 × 5.7–6.3 µm，Q = 1.1–1.3），表面具高0.4–1.0 µm的澱粉質疣與脊，連成不完整至近完整的網紋，並具大致非澱粉質的臍上平滑區。",
+      "habitat": "主要與櫟樹（Quercus）形成外生菌根，生長於酸性至鈣質土壤上溫暖、開闊的闊葉林與混交林，散生或成大群出現在乾燥落葉層中；偶爾亦見於其他闊葉樹下，極少見於松樹下。溫帶地區出菇期為7月至11月，地中海地區可延續至2月。",
+      "uses": "有毒且不可食。其極為苦澀辛辣的味道使其不堪入口，食用後會引起急性腸胃道症狀，即使徹底烹煮仍無法消除。",
+      "confusion": "Lactarius deliciosus及相關種類生長於針葉樹下，分泌胡蘿蔔橘色乳汁，而非白色後轉硫黃色的乳汁。Lactarius quietus同樣生於櫟樹下，但菌蓋呈較暗淡的紅褐色，且乳白色乳汁不變色。Lactarius decipiens與櫟樹及鵝耳櫪伴生，乳汁亦會變黃，但體型較小、菌蓋肉褐色無環紋，變色也較慢。Lactarius torminosus與樺樹伴生，菌蓋邊緣密生毛絨，且白色乳汁不變色。Lactarius tabidus生長於樺樹與榿木下的潮濕酸性林地，乳汁較淡且變黃較慢；Lactarius porninsis則生長於落葉松下，白色乳汁不變色。在北美洲，Lactarius maculatipes同樣生於櫟樹林且具變黃乳汁，但菌蓋近白色且菌柄具微黃凹坑；Lactarius vinaceorufescens則與針葉樹伴生，菌蓋較紅且菌褶會產生帶紅色斑點。",
+      "notes": "在明亮陽光下，林間動物或昆蟲啃傷菌褶後滲出的細小硫黃色乳汁滴，常使子實體在乾燥的櫟樹落葉上格外醒目，即使淡鮭魚色的菌蓋與落葉層融為一體。儘管尚未進行全球正式評估，該種在愛沙尼亞等北歐分布區的部分地區已被列為受威脅物種。"
+    },
+    "zh-hans": {
+      "description": "一种小型至中型的外生菌根伞菌，散生或成大群生长于温暖阔叶林与混交林中栎树下的地面。广泛且常见于从斯堪的纳维亚至地中海的欧洲各地，也分布于北非以及北美洲东部的栎树林。",
+      "cap": "菌盖直径3–10 cm，幼时宽凸镜形至近半球形，边缘内卷且有时略具细丝，不久平展并呈浅凹至略漏斗形，边缘锐利、无毛，常呈波状或浅裂。表面平滑或微粗糙，干燥时无光泽，潮湿时略带油光或光泽，呈淡鲑鱼粉红、玫瑰色或黄赭色至淡肉桂色，具较深色的同心环纹与水渍状斑块。",
+      "hymenium": "菌褶密而薄，直生至略延生，呈乳白色至淡黄色或粉红浅黄褐色，碰伤或切开处呈鲜黄色，不会出现带红色的斑点。担子棒状，4孢子，30–50 × 8.5–11 µm，并伴有大量纺锤形至钻形的褶缘大囊状体（45–65 × 5–9 µm）以及纺锤形至略棒状的褶侧大囊状体（45–90 × 7–12 µm）。",
+      "stipe": "菌柄高3–8 cm，粗0.9–2 cm，圆柱形或向基部略膨大，干燥、平滑且无凹坑，初呈微白色并具粉霜，后转为乳白色至淡浅黄褐色，下半部略带鲑鱼粉红晕色，基部有时染褐色。幼时坚实，不久变为中空，无菌环。",
+      "flesh": "菌肉坚实呈白色，切开后因乳汁丰富而迅速转为鲜硫黄色。乳汁初为白色，暴露于空气中5–15秒内即转为鲜明硫黄色，遇氢氧化钾（KOH）呈橙色反应，而菌盖表面遇KOH则转为微黄至淡橄榄色。气味不明显或略带果香；味道初时温和，随即转苦且具强烈辛辣味。",
+      "sporePrint": "孢子印乳白色，略带鲑鱼粉红调（罗马涅西色标约2a）。孢子近球形至宽椭圆形，6–9 × 5–7 µm（平均6.4–8.0 × 5.7–6.3 µm，Q = 1.1–1.3），表面具高0.4–1.0 µm的淀粉质疣与脊，连成不完整至近完整的网纹，并具大致非淀粉质的脐上平滑区。",
+      "habitat": "主要与栎树（Quercus）形成外生菌根，生长于酸性至钙质土壤上温暖、开阔的阔叶林与混交林，散生或成大群出现在干燥落叶层中；偶尔也见于其他阔叶树下，极少见于松树下。温带地区出菇期为7月至11月，地中海地区可延续至2月。",
+      "uses": "有毒且不可食。其极为苦涩辛辣的味道使其不堪入口，食用后会引起急性胃肠道症状，即使彻底烹煮也无法消除。",
+      "confusion": "Lactarius deliciosus及相关种类生长于针叶树下，分泌胡萝卜橙色乳汁，而非白色后转硫黄色的乳汁。Lactarius quietus同样生于栎树下，但菌盖呈较暗淡的红褐色，且乳白色乳汁不变色。Lactarius decipiens与栎树及鹅耳枥伴生，乳汁也会变黄，但体型较小、菌盖肉褐色无环纹，变色也较慢。Lactarius torminosus与桦树伴生，菌盖边缘密生毛绒，且白色乳汁不变色。Lactarius tabidus生长于桦树与桤木下的潮湿酸性林地，乳汁较淡且变黄较慢；Lactarius porninsis则生长于落叶松下，白色乳汁不变色。在北美洲，Lactarius maculatipes同样生于栎树林且具变黄乳汁，但菌盖近白色且菌柄具微黄凹坑；Lactarius vinaceorufescens则与针叶树伴生，菌盖较红且菌褶会产生带红色斑点。",
+      "notes": "在明亮阳光下，林间动物或昆虫啃伤菌褶后渗出的细小硫黄色乳汁滴，常使子实体在干燥的栎树落叶上格外醒目，即使淡鲑鱼色的菌盖与落叶层融为一体。尽管尚未进行全球正式评估，该种在爱沙尼亚等北欧分布区的部分地区已被列为受威胁物种。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus chrysorrheus",
+      "author": "(Fr.) Rabenh.",
+      "year": 1844,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Galorrheus chrysorrheus",
+      "author": "(Fr.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Lactarius theiogalus var. chrysorrheus",
+      "author": "(Fr.) Quél.",
+      "year": 1886,
+      "rank": "variety",
+      "type": "homotypic"
+    },
+    {
+      "name": "Lactifluus chrysorrheus",
+      "author": "(Fr.) Kuntze",
+      "year": 1891,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Lactarius chrysorrheus f. immutabilis",
+      "author": "Maire",
+      "year": 1937,
+      "rank": "forma",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false
+},
+{
+  "id": 357,
+  "name": "Lactarius glyciosmus",
+  "author": "(Fr.) Fr.",
+  "citation": "Epicrisis Systematis Mycologici: 348 (1838) [1836–1838]",
+  "family": "Russulaceae",
+  "genus": "Lactarius",
+  "order": "Russulales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Russulales",
+    "Russulaceae",
+    "Lactarius"
+  ],
+  "summary": [
+    "Russulales",
+    "Russulaceae",
+    "Lactarius"
+  ],
+  "edibility": "edible_with_caution",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "dark",
+    "purple",
+    "red",
+    "brown"
+  ],
+  "capFrom": 1.5,
+  "capTo": 7.0,
+  "stipeHeightFrom": 2.0,
+  "stipeHeightTo": 7.0,
+  "stipeThickFrom": 0.4,
+  "stipeThickTo": 1.5,
+  "fruitingFrom": 7,
+  "fruitingTo": 11,
+  "label": {
+    "en": "coconut milkcap",
+    "sk": "rýdzik voňavý",
+    "cs": "ryzec vonný",
+    "da": "kokos-mælkehat",
+    "de": "Blasser Kokosflocken-Milchling",
+    "es": "lactario perfumado",
+    "et": "lõhnav riisikas",
+    "fi": "viitapalsamirousku",
+    "fr": "lactaire à odeur de noix de coco",
+    "hu": "illatos tejelőgomba",
+    "ja": "ヤミイロタケ",
+    "lt": "kvapusis piengrybis",
+    "lv": "smaržīgā pienaine",
+    "nl": "kokosmelkzwam",
+    "no": "kokosriske",
+    "pl": "mleczaj kokosowy",
+    "ru": "млечник ароматный",
+    "sl": "cimetova mlečnica",
+    "sv": "kokosriska",
+    "uk": "хрящ-молочник запашний",
+    "zh": "淺灰香乳菇",
+    "zh-hans": "浅灰香乳菇"
+  },
+  "names": {
+    "en": [
+      "coconut scented milk cap"
+    ],
+    "cs": [
+      "ryzec kokoska"
+    ],
+    "de": [
+      "Kleiner Kokosflocken-Milchling",
+      "Blasser Duft-Milchling",
+      "Kleiner Duftmilchling"
+    ],
+    "es": [
+      "lactario de olor suave"
+    ],
+    "pl": [
+      "mleczaj pachnący"
+    ],
+    "ru": [
+      "груздь ароматный",
+      "млечник душистый",
+      "млечник кокосовый",
+      "млечник пахучий",
+      "солодчак"
+    ],
+    "sv": [
+      "doftriska"
+    ]
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=120552",
+        "detail": "120552"
+      },
+      {
+        "group": "name",
+        "name": "Species Fungorum",
+        "href": "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=120552",
+        "detail": "120552"
+      },
+      {
+        "group": "name",
+        "name": "MycoBank",
+        "href": "https://www.mycobank.org/page/Name%20details%20page/120552"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      },
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.checklistbank.org/dataset/3LR/taxon/3RRV5"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_glyciosmus"
+      },
+      {
+        "group": "name",
+        "name": "Wikidata",
+        "href": "https://www.wikidata.org/wiki/Q650468"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Lactarius_glyciosmus"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/lactarius-glyciosmus.php"
+      },
+      {
+        "group": "text",
+        "name": "MushroomExpert",
+        "href": "https://www.mushroomexpert.com/lactarius_glyciosmus.html"
+      },
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Lactarius&espece=glyciosmus"
+      },
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Lactarius-glyciosmus/"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Blasser_Kokosflocken-Milchling",
+        "detail": "German"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Mleczaj_kokosowy",
+        "detail": "Polish"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BB%D0%B5%D1%87%D0%BD%D0%B8%D0%BA_%D0%B0%D1%80%D0%BE%D0%BC%D0%B0%D1%82%D0%BD%D1%8B%D0%B9",
+        "detail": "Russian"
+      }
+    ],
+    "cs": [
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Lactarius-glyciosmus/"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "da": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "de": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Blasser_Kokosflocken-Milchling",
+        "detail": "German"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_glyciosmus"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "es": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "et": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://et.wikipedia.org/wiki/L%C3%B5hnav_riisikas",
+        "detail": "Estonian"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "fi": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fi.wikipedia.org/wiki/Viitapalsamirousku",
+        "detail": "Finnish"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_glyciosmus"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "fr": [
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Lactarius&espece=glyciosmus"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "hu": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Illatos_tejel%C5%91gomba",
+        "detail": "Hungarian"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "ja": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%9F%E3%82%A4%E3%83%AD%E3%82%BF%E3%82%B1",
+        "detail": "Japanese"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_glyciosmus"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "lt": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "lv": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "nl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Kokosmelkzwam",
+        "detail": "Dutch"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "no": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "pl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Mleczaj_kokosowy",
+        "detail": "Polish"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_glyciosmus"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "pt": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pt.wikipedia.org/wiki/Lactarius_glyciosmus",
+        "detail": "Portuguese"
+      }
+    ],
+    "ro": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ro.wikipedia.org/wiki/Lactarius_glyciosmus",
+        "detail": "Romanian"
+      }
+    ],
+    "ru": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BB%D0%B5%D1%87%D0%BD%D0%B8%D0%BA_%D0%B0%D1%80%D0%BE%D0%BC%D0%B0%D1%82%D0%BD%D1%8B%D0%B9",
+        "detail": "Russian"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_glyciosmus"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "sk": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "sl": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "sv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Kokosriska",
+        "detail": "Swedish"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248706",
+        "detail": "5248706"
+      }
+    ],
+    "uk": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://uk.wikipedia.org/wiki/%D0%A5%D1%80%D1%8F%D1%89-%D0%BC%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D0%B7%D0%B0%D0%BF%D0%B0%D1%88%D0%BD%D0%B8%D0%B9",
+        "detail": "Ukrainian"
+      }
+    ],
+    "zh": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://zh.wikipedia.org/wiki/%E6%B5%85%E7%81%B0%E9%A6%99%E4%B9%B3%E8%8F%87",
+        "detail": "Chinese"
+      }
+    ],
+    "zh-hans": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://zh.wikipedia.org/wiki/%E6%B5%85%E7%81%B0%E9%A6%99%E4%B9%B3%E8%8F%87",
+        "detail": "Chinese"
+      }
+    ]
+  },
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_glyciosmus/Lactarius_glyciosmus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_glyciosmus/Lactarius_glyciosmus@400.webp",
+  "plateCredit": {
+    "author": "Gemini",
+    "license": "Generated with Gemini",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_glyciosmus/Lactarius_glyciosmus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_glyciosmus/Lactarius_glyciosmus_1.webp",
+      "author": "Svencapoeira",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:L%C3%B5hnav_riisikas.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_glyciosmus/Lactarius_glyciosmus_2.webp",
+      "author": "Andreas Kunze",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2010-08-31_Lactarius_glyciosmus.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_glyciosmus/Lactarius_glyciosmus_3.webp",
+      "author": "Strobilomyces",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lactarius_glyciosmus_20121201w.JPG"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_glyciosmus/Lactarius_glyciosmus_4.webp",
+      "author": "natureluvr01",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lactarius_glyciosmus_(8007476686).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_glyciosmus/Lactarius_glyciosmus_5.webp",
+      "author": "Irene Andersson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2009-08-16_Lactarius_glyciosmus_(Fr.)_Fr_53964.jpg"
+    }
+  ],
+  "added": "2026-12-14",
+  "text": {
+    "en": {
+      "description": "A small to medium-sized ectomycorrhizal agaric fruiting singly, scattered, or in groups on damp, acidic woodland soils and in sphagnum moss under birches. Widespread and common across Europe, including Svalbard, it also occurs in northern Asia, China, Japan, North America, and New Zealand.",
+      "cap": "1.5–7 cm across, thin-fleshed and fragile, convex with an inrolled margin when young, soon flattening and becoming shallowly depressed to funnel-shaped, often with a small central umbo or papilla and a sharp, sometimes faintly grooved margin. Dry, matte to finely velvety or pruinose, occasionally slightly greasy when wet, pale greyish-lilac, pinkish-buff, or dull greyish-brown, fading to pale buff with age, usually unzoned or only faintly zoned.",
+      "hymenium": "Crowded, narrow, adnate to decurrent gills interspersed with frequent short gills, sometimes forked near the stipe, pale creamy-yellow to pinkish-buff, becoming greyish-lilac or greyish-brown spotted with age and not staining where bruised. Basidia are clavate, mostly 4-spored, and 28–46 × 8–12 µm; cheilomacrocystidia are clavate to fusiform (40–85 × 7–10 µm), and pleuromacrocystidia are narrowly fusiform to clavate (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm tall and 0.4–1.5 cm thick, cylindrical or slightly broadened towards the base, occasionally compressed or furrowed, soft, fragile, and soon becoming hollow. Dry, smooth, and without potholes, pruinose near the apex and often whitish-felted at the base, coloured like the cap or paler creamy-buff to pinkish, with no ring.",
+      "flesh": "Thin, soft, and brittle, whitish to pale buff or pinkish-brown when waterlogged, unchanging when cut. Latex is white to watery-white, scanty to moderate, unchanging on exposure to air and drying white without staining the flesh or gills. The cap surface turns yellowish with potassium hydroxide (KOH). Odour strongly and sweetly of desiccated coconut; taste mild at first, then gradually slightly bitter and moderately acrid.",
+      "sporePrint": "Creamy white to pale cream (about 2b on the Romagnesi scale). Spores are subglobose to broadly ellipsoid, 5.5–9 × 5–7 µm (averaging 6.5–8.1 × 5.0–6.3 µm, Q = 1.1–1.3), ornamented with amyloid warts and ridges 0.5–1.0 µm high arranged in a zebroid to partially reticulate pattern, with a largely inamyloid hilar plage.",
+      "habitat": "Ectomycorrhizal primarily with birches (Betula), occasionally reported with alders (Alnus) or willows (Salix), on damp, base-poor, acidic soils in woodlands, bogs, grassy clearings, and parks, often nestled in moss or Sphagnum, up to 2,000 m elevation. Fruits singly or in scattered groups from July to November across its temperate and northern range.",
+      "uses": "Conditionally edible, though thin-fleshed and often dismissed as of little culinary value or inedible in central and western European guides because of its acrid aftertaste. Where eaten, it is cooked thoroughly, brined or salted, or used sparingly as an aromatic seasoning, and is sold in rural markets in Yunnan Province, China.",
+      "confusion": "Lactarius vietus also grows with birch and has a greyish-lilac cap, but is slightly larger with a viscid cap, lacks the coconut odour, and exudes white latex that dries grey-green on the gills. Lactarius mammosus shares a fainter coconut scent, but is more robust with a darker greyish-brown cap, strongly acrid flesh, and grows under conifers such as spruce and pine. Lactarius cocosiolens also smells strongly of coconut, but has a slimy brown to orange cap and fruits in coastal conifer forests without birch. Lactarius lilacinus has a more robust, deeper lilac-pink cap, smells of lovage or fruit rather than coconut, and associates with alder, while Lactarius helvus is larger and fleshier with a strong lovage or fenugreek odour and watery, clear latex. Lactarius pilatii also grows with birch in wet sphagnum bogs, but is odourless with a viscid reddish-brown cap when young.",
+      "notes": "Several sesquiterpene compounds have been isolated from the fruit bodies. The distinctive sweet coconut aroma often intensifies as specimens begin to dry, making it one of the most reliable field characters for separating this small milkcap from similar pale species under birch."
+    },
+    "sk": {
+      "description": "Malá až stredne veľká ektomykorízna lupeňovitá huba, ktorá rastie jednotlivo, roztrúsene alebo v skupinách na vlhkých kyslých lesných pôdach a v rašeliníku pod brezami. Je rozšírená a bežná v celej Európe vrátane Špicbergov, vyskytuje sa aj v severnej Ázii, Číne, Japonsku, Severnej Amerike a na Novom Zélande.",
+      "cap": "1,5–7 cm široký, tenkomäsitý a krehký, za mladi klenutý s podvinutým okrajom, čoskoro plochý až plytko vtlačený či lievikovitý, často s malým stredovým hrboľom alebo bradavkou a ostrým, niekedy jemne ryhovaným okrajom. Povrch je suchý, matný až jemne zamatový alebo oinovatený, za vlhka občas mierne slizký, bledo sivolilavý, ružovkastookrový až matne sivohnedý, v starobe blednúci do bledo okrovej farby, zvyčajne bez pásov alebo len slabo pásovaný.",
+      "hymenium": "Husté, úzke, prirastené až zbiehavé lupene s častými kratšími lupeňmi, pri hlúbiku niekedy rozvidlené, bledo krémovožlté až ružovkastookrové, v starobe sivolilavo alebo sivohnedo škvrnité, po poranení nemeniace farbu. Bazídiá sú kyjakovité, zväčša štvorvýtrusné, 28–46 × 8–12 µm; cheilomakrocystidy sú kyjakovité až vretenovité (40–85 × 7–10 µm) a pleuromakrocystidy úzko vretenovité až kyjakovité (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm vysoký a 0,4–1,5 cm hrubý, valcovitý alebo smerom k báze mierne rozšírený, občas stlačený alebo brázditý, mäkký, krehký a čoskoro dutý. Povrch je suchý, hladký a bez jamiek, pri vrchole oinovatený a na báze často belavo plstnatý, sfarbený podobne ako klobúk alebo bledšie krémovookrový až ružovkastý, bez prsteňa.",
+      "flesh": "Tenká, mäkká a krehká, belavá až bledo okrová, za vlhka ružovkastohnedá, na reze nemeniaca farbu. Mlieko je biele až vodnatobiele, riedke až stredne hojné, na vzduchu nemení farbu a zasychá dobiela bez toho, aby zafarbilo dužinu alebo lupene. Pokožka klobúka s hydroxidom draselným (KOH) žltne. Vôňa je výrazná a sladkastá po strúhanom kokose; chuť spočiatku mierna, potom postupne mierne horkastá a stredne štipľavá.",
+      "sporePrint": "Krémovobiely až bledo krémový (približne 2b na Romagnesiho stupnici). Výtrusy sú takmer guľovité až široko elipsoidné, 5,5–9 × 5–7 µm (v priemere 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), zdobené amyloidnými bradavkami a lištami vysokými 0,5–1,0 µm usporiadanými zebrovito až čiastočne sieťovito, s prevažne neamyloidnou hilárnou plôškou.",
+      "habitat": "Ektomykorízny druh viazaný najmä na brezy (Betula), zriedkavejšie uvádzaný pri jelšiach (Alnus) alebo vŕbach (Salix), na vlhkých, na živiny chudobných kyslých pôdach v lesoch, na rašeliniskách, trávnatých čistinkách a v parkoch, často v machu alebo rašeliníku (Sphagnum), až do nadmorskej výšky 2 000 m. Plodnice rastú jednotlivo alebo v roztrúsených skupinách od júla do novembra v celom miernom a severskom areáli výskytu.",
+      "uses": "Podmienečne jedlá huba, avšak tenkomäsitá a v stredoeurópskych aj západoeurópskych príručkách často hodnotená ako kulinársky bezcenná alebo nejedlá pre štipľavú dochuť. Tam, kde sa konzumuje, sa dôkladne tepelne upravuje, nakladá do nálevu či soli, prípadne používa v malom množstve ako aromatické korenie; predáva sa na vidieckych trhoch v čínskej provincii Jün-nan.",
+      "confusion": "Lactarius vietus takisto rastie pod brezami a má sivolilavý klobúk, je však o niečo väčší so slizkým klobúkom, nemá kokosovú vôňu a roní biele mlieko, ktoré na lupeňoch zasychá do sivozelena. Lactarius mammosus má slabšiu kokosovú vôňu, je však mohutnejší s tmavším sivohnedým klobúkom, výrazne štipľavou dužinou a rastie pod ihličnanmi, najmä smrekmi a borovicami. Lactarius cocosiolens tiež výrazne vonia po kokose, má však slizký hnedý až oranžový klobúk a rastie v pobrežných ihličnatých lesoch bez brezy. Lactarius lilacinus má mohutnejší, sýtejšie lilavoružový klobúk, vonia po ligurčeku alebo ovocí namiesto kokosu a viaže sa na jelšu, zatiaľ čo Lactarius helvus je väčší a mäsitý so silnou vôňou po ligurčeku alebo senovke a vodnatým priehľadným mliekom. Lactarius pilatii rastie taktiež pod brezami na vlhkých rašeliniskách, je však bez vône a za mladi má slizký červenohnedý klobúk.",
+      "notes": "Z plodníc bolo izolovaných viacero seskviterpénových zlúčenín. Výrazná sladká kokosová vôňa často zosilnieva, keď plodnice začínajú presychať, čo z nej robí jeden z najspoľahlivejších terénnych znakov na odlíšenie tohto drobného druhu od podobných svetlých druhov rastúcich pod brezami."
+    },
+    "ar": {
+      "description": "فطر صغير إلى متوسط الحجم ذو صفائح، يعيش في تعايش جذري فطري خارجي (ميكوريزا خارجية)، ويثمر منفرداً أو متفرقاً أو في مجموعات على التربة الحرجية الرطبة والحمضية وفي طحالب الإسفاغنوم تحت أشجار البتولا. ينتشر بشكل واسع وشائع في أنحاء أوروبا، بما في ذلك سفالبارد، كما يوجد في شمال آسيا والصين واليابان وأمريكا الشمالية ونيوزيلندا.",
+      "cap": "بعرض ١٫٥–٧ سم، رقيق اللحم وهش، محدب ذو حافة ملتفة إلى الداخل عند الصغر، ثم ينبسط سريعاً ويصبح مقعراً قليلاً إلى قمعي الشكل، وغالباً ما يحمل حدبة مركزية صغيرة أو حليمة، مع حافة حادة وأحياناً محززة بخفة. سطحه جاف، مطفي إلى مخملي ناعم أو مغطى بغبار دقيق، وقد يصبح دهنياً قليلاً عند البلل؛ لونه رمادي أرجواني باهت أو وردي برتقالي باهت أو بني رمادي باهت، يبهت إلى لون برتقالي مصفر شاحب مع التقدم في العمر، وعادةً ما يكون غير مخطط بحلقات أو ذا حلقات باهتة فقط.",
+      "hymenium": "صفائح مزدحمة وضيقة، ملتصقة بالساق إلى ممتدة عليها، تتخللها صفائح قصيرة متكررة، وأحياناً تتفرع بالقرب من الساق؛ لونها أصفر كريمي باهت إلى وردي مصفر باهت، وتصبح مبقعّة بالرمادي الأرجواني أو البني الرمادي مع التقدم في العمر، ولا تتلون عند الكدم. الخلايا الدعامية (البازيديات) صولجانية الشكل، معظمها رباعي الأبواغ، بأبعاد ٢٨–٤٦ × ٨–١٢ ميكرومتر؛ السيسيتيديات الحافية الكبيرة صولجانية إلى مغزلية (٤٠–٨٥ × ٧–١٠ ميكرومتر)، والسيسيتيديات الجانبية الكبيرة مغزلية ضيقة إلى صولجانية (٤٠–٩٠ × ٥–١٢ ميكرومتر).",
+      "stipe": "بارتفاع ٢–٧ سم وسمك ٠٫٤–١٫٥ سم، أسطواني أو متسع قليلاً نحو القاعدة، وأحياناً مضغوط أو محزز، لين وهش ويصبح مجوفاً سريعاً. سطحه جاف وأملس وخالٍ من الحفر، مغطى بغبار دقيق قرب القمة وغالباً ما يكون ذا زغب أبيض لبدي عند القاعدة؛ لونه مشابه للون القبعة أو أفتح مائلاً إلى الكريمي البرتقالي الباهت أو الوردي، ومن دون حلقة.",
+      "flesh": "رقيق ولين وهش، أبيض مائل إلى البرتقالي الباهت أو البني الوردي عند تشبعه بالماء، ولا يتغير لونه عند القطع. العصارة اللبنية بيضاء إلى بيضاء مائية، شحيحة إلى متوسطة، لا يتغير لونها عند التعرض للهواء وتجف باللون الأبيض دون أن تصبغ اللحم أو الصفائح. يتحول سطح القبعة إلى الأصفر عند ملامسة هيدروكسيد البوتاسيوم (KOH). الرائحة قوية وحلوة تشبه جوز الهند المجفف؛ والطعم معتدل في البداية، ثم يصبح تدريجياً مراً قليلاً ولاذعاً بدرجة معتدلة.",
+      "sporePrint": "أبيض كريمي إلى كريمي باهت (نحو 2b على مقياس رومانييزي). الأبواغ شبه كروية إلى بيضوية عريضة، بأبعاد ٥٫٥–٩ × ٥–٧ ميكرومتر (بمتوسط ٦٫٥–٨٫١ × ٥٫٠–٦٫٣ ميكرومتر، Q = ١٫١–١٫٣)، مزخرفة بثآليل وحواف نشوية (أميلويدية) بارتفاع ٠٫٥–١٫٠ ميكرومتر مرتبة بنمط مخطط يشبه الحمار الوحشي إلى شبكي جزئياً، مع بقعة سرية غير نشوية في معظمها.",
+      "habitat": "يعيش في تعايش جذري فطري خارجي أساساً مع أشجار البتولا (Betula)، وقد سُجّل أحياناً مع النغت (Alnus) أو الصفصاف (Salix)، على التربة الرطبة الفقيرة بالقواعد والحمضية في الغابات والمستنقعات والفسحات العشبية والحدائق، وغالباً ما ينمو بين الطحالب أو طحلب الإسفاغنوم (Sphagnum)، حتى ارتفاع ٢٠٠٠ م. يثمر منفرداً أو في مجموعات متفرقة من يوليو إلى نوفمبر عبر نطاق انتشاره المعتدل والشمالي.",
+      "uses": "صالح للأكل بشروط، غير أنه رقيق اللحم وكثيراً ما يُستبعد لقلة قيمته الغذائية أو يُعد غير صالح للأكل في أدلة وسط وغرب أوروبا بسبب مذاقه اللاذع المتأخر. وفي المناطق التي يُؤكل فيها، يُطهى جيداً أو يُخلّل بالمحلول الملحي أو يُملّح، أو يُستخدم باعتدال كتوابل عطرية، كما يُباع في الأسواق الريفية في مقاطعة يونان بالصين.",
+      "confusion": "ينمو Lactarius vietus أيضاً مع البتولا وله قبعة رمادية أرجوانية، لكنه أكبر قليلاً وذو قبعة لزجة، ويفتقر إلى رائحة جوز الهند، كما يفرز عصارة لبنية بيضاء تجف بلون رمادي مخضر على الصفائح. ويشترك Lactarius mammosus في رائحة جوز هند أضعف، لكنه أمتن بنيةً وذو قبعة بنية رمادية أغمق ولحم شديد اللذع، وينمو تحت الصنوبريات مثل التنوب والصنوبر. ويفوح Lactarius cocosiolens أيضاً برائحة جوز هند قوية، لكنه يتميز بقبعة لزجة بنية إلى برتقالية ويثمر في غابات الصنوبريات الساحلية دون بتولا. أما Lactarius lilacinus فله قبعة أمتن وأعمق لوناً بالوردي الأرجواني، وتفوح منه رائحة الكاشم أو الفاكهة بدلاً من جوز الهند، ويرتبط بأشجار النغت، بينما يكون Lactarius helvus أكبر وأسمك لحماً وله رائحة كاشم أو حلبة قوية وعصارة لبنية مائية شفافة. وينمو Lactarius pilatii أيضاً مع البتولا في مستنقعات الإسفاغنوم الرطبة، لكنه عديم الرائحة وذو قبعة بنية محمرة لزجة عند الصغر.",
+      "notes": "عُزلت عدة مركبات سيسكيتيربينية من الأجسام الثمرية لهذا الفطر. وغالباً ما تزداد رائحة جوز الهند الحلوة المميزة قوةً عند بدء جفاف العينات، مما يجعلها من أكثر الصفات الحقلية موثوقيةً لتمييز هذا الفطر الصغير عن الأنواع الباهتة الشبيهة تحت أشجار البتولا."
+    },
+    "bg": {
+      "description": "Дребна до средноголяма ектомикоризна пластинчеста гъба, плододаваща поединично, разпръснато или на групи върху влажни кисели горски почви и в торфен мъх под брези. Широко разпространена и обичайна из цяла Европа, включително Свалбард, тя се среща също в Северна Азия, Китай, Япония, Северна Америка и Нова Зеландия.",
+      "cap": "Гуглата е с диаметър 1,5–7 см, тънкомесеста и крехка, в младост изпъкнала с подвит ръб, скоро разперена и плитко вдлъбната до фуниевидна, често с малко централно гърбиче или пъпчица и остър, понякога слабо набразден ръб. Повърхността е суха, матова, фино кадифена или с брашнест налеп, при влажно време рядко слабо мазна, бледосивкаво-виолетова, розово-охрена или матово сивкаво-кафява, избледняваща с възрастта до бледоохрена, обикновено без зони или само слабо зонирана.",
+      "hymenium": "Ламелите са гъсти, тесни, прираснали до низбягващи, с многобройни междинни ламели, понякога раздвоени близо до пънчето, бледо кремавожълти до розово-охрени, с възрастта стават сивкаво-виолетови или със сивкаво-кафяви петна и не променят цвета си при нараняване. Базидиите са бухалковидни, предимно 4-спорови, с размери 28–46 × 8–12 мкм; хейломакроцистидиите са бухалковидни до вретеновидни (40–85 × 7–10 мкм), а плевромакроцистидиите са тясно вретеновидни до бухалковидни (40–90 × 5–12 мкм).",
+      "stipe": "Пънчето е високо 2–7 см и дебело 0,4–1,5 см, цилиндрично или леко разширено към основата, понякога сплеснато или набраздено, меко, крехко и скоро ставащо кухо. Повърхността му е суха, гладка, без ямки, с брашнест налеп близо до върха и често белезникаво-мъхеста в основата, оцветена като гуглата или по-бледа — кремаво-охрена до розовата, без пръстен.",
+      "flesh": "Месото е тънко, меко и чупливо, белезникаво до бледоохрено или розово-кафяво при просмукване с вода, непроменящо цвета си при разрез. Млечният сок е бял до воднистобял, оскъден до умерен, не се променя при досег с въздуха и изсъхва бял, без да оцветява месото или ламелите. Повърхността на гуглата пожълтява при реакция с калиева основа (KOH). Миризмата е силна и сладка на кокосови стърготини; вкусът отначало е мек, а постепенно става леко горчив и умерено лютив.",
+      "sporePrint": "Споровият прашец е кремавобял до бледокремав (около 2b по скалата на Романези). Спорите са почти кълбовидни до широко елипсовидни, 5,5–9 × 5–7 мкм (средно 6,5–8,1 × 5,0–6,3 мкм, Q = 1,1–1,3), орнаментирани с амилоидни брадавички и гребени с височина 0,5–1,0 мкм, подредени в зебровидна до частично мрежеста шарка, с предимно неамилоидна хиларна плака.",
+      "habitat": "Ектомикоризна предимно с брези (Betula), по-рядко съобщавана с елши (Alnus) или върби (Salix), върху влажни, бедни на основи кисели почви в гори, блата, тревисти поляни и паркове, често сгушена в мъх или торфен мъх (Sphagnum), до 2000 м надморска височина. Плододава поединично или на разпръснати групи от юли до ноември в умерения и северния си ареал.",
+      "uses": "Условно ядлива, макар че е тънкомесеста и в централно- и западноевропейските справочници често се смята за малоценна или неядлива заради лютивия си послевкус. Там, където се консумира, се сварява добре, осолява или маринова, или се използва пестеливо като ароматна подправка, като се продава на селските пазари в китайската провинция Юннан.",
+      "confusion": "Lactarius vietus също расте с бреза и има сивкаво-виолетова гугла, но е малко по-едра, със слузеста гугла, без кокосова миризма и отделя бял млечен сок, който изсъхва сиво-зелен върху ламелите. Lactarius mammosus има по-слаб кокосов аромат, но е по-масивна, с по-тъмна сивкаво-кафява гугла, силно лютиво месо и расте под иглолистни дървета като смърч и бор. Lactarius cocosiolens също мирише силно на кокос, но има слузеста кафява до оранжева гугла и плододава в крайбрежни иглолистни гори без бреза. Lactarius lilacinus има по-масивна, по-наситено виолетово-розова гугла, мирише на девесил или плодове вместо на кокос и е свързана с елша, докато Lactarius helvus е по-едра и по-месеста, със силна миризма на девесил или сминдух и воднист, прозрачен млечен сок. Lactarius pilatii също расте с бреза във влажни торфени блата, но е без миризма и в младост има слузеста червеникаво-кафява гугла.",
+      "notes": "От плодните тела са изолирани няколко сесквитерпенови съединения. Характерният сладък кокосов аромат често се засилва, когато екземплярите започнат да изсъхват, което го прави един от най-надеждните полеви белези за разграничаване на тази дребна гъба от сходни бледи видове под брези."
+    },
+    "cs": {
+      "description": "Malá až středně velká ektomykorhizní lupenatá houba, která plodí jednotlivě, roztroušeně nebo ve skupinách na vlhkých kyselých lesních půdách a v rašeliníku pod břízami. Je široce rozšířená a běžná v celé Evropě včetně Špicberků, vyskytuje se také v severní Asii, Číně, Japonsku, Severní Americe a na Novém Zélandu.",
+      "cap": "1,5–7 cm široký, tenkomasý a křehký, v mládí vyklenutý s podvinutým okrajem, brzy rozložený až mělce vmáčklý či nálevkovitý, často s malým středovým hrbolkem nebo bradavkou a ostrým, někdy jemně rýhovaným okrajem. Povrch je suchý, matný až jemně sametový nebo ojíněný, za vlhka občas mírně lepkavý, světle šedolilavý, narůžověle okrový až matně šedohnědý, stářím blednoucí do světle okrové barvy, obvykle nepásovaný nebo jen slabě pásovaný.",
+      "hymenium": "Husté, úzké, připojené až sbíhavé lupeny promísené četnými kratšími lupénky, u třeně někdy vidlené, světle krémově žluté až narůžověle okrové, stářím šedolilavě nebo šedohnědě skvrnité, po poranění neměnící barvu. Bazidie jsou kyjovité, většinou čtyřvýtrusé, 28–46 × 8–12 µm; cheilomakrocystidy jsou kyjovité až vřetenovité (40–85 × 7–10 µm) a pleuromakrocystidy úzce vřetenovité až kyjovité (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm vysoký a 0,4–1,5 cm tlustý, válcovitý nebo směrem k bázi mírně rozšířený, občas smáčklý nebo podélně brázditý, měkký, křehký a brzy dutý. Povrch je suchý, hladký a bez jamek, pod kloboukem ojíněný a na bázi často bělavě plstnatý, zbarvený podobně jako klobouk nebo světleji krémově okrový až narůžovělý, bez prstenu.",
+      "flesh": "Tenká, měkká a křehká, bělavá až světle okrová, při nasáknutí vodou narůžověle hnědá, na řezu neměnící barvu. Mléko je bílé až vodnatě bílé, slabé až středně hojné, na vzduchu nemění barvu a zasychá bíle bez zabarvení dužniny nebo lupenů. Pokožka klobouku s hydroxidem draselným (KOH) žloutne. Vůně je výrazná a nasládlá po strouhaném kokosu; chuť zpočátku mírná, později postupně mírně nahořklá a středně palčivá.",
+      "sporePrint": "Krémově bílý až světle krémový (přibližně 2b na Romagnesiho stupnici). Výtrusy jsou téměř kulovité až široce elipsoidní, 5,5–9 × 5–7 µm (v průměru 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), zdobené amyloidními bradavkami a hřebínky vysokými 0,5–1,0 µm uspořádanými zebrovitě až částečně síťovitě, s převážně neamyloidní hilární ploškou.",
+      "habitat": "Ektomykorhizní druh vázaný především na břízy (Betula), občas uváděný u olší (Alnus) nebo vrb (Salix), na vlhkých, na báze chudých kyselých půdách v lesích, na rašeliništích, travnatých mýtinách a v parcích, často zanořený v mechu nebo rašeliníku (Sphagnum), až do nadmořské výšky 2 000 m. Plodí jednotlivě nebo v roztroušených skupinách od července do listopadu v celém mírném a severském areálu rozšíření.",
+      "uses": "Podmíněně jedlá houba, avšak tenkomasá a ve středoevropských i západoevropských příručkách často hodnocená jako kuchyňsky bezcenná nebo nejedlá kvůli palčivé pachuti. Kde se konzumuje, důkladně se tepelně upravuje, nakládá do láku či soli nebo se používá v malém množství jako aromatické koření; prodává se na venkovských trzích v čínské provincii Jün-nan.",
+      "confusion": "Lactarius vietus rovněž roste pod břízami a má šedolilavý klobouk, je však o něco větší se slizkým kloboukem, postrádá kokosovou vůni a roní bílé mléko, které na lupenech zasychá šedozeleně. Lactarius mammosus má slabší kokosovou vůni, je ale statnější s tmavším šedohnědým kloboukem, silně palčivou dužninou a roste pod jehličnany, jako jsou smrky a borovice. Lactarius cocosiolens také silně voní po kokosu, má však slizký hnědý až oranžový klobouk a plodí v pobřežních jehličnatých lesích bez břízy. Lactarius lilacinus má statnější, sytěji lilově růžový klobouk, voní po libečku nebo ovoci místo kokosu a váže se na olši, zatímco Lactarius helvus je větší a masitější se silnou vůní po libečku nebo pískavici a vodnatým čirým mlékem. Lactarius pilatii rovněž roste s břízami na mokrých rašeliništích, je však bez vůně a v mládí má slizký červenohnědý klobouk.",
+      "notes": "Z plodnic byla izolována řada seskviterpenových sloučenin. Výrazná nasládlá kokosová vůně často zesiluje, jakmile plodnice začínají vysychat, což z ní činí jeden z nejspolehlivějších terénních znaků pro odlišení tohoto drobného druhu od podobných světlých druhů pod břízami."
+    },
+    "da": {
+      "description": "En lille til mellemstor ektomykorrhizadannende lamelsvamp, der fruktificerer enkeltvis, spredt eller i grupper på fugtig, sur skovbund og i tørvemos under birk. Arten er udbredt og almindelig i hele Europa, herunder Svalbard, og forekommer desuden i Nordasien, Kina, Japan, Nordamerika og New Zealand.",
+      "cap": "1,5–7 cm bred, tyndkødet og skør, hvælvet med indrullet rand som ung, snart affladet og svagt nedtrykt til tragtformet, ofte med en lille midtpukkel eller papil og en skarp, undertiden svagt riflet rand. Tør, mat til fint fløjlsagtig eller dugget, af og til let fedtet i fugtigt vejr, blegt grålilla, rosabrunlig eller mat gråbrun, blegnende til lys okkerbrun med alderen, som regel uden bælter eller kun svagt bæltet.",
+      "hymenium": "Tætsiddende, smalle, tilvoksede til nedløbende lameller med talrige mellemlameller, undertiden gaffeldelte nær stokken, blegt cremegule til rosabrunlige, med alderen grålilla eller gråbrunt plettede og uden farveændring ved tryk. Basidierne er kølleformede, overvejende 4-sporede og 28–46 × 8–12 µm; cheilomakrocystiderne er kølle- til tenformede (40–85 × 7–10 µm), og pleuromakrocystiderne er smalt ten- til kølleformede (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm høj og 0,4–1,5 cm tyk, cylindrisk eller svagt udvidet mod basis, lejlighedsvis fladtrykt eller furet, blød, skør og hurtigt hul. Tør, glat og uden gruber, fint dugget øverst og ofte hvidfiltet ved basis, farvet som hatten eller lysere cremebrunlig til rosa, uden ring.",
+      "flesh": "Tyndt, blødt og skørt, hvidligt til blegt okkerbrunt eller rosabrunt i vandmættet tilstand, uforanderligt ved gennemskæring. Mælkesaften er hvid til vandigt hvid, sparsom til moderat, uforanderlig i luft og tørrer hvid ind uden at farve kød eller lameller. Hathuden farves gullig med kaliumhydroxid (KOH). Lugten er kraftigt og sødligt af tørret kokos; smagen er først mild, derefter gradvist let bitter og moderat skarp.",
+      "sporePrint": "Cremehvidt til blegt cremefarvet (omkring 2b på Romagnesis skala). Sporerne er næsten kuglerunde til bredt ellipsoide, 5,5–9 × 5–7 µm (i gennemsnit 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), ornamenteret med amyloide vorter og lister på 0,5–1,0 µm højde ordnet i et zebrastribet til delvist netformet mønster, med en overvejende inamyloid hilarplet.",
+      "habitat": "Ektomykorrhizadannende primært med birk (Betula), lejlighedsvis også rapporteret med el (Alnus) eller pil (Salix), på fugtig, kalkfattig, sur bund i skove, moser, græsklædte lysninger og parker, ofte indlejret i mos eller tørvemos (Sphagnum), op til 2000 m højde. Fruktificerer enkeltvis eller i spredte grupper fra juli til november i hele sit tempererede og nordlige udbredelsesområde.",
+      "uses": "Betinget spiselig, men tyndkødet og ofte betragtet som af ringe kulinarisk værdi eller uspiselig i mellem- og vesteuropæiske svampebøger på grund af den skarpe eftersmag. Hvor den spises, gennemsteges eller gennemkoges den grundigt, nedsaltes eller lægges i saltlage, eller anvendes sparsomt som aromatisk krydderi; den sælges desuden på lokale markeder i Yunnan-provinsen i Kina.",
+      "confusion": "Lactarius vietus vokser ligeledes med birk og har en grålilla hat, men er lidt større med klæbrig hat, mangler kokoslugten og udskiller hvid mælkesaft, der tørrer grågrønt ind på lamellerne. Lactarius mammosus har en svagere kokoslugt, men er kraftigere med en mørkere gråbrun hat, stærkt skarpt kød og vokser under nåletræer som gran og fyr. Lactarius cocosiolens lugter også kraftigt af kokos, men har en slimet brun til orange hat og fruktificerer i kystnære nåleskove uden birk. Lactarius lilacinus har en kraftigere, dybere lillarosa hat, lugter af løvstikke eller frugt frem for kokos og er knyttet til el, mens Lactarius helvus er større og mere kødet med en kraftig lugt af løvstikke eller bukkehorn og vandklar mælkesaft. Lactarius pilatii vokser også med birk i våde tørvemoser, men er lugtløs og har som ung en klæbrig rødbrun hat.",
+      "notes": "Flere sesquiterpenforbindelser er blevet isoleret fra frugtlegemerne. Den karakteristiske søde kokosaroma forstærkes ofte, når frugtlegemerne begynder at tørre, hvilket gør den til et af de mest pålidelige feltkendetegn til at adskille denne lille art fra lignende blege arter under birk."
+    },
+    "de": {
+      "description": "Ein kleiner bis mittelgroßer ektomykorrhizabildender Lamellenpilz, der einzeln, zerstreut oder gesellig auf feuchten, sauren Waldböden sowie im Torfmoos unter Birken fruktifiziert. Er ist in ganz Europa einschließlich Spitzbergens weit verbreitet und häufig und kommt zudem in Nordasien, China, Japan, Nordamerika und Neuseeland vor.",
+      "cap": "1,5–7 cm breit, dünnfleischig und zerbrechlich, jung gewölbt mit eingerolltem Rand, bald verflachend und flach vertieft bis trichterförmig werdend, oft mit kleinem zentralem Buckel oder Papille und scharfem, bisweilen schwach gerieftem Rand. Die Oberfläche ist trocken, matt bis feinsamtig oder bereift, bei Nässe gelegentlich leicht schmierig, blass graulila, rosa-ockerlich oder stumpf graubraun, im Alter zu blass ockerlich ausblassend, meist ungezont oder nur schwach gezont.",
+      "hymenium": "Gedrängte, schmale, angewachsene bis herablaufende Lamellen mit zahlreichen Zwischenlamellen, nahe dem Stiel manchmal gegabelt, blass cremegelb bis rosa-ockerlich, im Alter graulila oder graubraun fleckend und bei Verletzung nicht verfärbend. Die Basidien sind keulig, meist 4-sporig und 28–46 × 8–12 µm groß; Cheilomakrozystiden sind keulig bis spindelförmig (40–85 × 7–10 µm), Pleuromakrozystiden schmal spindelförmig bis keulig (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm hoch und 0,4–1,5 cm dick, zylindrisch oder zur Basis hin leicht verbreitert, gelegentlich zusammengedrückt oder gefurcht, weich, zerbrechlich und bald hohl. Die Oberfläche ist trocken, glatt und ohne Grübchen, an der Spitze bereift und an der Basis oft weißlich filzig, ähnlich wie der Hut gefärbt oder blasser creme-ockerlich bis rosa, ohne Ring.",
+      "flesh": "Dünn, weich und brüchig, weißlich bis blass ockerlich oder bei Durchfeuchtung rosabraun, im Schnitt unveränderlich. Die Milch ist weiß bis wässrig-weiß, spärlich bis mäßig reichlich, an der Luft unveränderlich und trocknet weiß ein, ohne Fleisch oder Lamellen zu verfärben. Die Huthaut verfärbt sich mit Kalilauge (KOH) gelblich. Der Geruch ist stark und süßlich nach Kokosraspeln; der Geschmack ist zunächst mild, dann allmählich leicht bitter und mäßig scharf.",
+      "sporePrint": "Cremeweiß bis blass cremefarben (etwa 2b auf der Romagnesi-Skala). Die Sporen sind fast kugelig bis breit ellipsoid, 5,5–9 × 5–7 µm (im Mittel 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), mit 0,5–1,0 µm hohen amyloiden Warzen und Graten ornamentiert, die zebroid bis unvollständig netzig angeordnet sind, und besitzen einen weitgehend inamyloiden Hilarfleck.",
+      "habitat": "Ektomykorrhizabildend vor allem mit Birken (Betula), gelegentlich auch bei Erlen (Alnus) oder Weiden (Salix) angegeben, auf feuchten, basenarmen, sauren Böden in Wäldern, Mooren, grasigen Lichtungen und Parks, oft in Moos oder Torfmoos (Sphagnum) eingebettet, bis in 2000 m Höhe. Die Fruchtkörper erscheinen einzeln oder in lockeren Gruppen von Juli bis November im gesamten gemäßigten und nördlichen Verbreitungsgebiet.",
+      "uses": "Bedingt essbar, allerdings dünnfleischig und in mittel- und westeuropäischen Bestimmungsbüchern wegen des scharfen Nachgeschmacks oft als kulinarisch wertlos oder ungenießbar eingestuft. Wo die Art verzehrt wird, wird sie gründlich gegart, in Lake eingelegt oder eingesalzen oder sparsam als aromatisches Gewürz verwendet; auf ländlichen Märkten in der chinesischen Provinz Yunnan wird sie verkauft.",
+      "confusion": "Lactarius vietus wächst ebenfalls bei Birken und besitzt einen graulila Hut, ist jedoch etwas größer mit schmierigem Hut, riecht nicht nach Kokos und sondert weiße Milch ab, die auf den Lamellen graugrün eintrocknet. Lactarius mammosus weist einen schwächeren Kokosgeruch auf, ist jedoch kräftiger mit dunklerem graubraunem Hut und stark scharfem Fleisch und wächst unter Nadelbäumen wie Fichten und Kiefern. Lactarius cocosiolens riecht ebenfalls stark nach Kokos, hat aber einen schleimigen braunen bis orangefarbenen Hut und fruktifiziert in küstennahen Nadelwäldern ohne Birke. Lactarius lilacinus besitzt einen kräftigeren, tiefer lilarosa Hut, riecht eher nach Liebstöckel oder Obst als nach Kokos und ist an Erlen gebunden, während Lactarius helvus größer und fleischiger ist, stark nach Liebstöckel oder Bockshornklee riecht und wässrig-klare Milch führt. Lactarius pilatii wächst ebenfalls bei Birken in nassen Torfmooren, ist jedoch geruchlos und hat jung einen schmierigen rotbraunen Hut.",
+      "notes": "Aus den Fruchtkörpern wurden mehrere Sesquiterpen-Verbindungen isoliert. Das charakteristische süße Kokosaroma verstärkt sich oft, wenn die Exemplare zu trocknen beginnen, und ist damit eines der zuverlässigsten Feldmerkmale, um diese kleine Art von ähnlichen blassen Arten unter Birken abzugrenzen."
+    },
+    "es": {
+      "description": "Seta ectomicorrícica de láminas, de tamaño pequeño a mediano, que fructifica aislada, dispersa o en grupos sobre suelos forestales húmedos y ácidos y entre esfagnos bajo abedules. Ampliamente distribuida y común en toda Europa, incluido Svalbard, también aparece en el norte de Asia, China, Japón, Norteamérica y Nueva Zelanda.",
+      "cap": "De 1,5–7 cm de diámetro, de carne fina y frágil, convexo con el margen enrollado de joven, pronto aplanado y someramente deprimido a infundibuliforme, a menudo con un pequeño mamelón o papila central y un margen agudo, a veces débilmente acanalado. Superficie seca, mate a finamente aterciopelada o pruinosa, ocasionalmente algo grasa en tiempo húmedo, de color gris liláceo pálido, beige rosado o pardo grisáceo apagado, palideciendo a beige pálido con la edad, por lo general sin zonas o solo débilmente zonada.",
+      "hymenium": "Láminas apretadas, estrechas, adnatas a decurrentes, intercaladas con abundantes lamélulas, a veces bifurcadas cerca del pie, de color amarillo crema pálido a beige rosado, manchándose de gris liláceo o pardo grisáceo con la edad y sin mancharse al rozarlas. Los basidios son claviformes, mayoritariamente tetraspóricos, de 28–46 × 8–12 µm; los queilomacrocistidios son claviformes a fusiformes (40–85 × 7–10 µm) y los pleuromacrocistidios estrechamente fusiformes a claviformes (40–90 × 5–12 µm).",
+      "stipe": "De 2–7 cm de altura y 0,4–1,5 cm de grosor, cilíndrico o ligeramente ensanchado hacia la base, ocasionalmente comprimido o surcado, blando, frágil y pronto hueco. Superficie seca, lisa y sin escrobículos, pruinosa hacia el ápice y a menudo afieltrada de blanquecino en la base, del mismo color que el sombrero o más pálida, de beige cremoso a rosado, sin anillo.",
+      "flesh": "Fina, blanda y quebradiza, blanquecina a beige pálido o pardo rosado cuando está empapada de agua, inmutable al corte. El látex es blanco a blanco acuoso, escaso a moderado, inmutable al contacto con el aire y seca blanco sin teñir la carne ni las láminas. La cutícula del sombrero amarillea con hidróxido potásico (KOH). Olor intenso y dulce a coco rallado; sabor suave al principio, luego gradualmente algo amargo y moderadamente picante.",
+      "sporePrint": "Blanco crema a crema pálido (aproximadamente 2b en la escala de Romagnesi). Las esporas son subglobosas a ampliamente elipsoides, de 5,5–9 × 5–7 µm (media de 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), ornamentadas con verrugas y crestas amiloides de 0,5–1,0 µm de altura dispuestas en un patrón cebrado a parcialmente reticulado, con una placa hilar en gran medida inamiloide.",
+      "habitat": "Especie ectomicorrícica principalmente con abedules (Betula), citada ocasionalmente con alisos (Alnus) o sauces (Salix), sobre suelos húmedos, pobres en bases y ácidos en bosques, turberas, claros herbosos y parques, a menudo incrustada en musgo o esfagnos (Sphagnum), hasta los 2000 m de altitud. Fructifica aislada o en grupos dispersos de julio a noviembre en toda su área de distribución templada y septentrional.",
+      "uses": "Comestible con precaución, aunque de carne fina y a menudo descartada como de escaso valor culinario o no comestible en las guías de Europa central y occidental por su regusto picante. Donde se consume, se cocina bien, se conserva en salmuera o salazón, o se emplea con moderación como condimento aromático, y se vende en mercados rurales de la provincia china de Yunnan.",
+      "confusion": "Lactarius vietus también crece con abedul y tiene el sombrero gris liláceo, pero es algo más grande y de sombrero viscoso, carece de olor a coco y exuda un látex blanco que seca gris verdoso sobre las láminas. Lactarius mammosus comparte un olor a coco más tenue, pero es más robusto, con el sombrero pardo grisáceo más oscuro, carne fuertemente picante y crece bajo coníferas como píceas y pinos. Lactarius cocosiolens también huele intensamente a coco, pero tiene el sombrero viscoso de color pardo a anaranjado y fructifica en bosques costeros de coníferas sin abedules. Lactarius lilacinus posee un sombrero más robusto y de color rosa liláceo más intenso, huele a levístico o fruta en lugar de coco y se asocia con el aliso, mientras que Lactarius helvus es más grande y carnoso, con fuerte olor a levístico o fenogreco y látex acuoso transparente. Lactarius pilatii también crece con abedules en turberas húmedas de esfagnos, pero es inodoro y presenta un sombrero pardo rojizo viscoso de joven.",
+      "notes": "Se han aislado varios compuestos sesquiterpénicos de los cuerpos fructíferos. El característico aroma dulce a coco suele intensificarse a medida que los ejemplares comienzan a secarse, lo que lo convierte en uno de los caracteres de campo más fiables para separar esta pequeña especie de otras especies pálidas similares bajo abedules."
+    },
+    "et": {
+      "description": "Väike kuni keskmise suurusega ektomükoriisat moodustav leheseen, mis kasvab üksikult, hajusalt või rühmadena niiskel happelisel metsamullal ja turbasamblas kaskede all. Liik on laialt levinud ja tavaline kogu Euroopas, sealhulgas Teravmägedel, ning esineb ka Põhja-Aasias, Hiinas, Jaapanis, Põhja-Ameerikas ja Uus-Meremaal.",
+      "cap": "1,5–7 cm läbimõõduga, õhukeselihaline ja habras, noorena kumer ja sisserullunud servaga, peagi lamenev ning madalalt nõgus kuni lehterjas, sageli väikese kesknäsa või kühmuga ja terava, vahel nõrgalt rihvelja servaga. Kuiv, matt kuni peensametjas või härmatisega kaetud, niiskena vahel kergelt rasvane, kahvatult hallikaslilla, roosakasbeež või tuhmilt hallikaspruun, vananedes kahvatubeežiks pleekuv, enamasti vöötideta või vaid nõrgalt vöödiline.",
+      "hymenium": "Tihedad, kitsad, külgekasvanud kuni jalale laskuvad eoslehed, mille vahel on rohkesti lühikesi vahe-eoslehti ja mis jala lähedal vahel harunevad; värvuselt kahvatult kreemikaskollased kuni roosakasbeežid, vananedes hallikaslillalt või hallikaspruunilt laigulised ega muuda muljumisel värvust. Basiidid on nuijad, enamasti 4-eoselised ja mõõtmetega 28–46 × 8–12 µm; keilomakrotsüstiidid on nuijad kuni käävjad (40–85 × 7–10 µm) ning pleuromakrotsüstiidid kitsalt käävjad kuni nuijad (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm pikk ja 0,4–1,5 cm jäme, silindriline või aluse suunas kergelt laienev, vahel lapik või vaoline, pehme, habras ja peagi õõnes. Kuiv, sile ja lohkudeta, tipuosas härmatisega kaetud ning alusel sageli valkjasviltjas, kübaraga ühte värvi või heledam kreemikasbeež kuni roosakas, rõngata.",
+      "flesh": "Õhuke, pehme ja rabe, valkjas kuni kahvatubeež või läbivettinuna roosakaspruun, lõikekohal värvust ei muuda. Piimmahl on valge kuni vesivalge, napp kuni mõõdukas, õhu käes ei muutu ja kuivab valgeks, värvimata seeneliha ega eoslehti. Kübara pind muutub kaaliumhüdroksiidiga (KOH) kollakaks. Lõhn on tugevalt ja magusalt kookoshelbeid meenutav; maitse on algul mahe, seejärel järk-järgult kergelt mõrkjas ja mõõdukalt kibe.",
+      "sporePrint": "Kreemikasvalge kuni kahvatukreemjas (umbes 2b Romagnesi skaalal). Eosed on peaaegu kerajad kuni laialt ellipsoidsed, 5,5–9 × 5–7 µm (keskmiselt 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), kaetud 0,5–1,0 µm kõrguste amüloidsete näsade ja harjadega, mis moodustavad sebratriibulise kuni osaliselt võrkja mustri; nabalaik on suuremas osas inamüloidne.",
+      "habitat": "Ektomükoriisat moodustav peamiselt kaskedega (Betula), harva teatatud ka leppade (Alnus) või pajudega (Salix), niisketel alusevaestel happelistel muldadel metsades, soodes, rohustel lagendikel ja parkides, sageli samblas või turbasamblas (Sphagnum) kuni 2000 m kõrguseni. Viljakehad tekivad üksikult või hajusate rühmadena juulist novembrini kogu parasvöötmelises ja põhjapoolses levilas.",
+      "uses": "Tinglikult söödav, kuid õhukeselihaline ning Kesk- ja Lääne-Euroopa seenemäärajates kibeda järelmaitse tõttu sageli väheväärtuslikuks või mittesöödavaks peetav. Seal, kus seda tarvitatakse, kuumtöödeldakse seda põhjalikult, soolatakse või kasutatakse säästlikult aromaatse maitseainena; seda müüakse ka Hiinas Yunnani provintsi maaturgudel.",
+      "confusion": "Lactarius vietus kasvab samuti kaskedega ja tal on hallikaslilla kübar, kuid ta on veidi suurem ja limase kübaraga, tal puudub kookoselõhn ning tema valge piimmahl kuivab eoslehtedel hallikasroheliseks. Lactarius mammosus on nõrgema kookoselõhnaga, kuid kogukam, tumedama hallikaspruuni kübaraga, tugevalt kibeda seenelihaga ning kasvab okaspuude, näiteks kuuse ja männi all. Lactarius cocosiolens lõhnab samuti tugevalt kookose järele, kuid tal on limane pruun kuni oranž kübar ja ta kasvab ranniku okasmetsades ilma kaskedeta. Lactarius lilacinus on kogukam ja sügavama lillakasroosa kübaraga, lõhnab kookose asemel leeskputke või puuviljade järele ning on seotud leppadega, samas kui Lactarius helvus on suurem ja lihakam, tugeva leeskputke- või lambaläätselõhna ning vesise selge piimmahlaga. Lactarius pilatii kasvab samuti kaskede all märgades turbasoodes, kuid on lõhnatu ja noorena limase punakaspruuni kübaraga.",
+      "notes": "Viljakehadest on eraldatud mitmeid seskviterpeenühendeid. Iseloomulik magus kookosearoom muutub viljakehade kuivama hakates sageli veelgi tugevamaks, mis teeb sellest ühe kõige usaldusväärsema välitunnuse selle väikese liigi eristamiseks sarnastest kahvatutest liikidest kaskede all."
+    },
+    "fa": {
+      "description": "قارچی تیغه‌دار و اکتومیکوریز با جثه کوچک تا متوسط که به صورت منفرد، پراکنده یا دسته‌ای روی خاک‌های مرطوب و اسیدی جنگلی و در میان خزه‌های اسفگنوم زیر درختان توس می‌روید. این گونه در سراسر اروپا از جمله سوالبارد گسترده و رایج است و در شمال آسیا، چین، ژاپن، آمریکای شمالی و نیوزیلند نیز یافت می‌شود.",
+      "cap": "به قطر ۱٫۵–۷ سانتی‌متر، کم‌گوشت و شکننده؛ در جوانی محدب با لبه به داخل برگشته است و به سرعت پهن و کم‌عمق فرورفته تا قیفی‌شکل می‌شود، اغلب با برجستگی کوچک مرکزی یا نوک‌تیز و لبه‌ای تیز که گاهی به طور محو شیاردار است. سطح آن خشک، مات تا مخملی ظریف یا آردپاش‌شده و در هوای مرطوب گاهی کمی چرب است؛ به رنگ خاکستری‌ـ‌یاسی کم‌رنگ، نخودی صورتی‌فام یا قهوه‌ای خاکستری کدر است که با افزایش سن به نخودی کم‌رنگ می‌گراید و معمولاً بدون نوارهای هم‌مرکز یا تنها با نوارهای محو دیده می‌شود.",
+      "hymenium": "تیغه‌ها متراکم، باریک، چسبیده به ساقه تا جاری، همراه با تیغه‌های کوتاه فراوان و گاهی در نزدیکی ساقه دوشاخه‌اند؛ به رنگ زرد کرمی کم‌رنگ تا نخودی صورتی‌فام هستند که با گذشت زمان لکه‌های خاکستری‌ـ‌یاسی یا قهوه‌ای خاکستری پیدا می‌کنند و در اثر ضربه تغییر رنگ نمی‌دهند. بازیدی‌ها چماقی، عمدتاً چهارهاگی و به ابعاد ۲۸–۴۶ × ۸–۱۲ میکرومترند؛ کایلوماکروسیستیدی‌ها چماقی تا دوکی (۴۰–۸۵ × ۷–۱۰ میکرومتر) و پلوروماکروسیستیدی‌ها دوکی باریک تا چماقی (۴۰–۹۰ × ۵–۱۲ میکرومتر) هستند.",
+      "stipe": "به ارتفاع ۲–۷ سانتی‌متر و ضخامت ۰٫۴–۱٫۵ سانتی‌متر، استوانه‌ای یا به سمت پایه کمی پهن‌تر، گاهی فشرده یا شیاردار، نرم، شکننده و به سرعت توخالی می‌شود. سطح آن خشک، صاف و بدون فرورفتگی، در نزدیکی رأس آردپاش‌شده و در پایه اغلب دارای کرک نمدی سفیدرنگ است؛ هم‌رنگ کلاهک یا روشن‌تر به رنگ نخودی کرمی تا صورتی و بدون حلقه است.",
+      "flesh": "نازک، نرم و شکننده، به رنگ سفید مایل به نخودی کم‌رنگ یا قهوه‌ای صورتی در حالت آب‌کشیده است و هنگام برش تغییر رنگ نمی‌دهد. شیرابه آن سفید تا سفید آبکی، کم تا متوسط است، در مجاورت هوا تغییر رنگ نمی‌دهد و بدون لکه‌دار کردن گوشت یا تیغه‌ها به رنگ سفید خشک می‌شود. سطح کلاهک با هیدروکسید پتاسیم (KOH) به رنگ زرد متمایل می‌شود. بوی قوی و شیرین نارگیل خشک‌شده دارد؛ طعم آن در ابتدا ملایم است و سپس به تدریج کمی تلخ و به طور متوسط تند می‌شود.",
+      "sporePrint": "سفید کرمی تا کرمی کم‌رنگ (حدود 2b در مقیاس رومانیزی). هاگ‌ها نیمه‌کروی تا بیضوی پهن، به ابعاد ۵٫۵–۹ × ۵–۷ میکرومتر (با میانگین ۶٫۵–۸٫۱ × ۵٫۰–۶٫۳ میکرومتر، Q = ۱٫۱–۱٫۳) هستند و با زگیل‌ها و تیغه‌های آمیلوئیدی به ارتفاع ۰٫۵–۱٫۰ میکرومتر با آرایش راه‌راه تا نیمه‌مشبک تزئین شده‌اند و ناحیه نافک آن‌ها عمدتاً غیرآمیلوئیدی است.",
+      "habitat": "عمدتاً با درختان توس (Betula) همزیست اکتومیکوریز است و گاهی همراه با توسکا (Alnus) یا بید (Salix) نیز گزارش شده است؛ روی خاک‌های مرطوب، کم‌ماده و اسیدی در جنگل‌ها، باتلاق‌ها، فضاهای باز علفی و پارک‌ها، اغلب در میان خزه‌ها یا اسفگنوم (Sphagnum)، تا ارتفاع ۲۰۰۰ متر می‌روید. از ژوئیه تا نوامبر در سراسر گستره معتدل و شمالی خود به صورت منفرد یا در گروه‌های پراکنده اندام بارده تولید می‌کند.",
+      "uses": "به طور مشروط خوراکی است، هرچند کم‌گوشت بوده و در راهنماهای اروپای مرکزی و غربی به دلیل پس‌طعم تند اغلب کم‌ارزش یا غیرخوراکی تلقی می‌شود. در جاهایی که مصرف می‌شود، به طور کامل پخته، در آب‌نمک خوابانده یا نمک‌سود می‌شود، یا به مقدار کم به عنوان چاشنی معطر به کار می‌رود و در بازارهای روستایی استان یون‌نان چین به فروش می‌رسد.",
+      "confusion": "گونه Lactarius vietus نیز همراه با توس می‌روید و کلاهک خاکستری‌ـ‌یاسی دارد، اما اندکی بزرگ‌تر است، کلاهک چسبناک دارد، فاقد بوی نارگیل است و شیرابه سفید آن روی تیغه‌ها به رنگ خاکستری‌ـ‌سبز خشک می‌شود. گونه Lactarius mammosus بوی نارگیل ملایم‌تری دارد، اما توپرتر است، کلاهک قهوه‌ای خاکستری تیره‌تر و گوشت بسیار تندتری دارد و زیر مخروطیان مانند نوئل و کاج می‌روید. گونه Lactarius cocosiolens نیز بوی قوی نارگیل دارد، اما کلاهک لزج قهوه‌ای تا نارنجی داشته و در جنگل‌های مخروطی ساحلی بدون درخت توس می‌روید. گونه Lactarius lilacinus کلاهک توپرتر و یاسی‌ـ‌صورتی پررنگ‌تر دارد، به جای نارگیل بوی انجدان رومی یا میوه می‌دهد و با توسکا همزیست است؛ در حالی که Lactarius helvus بزرگ‌تر و پرگوشت‌تر است، بوی قوی انجدان رومی یا شنبلیله دارد و شیرابه آن آبکی و شفاف است. گونه Lactarius pilatii نیز در باتلاق‌های مرطوب اسفگنوم زیر توس می‌روید، اما بی‌بو بوده و در جوانی کلاهک قهوه‌ای مایل به قرمز و چسبناک دارد.",
+      "notes": "چندین ترکیب سزکوئی‌ترپنی از اندام‌های بارده این قارچ جداسازی شده است. عطر شیرین و شاخص نارگیل اغلب با آغاز خشک شدن نمونه‌ها تشدید می‌شود و همین ویژگی یکی از مطمئن‌ترین نشانه‌های صحرایی برای تفکیک این گونه کوچک از گونه‌های کم‌رنگ مشابه زیر درختان توس است."
+    },
+    "fi": {
+      "description": "Pieni tai keskikokoinen ektomykorritsainen helttasieni, joka kasvaa yksittäin, hajallaan tai ryhminä kosteassa, happamassa metsämaassa ja rahkasammaleessa koivujen seurassa. Laji on laajalle levinnyt ja yleinen koko Euroopassa Huippuvuoria myöten, ja sitä tavataan myös Pohjois-Aasiassa, Kiinassa, Japanissa, Pohjois-Amerikassa ja Uudessa-Seelannissa.",
+      "cap": "1,5–7 cm leveä, ohutmaltoinen ja hauras, nuorena kupera ja sisäänkiertyneellä reunalla, pian laakeneva ja matalasti kuopalle tai suppilomaiseksi painuva, usein pienin keskuskohoumin tai nipukoin ja teräväreunainen, toisinaan reunaltaan heikosti uurteinen. Kuiva, himmeä tai hienon samettinen taikka härmäinen, märkänä joskus hieman rasvainen, vaalean harmaanlila, vaaleanpunertavan säämiskänvärinen tai himmeän harmaanruskea, vanhemmiten vaalean säämiskänväriseksi haalistuva, yleensä vyöhykkeetön tai vain heikosti vyöhykkeinen.",
+      "hymenium": "Tiheät, kapeat, tasatyviset tai johteiset heltat, joiden välissä on runsaasti lyhyitä välihelttoja ja jotka toisinaan haarautuvat jalan lähellä; väriltään vaalean kermankeltaiset tai vaaleanpunertavan säämiskänväriset, vanhemmiten harmaanliloiksi tai harmaanruskeiksi täplittyvät eivätkä tummu kolhiintuessaan. Itiökannat (basidit) ovat nuijamaisia, pääosin 4-itiöisiä ja 28–46 × 8–12 µm; keilomakrokystidit ovat nuijamaisia tai sukkulamaisia (40–85 × 7–10 µm), ja pleuromakrokystidit kapean sukkulamaisia tai nuijamaisia (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm pitkä ja 0,4–1,5 cm paksu, tasapaksu tai tyveen kohti hieman levenevä, toisinaan litteä tai uurteinen, pehmeä, hauras ja pian ontto. Kuiva, sileä ja kuopaton, latvastaan härmäinen ja tyveltään usein valkonukkainen, lakin värinen tai vaaleamman kermanruskea tai punertava, renkaaton.",
+      "flesh": "Ohut, pehmeä ja hauras, valkeahko tai vaalean säämiskänvärinen, vettyneenä vaaleanpunaruskea, leikkauspinnasta muuttumaton. Maitoneste on valkoista tai vetisen valkoista, niukkaa tai kohtalaista, ilmassa muuttumatonta ja kuivuu valkoiseksi värjäämättä maltoa tai helttoja. Lakin pinta värjäytyy kaliumhydroksidilla (KOH) kellertäväksi. Tuoksu on voimakkaan ja makean kookoshiutalemainen; maku on aluksi mieto, mutta muuttuu vähitellen hieman karvaaksi ja kohtalaisen polttavaksi.",
+      "sporePrint": "Kermanvalkoinen tai vaalean kermankeltainen (noin 2b Romagnesin asteikolla). Itiöt ovat lähes pallomaisia tai leveän ellipsoideja, 5,5–9 × 5–7 µm (keskimäärin 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), pinnaltaan 0,5–1,0 µm korkeiden amyloidien nystyjen ja harjujen kirjomia seeprajuovaisena tai osittain verkkokuvioisena pintakuviona; napalaikku on pääosin inamyloidi.",
+      "habitat": "Ektomykorritsainen pääasiassa koivujen (Betula) kanssa, toisinaan ilmoitettu myös leppien (Alnus) tai pajujen (Salix) seurasta, kosteassa, niukkaravinteisessa ja happamassa maassa metsissä, soilla, ruohoisilla aukeilla ja puistoissa, usein sammaleen tai rahkasammalen (Sphagnum) seassa aina 2 000 m korkeuteen saakka. Itiöemät kasvavat yksittäin tai hajanaisina ryhminä heinäkuusta marraskuuhun koko lauhkealla ja pohjoisella levinneisyysalueellaan.",
+      "uses": "Syötävä varauksin, mutta ohutmaltoinen ja usein vähäarvoiseksi tai syötäväksi kelpaamattomaksi luokiteltu Keski- ja Länsi-Euroopan sienioppaissa polttavan jälkimakunsa vuoksi. Siellä missä sitä käytetään ravinnoksi, se kypsennetään perusteellisesti, suolataan tai käytetään säästeliäästi aromaattisena mausteena; sitä myydään myös maaseudun toreilla Yunnanin maakunnassa Kiinassa.",
+      "confusion": "Lactarius vietus kasvaa samoin koivujen seurassa ja sillä on harmaanlila lakki, mutta se on hieman suurempi ja limapintainen, siltä puuttuu kookoksen tuoksu ja sen valkoinen maitoneste kuivuu heltoille harmaanvihreäksi. Lactarius mammosus tuoksuu heikommin kookokselta, mutta on tanakampi, tummemman harmaanruskealakkinen, voimakkaan polttavamaltoinen ja kasvaa havupuiden, kuten kuusen ja männyn, seurassa. Lactarius cocosiolens tuoksuu myös voimakkaasti kookokselta, mutta sen lakki on limainen ja ruskeasta oranssiin vaihteleva, ja se kasvaa rannikon havumetsissä ilman koivuja. Lactarius lilacinus on tanakampi, syvemmän lilanpunertavalakkinen, tuoksuu kookoksen sijaan liperiltä tai hedelmiltä ja kasvaa leppien seurassa, kun taas Lactarius helvus on suurempi ja lihaisampi, tuoksuu voimakkaasti liperiltä tai sarviapilalta ja erittää vetisen kirkasta maitonestettä. Lactarius pilatii kasvaa niin ikään koivujen seurassa märillä rahkasoilla, mutta on hajuton ja nuorena tahmean punaruskealakkinen.",
+      "notes": "Itiöemistä on eristetty useita seskviterpeeniyhdisteitä. Tunnettu makea kookosaromi voimistuu usein itiöemien alkaessa kuivua, mikä tekee siitä yhden luotettavimmista maastotuntomerkeistä tämän pienen lajin erottamiseksi muista vastaavista vaaleista koivujen alaisista lajeista."
+    },
+    "fr": {
+      "description": "Petit à moyen champignon ectomycorhizien à lames, poussant isolé, dispersé ou en groupes sur sols forestiers humides et acides ainsi que dans les sphaignes sous les bouleaux. Répandu et commun dans toute l'Europe, y compris au Svalbard, il est également présent en Asie septentrionale, en Chine, au Japon, en Amérique du Nord et en Nouvelle-Zélande.",
+      "cap": "De 1,5–7 cm de diamètre, mince et fragile, convexe à marge enroulée chez les jeunes sujets, s'étalant rapidement puis légèrement déprimé à infundibuliforme, souvent muni d'un petit mamelon ou d'une papille centrale et d'une marge aiguë, parfois faiblement striée. Surface sèche, mate à finement veloutée ou pruineuse, parfois légèrement grasse par temps humide, gris-lilas pâle, chamois rosé ou gris-brun terne, pâlissant vers le chamois pâle avec l'âge, généralement non zonée ou seulement faiblement zonée.",
+      "hymenium": "Lames serrées, étroites, adnées à décurrentes, entrecoupées de nombreuses lamellules, parfois fourchues près du pied, jaune crème pâle à chamois rosé, se tachant de gris-lilas ou de gris-brun avec l'âge et immuables au froissement. Les basides sont clavées, généralement tétrasporiques, de 28–46 × 8–12 µm ; les cheilomacrocystides sont clavées à fusiformes (40–85 × 7–10 µm) et les pleuromacrocystides étroitement fusiformes à clavées (40–90 × 5–12 µm).",
+      "stipe": "De 2–7 cm de hauteur pour 0,4–1,5 cm d'épaisseur, cylindrique ou légèrement élargi vers la base, parfois comprimé ou sillonné, mou, fragile et devenant vite creux. Surface sèche, lisse et non scrobiculée, pruineuse au sommet et souvent feutrée de blanchâtre à la base, concolore au chapeau ou plus pâle, chamois crème à rosée, dépourvue d'anneau.",
+      "flesh": "Mince, molle et cassante, blanchâtre à chamois pâle ou brun rosé lorsqu'elle est imbibée d'eau, immuable à la coupe. Le lait est blanc à blanc aqueux, peu à moyennement abondant, immuable à l'air et séchant blanc sans tacher la chair ni les lames. La cuticule jaunit au contact de la potasse (KOH). Odeur forte et douceâtre de noix de coco râpée ; saveur d'abord douce, puis progressivement légèrement amère et modérément âcre.",
+      "sporePrint": "Blanc crème à crème pâle (environ 2b sur l'échelle de Romagnesi). Les spores sont subglobuleuses à largement ellipsoïdes, de 5,5–9 × 5–7 µm (en moyenne 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), ornées de verrues et de crêtes amyloïdes hautes de 0,5–1,0 µm disposées en motif zébré à partiellement réticulé, avec une plage hilaire en grande partie inamyloïde.",
+      "habitat": "Ectomycorhizien principalement avec les bouleaux (Betula), parfois signalé sous aulnes (Alnus) ou saules (Salix), sur sols humides, pauvres en bases et acides dans les bois, tourbières, clairières herbeuses et parcs, souvent niché dans la mousse ou les sphaignes (Sphagnum), jusqu'à 2 000 m d'altitude. Fructifie isolément ou en groupes dispersés de juillet à novembre dans l'ensemble de son aire tempérée et boréale.",
+      "uses": "Comestible sous conditions, bien que peu charnu et souvent considéré comme sans intérêt culinaire ou non comestible dans les guides d'Europe centrale et occidentale en raison de son arrière-goût âcre. Là où il est consommé, il est bien cuit, conservé en saumure ou au sel, ou employé avec parcimonie comme condiment aromatique, et est vendu sur les marchés ruraux de la province du Yunnan, en Chine.",
+      "confusion": "Lactarius vietus pousse également sous les bouleaux et présente un chapeau gris-lilas, mais il est légèrement plus grand avec un chapeau visqueux, n'a pas d'odeur de noix de coco et exsude un lait blanc qui sèche gris-vert sur les lames. Lactarius mammosus possède une odeur de noix de coco plus faible, mais il est plus robuste avec un chapeau gris-brun plus sombre, une chair fortement âcre et pousse sous conifères tels que l'épicéa et le pin. Lactarius cocosiolens sent aussi fortement la noix de coco, mais présente un chapeau visqueux brun à orangé et fructifie dans les forêts côtières de conifères sans bouleau. Lactarius lilacinus a un chapeau plus robuste, d'un rose lilas plus soutenu, sent la livèche ou les fruits plutôt que la noix de coco et s'associe à l'aulne, tandis que Lactarius helvus est plus grand et plus charnu, avec une forte odeur de livèche ou de fenugrec et un lait aqueux limpide. Lactarius pilatii pousse aussi avec les bouleaux dans les tourbières à sphaignes humides, mais il est inodore et possède un chapeau brun-rouge visqueux dans sa jeunesse.",
+      "notes": "Plusieurs composés sesquiterpéniques ont été isolés des carpophores. L'arôme caractéristique et doux de noix de coco s'intensifie souvent lorsque les spécimens commencent à sécher, ce qui en fait l'un des caractères de terrain les plus fiables pour séparer cette petite espèce des espèces pâles similaires poussant sous les bouleaux."
+    },
+    "he": {
+      "description": "פטריית דפים אקטומיקוריזית קטנה עד בינונית, הגדלה כבודדת, בפזור או בקבוצות על קרקעות יער לחות וחומציות ובתוך טחב ספגנום תחת עצי שדר. היא נפוצה ושכיחה ברחבי אירופה, כולל סבאלברד, ומופיעה גם בצפון אסיה, בסין, ביפן, באמריקה הצפונית ובניו זילנד.",
+      "cap": "בקוטר 1.5–7 ס\"מ, דקת בשר ושבירה; בצעירותו קמור ושוליו גלולים פנימה, ובהמשך משתטח במהירות והופך שקוע קלות עד דמוי משפך, לעיתים קרובות עם בליטה מרכזית קטנה או פטמה ושוליים חדים שלעיתים חרוצים קלות. יבש, מט עד קטיפתי עדין או מאובק, ולעיתים מעט שמנוני כשהוא רטוב; צבעו אפור-לילך חיוור, בז'-ורדרד או חום-אפרפר עמום, דוהה לבז' חיוור עם הגיל, ובדרך כלל ללא טבעות או עם טבעות קלושות בלבד.",
+      "hymenium": "דפים צפופים, צרים, צמודים לרגל עד יורדים עליה, משולבים בדפים קצרים תכופים ולעיתים מתפצלים סמוך לרגל; צבעם צהוב-שמנתי חיוור עד בז'-ורדרד, מנוקדים באפור-לילך או בחום-אפרפר עם הגיל ואינם משנים צבע בפגיעה. הבסידיות דמויות אלה, בעיקר בעלות 4 נבגים, בגודל 28–46 × 8–12 מיקרומטר; הכיילומקרוציסטידיות דמויות אלה עד כישוריות (40–85 × 7–10 מיקרומטר), והפלאורומקרוציסטידיות כישוריות צרות עד דמויות אלה (40–90 × 5–12 מיקרומטר).",
+      "stipe": "בגובה 2–7 ס\"מ ובעובי 0.4–1.5 ס\"מ, גלילית או מתרחבת קלות כלפי הבסיס, לעיתים פחוסה או חרוצה, רכה, שבירה והופכת חלולה במהירות. יבשה, חלקה וללא גומות, מאובקת סמוך לקצה העליון ולעיתים קרובות בעלת לבד לבנבן בבסיס; צבעה כצבע הכובע או בהיר יותר, בז'-שמנתי עד ורדרד, ללא טבעת.",
+      "flesh": "דק, רך ושביר, לבנבן עד בז' חיוור או חום-ורדרד כשהוא ספוג במים, ואינו משנה צבע בחתך. השרף החלבי לבן עד לבן-מימי, דליל עד בינוני, אינו משנה צבע במגע עם האוויר ומתייבש בלבן מבלי להכתים את הבשר או את הדפים. פני הכובע מצהיבים בתגובה להידרוקסיד האשלגן (KOH). הריח חזק ומתוק של קוקוס מיובש; הטעם עדין בתחילה, ולאחר מכן נעשה בהדרגה מריר קלות וחריף באופן בינוני.",
+      "sporePrint": "לבן-שמנתי עד שמנת חיוורת (כ-2b בסולם רומנייזי). הנבגים תת-כדוריים עד אליפסואידיים רחבים, בגודל 5.5–9 × 5–7 מיקרומטר (בממוצע 6.5–8.1 × 5.0–6.3 מיקרומטר, Q = 1.1–1.3), מעוטרים ביבלות וברכסים עמילואידיים בגובה 0.5–1.0 מיקרומטר המסודרים בדגם מפוספס עד רשתי חלקית, עם משטח עוקץ (hilar plage) שאינו עמילואידי ברובו.",
+      "habitat": "אקטומיקוריזית בעיקר עם עצי שדר (Betula), ולעיתים מדווחת גם עם אלנוס (Alnus) או ערבה (Salix), על קרקעות לחות, עניות בבסיסים וחומציות ביערות, בביצות, בקרחות עשב ובפארקים, לעיתים קרובות שקועה בטחב או בספגנום (Sphagnum), עד גובה 2,000 מ'. יוצרת גופי פרי כבודדת או בקבוצות פזורות מיולי עד נובמבר ברחבי תפוצתה הממוזגת והצפונית.",
+      "uses": "אכילה בתנאים מסוימים, אם כי בשרה דק ובמדריכים ממרכז אירופה וממערבה היא לרוב נחשבת לחסרת ערך קולינרי או לא למאכל בשל טעם הלוואי החריף שלה. במקומות שבהם אוכלים אותה היא מבושלת היטב, מוחמצת במלח או מומלחת, או משמשת במשורה כתבלין ארומטי, והיא נמכרת בשווקים כפריים במחוז יונאן שבסין.",
+      "confusion": "Lactarius vietus גדל אף הוא עם שדר ובעל כובע אפור-לילך, אך הוא מעט גדול יותר עם כובע דביק, חסר ריח קוקוס ומפריש שרף חלבי לבן המתייבש לאפור-ירקרק על הדפים. Lactarius mammosus חולק ריח קוקוס חלש יותר, אך הוא מוצק יותר עם כובע חום-אפרפר כהה יותר ובשר חריף מאוד, וגדל תחת מחטניים כגון אשוחית ואורן. Lactarius cocosiolens מדיף אף הוא ריח קוקוס חזק, אך יש לו כובע רירי בצבע חום עד כתום והוא גדל ביערות מחטניים חופיים ללא שדר. ל-Lactarius lilacinus כובע מוצק יותר בגוון ורוד-לילך עמוק יותר, ריח של ליביסטיקום או פירות ולא של קוקוס, והוא קשור לאלנוס; ואילו Lactarius helvus גדול ובשרני יותר, בעל ריח חזק של ליביסטיקום או חילבה ושרף חלבי מימי ושקוף. Lactarius pilatii גדל אף הוא עם שדר בביצות ספגנום לחות, אך הוא חסר ריח ובעל כובע חום-אדמדם דביק בצעירותו.",
+      "notes": "מגופי הפרי בודדו כמה תרכובות ססקוויטרפניות. ניחוח הקוקוס המתוק והייחודי מתחזק לעיתים קרובות כאשר הדגימות מתחילות להתייבש, והופך לאחד הסימנים השדה האמינים ביותר להבחנה בין מין קטן זה לבין מינים חיוורים דומים הגדלים תחת שדר."
+    },
+    "hi": {
+      "description": "एक छोटे से मध्यम आकार का बाह्य-कवकमूल (ectomycorrhizal) गिल्स वाला मशरूम, जो बर्च के पेड़ों के नीचे नम, अम्लीय वन मिट्टी और स्फैग्नम काई में अकेले, छिटपुट या समूहों में उगता है। यह स्वालबार्ड सहित पूरे यूरोप में व्यापक रूप से और सामान्यतः पाया जाता है, तथा उत्तरी एशिया, चीन, जापान, उत्तरी अमेरिका और न्यूज़ीलैंड में भी मिलता है।",
+      "cap": "1.5–7 सेमी व्यास की, पतले गूदे वाली और भंगुर; युवा अवस्था में उत्तल तथा अंदर की ओर मुड़े किनारे वाली, जो शीघ्र ही चपटी होकर उथली धँसी हुई से कीपाकार हो जाती है, अक्सर बीच में छोटे उभार या अंकुरक (papilla) और तीखे, कभी-कभी हल्के धारीदार किनारे के साथ। सूखी, मटमैली से बारीक मखमली या चूर्णिल, गीली होने पर कभी-कभी हल्की चिकनी; हल्की धूसर-बकाइनी, गुलाबी-मटमैली या फीकी धूसर-भूरी, उम्र के साथ हल्के मटमैले रंग में फीकी पड़ने वाली, प्रायः बिना छल्लेदार धारियों वाली या केवल हल्की धारियों वाली।",
+      "hymenium": "घने, संकरे, डंठल से जुड़े से लेकर नीचे की ओर फैले (decurrent) गिल्स, जिनके बीच बार-बार छोटे गिल्स होते हैं और कभी-कभी डंठल के पास द्विभाजित होते हैं; हल्के क्रीमी-पीले से गुलाबी-मटमैले, उम्र के साथ धूसर-बकाइनी या धूसर-भूरे धब्बों वाले हो जाते हैं और चोट लगने पर रंग नहीं बदलते। बेसिडिया गदाकार, अधिकतर 4-बीजाणु वाले और 28–46 × 8–12 µm; कीलोमैक्रोसिस्टिडिया गदाकार से तर्कुरूपी (40–85 × 7–10 µm), और प्ल्यूरोमैक्रोसिस्टिडिया संकरे तर्कुरूपी से गदाकार (40–90 × 5–12 µm) होते हैं।",
+      "stipe": "2–7 सेमी लंबा और 0.4–1.5 सेमी मोटा, बेलनाकार या आधार की ओर थोड़ा चौड़ा, कभी-कभी चपटा या धारीदार, मुलायम, भंगुर और शीघ्र ही खोखला हो जाने वाला। सूखा, चिकना और गड्ढों से रहित, शीर्ष के पास चूर्णिल और आधार पर अक्सर सफेद रोएँदार; टोपी जैसा ही रंग या उससे हल्का क्रीमी-मटमैला से गुलाबी, बिना किसी वलय (ring) के।",
+      "flesh": "पतला, मुलायम और भंगुर, सफेदी लिए हुए से हल्का मटमैला या पानी से भीगने पर गुलाबी-भूरा, काटने पर रंग नहीं बदलता। दूधिया रस (लेटेक्स) सफेद से पानी जैसा सफेद, अल्प से मध्यम मात्रा में निकलता है, हवा के संपर्क में रंग नहीं बदलता और गूदे या गिल्स पर दाग छोड़े बिना सफेद सूखता है। पोटैशियम हाइड्रॉक्साइड (KOH) से टोपी की सतह पीली पड़ जाती है। सूखे नारियल की तेज और मीठी गंध होती है; स्वाद पहले हल्का होता है, फिर धीरे-धीरे थोड़ा कड़वा और मध्यम तीखा हो जाता है।",
+      "sporePrint": "क्रीमी सफेद से हल्का क्रीम (रोमानेसी पैमाने पर लगभग 2b)। बीजाणु लगभग गोलाकार से चौड़े अंडाकार, 5.5–9 × 5–7 µm (औसत 6.5–8.1 × 5.0–6.3 µm, Q = 1.1–1.3), 0.5–1.0 µm ऊँचे एमिलॉइड मस्सों और उभारों से सजे होते हैं जो ज़ेब्रा-सदृश से आंशिक जालीदार पैटर्न में व्यवस्थित होते हैं, तथा इसका हायलर प्लाज (hilar plage) अधिकतर गैर-एमिलॉइड होता है।",
+      "habitat": "मुख्य रूप से बर्च (Betula) के साथ बाह्य-कवकमूल (ectomycorrhizal) संबंध बनाता है, कभी-कभी एल्डर (Alnus) या विलो (Salix) के साथ भी दर्ज किया गया है; वनों, दलदलों, घास के खुले मैदानों और उद्यानों की नम, क्षार-रहित, अम्लीय मिट्टी पर, अक्सर काई या स्फैग्नम (Sphagnum) में दबा हुआ, 2,000 मीटर की ऊँचाई तक पाया जाता है। अपने शीतोष्ण और उत्तरी क्षेत्र में जुलाई से नवंबर तक अकेले या छिटपुट समूहों में फलित होता है।",
+      "uses": "शर्तों के साथ खाद्य है, यद्यपि इसका गूदा पतला होता है और तीखे बाद के स्वाद के कारण मध्य तथा पश्चिमी यूरोपीय मार्गदर्शिकाओं में इसे अक्सर कम पाक मूल्य का या अखाद्य माना जाता है। जहाँ इसे खाया जाता है, वहाँ इसे अच्छी तरह पकाया जाता है, नमकीन घोल में संरक्षित या नमक लगाकर रखा जाता है, या सुगंधित मसाले के रूप में थोड़ी मात्रा में उपयोग किया जाता है, और चीन के युन्नान प्रांत के ग्रामीण बाज़ारों में बेचा जाता है।",
+      "confusion": "Lactarius vietus भी बर्च के साथ उगता है और इसकी टोपी धूसर-बकाइनी होती है, लेकिन यह थोड़ा बड़ा होता है, इसकी टोपी चिपचिपी होती है, इसमें नारियल की गंध नहीं होती, और इसका सफेद दूधिया रस गिल्स पर धूसर-हरा होकर सूखता है। Lactarius mammosus में हल्की नारियल जैसी गंध होती है, लेकिन यह अधिक मज़बूत होता है, इसकी टोपी अधिक गहरी धूसर-भूरी और गूदा अत्यधिक तीखा होता है, तथा यह स्प्रूस और चीड़ जैसे शंकुधारी पेड़ों के नीचे उगता है। Lactarius cocosiolens में भी नारियल की तेज गंध होती है, लेकिन इसकी टोपी चिपचिपी भूरी से नारंगी होती है और यह बर्च के बिना तटीय शंकुधारी वनों में उगता है। Lactarius lilacinus की टोपी अधिक मज़बूत और गहरे बकाइनी-गुलाबी रंग की होती है, इसमें नारियल के बजाय लवेज या फल जैसी गंध आती है और यह एल्डर से जुड़ा होता है, जबकि Lactarius helvus बड़ा और अधिक गूदेदार होता है, इसमें लवेज या मेथी की तेज गंध होती है और इसका दूधिया रस पानी जैसा पारदर्शी होता है। Lactarius pilatii भी नम स्फैग्नम दलदलों में बर्च के साथ उगता है, लेकिन यह गंधहीन होता है और युवा अवस्था में इसकी टोपी चिपचिपी लाल-भूरी होती है।",
+      "notes": "इसके फलनकाय से कई सेस्क्विटर्पीन (sesquiterpene) यौगिक पृथक किए गए हैं। नमूनों के सूखने की शुरुआत के साथ इसकी विशिष्ट मीठी नारियल जैसी सुगंध अक्सर और तेज हो जाती है, जो बर्च के नीचे उगने वाली समान हल्के रंग की प्रजातियों से इस छोटे मशरूम को अलग पहचानने के सबसे विश्वसनीय क्षेत्रीय लक्षणों में से एक है।"
+    },
+    "hr": {
+      "description": "Mala do srednje velika ektomikorizna gljiva s listićima koja plodonosi pojedinačno, raštrkano ili u skupinama na vlažnim, kiselim šumskim tlima i u mahu tresetaru pod brezama. Široko je rasprostranjena i česta diljem Europe, uključujući Svalbard, a javlja se i u sjevernoj Aziji, Kini, Japanu, Sjevernoj Americi i na Novom Zelandu.",
+      "cap": "Klobuk je širok 1,5–7 cm, tankomesnat i krhak, u mladosti izbočen s podvrnutim rubom, ubrzo se izravnava te postaje plitko udubljen do ljevkast, često s malom središnjom izbočinom ili bradavicom i oštrim, ponekad slabo narebranim rubom. Površina je suha, mat do fino baršunasta ili brašnasta, po vlažnom vremenu povremeno blago masna, blijedo sivkastoljubičasta, ružičasto-oker ili mutno sivkastosmeđa, sa starošću blijedi u blijedooker, obično bez pojasa ili samo slabo pojasasta.",
+      "hymenium": "Listići su gusti, uski, prirasli do silazni, s čestim kraćim listićima, ponekad rašljasti uz stručak, blijedo kremastožuti do ružičasto-oker, sa starošću dobivaju sivkastoljubičaste ili sivkastosmeđe pjege i ne mijenjaju boju na ozlijeđenim mjestima. Bazidiji su batinasti, pretežno četverosporni, veličine 28–46 × 8–12 µm; keilomakrocistide su batinaste do vretenaste (40–85 × 7–10 µm), a pleuromakrocistide usko vretenaste do batinaste (40–90 × 5–12 µm).",
+      "stipe": "Stručak je visok 2–7 cm i debeo 0,4–1,5 cm, valjkast ili blago proširen prema bazi, ponekad spljošten ili izbrazdan, mekan, krhak i ubrzo postaje šupalj. Površina je suha, glatka i bez jamica, brašnasta pri vrhu, a u bazi često bjelkasto pustenasta, obojena poput klobuka ili svjetlije kremasto-oker do ružičaste, bez prstena.",
+      "flesh": "Meso je tanko, mekano i lomljivo, bjelkasto do blijedooker ili ružičastosmeđe kada je natopljeno vodom, ne mijenja boju na prerezu. Mliječ je bijela do vodenastobijela, oskudna do umjerena, ne mijenja boju na zraku i suši se u bijelo bez bojenja mesa ili listića. Površina klobuka požuti u reakciji s kalijevim hidroksidom (KOH). Miris je jak i sladak po sušenom kokosu; okus je u početku blag, a zatim postupno postaje blago gorak i umjereno ljut.",
+      "sporePrint": "Otisak spora je kremastobijel do blijedokrem (oko 2b na Romagnesijevoj ljestvici). Spore su gotovo okruglaste do široko elipsoidne, 5,5–9 × 5–7 µm (u prosjeku 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), ukrašene amiloidnim bradavicama i grebenima visokim 0,5–1,0 µm raspoređenim u zebrasti do djelomično mrežasti uzorak, s pretežno neamiloidnom hilarnom plohom.",
+      "habitat": "Ektomikorizna ponajprije s brezama (Betula), povremeno zabilježena s johom (Alnus) ili vrbom (Salix), na vlažnim, bazama siromašnim, kiselim tlima u šumama, na tresetištima, travnatim proplancima i u parkovima, često skrivena u mahovini ili mahu tresetaru (Sphagnum), do 2000 m nadmorske visine. Plodonosi pojedinačno ili u raštrkanim skupinama od srpnja do studenoga diljem svojeg umjerenog i sjevernog areala.",
+      "uses": "Uvjetno jestiva, iako je tankomesnata te se u srednjoeuropskim i zapadnoeuropskim priručnicima zbog ljutog naknadnog okusa često smatra kulinarski bezvrijednom ili nejestivom. Tamo gdje se jede, temeljito se kuha, soli ili kiseli, odnosno upotrebljava štedljivo kao aromatični začin, a prodaje se i na seoskim tržnicama u kineskoj pokrajini Yunnan.",
+      "confusion": "Lactarius vietus također raste s brezom i ima sivkastoljubičast klobuk, ali je nešto veća sa sluzavim klobukom, nema miris kokosa i luči bijelu mliječ koja se na listićima suši u sivozelenu boju. Lactarius mammosus ima slabiji miris kokosa, no robusnija je s tamnijim sivkastosmeđim klobukom, jako ljutim mesom te raste pod četinjačama poput smreke i bora. Lactarius cocosiolens također snažno miriše po kokosu, ali ima sluzav smeđ do narančast klobuk i plodonosi u priobalnim crnogoričnim šumama bez breze. Lactarius lilacinus ima robusniji, dublje ljubičastoružičast klobuk, miriše po ljupčacu ili voću umjesto po kokosu i veže se uz johu, dok je Lactarius helvus veća i mesnatija sa snažnim mirisom ljupčaca ili piskavice i vodenastom, prozirnom mliječi. Lactarius pilatii također raste s brezom na vlažnim tresetištima s mahom tresetarom, ali je bez mirisa i u mladosti ima sluzav crvenkastosmeđ klobuk.",
+      "notes": "Iz plodišta je izolirano nekoliko seskviterpenskih spojeva. Prepoznatljiva slatka aroma kokosa često se pojačava kada se primjerci počnu sušiti, što je čini jednim od najpouzdanijih terenskih obilježja za razlikovanje ove male gljive od sličnih blijedih vrsta pod brezama."
+    },
+    "hu": {
+      "description": "Kis vagy közepes termetű ektomikorrhizás lemezes gomba, amely egyesével, szórtan vagy csoportosan terem nyirkos, savanyú erdei talajokon és tőzegmohában nyírfák alatt. Európa-szerte elterjedt és gyakori, beleértve a Spitzbergákat is, valamint előfordul Észak-Ázsiában, Kínában, Japánban, Észak-Amerikában és Új-Zélandon.",
+      "cap": "1,5–7 cm átmérőjű, vékony húsú és törékeny, fiatalon domború, begöngyölt szélű, hamar ellaposodó és sekélyen bemélyedő vagy tölcséres, gyakran apró középső púppal vagy heggyel és éles, olykor gyengén bordázott széllel. Száraz, matt, finoman bársonyos vagy deres, nedves időben néha enyhén zsíros tapintású, halvány szürkéslila, rózsás okkerszínű vagy fakó szürkésbarna, idősen halvány okkerre fakuló, rendszerint zónázatlan vagy legfeljebb gyengén zónázott.",
+      "hymenium": "Sűrűn álló, keskeny, tönkhöz nőtt vagy lefutó lemezek gyakori köztes lemezekkel, a tönk közelében néha villásan elágazók, halvány krémsárgától rózsás okkerszínűig, idősen szürkéslila vagy szürkésbarna foltokkal, nyomásra nem színeződnek el. A bazídiumok bunkósak, többnyire 4 spórásak, 28–46 × 8–12 µm méretűek; a keilomakrocisztídiumok bunkósak vagy orsósak (40–85 × 7–10 µm), a pleuromakrocisztídiumok pedig keskeny orsósak vagy bunkósak (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm magas és 0,4–1,5 cm vastag, hengeres vagy a töve felé kissé kiszélesedő, időnként lapított vagy barázdált, puha, törékeny és hamar üregesedő. Száraz, sima, gödröcskék nélküli, a csúcsán deres, a tövénél gyakran fehéresen nemezes, a kalappal megegyező színű vagy halványabb krémokker, illetve rózsás árnyalatú, gallérja nincs.",
+      "flesh": "Vékony, puha és pattanva törő, fehérestől halvány okkerszínűig, átázva rózsásbarna, vágásra nem változik. A tejnedv fehér vagy vizesen fehér, gyér vagy közepes mennyiségű, levegőn nem színeződik el, és fehéren szárad anélkül, hogy a húst vagy a lemezeket megfestené. A kalap felszíne kálium-hidroxidra (KOH) sárgásan reagál. Szaga erősen és édesen kókuszreszelékre emlékeztet; íze először enyhe, majd fokozatosan enyhén kesernyés és mérsékelten csípős.",
+      "sporePrint": "Krémfehér vagy halvány krémszínű (a Romagnesi-skálán körülbelül 2b). A spórák gömbölydedek vagy szélesen ellipszoidok, 5,5–9 × 5–7 µm (átlagosan 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), 0,5–1,0 µm magas, amiloid szemölcsökből és tarajokból álló, zebraszerűtől részben hálózatosig terjedő díszítettséggel, túlnyomórészt inamiloid csírapórussal (hiláris plázs).",
+      "habitat": "Ektomikorrhizás elsősorban nyírekkel (Betula), esetenként égerrel (Alnus) vagy fűzzel (Salix) is jelentették, nyirkos, bázisszegény, savanyú talajokon erdőkben, lápokban, füves tisztásokon és parkokban, gyakran mohában vagy tőzegmohában (Sphagnum), akár 2000 m tengerszint feletti magasságig. Egyesével vagy szórt csoportokban terem júliustól novemberig mérsékelt övi és északi elterjedési területén.",
+      "uses": "Feltételesen ehető, bár vékony húsú, és a közép- és nyugat-európai gombahatározók csípős utóíze miatt gyakran csekély kulináris értékűnek vagy nem ehetőnek minősítik. Ahol fogyasztják, alaposan megfőzik, besózzák vagy sós lében tartósítják, illetve kis mennyiségben aromás fűszerként használják; Kínában, Jünnan tartomány vidéki piacain is árusítják.",
+      "confusion": "A Lactarius vietus szintén nyír alatt nő és szürkéslila kalapú, de kissé nagyobb, nyálkás kalapú, hiányzik belőle a kókuszillat, fehér tejnedve pedig szürkészöldre szárad a lemezeken. A Lactarius mammosus gyengébb kókuszillatú, de zömökebb, sötétebb szürkésbarna kalapú, erősen csípős húsú, és fenyőfélék, például luc- és erdeifenyő alatt nő. A Lactarius cocosiolens ugyancsak erősen kókuszillatú, de nyálkás, barnától narancssárgáig terjedő kalapja van, és part menti fenyvesekben terem nyír nélkül. A Lactarius lilacinus erőteljesebb, mélyebb lilarózsaszín kalapú, kókusz helyett lestyán- vagy gyümölcsillatú, és égerhez kötődik, míg a Lactarius helvus nagyobb és húsosabb, erős lestyán- vagy görögszéna-illatú, és vizes, áttetsző tejnedvet ereszt. A Lactarius pilatii ugyancsak nyírrel nő nedves tőzegmohalápokban, de szagtalan, és fiatalon nyálkás, vörösesbarna kalapú.",
+      "notes": "A termőtestekből több szeszkviterpén vegyületet is izoláltak. A jellegzetes édes kókuszillat gyakran még erősebbé válik, amikor a példányok száradni kezdenek, ami az egyik legmegbízhatóbb terepi bélyeggé teszi ennek a kis termetű fajnak a hasonló, halvány színű nyír alatti fajoktól való elkülönítésében."
+    },
+    "id": {
+      "description": "Jamur berlamela ektomikoriza berukuran kecil hingga sedang yang tumbuh menyendiri, tersebar, atau berkelompok di tanah hutan yang lembap dan asam serta di lumut sphagnum di bawah pohon birch. Tersebar luas dan umum di seluruh Eropa, termasuk Svalbard, serta dijumpai pula di Asia utara, Tiongkok, Jepang, Amerika Utara, dan Selandia Baru.",
+      "cap": "Tudung berdiameter 1,5–7 cm, berdaging tipis dan rapuh, cembung dengan tepi menggulung ke dalam saat muda, segera mendatar lalu menjadi cekung dangkal hingga berbentuk corong, sering memiliki tonjolan kecil atau papila di tengah serta tepi tajam yang kadang sedikit beralur. Permukaannya kering, kusam hingga berbulu beludru halus atau seperti bertepung, sesekali agak berminyak saat basah, berwarna kelabu keunguan pucat, cokelat kekuningan kemerahan, atau cokelat keabu-abuan kusam, memudar menjadi krem pucat seiring bertambahnya usia, biasanya tanpa zona konsentris atau hanya berzona samar.",
+      "hymenium": "Lamela rapat, sempit, melekat hingga menurun sepanjang tangkai, diselingi banyak lamela pendek, kadang bercabang di dekat tangkai, berwarna kuning krem pucat hingga cokelat kekuningan kemerahan, menjadi berbintik kelabu keunguan atau cokelat keabu-abuan saat tua, dan tidak berubah warna bila memar. Basidium berbentuk gada, sebagian besar berspora 4, berukuran 28–46 × 8–12 µm; keilomakrosistidia berbentuk gada hingga gelendong (40–85 × 7–10 µm), sedangkan pleuromakrosistidia berbentuk gelendong sempit hingga gada (40–90 × 5–12 µm).",
+      "stipe": "Tangkai setinggi 2–7 cm dan tebal 0,4–1,5 cm, silindris atau sedikit melebar ke arah pangkal, sesekali pipih atau beralur, lunak, rapuh, dan segera menjadi berongga. Permukaannya kering, halus tanpa lekukan kecil, bertepung halus di dekat puncak dan sering berbulu kempa keputihan di pangkal, berwarna serupa tudung atau lebih pucat krem kekuningan hingga kemerahan, tanpa cincin.",
+      "flesh": "Daging tipis, lunak, dan rapuh, berwarna keputihan hingga krem pucat atau cokelat kemerahan saat jenuh air, tidak berubah warna bila dipotong. Getah berwarna putih hingga putih berair, sedikit hingga sedang, tidak berubah warna saat terkena udara dan mengering putih tanpa menodai daging maupun lamela. Permukaan tudung menguning bila ditetesi kalium hidroksida (KOH). Aromanya kuat dan manis seperti kelapa parut kering; rasanya mula-mula lembut, lalu perlahan menjadi agak pahit dan cukup pedas getir.",
+      "sporePrint": "Jejak spora putih krem hingga krem pucat (sekitar 2b pada skala Romagnesi). Spora hampir bulat hingga elipsoid lebar, berukuran 5,5–9 × 5–7 µm (rata-rata 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), berhias kutil dan pematang amiloid setinggi 0,5–1,0 µm yang tersusun dalam pola berbelang zebra hingga sebagian menjala, dengan plak hilar yang sebagian besar tidak amiloid.",
+      "habitat": "Ektomikoriza terutama dengan pohon birch (Betula), sesekali dilaporkan berasosiasi dengan alder (Alnus) atau dedalu (Salix), pada tanah asam yang miskin basa dan lembap di hutan, rawa gambut, padang rumput terbuka, dan taman, sering tumbuh di antara lumut atau Sphagnum hingga ketinggian 2.000 m. Tumbuh menyendiri atau dalam kelompok tersebar dari Juli hingga November di seluruh wilayah persebaran beriklim sedang dan utaranya.",
+      "uses": "Dapat dimakan dengan hati-hati, meski berdaging tipis dan sering dianggap bernilai kuliner rendah atau tidak dapat dimakan dalam buku panduan Eropa Tengah dan Barat karena rasa getirnya yang tertinggal. Di tempat jamur ini dikonsumsi, jamur dimasak hingga matang sempurna, diasinkan atau direndam air garam, atau digunakan sedikit saja sebagai bumbu aromatik, serta dijual di pasar-pasar pedesaan di Provinsi Yunnan, Tiongkok.",
+      "confusion": "Lactarius vietus juga tumbuh bersama birch dan bertudung kelabu keunguan, tetapi sedikit lebih besar dengan tudung lengket, tidak beraroma kelapa, dan mengeluarkan getah putih yang mengering menjadi kelabu kehijauan pada lamela. Lactarius mammosus memiliki aroma kelapa yang lebih samar, tetapi lebih kokoh dengan tudung cokelat keabu-abuan lebih gelap, daging sangat pedas getir, dan tumbuh di bawah konifer seperti cemara sprus dan pinus. Lactarius cocosiolens juga beraroma kelapa kuat, tetapi bertudung cokelat hingga jingga yang berlendir dan tumbuh di hutan konifer pesisir tanpa birch. Lactarius lilacinus bertudung lebih kokoh dan berwarna ungu kemerahan lebih pekat, beraroma lovage atau buah alih-alih kelapa, serta berasosiasi dengan alder, sedangkan Lactarius helvus lebih besar dan berdaging tebal dengan aroma kuat lovage atau kelabat serta getah bening berair. Lactarius pilatii juga tumbuh bersama birch di rawa sphagnum basah, tetapi tidak berbau dan bertudung cokelat kemerahan yang lengket saat muda.",
+      "notes": "Beberapa senyawa seskuiterpen telah diisolasi dari tubuh buahnya. Aroma kelapa manis yang khas sering menguat saat spesimen mulai mengering, menjadikannya salah satu ciri lapangan paling andal untuk membedakan jamur kecil ini dari spesies pucat serupa di bawah pohon birch."
+    },
+    "it": {
+      "description": "Fungo ectomicorrizico a lamelle, di taglia piccola o media, che fruttifica isolato, sparso o in gruppi su suoli boschivi umidi e acidi e nello sfagno sotto betulle. Ampiamente diffuso e comune in tutta Europa, comprese le isole Svalbard, è presente anche in Asia settentrionale, Cina, Giappone, Nord America e Nuova Zelanda.",
+      "cap": "1,5–7 cm di diametro, sottile e fragile, convesso con margine involuto da giovane, presto appianato e leggermente depresso fino a imbutiforme, spesso con un piccolo umbone o papilla centrale e margine acuto, talvolta debolmente solcato. Superficie asciutta, opaca fino a finemente vellutata o pruinosa, occasionalmente un po' untuosa con tempo umido, grigio-lilla pallido, camoscio rosato o bruno-grigiastro spento, scolorente verso il camoscio pallido con l'età, solitamente non zonato o solo debolmente zonato.",
+      "hymenium": "Lamelle fitte, strette, adnate o decorrenti, intercalate da frequenti lamellule, talvolta forcate presso il gambo, giallo crema pallido fino a camoscio rosato, macchiate di grigio-lilla o bruno-grigiastro con l'età e immutabili alla contusione. I basidi sono clavati, perlopiù tetrasporici, di 28–46 × 8–12 µm; i cheilomacrocistidi sono clavati o fusiformi (40–85 × 7–10 µm) e i pleuromacrocistidi strettamente fusiformi o clavati (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm di altezza e 0,4–1,5 cm di spessore, cilindrico o leggermente allargato verso la base, talvolta compresso o solcato, molle, fragile e presto cavo. Superficie asciutta, liscia e priva di scrobicoli, pruinosa all'apice e spesso feltrata di biancastro alla base, concolore al cappello o più pallida, crema-camoscio fino a rosata, priva di anello.",
+      "flesh": "Sottile, molle e fragile, biancastra fino a camoscio pallido o bruno-rosata quando imbevuta d'acqua, immutabile al taglio. Il latice è bianco o bianco acquoso, scarso o moderato, immutabile all'aria e asciuga bianco senza macchiare la carne né le lamelle. La cuticola del cappello ingiallisce con idrossido di potassio (KOH). Odore intenso e dolce di cocco essiccato; sapore inizialmente mite, poi gradualmente leggermente amaro e moderatamente acre.",
+      "sporePrint": "Bianco crema fino a crema pallido (circa 2b nella scala di Romagnesi). Le spore sono subglobose o largamente ellissoidi, 5,5–9 × 5–7 µm (in media 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), ornate da verruche e creste amiloidi alte 0,5–1,0 µm disposte in un disegno zebrato fino a parzialmente reticolato, con una placca ilare in gran parte inamiloide.",
+      "habitat": "Ectomicorrizico principalmente con betulle (Betula), talvolta segnalato presso ontani (Alnus) o salici (Salix), su suoli umidi, poveri di basi e acidi in boschi, torbiere, radure erbose e parchi, spesso immerso nel muschio o nello sfagno (Sphagnum), fino a 2000 m di altitudine. Fruttifica isolato o in gruppi sparsi da luglio a novembre in tutto il suo areale temperato e settentrionale.",
+      "uses": "Commestibile con riserva, benché di carne sottile e spesso ritenuto di scarso valore culinario o non commestibile nelle guide dell'Europa centrale e occidentale a causa del retrogusto acre. Dove viene consumato, è cotto accuratamente, conservato in salamoia o sotto sale, oppure impiegato con parsimonia come condimento aromatico, ed è venduto nei mercati rurali della provincia cinese dello Yunnan.",
+      "confusion": "Lactarius vietus cresce anch'esso sotto betulla e ha un cappello grigio-lilla, ma è leggermente più grande con cappello viscido, è privo di odore di cocco ed essuda un latice bianco che asciuga grigio-verde sulle lamelle. Lactarius mammosus condivide un odore di cocco più tenue, ma è più robusto, ha un cappello bruno-grigiastro più scuro, carne fortemente acre e cresce sotto conifere come abeti rossi e pini. Lactarius cocosiolens odora anch'esso intensamente di cocco, ma presenta un cappello viscido bruno o aranciato e fruttifica in foreste costiere di conifere senza betulla. Lactarius lilacinus ha un cappello più robusto e rosa-lilla più intenso, odora di levistico o frutta anziché di cocco ed è associato all'ontano, mentre Lactarius helvus è più grande e carnoso, con forte odore di levistico o fieno greco e latice acquoso limpido. Lactarius pilatii cresce anch'esso con betulla in torbiere umide a sfagno, ma è inodore e ha un cappello bruno-rossastro viscido da giovane.",
+      "notes": "Dai corpi fruttiferi sono stati isolati diversi composti sesquiterpenici. Il caratteristico aroma dolce di cocco spesso si intensifica quando gli esemplari iniziano a seccare, rendendolo uno dei caratteri sul campo più affidabili per distinguere questa piccola specie da specie pallide simili sotto betulla."
+    },
+    "ja": {
+      "description": "カバノキ属の樹下の湿った酸性林地土壌やミズゴケの中に単生、散生、または群生する小型〜中型の外生菌根性ハラタケ類です。スヴァールバル諸島を含むヨーロッパ全域に広く一般的に分布し、北アジア、中国、日本、北アメリカ、ニュージーランドにも発生します。",
+      "cap": "径は1.5〜7 cmで、肉は薄くもろいです。幼時は縁が内側に巻いたまんじゅう形ですが、ほどなく平らに開き、浅い皿状から漏斗状になり、しばしば中央に小さな突起または乳頭状突起があり、縁は鋭く時にかすかな条線が見られます。表面は乾性で光沢がなく、微細なビロード状〜微粉状、湿時にはわずかに脂ぎることもあります。色は淡い灰紫色、ピンク帯びた淡黄褐色、またはくすんだ灰褐色で、老成すると淡黄褐色に褪色し、通常は環紋がないかごくかすかに見られる程度です。",
+      "hymenium": "ひだは密で幅が狭く、直生〜垂生し、小ひだが多く混じり、柄の付近で時に分岐します。色は淡いクリーム黄色〜ピンク帯びた淡黄褐色で、老成すると灰紫色や灰褐色の斑点が生じ、傷つけても変色しません。担子器はこん棒形で多くは4胞子性、28〜46 × 8〜12 µmです。縁シスチジア（縁マクロシスチジア）はこん棒形〜紡錘形（40〜85 × 7〜10 µm）、側シスチジア（側マクロシスチジア）は狭紡錘形〜こん棒形（40〜90 × 5〜12 µm）です。",
+      "stipe": "高さ2〜7 cm、太さ0.4〜1.5 cmで、円筒形または基部に向かってわずかに太くなり、時に扁平になったり縦溝が入ったりします。柔らかくもろく、すぐに中空になります。表面は乾性で平滑、あばた状のくぼみはなく、上部は微粉状で、基部にはしばしば白色の綿毛状菌糸をまといます。色は傘と同色かより淡いクリーム黄褐色〜ピンク色で、つばはありません。",
+      "flesh": "薄く柔らかくもろく、白色〜淡黄褐色で、水を含んだ時はピンク褐色になり、切っても変色しません。乳液は白色〜水っぽい白色で、分泌量は少量〜中程度、空気に触れても変色せず、肉やひだを染めることなく白色のまま乾きます。傘の表面は水酸化カリウム（KOH）で黄変します。乾燥ココナッツに似た強く甘い香りがあり、味は最初は穏やかですが、次第にわずかな苦味と中程度の辛味が現れます。",
+      "sporePrint": "クリーム白色〜淡クリーム色（ロマニェジ尺度でおよそ2b）です。胞子は亜球形〜広楕円形で、5.5〜9 × 5〜7 µm（平均6.5〜8.1 × 5.0〜6.3 µm、Q = 1.1〜1.3）、高さ0.5〜1.0 µmのアミロイド性のいぼと隆起がシマウマ模様〜不完全な網目状に並び、ヒルム斑（hilar plage）は大半が非アミロイド性です。",
+      "habitat": "主にカバノキ属（Betula）と外生菌根を形成し、時にハンノキ属（Alnus）やヤナギ属（Salix）での発生も報告されています。森林、湿原、草地の空き地、公園などの湿った塩基の乏しい酸性土壌に生え、しばしばコケやミズゴケ（Sphagnum）の中に埋もれるように発生し、標高2,000 mまで見られます。温帯から北方域にかけて7月〜11月に単生または散生します。",
+      "uses": "条件付き食用とされますが、肉が薄く辛味の後味があるため、中央および西ヨーロッパの図鑑では食価値が低い、あるいは不食とみなされることが多いです。食用にする地域では十分に加熱調理するか、塩漬け・塩水漬けにするか、芳香を活かす調味料として少量を用い、中国雲南省の農村部の市場では販売されています。",
+      "confusion": "Lactarius vietusもカバノキ属に発生し灰紫色の傘を持ちますが、やや大型で傘に粘性があり、ココナッツ臭を欠き、白色の乳液がひだの上で灰緑色に乾く点で異なります。Lactarius mammosusはより弱いココナッツ香を共有しますが、より頑丈で傘が濃い灰褐色、肉に強い辛味があり、トウヒやマツなどの針葉樹下に発生します。Lactarius cocosiolensも強いココナッツ臭がありますが、傘は褐色〜橙色で強い粘性があり、カバノキ属のない沿岸部の針葉樹林に発生します。Lactarius lilacinusはより頑丈で濃い赤紫ピンク色の傘を持ち、ココナッツではなくラベージや果実のような香りでハンノキ属に結びつき、Lactarius helvusはより大型で肉厚、強いラベージまたはフェヌグリークの香りと水様で透明な乳液を持ちます。Lactarius pilatiiも湿ったミズゴケ湿原のカバノキ属下に発生しますが、無臭で幼時の傘は粘性のある赤褐色です。",
+      "notes": "子実体からはいくつかのセスキテルペン化合物が単離されています。特徴的な甘いココナッツの香りは標本が乾き始めると強まることが多く、カバノキ属下に生える似た淡色種から本種を野外で見分けるうえで最も信頼性の高い形質のひとつとなっています。"
+    },
+    "ko": {
+      "description": "자작나무속 나무 아래의 습한 산성 숲 토양이나 물이끼 속에서 홀로, 흩어져, 또는 무리를 이루어 발생하는 소형에서 중형의 외생균근성 주름버섯입니다. 스발바르 제도를 포함한 유럽 전역에 널리 흔하게 분포하며, 북아시아, 중국, 일본, 북아메리카, 뉴질랜드에서도 나타납니다.",
+      "cap": "지름은 1.5–7 cm이며 살이 얇고 부서지기 쉽습니다. 어릴 때는 가장자리가 안쪽으로 말린 볼록한 모양이지만 곧 편평해지고 얕게 오목하거나 깔때기 모양이 되며, 종종 중앙에 작은 돌기나 유두상 돌기가 있고 가장자리는 날카로우며 때로 희미한 홈선이 있습니다. 표면은 건조하고 광택이 없으며 미세한 벨벳상 또는 가루상이고 습할 때는 간혹 약간 기름기가 돕니다. 색은 옅은 회보라색, 분홍빛이 도는 담황갈색, 또는 칙칙한 회갈색이며 노숙하면 옅은 담황갈색으로 바래고, 대개 고리무늬가 없거나 아주 희미하게만 나타납니다.",
+      "hymenium": "주름살은 빽빽하고 좁으며 대에 바른주름살에서 내린주름살로 붙고, 짧은 주름살이 자주 섞여 있으며 때로 대 부근에서 갈라집니다. 색은 옅은 크림황색에서 분홍빛 담황갈색이며, 노숙하면 회보라색이나 회갈색 반점이 생기고 상처를 입어도 변색하지 않습니다. 담자기는 곤봉형으로 대부분 4포자성이며 크기는 28–46 × 8–12 µm입니다. 연시스티디아(연대형시스티디아)는 곤봉형에서 방추형(40–85 × 7–10 µm)이고, 측시스티디아(측대형시스티디아)는 좁은 방추형에서 곤봉형(40–90 × 5–12 µm)입니다.",
+      "stipe": "높이 2–7 cm, 굵기 0.4–1.5 cm이며 원통형이거나 밑동 쪽으로 약간 굵어지고, 간혹 납작하거나 세로 홈이 있습니다. 부드럽고 부서지기 쉬우며 곧 속이 빕니다. 표면은 건조하고 매끄러우며 움푹한 반점이 없고, 윗부분은 가루상이며 밑동에는 종종 흰색 펠트상 털이 있습니다. 색은 갓과 같거나 더 옅은 크림담황색에서 분홍빛을 띠며 턱받이는 없습니다.",
+      "flesh": "얇고 부드러우며 잘 부서지고, 흰색에서 옅은 담황색이며 수분을 머금었을 때는 분홍갈색을 띠고 잘라도 변색하지 않습니다. 유액은 흰색에서 물기가 많은 흰색으로 분비량이 적거나 보통이며, 공기에 닿아도 변색하지 않고 살이나 주름살을 물들이지 않은 채 흰색으로 마릅니다. 갓 표면은 수산화칼륨(KOH)에 황변합니다. 말린 코코넛의 강하고 달콤한 향이 나며, 맛은 처음에는 순하다가 점차 약간 쓰고 중간 정도로 매워집니다.",
+      "sporePrint": "크림백색에서 옅은 크림색(로마네시 척도 약 2b)입니다. 포자는 아구형에서 넓은 타원형으로 5.5–9 × 5–7 µm(평균 6.5–8.1 × 5.0–6.3 µm, Q = 1.1–1.3)이며, 높이 0.5–1.0 µm의 아밀로이드성 사마귀와 능선이 얼룩말 무늬에서 부분적인 그물 무늬로 배열되어 있고, 배꼽 부위(hilar plage)는 대부분 비아밀로이드성입니다.",
+      "habitat": "주로 자작나무속(Betula)과 외생균근을 형성하며 간혹 오리나무속(Alnus)이나 버드나무속(Salix)과도 보고됩니다. 숲, 늪지, 풀밭 빈터, 공원의 습하고 염기가 적은 산성 토양에서 흔히 이끼나 물이끼(Sphagnum) 속에 파묻혀 자라며 해발 2,000 m까지 분포합니다. 온대 및 북방 분포역 전역에서 7월부터 11월까지 홀로 또는 흩어진 무리로 자실체를 형성합니다.",
+      "uses": "조건부 식용으로 분류되지만 살이 얇고 매운 뒷맛 때문에 중부 및 서부 유럽 도감에서는 식용 가치가 낮거나 식용 부적합으로 여겨지는 경우가 많습니다. 식용하는 지역에서는 충분히 익혀 먹거나 염장 또는 소금물에 절여 이용하며, 향긋한 양념으로 소량 사용하기도 하고, 중국 윈난성의 시골 시장에서 판매됩니다.",
+      "confusion": "Lactarius vietus 역시 자작나무와 함께 자라며 회보라색 갓을 가지지만, 다소 크고 갓에 점성이 있으며 코코넛 향이 없고, 흰색 유액이 주름살 위에서 회녹색으로 마릅니다. Lactarius mammosus는 더 약한 코코넛 향을 공유하지만 더 단단하고 갓이 짙은 회갈색이며 살이 강하게 맵고, 가문비나무나 소나무 같은 침엽수 아래에서 자랍니다. Lactarius cocosiolens도 강한 코코넛 향이 나지만 점성이 있는 갈색에서 주황색 갓을 가지며 자작나무가 없는 해안 침엽수림에서 발생합니다. Lactarius lilacinus는 더 단단하고 짙은 보라분홍색 갓을 가지며 코코넛 대신 러비지나 과일 향이 나고 오리나무와 공생하며, Lactarius helvus는 더 크고 살이 두꺼우며 강한 러비지 또는 호로파 향과 물처럼 투명한 유액을 가집니다. Lactarius pilatii 역시 습한 물이끼 늪지의 자작나무 아래에서 자라지만 냄새가 없고 어릴 때 점성이 있는 적갈색 갓을 가집니다.",
+      "notes": "자실체에서 여러 세스퀴테르펜 화합물이 분리되었습니다. 특유의 달콤한 코코넛 향은 표본이 마르기 시작할 때 종종 더 강해지므로, 자작나무 아래에서 자라는 유사한 옅은 색 종들과 이 작은 버섯을 야외에서 구별하는 가장 신뢰할 만한 특징 중 하나입니다."
+    },
+    "lt": {
+      "description": "Smulkus ar vidutinio dydžio ektomikorizinis kepurėtasis grybas, augantis pavieniui, padrikai arba grupėmis drėgnoje, rūgščioje miškų dirvoje ir kiminuose po beržais. Plačiai paplitęs ir dažnas visoje Europoje, įskaitant Svalbardą, taip pat aptinkamas Šiaurės Azijoje, Kinijoje, Japonijoje, Šiaurės Amerikoje ir Naujojoje Zelandijoje.",
+      "cap": "1,5–7 cm skersmens, plonamėsis ir trapus, jaunas išgaubtas su užsirietusiu kraštu, netrukus išsiskleidžiantis ir tampantis negiliai įdubęs iki piltuvėliško, dažnai su nedideliu centriniu gūbreliu ar speneliu ir aštriu, kartais vos rievėtu kraštu. Sausas, matinis iki smulkiai aksomiško ar apnašėto, drėgnu oru retkarčiais kiek riebaluotas, balsvai pilkšvai alyvinis, rausvai gelsvas arba blankiai pilkšvai rudas, senstant išblunkantis iki šviesiai gelsvo, dažniausiai be zonų arba tik vos zonuotas.",
+      "hymenium": "Tankūs, siauri, priaugtiniai iki nuaugtinių lakšteliai su gausiais trumpais lakšteliukais, prie koto kartais šakoti, šviesiai kreminiai geltoni iki rausvai gelsvų, senstant išmarginti pilkšvai alyvinėmis ar pilkšvai rudomis dėmėmis, pažeisti spalvos nekeičiantys. Bazidijos buožiškos, dažniausiai ketursporės, 28–46 × 8–12 µm; cheilomakrocistidės buožiškos iki verpstiškų (40–85 × 7–10 µm), o pleuromakrocistidės siaurai verpstiškos iki buožiškų (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm aukščio ir 0,4–1,5 cm storio, cilindriškas arba kiek platėjantis link pagrindo, retkarčiais suplotas ar vagotas, minkštas, trapus ir greitai tampantis tuščiaviduris. Sausas, lygus, be duobučių, viršūnėje šiek tiek apnašėtas, o prie pagrindo dažnai balkšvai veltiniškas, kepurėlės spalvos arba šviesesnis kreminiai gelsvas iki rausvo, be rinkio.",
+      "flesh": "Plona, minkšta ir trapi, balkšva iki šviesiai gelsvos arba permirkusi rausvai ruda, perpjauta spalvos nekeičianti. Pieniškos sultys baltos iki vandeningai baltų, negausios arba vidutinės, ore spalvos nekeičiančios ir džiūstančios baltai, nedažančios tramos nei lakštelių. Kepurėlės paviršius nuo kalio hidroksido (KOH) pagelsta. Kvapas stiprus ir saldus, primenantis džiovintus kokosus; skonis iš pradžių švelnus, vėliau pamažu tampa kiek kartokas ir vidutiniškai aitrus.",
+      "sporePrint": "Kreminiai baltas iki šviesiai kreminio (apie 2b pagal Romagnesi skalę). Sporos beveik rutuliškos iki plačiai elipsiškų, 5,5–9 × 5–7 µm (vidutiniškai 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), papuoštos 0,5–1,0 µm aukščio amiloidinėmis karpomis ir keteromis, išsidėsčiusiomis dryžuotu iki iš dalies tinkliško raštu, su daugiausia neamiloidine hiliarine dėme.",
+      "habitat": "Ektomikorizinis daugiausia su beržais (Betula), rečiau nurodomas su alksniais (Alnus) ar gluosniais (Salix), drėgnose, skurdžiose, rūgščiose dirvose miškuose, pelkėse, žolėtose aikštelėse ir parkuose, dažnai įsitaisęs samanose ar kiminuose (Sphagnum), iki 2000 m aukščio. Vaisiakūniai auga pavieniui arba padrikomis grupėmis nuo liepos iki lapkričio visame vidutinio klimato ir šiauriniame areale.",
+      "uses": "Sąlyginai valgomas, tačiau plonamėsis ir Vidurio bei Vakarų Europos grybų žinynuose dėl aitraus poskonio dažnai laikomas menkaverčiu arba nevalgomu. Ten, kur vartojamas maistui, kruopščiai termiškai apdorojamas, sūdomas ar rauginamas arba saikingai naudojamas kaip aromatinis prieskonis; parduodamas ir kaimo turguose Junano provincijoje Kinijoje.",
+      "confusion": "Lactarius vietus taip pat auga su beržais ir turi pilkšvai alyvinę kepurėlę, tačiau yra šiek tiek stambesnis, jo kepurėlė gleivėta, neturi kokosų kvapo, o baltos pieniškos sultys ant lakštelių džiūsta pilkšvai žaliai. Lactarius mammosus pasižymi silpnesniu kokosų kvapu, bet yra tvirtesnis, tamsesne pilkšvai ruda kepurėle, stipriai aitria trama ir auga po spygliuočiais, pavyzdžiui, eglėmis ir pušimis. Lactarius cocosiolens taip pat stipriai kvepia kokosais, tačiau turi gleivėtą rudą iki oranžinės kepurėlę ir auga pakrančių spygliuočių miškuose be beržų. Lactarius lilacinus yra tvirtesnis, sodresnės alyviniai rausvos kepurėlės, kvepia gelsve arba vaisiais, o ne kokosais, ir auga po alksniais, o Lactarius helvus yra stambesnis ir mėsingesnis, stipraus gelsvės ar ožragės kvapo ir vandeningų skaidrių pieniškų sulčių. Lactarius pilatii taip pat auga su beržais šlapiose kiminų pelkėse, tačiau yra bekvapis ir jaunas turi gleivėtą rausvai rudą kepurėlę.",
+      "notes": "Iš vaisiakūnių išskirta keletas seskviterpenų junginių. Savitas saldus kokosų aromatas dažnai sustiprėja vaisiakūniams pradėjus džiūti, todėl tai vienas patikimiausių lauko požymių, padedančių atskirti šią smulkią rūšį nuo panašių šviesių rūšių po beržais."
+    },
+    "lv": {
+      "description": "Neliela līdz vidēja izmēra ektomikorizas veidotāja lapiņsēne, kas aug pa vienai, izklaidus vai grupās mitrās, skābās meža augsnēs un sfagnos zem bērziem. Plaši izplatīta un bieža visā Eiropā, tostarp Svalbārā, sastopama arī Ziemeļāzijā, Ķīnā, Japānā, Ziemeļamerikā un Jaunzēlandē.",
+      "cap": "1,5–7 cm plata, plānmiesīga un trausla, jaunībā izliekta ar ieritinātu malu, drīz izplešas un kļūst sekli ieliekta līdz piltuvveida, bieži ar nelielu pauguru vai izcilnīti vidū un asu, reizēm viegli rievotu malu. Sausa, matēta līdz smalki samtainai vai apsarmotai, mitrā laikā reizēm viegli taukaina, bāli pelēcīgi lillā, sārtgani smilškrāsas vai blāvi pelēkbrūna, vecumā izbalo līdz bāli smilškrāsas tonim, parasti bez joslām vai tikai vāji joslaina.",
+      "hymenium": "Biezas, šauras, pie kātiņa pieaugušas līdz nolaidenas lapiņas ar biežām starplapiņām, pie kātiņa reizēm žuburainas, bāli krēmdzeltenas līdz sārtgani smilškrāsas, vecumā ar pelēcīgi lillā vai pelēkbrūniem plankumiem, ievainojuma vietās krāsu nemaina. Bazīdijas ir vālesveida, pārsvarā ar 4 sporām, 28–46 × 8–12 µm; heilomakrocistīdas ir vālesveida līdz vārpstveida (40–85 × 7–10 µm), bet pleiromakrocistīdas šauri vārpstveida līdz vālesveida (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm augsts un 0,4–1,5 cm resns, cilindrisks vai nedaudz paplašināts pie pamatnes, reizēm saplacināts vai rievots, mīksts, trausls un drīz kļūst dobs. Sauss, gluds, bez iedobītēm, augšdaļā apsarmots un pie pamatnes bieži bālgani tūbains, cepurītes krāsā vai gaišāks krēmīgi smilškrāsas līdz sārtgans, bez gredzena.",
+      "flesh": "Plāns, mīksts un trausls, bālgans līdz bāli smilškrāsas vai piesūcies ar ūdeni sārtgani brūns, griezumā krāsu nemaina. Piensula ir balta līdz ūdeņaini baltai, niecīga līdz mērena, gaisā nemainās un žūstot paliek balta, nekrāsojot mīkstumu un lapiņas. Cepurītes virsma ar kālija hidroksīdu (KOH) iekrāsojas dzeltenīga. Smarža ir spēcīga un salda, atgādina kaltētus kokosriekstus; garša sākumā maiga, pēc tam pakāpeniski kļūst viegli rūgtena un mēreni sīva.",
+      "sporePrint": "Krēmbalts līdz bāli krēmkrāsas (aptuveni 2b pēc Romanjēzi skalas). Sporas ir gandrīz lodveida līdz plati elipsoidālām, 5,5–9 × 5–7 µm (vidēji 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), klātas ar 0,5–1,0 µm augstām amiloīdām kārpiņām un ķīlīšiem, kas veido zebrveida līdz daļēji tīklotu rakstu, ar pārsvarā neamiloīdu hilāro laukumu.",
+      "habitat": "Ektomikorizas veidotāja galvenokārt ar bērziem (Betula), reizēm ziņota arī kopā ar alkšņiem (Alnus) vai vītoliem (Salix), mitrās, barības vielām nabadzīgās, skābās augsnēs mežos, purvos, zāļainos klajumos un parkos, bieži iegrimusi sūnās vai sfagnos (Sphagnum) līdz 2000 m augstumam. Augļķermeņi parādās pa vienam vai izklaidus grupās no jūlija līdz novembrim visā mērenajā un ziemeļu izplatības areālā.",
+      "uses": "Nosacīti ēdama, taču plānmiesīga un Centrāleiropas un Rietumeiropas sēņu noteicējos sīvās pēcgaršas dēļ bieži atzīta par mazvērtīgu vai neēdamu. Vietās, kur to lieto uzturā, sēni rūpīgi termiski apstrādā, sāla vai skābē, vai izmanto nelielā daudzumā kā aromātisku garšvielu; to pārdod arī lauku tirgos Juņnaņas provincē Ķīnā.",
+      "confusion": "Lactarius vietus arī aug kopā ar bērziem un tai ir pelēcīgi lillā cepurīte, taču tā ir nedaudz lielāka ar gļotainu cepurīti, bez kokosriekstu smaržas, un tās baltā piensula uz lapiņām žūst pelēkzaļa. Lactarius mammosus piemīt vājāka kokosriekstu smarža, taču tā ir druknāka, ar tumšāku pelēkbrūnu cepurīti, stipri sīvu mīkstumu un aug zem skujkokiem, piemēram, eglēm un priedēm. Lactarius cocosiolens arī spēcīgi smaržo pēc kokosriekstiem, bet tai ir gļotaina brūna līdz oranža cepurīte un tā aug piekrastes skujkoku mežos bez bērziem. Lactarius lilacinus ir druknāka, ar dziļāku lillārozā cepurīti, smaržo pēc lupstāja vai augļiem, nevis kokosriekstiem, un ir saistīta ar alkšņiem, savukārt Lactarius helvus ir lielāka un gaļīgāka, ar spēcīgu lupstāja vai grieķu sierāboliņa smaržu un ūdeņainu, dzidru piensulu. Lactarius pilatii arī aug ar bērziem mitros sfagnu purvos, taču ir bez smaržas un jaunībā ar gļotainu sarkanbrūnu cepurīti.",
+      "notes": "No augļķermeņiem izolēti vairāki seskviterpēnu savienojumi. Raksturīgais saldais kokosriekstu aromāts bieži pastiprinās, augļķermeņiem sākot žūt, tāpēc tas ir viena no uzticamākajām pazīmēm dabā šīs nelielās sugas atšķiršanai no līdzīgām bālām sugām zem bērziem."
+    },
+    "nl": {
+      "description": "Een kleine tot middelgrote ectomycorrhizavormende plaatjeszwam die alleenstaand, verspreid of in groepen vruchtlichamen vormt op vochtige, zure bosbodems en in veenmos onder berken. De soort is wijdverspreid en algemeen in heel Europa, met inbegrip van Spitsbergen, en komt ook voor in Noord-Azië, China, Japan, Noord-Amerika en Nieuw-Zeeland.",
+      "cap": "1,5–7 cm breed, dunvlezig en breekbaar, jong gewelfd met een ingerolde rand, spoedig vlakker wordend en ondiep verdiept tot trechtervormig, vaak met een kleine centrale bult of papil en een scherpe, soms zwak gegroefde rand. Het oppervlak is droog, mat tot fijn fluwelig of berijpt, bij vochtig weer soms iets vettig, bleek grijslila, roze-oker of dof grijsbruin, met de leeftijd verblekend tot bleek oker, meestal ongezoneerd of hooguit zwak gezoneerd.",
+      "hymenium": "Dicht opeenstaande, smalle, aangehechte tot aflopende plaatjes met talrijke tussenplaatjes, nabij de steel soms gevorkt, bleek roomgeel tot roze-oker, met de leeftijd grijslila of grijsbruin gevlekt en niet verkleurend bij kneuzing. De basidiën zijn knotsvormig, meestal 4-sporig en 28–46 × 8–12 µm groot; cheilomacrocystiden zijn knots- tot spoelvormig (40–85 × 7–10 µm) en pleuromacrocystiden smal spoel- tot knotsvormig (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm hoog en 0,4–1,5 cm dik, cilindrisch of naar de voet toe iets verbreed, soms samengedrukt of gegroefd, zacht, breekbaar en spoedig hol. Het oppervlak is droog, glad en zonder kuiltjes, aan de top berijpt en aan de voet vaak witachtig viltig, gekleurd als de hoed of bleker room-oker tot rozig, zonder ring.",
+      "flesh": "Dun, zacht en bros, witachtig tot bleek oker of rozebruin wanneer het met water verzadigd is, niet verkleurend bij doorsnijden. Het melksap is wit tot waterig wit, spaarzaam tot matig overvloedig, onveranderlijk aan de lucht en wit opdrogend zonder vlees of plaatjes te verkleuren. De hoedhuid kleurt geelachtig met kaliumhydroxide (KOH). De geur is sterk en zoetig naar geraspte kokos; de smaak is eerst mild, daarna geleidelijk licht bitter en matig scherp.",
+      "sporePrint": "Roomwit tot bleek crème (ongeveer 2b op de schaal van Romagnesi). De sporen zijn bijna bolvormig tot breed ellipsoïde, 5,5–9 × 5–7 µm (gemiddeld 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), geornamenteerd met 0,5–1,0 µm hoge amyloïde wratten en richels in een zebravormig tot gedeeltelijk netvormig patroon, met een grotendeels inamyloïde hilaire vlek.",
+      "habitat": "Ectomycorrhizavormend vooral met berken (Betula), incidenteel gemeld bij elzen (Alnus) of wilgen (Salix), op vochtige, basenarme, zure bodems in bossen, venen, grazige open plekken en parken, vaak tussen mos of veenmos (Sphagnum), tot op 2000 m hoogte. Vormt vruchtlichamen alleenstaand of in verspreide groepen van juli tot november in het gehele gematigde en noordelijke verspreidingsgebied.",
+      "uses": "Eetbaar onder voorbehoud, hoewel dunvlezig en in Midden- en West-Europese veldgidsen vaak als culinair oninteressant of niet eetbaar beschouwd vanwege de scherpe nasmaak. Waar de paddenstoel wordt gegeten, wordt hij grondig verhit, gepekeld of gezouten, of spaarzaam gebruikt als aromatische smaakmaker; hij wordt verkocht op plattelandsmarkten in de Chinese provincie Yunnan.",
+      "confusion": "Lactarius vietus groeit eveneens bij berken en heeft een grijslila hoed, maar is iets groter met een slijmerige hoed, mist de kokosgeur en scheidt wit melksap af dat grijsgroen opdroogt op de plaatjes. Lactarius mammosus heeft een zwakkere kokosgeur, maar is forser met een donkerder grijsbruine hoed, sterk scherp vlees en groeit onder naaldbomen zoals sparren en dennen. Lactarius cocosiolens ruikt ook sterk naar kokos, maar heeft een slijmerige bruine tot oranje hoed en groeit in kustnaaldbossen zonder berk. Lactarius lilacinus heeft een forsere, dieper lilaroze hoed, ruikt naar lavas of fruit in plaats van kokos en is gebonden aan els, terwijl Lactarius helvus groter en vleziger is met een sterke geur naar lavas of fenegriek en waterig, helder melksap. Lactarius pilatii groeit eveneens bij berken in natte hoogvenen, maar is geurloos en heeft jong een slijmerige roodbruine hoed.",
+      "notes": "Uit de vruchtlichamen zijn verscheidene sesquiterpeenverbindingen geïsoleerd. Het kenmerkende zoete kokosaroma wordt vaak sterker zodra de exemplaren beginnen te drogen, waardoor het een van de betrouwbaarste veldkenmerken is om deze kleine soort te onderscheiden van vergelijkbare bleke soorten onder berken."
+    },
+    "no": {
+      "description": "En liten til middels stor ektomykorrhizadannende skivesopp som vokser enkeltvis, spredt eller i grupper på fuktig, sur skogbunn og i torvmose under bjørk. Den er utbredt og vanlig i hele Europa, inkludert Svalbard, og forekommer også i Nord-Asia, Kina, Japan, Nord-Amerika og New Zealand.",
+      "cap": "1,5–7 cm bred, tynnkjøttet og skjør, hvelvet med innrullet kant som ung, snart utbredt og grunt nedsenket til traktformet, ofte med en liten pukkel eller papille i midten og en skarp, av og til svakt riflet kant. Tørr, matt til fint fløyelsaktig eller rimet, av og til svakt fettaktig i fuktig vær, blekt grålilla, rosabrunlig eller matt gråbrun, bleknende til lys okerbrun med alderen, vanligvis uten soner eller bare svakt sonet.",
+      "hymenium": "Tettstilte, smale, tilvokste til nedløpende skiver med rikelig av kortskiver, av og til gaffeldelte nær stilken, blekt kremgule til rosabrunlige, med alderen grålilla eller gråbrunt flekkete og uten misfarging ved trykk. Basidiene er kølleformede, overveiende 4-sporede og 28–46 × 8–12 µm; cheilomakrocystidene er kølle- til tenformede (40–85 × 7–10 µm), og pleuromakrocystidene er smalt ten- til kølleformede (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm høy og 0,4–1,5 cm tykk, sylindrisk eller svakt utvidet mot basis, av og til sammentrykt eller furet, myk, skjør og snart hul. Tørr, glatt og uten groper, fint rimet øverst og ofte hvitfiltet ved basis, med samme farge som hatten eller lysere krembrunlig til rosa, uten ring.",
+      "flesh": "Tynt, mykt og sprøtt, hvitaktig til blekt okerbrunt eller rosabrunt i vanntrukket tilstand, uforanderlig ved gjennomskjæring. Melkesaften er hvit til vannaktig hvit, sparsom til moderat, uforanderlig i luft og tørker hvitt inn uten å misfarge kjøtt eller skiver. Hattoverflaten farges gulaktig med kaliumhydroksid (KOH). Lukten er kraftig og søtlig av tørket kokos; smaken er mild i begynnelsen, deretter gradvis svakt bitter og moderat skarp.",
+      "sporePrint": "Kremhvitt til blekt kremfarget (omkring 2b på Romagnesis skala). Sporene er nesten kulerunde til bredt ellipsoide, 5,5–9 × 5–7 µm (i gjennomsnitt 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), ornamentert med amyloide vorter og lister på 0,5–1,0 µm høyde ordnet i et sebrastripet til delvis nettformet mønster, med en overveiende inamyloid hilarflekk.",
+      "habitat": "Ektomykorrhizadannende hovedsakelig med bjørk (Betula), sporadisk også rapportert med or (Alnus) eller selje og vier (Salix), på fuktig, basefattig, sur jord i skog, myr, gressrike lysninger og parker, ofte nedsenket i mose eller torvmose (Sphagnum), opp til 2000 m høyde. Fruktifiserer enkeltvis eller i spredte grupper fra juli til november i hele sitt tempererte og nordlige utbredelsesområde.",
+      "uses": "Spiselig med forbehold, men tynnkjøttet og ofte regnet som lite verdifull eller ikke matsopp i mellom- og vesteuropeiske soppbøker på grunn av den skarpe ettersmaken. Der den brukes som mat, varmebehandles den grundig, saltes eller legges i saltlake, eller brukes sparsomt som aromatisk krydder; den selges også på lokale markeder i Yunnan-provinsen i Kina.",
+      "confusion": "Lactarius vietus vokser også med bjørk og har grålilla hatt, men er noe større med klebrig hatt, mangler kokoslukten og skiller ut hvit melkesaft som tørker grågrønt inn på skivene. Lactarius mammosus har en svakere kokoslukt, men er kraftigere med mørkere gråbrun hatt, sterkt skarpt kjøtt og vokser under bartrær som gran og furu. Lactarius cocosiolens lukter også sterkt av kokos, men har en slimet brun til oransje hatt og vokser i kystnære barskoger uten bjørk. Lactarius lilacinus har en kraftigere, dypere lillarosa hatt, lukter av løpstikke eller frukt i stedet for kokos og er knyttet til or, mens Lactarius helvus er større og mer kjøttfull med sterk lukt av løpstikke eller bukkehornkløver og vannklar melkesaft. Lactarius pilatii vokser også med bjørk i våte torvmyrer, men er luktløs og har klebrig rødbrun hatt som ung.",
+      "notes": "Flere seskviterpenforbindelser er blitt isolert fra fruktlegemene. Den karakteristiske søte kokosaromaen forsterkes ofte når fruktlegemene begynner å tørke, noe som gjør den til et av de mest pålitelige feltkjennetegnene for å skille denne lille arten fra lignende bleke arter under bjørk."
+    },
+    "pl": {
+      "description": "Mały do średniej wielkości grzyb ektomikoryzowy o hymenoforze blaszkowym, owocnikujący pojedynczo, w rozproszeniu lub w grupach na wilgotnych, kwaśnych glebach leśnych oraz w torfowcach pod brzozami. Jest szeroko rozpowszechniony i pospolity w całej Europie, w tym na Svalbardzie, a także występuje w północnej Azji, Chinach, Japonii, Ameryce Północnej i Nowej Zelandii.",
+      "cap": "Średnicy 1,5–7 cm, cienkomięsisty i kruchy, za młodu wypukły z podwiniętym brzegiem, szybko rozpościerający się i płytko wklęsły do lejkowatego, często z małym garbem lub brodawką na środku oraz ostrym, niekiedy lekko karbowanym brzegiem. Powierzchnia sucha, matowa do drobno aksamitnej lub oprószonej, podczas wilgotnej pogody sporadycznie lekko tłustawa, bladoszaroliliowa, różowawoochrowa lub matowo szarobrązowa, z wiekiem płowiejąca do bladoochrowej, zazwyczaj bez pręgowania lub tylko słabo pręgowana.",
+      "hymenium": "Gęste, wąskie, przyrośnięte do zbiegających blaszki z licznymi międzyblaszkami, przy trzonie czasem rozwidlone, bladokremowożółte do różowawoochrowych, z wiekiem szaroliliowo lub szarobrązowo plamiste, niezmieniające barwy po uszkodzeniu. Podstawki maczugowate, przeważnie 4-zarodnikowe, 28–46 × 8–12 µm; cheilomakrocystydy maczugowate do wrzecionowatych (40–85 × 7–10 µm), a pleuromakrocystydy wąskowrzecionowate do maczugowatych (40–90 × 5–12 µm).",
+      "stipe": "Wysokości 2–7 cm i grubości 0,4–1,5 cm, walcowaty lub lekko rozszerzony ku podstawie, czasem spłaszczony lub bruzdowany, miękki, kruchy i szybko stający się pusty. Powierzchnia sucha, gładka i bez jamek, przy szczycie oprószona, a u podstawy często białawo filcowata, barwy kapelusza lub jaśniejsza, kremowoochrowa do różowawej, bez pierścienia.",
+      "flesh": "Cienki, miękki i kruchy, białawy do bladoochrowego lub różowawobrązowy po nasiąknięciu wodą, niezmieniający barwy po przekrojeniu. Mleczko białe do wodnistobiałego, skąpe do umiarkowanego, niezmieniające barwy na powietrzu i zasychające biało bez przebarwiania miąższu ani blaszek. Skórka kapelusza pod wpływem wodorotlenku potasu (KOH) barwi się żółtawo. Zapach silny i słodkawy, przypominający wiórki kokosowe; smak początkowo łagodny, następnie stopniowo lekko gorzkawy i umiarkowanie piekący.",
+      "sporePrint": "Kremowobiały do bladokremowego (około 2b w skali Romagnesiego). Zarodniki niemal kuliste do szeroko elipsoidalnych, 5,5–9 × 5–7 µm (średnio 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), urzeźbione amyloidalnymi brodawkami i grzebieniami wysokości 0,5–1,0 µm ułożonymi w zebrowaty do częściowo siateczkowatego wzór, z w większości nieamyloidalną łysinką.",
+      "habitat": "Gatunek ektomikoryzowy związany głównie z brzozami (Betula), sporadycznie podawany spod olsz (Alnus) lub wierzb (Salix), na wilgotnych, ubogich w zasady, kwaśnych glebach w lasach, na torfowiskach, trawiastych polanach i w parkach, często zagłębiony w mchu lub torfowcach (Sphagnum), do wysokości 2 000 m n.p.m. Owocnikuje pojedynczo lub w rozproszonych grupach od lipca do listopada w całym umiarkowanym i północnym zasięgu występowania.",
+      "uses": "Warunkowo jadalny, choć cienkomięsisty i w przewodnikach z Europy Środkowej i Zachodniej często uznawany za bezwartościowy kulinarnie lub niejadalny z powodu piekącego posmaku. Tam, gdzie jest spożywany, poddaje się go dokładnej obróbce termicznej, marynuje lub soli albo stosuje oszczędnie jako aromatyczną przyprawę; bywa sprzedawany na wiejskich targach w chińskiej prowincji Junnan.",
+      "confusion": "Lactarius vietus również rośnie pod brzozami i ma szaroliliowy kapelusz, jest jednak nieco większy o śluzowatym kapeluszu, nie ma zapachu kokosu, a jego białe mleczko zasycha na blaszkach na szarozielono. Lactarius mammosus ma słabszy zapach kokosu, lecz jest bardziej krępy o ciemniejszym szarobrązowym kapeluszu i silnie piekącym miąższu oraz rośnie pod drzewami iglastymi, takimi jak świerki i sosny. Lactarius cocosiolens także silnie pachnie kokosem, ma jednak śluzowaty brązowy do pomarańczowego kapelusz i owocnikuje w nadmorskich lasach iglastych bez udziału brzozy. Lactarius lilacinus ma masywniejszy, intensywniej lilioworóżowy kapelusz, pachnie lubczykiem lub owocowo zamiast kokosem i wiąże się z olszą, natomiast Lactarius helvus jest większy i bardziej mięsisty, ma silny zapach lubczyku lub kozieradki oraz wodniste, przejrzyste mleczko. Lactarius pilatii także rośnie z brzozami na wilgotnych torfowiskach, jest jednak bezwonny i za młodu ma śluzowaty czerwonobrązowy kapelusz.",
+      "notes": "Z owocników wyizolowano szereg związków seskwiterpenowych. Charakterystyczny słodki zapach kokosu często nasila się w miarę wysychania okazów, co czyni go jedną z najbardziej niezawodnych cech terenowych pozwalających odróżnić ten drobny gatunek od podobnych jasnych gatunków rosnących pod brzozami."
+    },
+    "pt": {
+      "description": "Cogumelo ectomicorrízico de lâminas, pequeno a médio, que frutifica isolado, disperso ou em grupos sobre solos florestais húmidos e ácidos e em esfagno sob bétulas. Amplamente distribuído e comum em toda a Europa, incluindo Svalbard, ocorre também no norte da Ásia, China, Japão, América do Norte e Nova Zelândia.",
+      "cap": "Com 1,5–7 cm de diâmetro, de carne fina e frágil, convexo com a margem enrolada quando jovem, achatando-se rapidamente e tornando-se ligeiramente deprimido a infundibuliforme, frequentemente com um pequeno umbo ou papila central e uma margem aguda, por vezes tenuemente estriada. Superfície seca, mate a finamente aveludada ou pruinosa, ocasionalmente algo gordurosa com tempo húmido, cinzento-lilás pálido, bege-rosado ou castanho-acinzentado baço, desvanecendo-se para bege pálido com a idade, geralmente sem zonas ou apenas tenuemente zonada.",
+      "hymenium": "Lâminas apertadas, estreitas, adnatas a decorrentes, intercaladas com numerosas lamélulas, por vezes bifurcadas junto ao estipe, amarelo-creme pálido a bege-rosado, manchando-se de cinzento-lilás ou castanho-acinzentado com a idade e sem escurecer quando magoadas. Os basídios são claviformes, maioritariamente tetraspóricos, com 28–46 × 8–12 µm; os queilomacrocistídios são claviformes a fusiformes (40–85 × 7–10 µm) e os pleuromacrocistídios estreitamente fusiformes a claviformes (40–90 × 5–12 µm).",
+      "stipe": "Com 2–7 cm de altura e 0,4–1,5 cm de espessura, cilíndrico ou ligeiramente alargado para a base, ocasionalmente achatado ou sulcado, mole, frágil e tornando-se rapidamente oco. Superfície seca, lisa e sem escrobículos, pruinosa junto ao ápice e frequentemente feltrada de esbranquiçado na base, da cor do chapéu ou mais pálida, bege-creme a rosada, sem anel.",
+      "flesh": "Fina, mole e quebradiça, esbranquiçada a bege pálido ou castanho-rosado quando encharcada, imutável ao corte. O látex é branco a branco-aquoso, escasso a moderado, imutável em contacto com o ar e secando branco sem manchar a carne nem as lâminas. A cutícula do chapéu amarelece com hidróxido de potássio (KOH). Odor forte e adocicado a coco ralado; sabor suave no início, depois gradualmente ligeiramente amargo e moderadamente acre.",
+      "sporePrint": "Branco-creme a creme pálido (cerca de 2b na escala de Romagnesi). Os esporos são subglobosos a amplamente elipsoides, de 5,5–9 × 5–7 µm (em média 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), ornamentados com verrugas e cristas amiloides de 0,5–1,0 µm de altura dispostas num padrão zebrado a parcialmente reticulado, com uma placa hilar em grande parte inamiloide.",
+      "habitat": "Ectomicorrízico sobretudo com bétulas (Betula), ocasionalmente referido com amieiros (Alnus) ou salgueiros (Salix), em solos húmidos, pobres em bases e ácidos em bosques, turfeiras, clareiras relvosas e parques, frequentemente aninhado em musgo ou esfagno (Sphagnum), até aos 2000 m de altitude. Frutifica isoladamente ou em grupos dispersos de julho a novembro ao longo de toda a sua área temperada e setentrional.",
+      "uses": "Comestível com precaução, embora de carne fina e frequentemente considerado de pouco valor culinário ou não comestível nos guias da Europa central e ocidental devido ao sabor residual acre. Onde é consumido, é bem cozinhado, conservado em salmoura ou salgado, ou usado com moderação como condimento aromático, sendo vendido em mercados rurais na província chinesa de Yunnan.",
+      "confusion": "Lactarius vietus também cresce com bétula e tem o chapéu cinzento-lilás, mas é ligeiramente maior, apresenta chapéu viscoso, não tem odor a coco e exsuda látex branco que seca cinzento-esverdeado nas lâminas. Lactarius mammosus partilha um aroma mais ténue a coco, mas é mais robusto, tem chapéu castanho-acinzentado mais escuro, carne fortemente acre e cresce sob coníferas como espruces e pinheiros. Lactarius cocosiolens também cheira fortemente a coco, mas possui um chapéu viscoso castanho a alaranjado e frutifica em florestas costeiras de coníferas sem bétula. Lactarius lilacinus apresenta um chapéu mais robusto e rosa-lilás mais carregado, cheira a levístico ou a fruta em vez de coco e associa-se ao amieiro, enquanto Lactarius helvus é maior e mais carnudo, com forte odor a levístico ou feno-grego e látex aquoso límpido. Lactarius pilatii também cresce com bétula em turfeiras húmidas de esfagno, mas é inodoro e apresenta chapéu castanho-avermelhado viscoso quando jovem.",
+      "notes": "Vários compostos sesquiterpénicos foram isolados dos corpos frutíferos. O característico aroma doce a coco intensifica-se frequentemente à medida que os exemplares começam a secar, tornando-o num dos caracteres de campo mais fiáveis para separar esta pequena espécie de espécies pálidas semelhantes sob bétulas."
+    },
+    "ro": {
+      "description": "O ciupercă ectomicorizică cu lamele, de talie mică spre medie, care fructifică izolat, dispersat sau în grupuri pe soluri forestiere umede și acide și în mușchi de turbă sub mesteceni. Larg răspândită și comună în întreaga Europă, inclusiv în Svalbard, apare de asemenea în nordul Asiei, China, Japonia, America de Nord și Noua Zeelandă.",
+      "cap": "1,5–7 cm în diametru, cu carne subțire și fragilă, convexă cu marginea răsfrântă spre interior la tinerețe, aplatizându-se curând și devenind ușor adâncită până la pâlniformă, adesea cu un mic mamelon sau papilă centrală și o margine ascuțită, uneori slab striată. Uscată, mată până la fin catifelată sau pruinoasă, ocazional ușor unsuroasă pe vreme umedă, palid cenușiu-liliachie, roz-ocru sau cenușiu-brună ștearsă, decolorându-se spre ocru palid la maturitate, de obicei nezonată sau doar slab zonată.",
+      "hymenium": "Lamele dese, înguste, adnate până la decurente, intercalate cu numeroase lamele scurte, uneori furcate lângă picior, palid crem-gălbui până la roz-ocru, pătându-se cu cenușiu-liliachiu sau cenușiu-brun la maturitate și fără a-și schimba culoarea la atingere. Bazidiile sunt clavate, preponderent tetrasporice, de 28–46 × 8–12 µm; cheilomacrocistidele sunt clavate până la fusiforme (40–85 × 7–10 µm), iar pleuromacrocistidele sunt îngust fusiforme până la clavate (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm înălțime și 0,4–1,5 cm grosime, cilindric sau ușor lățit spre bază, ocazional comprimat sau brăzdat, moale, fragil și devenind curând gol pe dinăuntru. Uscat, neted și fără gropițe, pruinos spre vârf și adesea albicios-pâslos la bază, colorat ca pălăria sau mai palid crem-ocru până la rozaliu, fără inel.",
+      "flesh": "Subțire, moale și casantă, albicioasă până la ocru palid sau roz-brună când este îmbibată cu apă, neschimbătoare la tăiere. Latexul este alb până la alb-apos, redus până la moderat, neschimbător la contactul cu aerul și se usucă alb fără a păta carnea sau lamelele. Suprafața pălăriei se colorează gălbui cu hidroxid de potasiu (KOH). Mirosul este puternic și dulce de nucă de cocos deshidratată; gustul este blând la început, apoi devine treptat ușor amărui și moderat iute.",
+      "sporePrint": "Alb-crem până la crem palid (aproximativ 2b pe scara Romagnesi). Sporii sunt subglobuloși până la larg elipsoidali, de 5,5–9 × 5–7 µm (în medie 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), ornamentați cu negi și creste amiloide înalte de 0,5–1,0 µm dispuse într-un model zebrat până la parțial reticulat, cu o zonă hilară în mare parte inamiloidă.",
+      "habitat": "Ectomicorizică în principal cu mesteceni (Betula), raportată ocazional și cu arini (Alnus) sau sălcii (Salix), pe soluri umede, sărace în baze și acide, în păduri, turbării, poieni înierbate și parcuri, adesea adâncită în mușchi sau Sphagnum, până la 2000 m altitudine. Fructifică izolat sau în grupuri dispersate din iulie până în noiembrie în întreg arealul său temperat și nordic.",
+      "uses": "Comestibilă cu precauție, deși cu carne subțire și adesea considerată de valoare culinară scăzută sau necomestibilă în ghidurile din Europa Centrală și de Vest din cauza gustului remanent iute. Acolo unde este consumată, se gătește temeinic, se conservă în saramură ori prin sărare sau se folosește cu moderație ca aromatizant, fiind vândută în piețele rurale din provincia Yunnan, China.",
+      "confusion": "Lactarius vietus crește de asemenea cu mesteacănul și are pălăria cenușiu-liliachie, dar este ușor mai mare, cu pălăria vâscoasă, nu are miros de nucă de cocos și elimină un latex alb care se usucă cenușiu-verzui pe lamele. Lactarius mammosus prezintă un miros mai slab de nucă de cocos, dar este mai robust, cu pălăria cenușiu-brună mai închisă, carnea puternic iute și crește sub conifere precum molidul și pinul. Lactarius cocosiolens miroase de asemenea puternic a nucă de cocos, dar are pălăria mucilaginoasă, brună până la portocalie, și fructifică în păduri litorale de conifere fără mesteacăn. Lactarius lilacinus are o pălărie mai robustă, de un roz-liliachiu mai intens, miroase a leuștean sau a fructe în loc de nucă de cocos și se asociază cu arinul, în timp ce Lactarius helvus este mai mare și mai cărnos, cu miros puternic de leuștean sau schinduf și latex apos, limpede. Lactarius pilatii crește tot cu mesteacănul în turbării umede cu Sphagnum, dar este inodor și are pălăria tânără vâscoasă, brun-roșcată.",
+      "notes": "Din corpurile fructifere au fost izolați mai mulți compuși sescviterpenici. Aroma dulce distinctivă de nucă de cocos se intensifică adesea pe măsură ce exemplarele încep să se usuce, fiind unul dintre cele mai sigure caractere de teren pentru a separa această specie mică de speciile palide asemănătoare de sub mesteceni."
+    },
+    "ru": {
+      "description": "Небольшой или среднего размера эктомикоризный пластинчатый гриб, плодоносящий одиночно, рассеянно или группами на влажных кислых лесных почвах и в сфагновом мху под березами. Широко распространен и обычен по всей Европе, включая Шпицберген, а также встречается в Северной Азии, Китае, Японии, Северной Америке и Новой Зеландии.",
+      "cap": "Шляпка диаметром 1,5–7 см, тонкомясистая и хрупкая, в молодости выпуклая с подвернутым краем, вскоре распростертая и неглубоко вдавленная до воронковидной, часто с небольшим центральным бугорком или сосочком и острым, иногда слабо рубчатым краем. Поверхность сухая, матовая, тонкобархатистая или с мучнистым налетом, во влажную погоду изредка слегка жирная, бледно-серовато-лиловая, розовато-охристая или тускло-серовато-буроватая, с возрастом выцветающая до бледно-охристой, обычно без концентрических зон или с едва заметной зональностью.",
+      "hymenium": "Пластинки частые, узкие, приросшие до нисходящих, с многочисленными пластиночками, иногда разветвленные у ножки, бледно-кремово-желтые до розовато-охристых, с возрастом покрывающиеся серовато-лиловыми или серовато-буроватыми пятнами и не меняющие окраску при повреждении. Базидии булавовидные, преимущественно 4-споровые, 28–46 × 8–12 мкм; хейломакроцистиды булавовидные до веретеновидных (40–85 × 7–10 мкм), плевромакроцистиды узковеретеновидные до булавовидных (40–90 × 5–12 мкм).",
+      "stipe": "Ножка высотой 2–7 см и толщиной 0,4–1,5 см, цилиндрическая или слегка расширенная к основанию, изредка сплюснутая или бороздчатая, мягкая, хрупкая, вскоре становящаяся полой. Поверхность сухая, гладкая, без ямок, у вершины с мучнистым налетом, а в основании часто с беловатым войлочным опушением, окрашена в цвет шляпки или светлее — до кремово-охристой или розоватой, без кольца.",
+      "flesh": "Мякоть тонкая, мягкая и ломкая, беловатая до бледно-охристой или розовато-буроватой при намокании, на срезе цвет не меняет. Млечный сок белый до водянисто-белого, скудный или умеренный, на воздухе не меняет окраску и при высыхании остается белым, не окрашивая мякоть и пластинки. Под действием гидроксида калия (KOH) поверхность шляпки желтеет. Запах сильный и сладковатый, напоминающий кокосовую стружку; вкус сначала мягкий, затем постепенно становится слегка горьковатым и умеренно едким.",
+      "sporePrint": "Споровый порошок кремово-белый до бледно-кремового (около 2b по шкале Романьези). Споры почти шаровидные до широкоэллипсоидальных, 5,5–9 × 5–7 мкм (в среднем 6,5–8,1 × 5,0–6,3 мкм, Q = 1,1–1,3), орнаментированы амилоидными бородавками и гребнями высотой 0,5–1,0 мкм, образующими зебровидный или частично сетчатый узор, с преимущественно неамилоидным супрагилярным пятном.",
+      "habitat": "Образует эктомикоризу главным образом с березами (Betula), изредка отмечается с ольхой (Alnus) или ивой (Salix), на влажных бедных основаниями кислых почвах в лесах, на болотах, травянистых полянах и в парках, часто во мху или среди сфагнума (Sphagnum), на высоте до 2000 м над уровнем моря. Плодоносит одиночно или рассеянными группами с июля по ноябрь в пределах умеренного и северного ареала.",
+      "uses": "Условно-съедобный гриб, однако из-за тонкой мякоти и едкого послевкусия в центральной и западной Европе нередко считается малоценным или несъедобным. Там, где его употребляют в пищу, гриб тщательно отваривают, солят или маринуют либо используют в небольших количествах как ароматную приправу; в китайской провинции Юньнань он поступает в продажу на сельских рынках.",
+      "confusion": "Lactarius vietus также растет под березами и имеет серовато-лиловую шляпку, но немного крупнее, отличается клейкой шляпкой, не пахнет кокосом и выделяет белый млечный сок, который при высыхании на пластинках становится серо-зеленым. Lactarius mammosus обладает более слабым кокосовым запахом, но более плотный, с более темной серовато-бурой шляпкой и сильно едкой мякотью, и растет под хвойными деревьями, такими как ель и сосна. Lactarius cocosiolens также сильно пахнет кокосом, однако имеет слизистую коричневую до оранжевой шляпку и плодоносит в прибрежных хвойных лесах без березы. Lactarius lilacinus отличается более крепким плодовым телом с более насыщенной лилово-розовой шляпкой, пахнет любистоком или фруктами, а не кокосом, и связан с ольхой, тогда как Lactarius helvus крупнее и мясистее, обладает сильным запахом любистока или пажитника и водянистым прозрачным млечным соком. Lactarius pilatii также встречается с березой на влажных сфагновых болотах, но не имеет запаха и в молодости отличается клейкой красновато-бурой шляпкой.",
+      "notes": "Из плодовых тел выделен ряд сесквитерпеновых соединений. Характерный сладкий аромат кокоса нередко усиливается по мере подсыхания грибов, что делает его одним из самых надежных полевых признаков для отличия этого небольшого гриба от сходных бледноокрашенных видов под березами."
+    },
+    "sl": {
+      "description": "Majhna do srednje velika ektomikorizna lističasta goba, ki uspeva posamično, razpršeno ali v skupinah na vlažnih, kislih gozdnih tleh in v šotnem mahu pod brezami. Široko je razširjena in pogosta po vsej Evropi, vključno s Svalbardom, pojavlja pa se tudi v severni Aziji, na Kitajskem, Japonskem, v Severni Ameriki in na Novi Zelandiji.",
+      "cap": "Klobuk meri 1,5–7 cm v premeru, je tankomesnat in krhek, sprva izbočen s podvihanim robom, kmalu se zravna ter postane plitvo udrt do lijast, pogosto z majhno osrednjo grbico ali bradavico in ostrim, včasih rahlo nažlebljenim robom. Površina je suha, mat do fino žametasta ali poprhnjena, v vlažnem vremenu občasno rahlo mastna, bledo sivkasto vijolična, rožnato okrasta ali motno sivkasto rjava, s starostjo obledi v bledo okrasto, običajno brez kolobarjev ali le šibko kolobarjasta.",
+      "hymenium": "Lističi so gosti, ozki, prirasli do porasli po betu, s pogostimi vmesnimi lističi, občasno viličasti ob betu, bledo kremasto rumeni do rožnato okrasti, s starostjo dobijo sivkasto vijolične ali sivkasto rjave pege in na poškodovanih mestih ne spreminjajo barve. Bazidiji so kijasti, večinoma 4-trosni, veliki 28–46 × 8–12 µm; heilomakrocistide so kijaste do vretenaste (40–85 × 7–10 µm), plevromakrocistide pa ozko vretenaste do kijaste (40–90 × 5–12 µm).",
+      "stipe": "Bet je visok 2–7 cm in debel 0,4–1,5 cm, valjast ali rahlo razširjen proti dnišču, včasih sploščen ali brazdast, mehak, krhek in kmalu postane votel. Površina je suha, gladka in brez jamic, pod klobukom poprhnjena, v dnišču pa pogosto belkasto polstena, obarvana kot klobuk ali svetlejša kremasto okrasta do rožnata, brez obročka.",
+      "flesh": "Meso je tanko, mehko in lomljivo, belkasto do bledo okrasto ali rožnato rjavo, kadar je prepojeno z vodo, na prerezu ne spreminja barve. Mleček je bel do vodenasto bel, skromen do zmeren, na zraku ne spreminja barve in se posuši belo, ne da bi obarval meso ali lističe. Površina klobuka s kalijevim hidroksidom (KOH) porumeni. Vonj je močan in sladek po kokosovi moki; okus je sprva blag, nato pa postopoma postane rahlo grenak in zmerno pekoč.",
+      "sporePrint": "Trosni prah je kremasto bel do bledo kremen (približno 2b po Romagnesijevi lestvici). Trosi so skoraj okrogli do široko elipsoidni, 5,5–9 × 5–7 µm (v povprečju 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), okrašeni z amiloidnimi bradavicami in grebeni, visokimi 0,5–1,0 µm, ki tvorijo zebrast do delno mrežast vzorec, z večinoma neamiloidno hilarno ploskvijo.",
+      "habitat": "Ektomikorizna predvsem z brezami (Betula), občasno zabeležena z jelšo (Alnus) ali vrbo (Salix), na vlažnih, z bazami revnih, kislih tleh v gozdovih, na barjih, travnatih jasah in v parkih, pogosto v mahu ali šotnem mahu (Sphagnum), do 2000 m nadmorske višine. Raste posamično ali v razpršenih skupinah od julija do novembra na svojem zmernem in severnem območju razširjenosti.",
+      "uses": "Pogojno užitna, čeprav je tankomesnata in jo srednje- ter zahodnoevropski vodniki zaradi pekočega priokusa pogosto označujejo kot kulinarično nepomembno ali neužitno. Tam, kjer jo uživajo, jo temeljito prekuhajo, nasolijo ali vložijo oziroma jo v majhnih količinah uporabljajo kot aromatično začimbo, prodajajo pa jo tudi na podeželskih tržnicah v kitajski provinci Junan.",
+      "confusion": "Lactarius vietus prav tako raste pod brezo in ima sivkasto vijoličen klobuk, vendar je nekoliko večja s sluzastim klobukom, nima vonja po kokosu in izloča bel mleček, ki se na lističih posuši sivozeleno. Lactarius mammosus ima šibkejši vonj po kokosu, a je krepkejša s temnejšim sivkasto rjavim klobukom, močno pekočim mesom in raste pod iglavci, kot sta smreka in bor. Lactarius cocosiolens prav tako močno diši po kokosu, vendar ima sluzast rjav do oranžen klobuk in raste v obalnih iglastih gozdovih brez breze. Lactarius lilacinus ima krepkejši, globlje vijolično rožnat klobuk, diši po luštreku ali sadju namesto po kokosu in je vezana na jelšo, medtem ko je Lactarius helvus večja in mesnatejša z močnim vonjem po luštreku ali grškem senu ter vodenastim, prozornim mlečkom. Lactarius pilatii prav tako uspeva z brezo na vlažnih šotnih barjih, vendar je brez vonja in ima v mladosti sluzast rdečkasto rjav klobuk.",
+      "notes": "Iz trosnjakov je bilo izoliranih več seskviterpenskih spojin. Značilna sladka aroma kokosa se pogosto okrepi, ko se primerki začnejo sušiti, zato je eden najbolj zanesljivih terenskih znakov za ločevanje te majhne gobe od podobnih bledih vrst pod brezami."
+    },
+    "sr": {
+      "description": "Мала до средње велика ектомикоризна гљива са листићима која плодоноси појединачно, раштркано или у групама на влажним, киселим шумским земљиштима и у тресетној маховини под брезама. Широко је распрострањена и честа широм Европе, укључујући Свалбард, а јавља се и у северној Азији, Кини, Јапану, Северној Америци и на Новом Зеланду.",
+      "cap": "Шешир је пречника 1,5–7 см, танкомеснат и крт, у младости испупчен са подвијеним рубом, убрзо се исправља и постаје плитко удубљен до левкаст, често са малим средишњим испупчењем или брадавицом и оштрим, понекад благо назубљеним рубом. Површина је сува, мат до фино сомотаста или брашњава, по влажном времену повремено благо масна, бледо сивкастољубичаста, ружичасто-окер или мутно сивкастосмеђа, са старошћу бледи у бледоокер, обично без појасева или само благо појасаста.",
+      "hymenium": "Листићи су густи, уски, прирасли до силазни, са честим краћим листићима, понекад рачвасти уз дршку, бледо кремастожути до ружичасто-окер, са старошћу добијају сивкастољубичасте или сивкастосмеђе пеге и не мењају боју на местима повреде. Базидије су батинасте, претежно четвороспорне, димензија 28–46 × 8–12 мкм; хеиломакроцистиде су батинасте до вретенасте (40–85 × 7–10 мкм), а плеуромакроцистиде уско вретенасте до батинасте (40–90 × 5–12 мкм).",
+      "stipe": "Дршка је висока 2–7 см и дебела 0,4–1,5 см, ваљкаста или благо проширена ка основи, понекад спљоштена или избраздана, мека, крта и убрзо постаје шупља. Површина је сува, глатка и без јамица, брашњава при врху, а у основи често беличасто памучаста, обојена попут шешира или светлије кремасто-окер до ружичасте, без прстена.",
+      "flesh": "Месо је танко, меко и ломљиво, беличасто до бледоокер или ружичастосмеђе када је натопљено водом, не мења боју на пресеку. Млечни сок је бео до воденастобео, оскудан до умерен, не мења боју на ваздуху и суши се бело без бојења меса или листића. Површина шешира пожути у реакцији са калијум-хидроксидом (KOH). Мирис је јак и сладак на сушени кокос; укус је у почетку благ, а затим постепено постаје благо горак и умерено љут.",
+      "sporePrint": "Отисак спора је кремастобео до бледокрем (око 2b на Ромањезијевој скали). Споре су готово лоптасте до широко елипсоидне, 5,5–9 × 5–7 мкм (у просеку 6,5–8,1 × 5,0–6,3 мкм, Q = 1,1–1,3), украшене амилоидним брадавицама и гребенима висине 0,5–1,0 мкм распоређеним у зебрасти до делимично мрежасти образац, са претежно неамилоидном хиларном плочом.",
+      "habitat": "Ектомикоризна првенствено са брезама (Betula), повремено бележена са јовом (Alnus) или врбом (Salix), на влажним, базама сиромашним, киселим земљиштима у шумама, на тресетиштима, травнатим пропланцима и у парковима, често ушушкана у маховини или тресетној маховини (Sphagnum), до 2000 м надморске висине. Плодоноси појединачно или у раштрканим групама од јула до новембра широм свог умереног и северног ареала.",
+      "uses": "Условно јестива, иако је танкомесната и у средњоевропским и западноевропским водичима се због љутог накнадног укуса често сматра кулинарски безвредном или нејестивом. Тамо где се једе, темељно се кува, соли или кисели, или се користи штедљиво као ароматични зачин, а продаје се и на сеоским пијацама у кинеској провинцији Јунан.",
+      "confusion": "Lactarius vietus такође расте са брезом и има сивкастољубичаст шешир, али је нешто већа са слузавим шеширом, нема мирис кокоса и лучи бели млечни сок који се на листићима суши у сивозелену боју. Lactarius mammosus има слабији мирис кокоса, али је робуснија са тамнијим сивкастосмеђим шеширом, веома љутим месом и расте под четинарима попут смрче и бора. Lactarius cocosiolens такође снажно мирише на кокос, али има слузав смеђ до наранџаст шешир и плодоноси у приобалним четинарским шумама без брезе. Lactarius lilacinus има робуснији, дубље љубичасторужичаст шешир, мирише на љупчац или воће уместо на кокос и везује се за јову, док је Lactarius helvus већа и меснатија са јаким мирисом љупчаца или пискавице и воденастим, провидним млечним соком. Lactarius pilatii такође расте са брезом на влажним тресетиштима са тресетном маховином, али је без мириса и у младости има слузав црвенкастосмеђ шешир.",
+      "notes": "Из плодних тела изоловано је неколико сесквитерпенских једињења. Препознатљива слатка арома кокоса често се појачава када примерци почну да се суше, што је чини једним од најпоузданијих теренских обележја за разликовање ове мале гљиве од сличних бледих врста под брезама."
+    },
+    "sv": {
+      "description": "En liten till medelstor ektomykorrhizabildande skivling som växer enstaka, spridd eller i grupper på fuktig, sur skogsmark och i vitmossa under björk. Den är vitt utbredd och allmän i hela Europa, inklusive Svalbard, och förekommer även i norra Asien, Kina, Japan, Nordamerika och Nya Zeeland.",
+      "cap": "1,5–7 cm bred, tunnköttig och skör, välvd med inrullad kant som ung, snart utbredd och grunt nedsänkt till trattformad, ofta med en liten puckel eller papill i mitten och en skarp, ibland svagt strimmig kant. Torr, matt till fint sammetsluden eller pudrad, någon gång svagt fet i väta, blekt grålila, rosabrunaktig eller matt gråbrun, bleknande till ljust sämskfärgad med åldern, vanligen ozonerad eller bara svagt zonerad.",
+      "hymenium": "Täta, smala, vidväxta till nedlöpande skivor med talrika kortskivor, ibland gaffelgrenade nära foten, blekt gräddgula till rosabrunaktiga, med åldern grålila eller gråbrunt fläckiga och utan färgförändring vid skada. Basidierna är klubbformade, övervägande 4-sporiga och 28–46 × 8–12 µm; cheilomakrocystiderna är klubb- till spolformade (40–85 × 7–10 µm), och pleuromakrocystiderna är smalt spol- till klubbformade (40–90 × 5–12 µm).",
+      "stipe": "2–7 cm hög och 0,4–1,5 cm tjock, cylindrisk eller svagt vidgad mot basen, ibland tillplattad eller fårad, mjuk, skör och snart ihålig. Torr, slät och utan gropar, fint pudrad upptill och ofta vitluden vid basen, färgad som hatten eller ljusare gräddbrunaktig till rosa, utan ring.",
+      "flesh": "Tunt, mjukt och sprött, vitaktigt till blekt sämskfärgat eller rosabrunt i genomfuktat tillstånd, oföränderligt i snitt. Mjölksaften är vit till vattnigt vit, sparsam till måttlig, oföränderlig i luft och torkar vit utan att fläcka kött eller skivor. Hatthuden färgas gulaktig med kaliumhydroxid (KOH). Doften är starkt och sött av torkad kokos; smaken är först mild, sedan gradvis lätt bitter och måttligt skarp.",
+      "sporePrint": "Gräddvitt till blekt gräddfärgat (omkring 2b på Romagnesis skala). Sporerna är nästan klotrunda till brett ellipsoida, 5,5–9 × 5–7 µm (i genomsnitt 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3), ornamenterade med amyloida vårtor och åsar som är 0,5–1,0 µm höga och ordnade i ett sebrarandigt till delvis nätformigt mönster, med en övervägande inamyloid hilarfläck.",
+      "habitat": "Ektomykorrhizabildande främst med björk (Betula), ibland även rapporterad med al (Alnus) eller vide och sälg (Salix), på fuktig, näringsfattig, sur mark i skogar, myrar, gräsrika gläntor och parker, ofta inbäddad i mossa eller vitmossa (Sphagnum), upp till 2 000 m höjd. Fruktificerar enstaka eller i spridda grupper från juli till november i hela sitt tempererade och nordliga utbredningsområde.",
+      "uses": "Ätlig med försiktighet, men tunnköttig och ofta avfärdad som av ringa matvärde eller oätlig i mellan- och västeuropeiska svampböcker på grund av sin skarpa eftersmak. Där den äts tillagas den grundligt, saltas eller läggs in i saltlake, eller används sparsamt som aromatisk krydda; den säljs även på lokala marknader i Yunnanprovinsen i Kina.",
+      "confusion": "Lactarius vietus växer också med björk och har grålila hatt, men är något större med klibbig hatt, saknar kokosdoften och utsöndrar vit mjölksaft som torkar grågrönt på skivorna. Lactarius mammosus har en svagare kokosdoft, men är kraftigare med mörkare gråbrun hatt, skarpt kött och växer under barrträd som gran och tall. Lactarius cocosiolens doftar också starkt av kokos, men har en slemmig brun till orange hatt och växer i kustnära barrskogar utan björk. Lactarius lilacinus har en kraftigare, djupare lilarosa hatt, doftar av libbsticka eller frukt snarare än kokos och är bunden till al, medan Lactarius helvus är större och köttigare med en stark doft av libbsticka eller bockhornsklöver och vattnig, klar mjölksaft. Lactarius pilatii växer också med björk i blöta vitmossmyrar, men är doftlös och har en klibbig rödbrun hatt som ung.",
+      "notes": "Flera seskviterpenföreningar har isolerats från fruktkropparna. Den särpräglade söta kokosaromen förstärks ofta när fruktkropparna börjar torka, vilket gör den till en av de mest tillförlitliga fältkaraktärerna för att skilja denna lilla art från liknande bleka arter under björk."
+    },
+    "tr": {
+      "description": "Huş ağaçları altında nemli, asidik orman topraklarında ve turba yosunları içinde tek tek, dağınık ya da gruplar halinde meyve veren küçük ila orta boylu ektomikorizal bir lamelli mantardır. Svalbard dahil Avrupa genelinde yaygın ve sık görülür; ayrıca kuzey Asya, Çin, Japonya, Kuzey Amerika ve Yeni Zelanda'da da bulunur.",
+      "cap": "Şapka 1,5–7 cm çapında, ince etli ve kırılgan olup gençken içe kıvrık kenarlı ve dışbükeydir; kısa sürede düzleşir ve sığ çukurdan huni biçimine döner, çoğu zaman merkezinde küçük bir çıkıntı veya meme başı ile keskin, bazen hafifçe oluklu bir kenar taşır. Yüzeyi kuru, mat ile ince kadifemsi ya da unlu görünümlü, ıslakken nadiren hafifçe yağlımsıdır; soluk grimsi leylak, pembemsi devetüyü veya mat grimsi kahverengi tonlardadır, yaşlandıkça soluk devetüyüne açılır ve genellikle halkasız ya da yalnızca hafifçe halkalıdır.",
+      "hymenium": "Lameller sık, dar, sapa yapışık ile sapa inen tipte olup sık ara lameller içerir ve bazen sap yakınında çatallanır; soluk kremsi sarıdan pembemsi devetüyüne uzanan renktedir, yaşlandıkça grimsi leylak veya grimsi kahverengi lekelenir ve zedelendiğinde renk değiştirmez. Bazidiyumlar lobut biçimli, çoğunlukla 4 sporlu ve 28–46 × 8–12 µm boyutundadır; şeilomakrosistidiyalar lobut ile iğ biçimli (40–85 × 7–10 µm), plöromakrosistidiyalar ise dar iğ ile lobut biçimlidir (40–90 × 5–12 µm).",
+      "stipe": "Sap 2–7 cm boyunda ve 0,4–1,5 cm kalınlığında, silindirik ya da tabana doğru hafifçe genişleyen, zaman zaman yassılaşmış veya oluklu, yumuşak, kırılgan ve kısa sürede içi boşalan yapıdadır. Yüzeyi kuru, pürüzsüz ve çukurcuksuzdur; üst kısmında unlu bir kaplama, tabanında ise çoğunlukla beyazımsı keçemsi bir örtü bulunur; şapka ile aynı renkte ya da daha soluk kremsi devetüyü ila pembemsidir ve halkasızdır.",
+      "flesh": "Etli kısım ince, yumuşak ve kırılgandır; beyazımsıdan soluk devetüyüne ya da su çektiğinde pembemsi kahverengiye döner, kesildiğinde renk değiştirmez. Süt beyaz ile sulu beyaz arası, az ile orta miktardadır; havayla temas ettiğinde renk değiştirmez ve etli kısmı ya da lamelleri lekelemeden beyaz olarak kurur. Şapka yüzeyi potasyum hidroksit (KOH) ile sarımsı renk verir. Kokusu güçlü ve tatlı biçimde rendelenmiş kuru hindistan cevizini andırır; tadı başlangıçta yumuşak, ardından giderek hafif acı ve orta derecede yakıcıdır.",
+      "sporePrint": "Spor izi kremsi beyaz ile soluk krem arasındadır (Romagnesi ölçeğinde yaklaşık 2b). Sporlar küremsiye yakın ile geniş elipsoit biçimli, 5,5–9 × 5–7 µm (ortalama 6,5–8,1 × 5,0–6,3 µm, Q = 1,1–1,3) boyutundadır; 0,5–1,0 µm yüksekliğinde amiloit siğil ve sırtlarla zebra çizgili ile kısmen ağsı bir desen oluşturur ve büyük ölçüde amiloit olmayan bir hilar plağa sahiptir.",
+      "habitat": "Başlıca huş ağaçları (Betula), zaman zaman da kızılağaç (Alnus) veya söğütlerle (Salix) ektomikorizal ilişki kurar; ormanlarda, turbalıklarda, otlu açıklıklarda ve parklarda baz bakımından fakir, nemli ve asidik topraklarda, çoğu kez yosun veya turba yosunu (Sphagnum) içinde 2.000 m rakıma kadar görülür. Ilıman ve kuzey yayılış alanında temmuzdan kasıma kadar tek tek ya da dağınık gruplar halinde meyve verir.",
+      "uses": "Şartlı yenilebilir bir türdür; ancak ince etli olması ve yakıcı art tadı nedeniyle Orta ve Batı Avrupa rehberlerinde çoğunlukla mutfak değeri düşük ya da yenmez olarak değerlendirilir. Tüketildiği yerlerde iyice pişirilir, salamura edilir veya tuzlanır ya da aromatik bir baharat olarak ölçülü biçimde kullanılır; Çin'in Yunnan eyaletindeki kırsal pazarlarda satılmaktadır.",
+      "confusion": "Lactarius vietus da huş ağaçlarıyla birlikte yetişir ve grimsi leylak şapkalıdır, ancak biraz daha büyüktür, yapışkan şapkalıdır, hindistan cevizi kokusundan yoksundur ve lameller üzerinde gri-yeşil kuruyan beyaz süt salgılar. Lactarius mammosus daha hafif bir hindistan cevizi kokusu taşır, fakat daha iri yapılıdır, daha koyu grimsi kahverengi şapkaya ve çok yakıcı etli kısma sahiptir, ayrıca ladin ve çam gibi iğne yapraklıların altında yetişir. Lactarius cocosiolens de güçlü biçimde hindistan cevizi kokar, ancak sümüksü kahverengi ile turuncu arası şapkaya sahiptir ve huş bulunmayan kıyı iğne yapraklı ormanlarında meyve verir. Lactarius lilacinus daha sağlam yapılı, daha koyu leylak-pembe şapkalıdır, hindistan cevizi yerine selam otu veya meyve kokar ve kızılağaçla ilişkilidir; Lactarius helvus ise daha büyük ve etli olup güçlü selam otu veya çemen otu kokusu ile sulu, berrak sütüyle ayrılır. Lactarius pilatii de ıslak turba yosunu bataklıklarında huşla birlikte yetişir, ancak kokusuzdur ve gençken yapışkan kırmızımsı kahverengi şapkalıdır.",
+      "notes": "Meyve gövdelerinden çeşitli seskiterpen bileşikleri izole edilmiştir. Belirgin tatlı hindistan cevizi aroması örnekler kurumaya başladıkça çoğu zaman güçlenir; bu da huş altındaki benzer soluk türlerden bu küçük mantarı ayırmada en güvenilir arazi özelliklerinden biri olmasını sağlar."
+    },
+    "uk": {
+      "description": "Невеликий або середнього розміру ектомікоризний пластинчастий гриб, що плодоносить поодинці, розсіяно або групами на вологих кислих лісових ґрунтах і в сфагновому моху під березами. Широко поширений і звичайний по всій Європі, включно зі Шпіцбергеном, а також трапляється в Північній Азії, Китаї, Японії, Північній Америці та Новій Зеландії.",
+      "cap": "Шапинка діаметром 1,5–7 см, тонком'ясиста і крихка, у молодому віці опукла із загорнутим краєм, згодом розпростерта і неглибоко увігнута до лійкоподібної, часто з невеликим центральним горбиком або сосочком і гострим, подекуди слабко рубчастим краєм. Поверхня суха, матова, тонкооксамитова або з борошнистим нальотом, у вологу погоду зрідка злегка масна, блідо-сірувато-лілова, рожевувато-вохриста або тьмяно-сірувато-бурувата, з віком вицвітає до блідо-вохристої, зазвичай без концентричних зон або лише зі слабкою зональністю.",
+      "hymenium": "Пластинки густі, вузькі, прирослі до збіжних, із численними пластиночками, іноді розгалужені біля ніжки, блідо-кремово-жовті до рожевувато-вохристих, із віком вкриваються сірувато-ліловими або сірувато-буруватими плямами і не змінюють забарвлення при пошкодженні. Базидії булавоподібні, переважно 4-спорові, 28–46 × 8–12 мкм; хейломакроцистиди булавоподібні до веретеноподібних (40–85 × 7–10 мкм), плевромакроцистиди вузьковеретеноподібні до булавоподібних (40–90 × 5–12 мкм).",
+      "stipe": "Ніжка заввишки 2–7 см і завтовшки 0,4–1,5 см, циліндрична або злегка розширена до основи, зрідка сплюснута або борозенчаста, м'яка, крихка, незабаром стає порожнистою. Поверхня суха, гладенька, без ямок, біля верхівки з борошнистим нальотом, а біля основи часто з білуватим повстистим опушенням, забарвлена в колір шапинки або світліша — кремово-вохриста чи рожевувата, без кільця.",
+      "flesh": "М'якуш тонкий, м'який і ламкий, білуватий до блідо-вохристого або рожевувато-буруватого при намоканні, на розрізі кольору не змінює. Молочний сік білий до водянисто-білого, мізерний або помірний, на повітрі не змінює забарвлення і при висиханні залишається білим, не забарвлюючи м'якуш і пластинки. Під дією гідроксиду калію (KOH) поверхня шапинки жовтіє. Запах сильний і солодкуватий, нагадує кокосову стружку; смак спочатку м'який, згодом поступово стає злегка гіркуватим і помірно їдким.",
+      "sporePrint": "Споровий порошок кремово-білий до блідо-кремового (близько 2b за шкалою Романьєзі). Спори майже кулясті до широко-еліпсоїдних, 5,5–9 × 5–7 мкм (у середньому 6,5–8,1 × 5,0–6,3 мкм, Q = 1,1–1,3), орнаментовані амілоїдними бородавками й гребенями заввишки 0,5–1,0 мкм, розташованими у вигляді зеброподібного або частково сітчастого візерунка, з переважно неамілоїдною супрагілярною плямою.",
+      "habitat": "Утворює ектомікоризу переважно з березами (Betula), зрідка відзначається з вільхою (Alnus) або вербою (Salix), на вологих бідних на основи кислих ґрунтах у лісах, на болотах, трав'янистих галявинах і в парках, часто серед моху або сфагнуму (Sphagnum), на висоті до 2000 м над рівнем моря. Плодоносить поодинці або розсіяними групами з липня до листопада в межах помірного й північного ареалу.",
+      "uses": "Умовно-їстівний гриб, хоча через тонкий м'якуш і їдкий посмак у Центральній та Західній Європі його часто вважають малоцінним або неїстівним. Там, де його споживають, гриб ретельно відварюють, солять або маринують чи використовують у невеликій кількості як ароматну приправу; у китайській провінції Юньнань він продається на сільських ринках.",
+      "confusion": "Lactarius vietus також росте під березами і має сірувато-лілову шапинку, проте дещо більший, вирізняється клейкою шапинкою, не має кокосового запаху й виділяє білий молочний сік, що при висиханні на пластинках стає сіро-зеленим. Lactarius mammosus має слабший кокосовий аромат, але кремезніший, із темнішою сірувато-бурою шапинкою та дуже їдким м'якушем, і росте під хвойними деревами, такими як ялина і сосна. Lactarius cocosiolens також сильно пахне кокосом, але має слизьку коричневу до оранжевої шапинку й плодоносить у прибережних хвойних лісах без берези. Lactarius lilacinus має кремезніше плодове тіло з насиченішою лілово-рожевою шапинкою, пахне любистком або фруктами, а не кокосом, і пов'язаний із вільхою, тоді як Lactarius helvus більший і м'ясистіший, із сильним запахом любистку або пажитнику та водянистим прозорим молочним соком. Lactarius pilatii також трапляється з березою на вологих сфагнових болотах, але не має запаху і в молодості вирізняється клейкою червонувато-бурою шапинкою.",
+      "notes": "Із плодових тіл виділено низку сесквітерпенових сполук. Характерний солодкий аромат кокосу часто посилюється під час підсихання зразків, що робить його однією з найнадійніших польових ознак для відрізнення цього невеликого гриба від подібних блідозабарвлених видів під березами."
+    },
+    "zh": {
+      "description": "一種小型至中型的外生菌根傘菌，單生、散生或群生於樺木下的潮濕酸性林地土壤及泥炭蘚中。廣泛且常見於包括斯瓦巴在內的歐洲各地，亦分布於北亞、中國、日本、北美洲及紐西蘭。",
+      "cap": "菌蓋直徑1.5–7 cm，菌肉薄而脆弱，幼時呈凸面且邊緣內捲，不久即展開並轉為淺凹至漏斗狀，中央常具一小臍突或乳頭狀突起，邊緣銳利，有時略具細條紋。表面乾燥、無光澤，呈細絨毛狀或被白粉，潮濕時偶略帶油膩感；淺灰紫色、粉紅淡黃褐色或暗灰褐色，老後褪為淡黃褐色，通常無環紋或僅具微弱環紋。",
+      "hymenium": "菌褶密而窄，直生至延生，其間夾雜許多短褶，近菌柄處有時分叉；淡乳黃色至粉紅淡黃褐色，老後出現灰紫色或灰褐色斑點，傷處不變色。擔子棒狀，多具4孢子，28–46 × 8–12 µm；褶緣大囊狀體棒狀至紡錘形（40–85 × 7–10 µm），褶側大囊狀體狹紡錘形至棒狀（40–90 × 5–12 µm）。",
+      "stipe": "菌柄高2–7 cm、粗0.4–1.5 cm，圓柱形或向基部略膨大，偶有壓扁或縱溝，質地柔軟脆弱，不久即變中空。表面乾燥平滑且無凹坑，頂端被微粉，基部常覆有白色氈毛；與菌蓋同色或較淺，呈淡乳黃褐色至粉紅色，無菌環。",
+      "flesh": "菌肉薄、柔軟而脆弱，白色至淡黃褐色，浸水時呈粉紅褐色，切開不變色。乳汁白色至水樣白色，量少至中等，暴露於空氣中不變色，乾燥後呈白色，不使菌肉或菌褶著色。菌蓋表面遇氫氧化鉀（KOH）變黃。氣味濃郁香甜，似乾燥椰絲；初嚐味淡，隨後逐漸轉為微苦並具中等辛辣味。",
+      "sporePrint": "孢子印乳白色至淡乳黃色（在Romagnesi色階上約為2b）。孢子近球形至寬橢圓形，5.5–9 × 5–7 µm（平均6.5–8.1 × 5.0–6.3 µm，Q = 1.1–1.3），表面具高0.5–1.0 µm的類澱粉質疣與稜脊，排列成斑馬紋狀至部分網狀，臍斑大部非類澱粉質。",
+      "habitat": "主要與樺木屬（Betula）形成外生菌根，偶有報導與榿木屬（Alnus）或柳屬（Salix）共生，生長於林地、沼澤、草地空地及公園中潮濕、貧鹼、酸性的土壤上，常埋生於苔蘚或泥炭蘚（Sphagnum）中，海拔可達2,000 m。在其溫帶與北方分布區內，於7月至11月單生或散生結實。",
+      "uses": "有條件可食，但因菌肉薄且帶有辛辣餘味，在中歐與西歐的圖鑑中常被視為食用價值不高或不可食。在食用地區，通常會徹底煮熟、鹽水醃漬或鹽漬，或少量用作芳香調味料，在中國雲南省的農村市場有售。",
+      "confusion": "Lactarius vietus同樣與樺木共生且具灰紫色菌蓋，但體型略大、菌蓋黏滑，缺乏椰子氣味，其白色乳汁在菌褶上乾燥後會轉為灰綠色。Lactarius mammosus帶有較淡的椰子氣味，但體型較粗壯，菌蓋呈較深的灰褐色，菌肉辛辣味強烈，且生長於雲杉、松樹等針葉樹下。Lactarius cocosiolens同樣具有濃烈的椰子氣味，但菌蓋黏滑呈褐色至橙色，生於無樺木的沿海針葉林中。Lactarius lilacinus菌蓋較粗壯且呈較深的紫粉紅色，氣味似歐當歸或果香而非椰子，並與榿木共生；而Lactarius helvus體型較大、菌肉較厚，具濃烈的歐當歸或胡蘆巴氣味及水樣透明乳汁。Lactarius pilatii同樣生於潮濕泥炭蘚沼澤的樺木下，但無氣味且幼時菌蓋黏滑呈紅褐色。",
+      "notes": "已從子實體中分離出多種倍半萜類化合物。這種獨特的香甜椰子氣味常在標本開始乾燥時變得更為濃郁，使其成為野外區分這種小型真菌與樺木下其他相似淺色物種最可靠的特徵之一。"
+    },
+    "zh-hans": {
+      "description": "一种小型至中型的外生菌根伞菌，单生、散生或群生于桦木下的潮湿酸性林地土壤及泥炭藓中。广泛且常见于包括斯瓦尔巴在内的欧洲各地，也分布于北亚、中国、日本、北美洲及新西兰。",
+      "cap": "菌盖直径1.5–7 cm，菌肉薄而脆弱，幼时呈凸面且边缘内卷，不久即展开并转为浅凹至漏斗状，中央常具一小脐突或乳头状突起，边缘锐利，有时略具细条纹。表面干燥、无光泽，呈细绒毛状或被白粉，潮湿时偶略带油腻感；浅灰紫色、粉红淡黄褐色或暗灰褐色，老后褪为淡黄褐色，通常无环纹或仅具微弱环纹。",
+      "hymenium": "菌褶密而窄，直生至延生，其间夹杂许多短褶，近菌柄处有时分叉；淡乳黄色至粉红淡黄褐色，老后出现灰紫色或灰褐色斑点，伤处不变色。担子棒状，多具4孢子，28–46 × 8–12 µm；褶缘大囊状体棒状至纺锤形（40–85 × 7–10 µm），褶侧大囊状体狭纺锤形至棒状（40–90 × 5–12 µm）。",
+      "stipe": "菌柄高2–7 cm、粗0.4–1.5 cm，圆柱形或向基部略膨大，偶有压扁或纵沟，质地柔软脆弱，不久即变中空。表面干燥平滑且无凹坑，顶端被微粉，基部常覆有白色毡毛；与菌盖同色或较浅，呈淡乳黄褐色至粉红色，无菌环。",
+      "flesh": "菌肉薄、柔软而脆弱，白色至淡黄褐色，浸水时呈粉红褐色，切开不变色。乳汁白色至水样白色，量少至中等，暴露于空气中不变色，干燥后呈白色，不使菌肉或菌褶着色。菌盖表面遇氢氧化钾（KOH）变黄。气味浓郁香甜，似干燥椰丝；初尝味淡，随后逐渐转为微苦并具中等辛辣味。",
+      "sporePrint": "孢子印乳白色至淡乳黄色（在Romagnesi色阶上约为2b）。孢子近球形至宽椭圆形，5.5–9 × 5–7 µm（平均6.5–8.1 × 5.0–6.3 µm，Q = 1.1–1.3），表面具高0.5–1.0 µm的类淀粉质疣与棱脊，排列成斑马纹状至部分网状，脐斑大部非类淀粉质。",
+      "habitat": "主要与桦木属（Betula）形成外生菌根，偶有报道与桤木属（Alnus）或柳属（Salix）共生，生长于林地、沼泽、草地空地及公园中潮湿、贫碱、酸性的土壤上，常埋生于苔藓或泥炭藓（Sphagnum）中，海拔可达2,000 m。在其温带与北方分布区内，于7月至11月单生或散生结实。",
+      "uses": "有条件可食，但因菌肉薄且带有辛辣余味，在中欧与西欧的图鉴中常被视为食用价值不高或不可食。在食用地区，通常会彻底煮熟、盐水腌渍或盐渍，或少量用作芳香调味料，在中国云南省的农村市场有售。",
+      "confusion": "Lactarius vietus同样与桦木共生且具灰紫色菌盖，但体型略大、菌盖黏滑，缺乏椰子气味，其白色乳汁在菌褶上干燥后会转为灰绿色。Lactarius mammosus带有较淡的椰子气味，但体型较粗壮，菌盖呈较深的灰褐色，菌肉辛辣味强烈，且生长于云杉、松树等针叶树下。Lactarius cocosiolens同样具有浓烈的椰子气味，但菌盖黏滑呈褐色至橙色，生于无桦木的沿海针叶林中。Lactarius lilacinus菌盖较粗壮且呈较深的紫粉红色，气味似欧当归或果香而非椰子，并与桤木共生；而Lactarius helvus体型较大、菌肉较厚，具浓烈的欧当归或胡芦巴气味及水样透明乳汁。Lactarius pilatii同样生于潮湿泥炭藓沼泽的桦木下，但无气味且幼时菌盖黏滑呈红褐色。",
+      "notes": "已从子实体中分离出多种倍半萜类化合物。这种独特的香甜椰子气味常在标本开始干燥时变得更为浓郁，使其成为野外区分这种小型真菌与桦木下其他相似浅色物种最可靠的特征之一。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus glyciosmus",
+      "author": "Fr.",
+      "year": 1818,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Galorrheus glyciosmus",
+      "author": "(Fr.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Lactifluus glyciosmus",
+      "author": "(Fr.) Kuntze",
+      "year": 1891,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Lactarius glyciosmus var. fragilis",
+      "author": "A. Blytt",
+      "year": 1905,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactarius glyciosmus f. zonata",
+      "author": "Killerm.",
+      "year": 1933,
+      "rank": "forma",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false
 }
 ];
