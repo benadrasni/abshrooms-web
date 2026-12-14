@@ -357727,5 +357727,2086 @@ export const CATALOG = [
     }
   ],
   "reserved": false
+},
+{
+  "id": 358,
+  "name": "Lactifluus vellereus",
+  "author": "(Fr.) Kuntze",
+  "citation": "Revis. gen. pl. (Leipzig) 2: 857 (1891)",
+  "family": "Russulaceae",
+  "genus": "Lactifluus",
+  "order": "Russulales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Russulales",
+    "Russulaceae",
+    "Lactifluus"
+  ],
+  "summary": [
+    "Russulales",
+    "Russulaceae",
+    "Lactifluus"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "white",
+    "yellow",
+    "brown"
+  ],
+  "capFrom": 8.0,
+  "capTo": 25.0,
+  "stipeHeightFrom": 2.0,
+  "stipeHeightTo": 8.0,
+  "stipeThickFrom": 2.0,
+  "stipeThickTo": 5.0,
+  "fruitingFrom": 7,
+  "fruitingTo": 11,
+  "label": {
+    "en": "fleecy milkcap",
+    "sk": "rýdzik plstnatý",
+    "cs": "ryzec plstnatý",
+    "da": "hvidfiltet mælkehat",
+    "de": "Wolliger Milchling",
+    "es": "lactario aterciopelado",
+    "et": "rädiriisikas",
+    "fi": "liiturousku",
+    "fr": "lactaire velouté",
+    "hr": "baršunasta mlječnica",
+    "hu": "pelyhes keserűgomba",
+    "ja": "ケシロハツ",
+    "lt": "piengrybis paliepis",
+    "lv": "samtainā krimilde",
+    "nl": "schaapje",
+    "no": "lodden hvitriske",
+    "pl": "mleczajowiec chrząstka",
+    "ru": "скрипица",
+    "sl": "polsteni mlečnik",
+    "sv": "luden vitriska",
+    "uk": "хрящ-молочник повстистий",
+    "zh": "絨白乳菇",
+    "zh-hans": "绒白乳菇"
+  },
+  "names": {
+    "en": [
+      "fleecy milk-cap"
+    ],
+    "de": [
+      "Erdschieber",
+      "Samtiger Milchling",
+      "Mildmilchender Wollschwamm"
+    ],
+    "hr": [
+      "kravlje vime",
+      "nevaljala sirovka",
+      "runjavka"
+    ],
+    "no": [
+      "lòden kvitriske"
+    ],
+    "pl": [
+      "mleczaj chrząstka"
+    ],
+    "ru": [
+      "груздь войлочный"
+    ]
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=231560",
+        "detail": "231560"
+      },
+      {
+        "group": "name",
+        "name": "Species Fungorum",
+        "href": "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=231560",
+        "detail": "231560"
+      },
+      {
+        "group": "name",
+        "name": "MycoBank",
+        "href": "https://www.mycobank.org/page/Name%20details%20page/231560"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      },
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.checklistbank.org/dataset/3LR/taxon/3RSMZ"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_vellereus"
+      },
+      {
+        "group": "name",
+        "name": "Wikidata",
+        "href": "https://www.wikidata.org/wiki/Q1349054"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Lactifluus_vellereus"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/lactarius-vellereus.php"
+      },
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Lactarius-vellereus/"
+      },
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Lactifluus&espece=vellereus"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Wolliger_Milchling",
+        "detail": "German"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fr.wikipedia.org/wiki/Lactaire_velout%C3%A9",
+        "detail": "French"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Mleczajowiec_chrz%C4%85stka",
+        "detail": "Polish"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%B8%D1%86%D0%B0",
+        "detail": "Russian"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://cs.wikipedia.org/wiki/Ryzec_plstnat%C3%BD",
+        "detail": "Czech"
+      }
+    ],
+    "cs": [
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Lactarius-vellereus/"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://cs.wikipedia.org/wiki/Ryzec_plstnat%C3%BD"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "da": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "de": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Wolliger_Milchling"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_vellereus"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "es": [
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_vellereus"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://es.wikipedia.org/wiki/Lactarius_vellereus"
+      }
+    ],
+    "et": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "fi": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fi.wikipedia.org/wiki/Liiturousku"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_vellereus"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "fr": [
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Lactifluus&espece=vellereus"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fr.wikipedia.org/wiki/Lactaire_velout%C3%A9"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_vellereus"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "hr": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "hu": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Pelyhes_keser%C5%B1gomba"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "ja": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "lt": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://lt.wikipedia.org/wiki/Piengrybis_paliepis"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_vellereus"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "lv": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "nl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Schaapje_(melkzwam)"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "no": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "pl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Mleczajowiec_chrz%C4%85stka"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_vellereus"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "pt": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pt.wikipedia.org/wiki/Lactarius_vellereus"
+      }
+    ],
+    "ro": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ro.wikipedia.org/wiki/Lactifluus_vellereus"
+      }
+    ],
+    "ru": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D0%B8%D1%86%D0%B0"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_vellereus"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "sk": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "sl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sl.wikipedia.org/wiki/Polsteni_mle%C4%8Dnik"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "sv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Luden_vitriska"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_vellereus"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551071",
+        "detail": "2551071"
+      }
+    ],
+    "uk": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://uk.wikipedia.org/wiki/%D0%A5%D1%80%D1%8F%D1%89-%D0%BC%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D0%BF%D0%BE%D0%B2%D1%81%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%B9"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Lactarius_vellereus"
+      }
+    ],
+    "zh": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://zh.wikipedia.org/wiki/%E7%BB%92%E7%99%BD%E4%B9%B3%E8%8F%87"
+      }
+    ],
+    "zh-hans": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://zh.wikipedia.org/wiki/%E7%BB%92%E7%99%BD%E4%B9%B3%E8%8F%87"
+      }
+    ]
+  },
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_vellereus/Lactifluus_vellereus@1600.webp",
+  "plateCredit": {
+    "author": "Gemini",
+    "license": "Generated with Gemini",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_vellereus/Lactifluus_vellereus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_vellereus/Lactifluus_vellereus_1.webp",
+      "author": "Dr. Hans-Günter Wagner",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:DSC08130_(48992388886).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_vellereus/Lactifluus_vellereus_2.webp",
+      "author": "Jckowal",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vellereus_(Mleczaj_chrz%C4%85stka).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_vellereus/Lactifluus_vellereus_3.webp",
+      "author": "Annabel",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vellereus.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_vellereus/Lactifluus_vellereus_4.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vellereus_G4.JPG"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_vellereus/Lactifluus_vellereus_5.webp",
+      "author": "Dr. Hans-Günter Wagner",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vellerus_(29754412900).jpg"
+    }
+  ],
+  "added": "2026-12-14",
+  "text": {
+    "en": {
+      "description": "A large, stout ectomycorrhizal agaric fruiting solitarily or in scattered groups on the ground in broadleaf and mixed woodlands, often pushing up through soil and leaf litter. Widespread and common across Europe from Scandinavia and Britain to the Mediterranean, and recorded also from North Africa, the Canary Islands, northern Asia, and North America.",
+      "cap": "8–25 cm across (occasionally from 5 cm or exceptionally reaching 30 cm), thick-fleshed, hard, and rigid. Convex with a strongly inrolled margin when young, soon expanding and becoming broadly depressed to funnel-shaped with a sharp, wavy, unzoned margin. The dry, matte surface is distinctly woolly-felted to velvety, especially dense towards the rim, glabrescent and sometimes cracking into patches in dry weather; chalk-white to cream at first, developing pale yellowish-ochre to brownish spots and patches with age.",
+      "hymenium": "Gills are thick, rigid, narrow (3–7 mm deep), adnate to shortly decurrent, moderately distant to fairly widely spaced, often forked, interspersed with shorter lamellulae, and occasionally connected by faint cross-veins. Whitish to pale cream when young, gradually turning pale ochre-yellow to pinkish-ochre with age and staining ochre-brown in irregular patches where bruised or where latex dries. Basidia are 48–56 × 7–8 µm; fusiform to ventricose cystidia with rounded apices (80–100 × 6–9 µm) are abundant on both gill faces and edges, accompanied by numerous laticiferous hyphae.",
+      "stipe": "2–8 cm tall and 2–5 cm thick, short, stout, solid, and hard, central or slightly eccentric, cylindrical or tapering slightly towards the base. Coloured chalk-white to cream or faintly lemon-tinged like the cap, bruising pale ochre-tawny, with a dry, finely woolly-felted to velvety surface that becomes smooth with age and occasionally shows shallow depressions; whitish-grey mycelium binds humus at the base, and there is no ring.",
+      "flesh": "Thick, firm, hard, and crumbly-granular, white, slowly turning pale cream-yellow to yellowish-ochre when cut, sometimes with a faint pinkish-violet flush at the edges. Exudes abundant white latex in young fruit bodies (scantier in dry or old specimens) that remains white on the flesh, dries pale sulphur-yellow on glass, and stains the gills ochre-brown; isolated from the flesh the latex tastes almost mild to slightly bitter-astringent, whereas the flesh itself is intensely hot and acrid. Potassium hydroxide (KOH) gives no reaction on the flesh or latex, guaiac turns the flesh immediately and persistently strong green, and iron(II) sulphate (FeSO₄) turns it pink, darkening to dirty carmine-pink with greyish-brown areas. Odour is faint, slightly sour or reminiscent of Russula delica.",
+      "sporePrint": "White. Basidiospores are subglobose to broadly ellipsoid, 7–10(–12) × 5–8.5(–10) µm, ornamented with low amyloid warts connected by fine ridges forming an incomplete reticulum.",
+      "habitat": "Ectomycorrhizal with broadleaf and coniferous trees, most commonly beech (Fagus) and oak (Quercus), and also hornbeam (Carpinus), birch (Betula), and spruce (Picea). Fruits on fresh, moderately nutrient-poor, base-rich brown soils over limestone, marl, basalt, or feldspar-rich silicates, and less frequently on acidic soils, in woodlands, forest edges, clearings, parks, and gardens. Appears from July to November, peaking in September and October.",
+      "uses": "Generally regarded as inedible in western, central, and southern Europe because of its tough flesh and fiercely acrid taste. Although non-toxic, simple soaking does not remove the acridity; in parts of eastern Europe, the Carpathians, and Russia (including Siberia), it is traditionally rendered palatable by prolonged soaking and lacto-fermentation in brine, by boiling for about 20 minutes before salting or pickling in vinegar, or by slicing thinly and frying briskly.",
+      "confusion": "Lactifluus bertillonii is nearly identical in appearance but has fiercely acrid latex even when tasted apart from the flesh, and its flesh and latex react rapidly orange to golden-yellow with potassium hydroxide (KOH). Lactifluus piperatus is usually smaller with a proportionally longer stipe, a smooth rather than woolly-felted cap, and markedly more crowded, thin gills. Lactifluus glaucescens has a smooth cap and latex that turns greyish-green to bluish-green on drying or bruising. Lactarius controversus grows primarily with poplars and willows, has distinctly flesh-pink gills, and often shows rosy-pink markings or zones on the cap. Russula delica and Russula chloroides share the large white funnel-shaped habit but lack milky latex altogether and are not fiercely acrid.",
+      "notes": "Phylogenetic studies separated this species and several other large, chalk-white north-temperate milkcaps from Lactarius into the predominantly tropical genus Lactifluus, where it is most closely related to Lactifluus bertillonii. The stout fruit bodies often emerge partly buried under soil and leaf litter, carrying debris on the cap, and decay slowly owing to their hard, dense flesh."
+    },
+    "ar": {
+      "description": "فطر صفائحي كبير وممتلئ، متعايش جذريًا فطريًا خارجيًا (إكتوميكوريزا)، يثمر منفردًا أو في مجموعات متفرقة على الأرض في الغابات عريضة الأوراق والمختلطة، وغالبًا ما يشق طريقه عبر التربة وفرشة الأوراق المتساقطة. واسع الانتشار وشائع في جميع أنحاء أوروبا من إسكندنافيا وبريطانيا إلى حوض البحر الأبيض المتوسط، كما سُجِّل أيضًا في شمال أفريقيا وجزر الكناري وشمال آسيا وأمريكا الشمالية.",
+      "cap": "يبلغ قطرها ٨–٢٥ سم (تبدأ أحيانًا من ٥ سم أو تصل استثنائيًا إلى ٣٠ سم)، سميكة اللحم وصلبة ومتماسكة. تكون محدبة ذات حافة ملفوفة بقوة نحو الداخل في الصغر، ثم سرعان ما تنبسط وتصبح مقعرة على نحو واسع إلى قمعية الشكل ذات حافة حادة ومتموجة وغير مخططة بحلقات. سطحها الجاف والمطفي صوفي-لبادي إلى مخملي بوضوح، ويزداد كثافة نحو الحافة، ويصبح أكثر ملسًا مع التقدم في العمر وقد يتشقق أحيانًا إلى بقع في الطقس الجاف؛ لونه أبيض طباشيري إلى كريمي في البداية، ثم تظهر عليه بقع ولطخات صفراء مغرية باهتة إلى بنية مائلة للصفرة مع التقدم في العمر.",
+      "hymenium": "الصفائح سميكة وصلبة وضيقة (عمقها ٣–٧ مم)، ملتصقة بالساق إلى قصيرة الامتداد عليها، متباعدة بدرجة متوسطة إلى واسعة إلى حد ما، وغالبًا ما تكون متفرعة، وتتخللها صفيحات أقصر، وترتبط أحيانًا بعروق عرضية باهتة. تكون مبيضة إلى كريمية باهتة في الصغر، ثم تتحول تدريجيًا إلى أصفر مغري باهت أو مغري وردي مع التقدم في العمر، وتتلطخ باللون البني المغري في بقع غير منتظمة عند الكدم أو حيث تجف العصارة اللبنية. يبلغ حجم الدعامات (البازيديات) ٤٨–٥٦ × ٧–٨ ميكرومتر؛ وتنتشر الخلايا الكيسية (السيستيديا) المغزلية إلى المنتفخة ذات القمم المستديرة (٨٠–١٠٠ × ٦–٩ ميكرومتر) بوفرة على وجوه الصفائح وحوافها، وترافقها خيوط فطرية عديدة مفرزة للعصارة اللبنية.",
+      "stipe": "يبلغ ارتفاعها ٢–٨ سم وسماكتها ٢–٥ سم، وهي قصيرة وممتلئة ومصمتة وصلبة، مركزية أو مائلة قليلًا عن المركز، أسطوانية أو تضيق قليلًا نحو القاعدة. لونها أبيض طباشيري إلى كريمي أو مشوب بصفرة ليمونية خفيفة مثل القبعة، وتتلون عند الكدم بلون مغري أسمر باهت، وسطحها جاف وصوفي-لبادي ناعم إلى مخملي يصبح أملس مع التقدم في العمر ويُظهر أحيانًا تجاويف ضحلة؛ يربط غزل فطري أبيض رمادي الدبال عند القاعدة، ولا توجد حلقة.",
+      "flesh": "سميك ومتماسك وصلب وهش-حبيبي، أبيض اللون، يتحول ببطء عند القطع إلى أصفر كريمي باهت أو أصفر مغري، وأحيانًا مع مسحة وردية بنفسجية خفيفة عند الحواف. يفرز عصارة لبنية بيضاء غزيرة في الأجسام الثمرية الفتية (وتقل في العينات الجافة أو المسنّة) تبقى بيضاء على اللحم، وتجف بلون أصفر كبريتي باهت على الزجاج، وتلطخ الصفائح بلون بني مغري؛ وعند تذوق العصارة بمعزل عن اللحم يكون طعمها شبه معتدل إلى مر قابض قليلًا، في حين أن اللحم نفسه شديد الحدة ولاذع بقوة. لا يُحدث هيدروكسيد البوتاسيوم (KOH) أي تفاعل على اللحم أو العصارة، بينما تحوّل صبغة الغواياك اللحم فورًا وبثبات إلى أخضر قوي، وتحوّله كبريتات الحديد الثنائي (FeSO₄) إلى وردي يغمق إلى وردي قرمزي باهت مع مناطق رمادية بنية. الرائحة خفيفة، حامضية قليلًا أو تذكّر بفطر Russula delica.",
+      "sporePrint": "بيضاء. الأبواغ الدعامية شبه كروية إلى إهليلجية عريضة، مقاسها ٧–١٠(–١٢) × ٥–٨٫٥(–١٠) ميكرومتر، مزينة بثآليل نشوية (أميلويدية) منخفضة تتصل بحواف دقيقة مكوِّنة شبكة غير مكتملة.",
+      "habitat": "متعايش جذريًا فطريًا خارجيًا (إكتوميكوريزا) مع الأشجار عريضة الأوراق والصنوبرية، وأكثرها شيوعًا الزان (Fagus) والبلوط (Quercus)، وكذلك النير (Carpinus) والبتولا (Betula) والتنوب (Picea). يثمر على الترب البنية الرطبة، الفقيرة نسبيًا بالمغذيات والغنية بالقواعد فوق الحجر الجيري أو المارل أو البازلت أو السيليكات الغنية بالفلسبار، وبدرجة أقل على الترب الحمضية، في الغابات وحوافها والفسحات الحرجية والمنتزهات والحدائق. يظهر من يوليو إلى نوفمبر، ويبلغ ذروته في سبتمبر وأكتوبر.",
+      "uses": "يُعد عمومًا غير صالح للأكل في غرب أوروبا ووسطها وجنوبها بسبب لحمه القاسي وطعمه اللاذع بشدة. وعلى الرغم من أنه غير سام، فإن النقع البسيط لا يزيل حدته؛ وفي أجزاء من شرق أوروبا وجبال الكاربات وروسيا (بما في ذلك سيبيريا)، يُجعل مستساغًا تقليديًا عبر النقع المطول والتخمير اللبني في محلول ملحي، أو بسلق الفطر نحو ٢٠ دقيقة قبل التمليح أو التخليل في الخل، أو بتقطيعه شرائح رقيقة وقليه بسرعة.",
+      "confusion": "يتشابه Lactifluus bertillonii معه تقريبًا في المظهر، غير أن عصارته اللبنية شديدة اللذع حتى عند تذوقها بمعزل عن اللحم، كما يتفاعل لحمه وعصارته بسرعة مع هيدروكسيد البوتاسيوم (KOH) باللون البرتقالي إلى الأصفر الذهبي. أما Lactifluus piperatus فيكون عادة أصغر حجمًا وذو ساق أطول نسبيًا وقبعة ملساء بدلًا من الصوفية اللبادية وصفائح أكثر تقاربًا ورقة بوضوح. ويتميز Lactifluus glaucescens بقبعة ملساء وعصارة لبنية تتحول إلى أخضر رمادي أو أخضر مزرق عند الجفاف أو الكدم. وينمو Lactarius controversus أساسًا مع الحور والصفصاف، وله صفائح وردية لحمية واضحة، وغالبًا ما تظهر على قبعته علامات أو حلقات وردية. أما Russula delica وRussula chloroides فيشتركان معه في الشكل الكبير الأبيض القمعي، لكنهما يفتقران تمامًا إلى العصارة اللبنية وليسا شديدي اللذع.",
+      "notes": "فصلت الدراسات الفيلوجينية هذا النوع وعدة أنواع أخرى كبيرة بيضاء طباشيرية من المنطقة المعتدلة الشمالية عن جنس Lactarius وأدرجتها في جنس Lactifluus الاستوائي في غالبيته، حيث يرتبط بأقرب صلة بالنوع Lactifluus bertillonii. وغالبًا ما تبرز الأجسام الثمرية الممتلئة وهي مدفونة جزئيًا تحت التربة وفرشة الأوراق حاملةً البقايا النباتية على القبعة، وتتحلل ببطء بفضل لحمها الصلب والكثيف."
+    },
+    "bg": {
+      "description": "Едра, набита ектомикоризна пластинчата гъба, която плододава единично или на разпръснати групи върху почвата в широколистни и смесени гори, често пробивайки си път през пръстта и листната постилка. Широко разпространена и обичайна в цяла Европа от Скандинавия и Великобритания до Средиземноморието, а също така е установена в Северна Африка, на Канарските острови, в Северна Азия и Северна Америка.",
+      "cap": "С диаметър 8–25 см (понякога от 5 см или по изключение достигаща 30 см), дебеломесеста, твърда и корава. В млада възраст изпъкнала със силно подвит ръб, скоро се разтваря и става широко вдлъбната до фуниевидна с остър, вълнообразен, незониран ръб. Сухата, матова повърхност е отчетливо вълнесто-плъстена до кадифена, особено гъсто към ръба, с възрастта оголява, а при сухо време понякога се напуква на участъци; отначало тебеширенобяла до кремава, по-късно образува бледожълтеникаво-охрени до кафеникави петна.",
+      "hymenium": "Ламелите са дебели, твърди, тесни (3–7 мм високи), прираснали до късо низбягващи, умерено редки до доста раздалечени, често разклонени, примесени с по-къси ламелки и понякога свързани със слаби напречни жилки. В млада възраст белезникави до бледокремави, с възрастта постепенно стават бледоохреножълти до розово-охрени, а при нараняване или засъхване на млечния сок се обагрят в неправилни охренокафяви петна. Базидиите са 48–56 × 7–8 мкм; вретеновидни до издути цистиди със заоблени върхове (80–100 × 6–9 мкм) са изобилни както по стените, така и по ръбовете на ламелите, придружени от многобройни млечни хифи.",
+      "stipe": "Високо 2–8 см и дебело 2–5 см, късо, набито, плътно и твърдо, централно или леко ексцентрично, цилиндрично или слабо стесняващо се към основата. Оцветено тебеширенобяло до кремаво или със слаб лимонен оттенък като гуглата, при нараняване потъмнява до бледоохрено-жълтокафяво; повърхността му е суха, фино вълнесто-плъстена до кадифена, с възрастта става гладка и понякога има плитки вдлъбнатини. Белезникавосив мицел споява хумуса в основата, а пръстен липсва.",
+      "flesh": "Дебело, плътно, твърдо и трошливо-зърнесто, бяло, при разрез бавно пожълтява до бледокремавожълто или жълтеникаво-охрено, понякога със слаб розово-виолетов оттенък по краищата. В млади плодни тела отделя изобилен бял млечен сок (по-оскъден при сухи или стари екземпляри), който остава бял върху месото, засъхва бледосярножълто върху стъкло и обагря ламелите охренокафяво; опитан отделно от месото, млечният сок е почти мек до леко горчиво-стипчив, докато самото месо е изключително лютиво и парливо. Калиевата основа (KOH) не дава реакция върху месото или млечния сок, гваяковата тинктура оцветява месото мигновено и трайно в наситено зелено, а железният(II) сулфат (FeSO₄) го обагря в розово, потъмняващо до мръснокарминенорозово със сиво-кафяви участъци. Миризмата е слаба, леко кисела или напомняща Russula delica.",
+      "sporePrint": "Бял. Базидиоспорите са почти кълбовидни до широко елипсовидни, 7–10(–12) × 5–8,5(–10) мкм, орнаментирани с ниски амилоидни брадавички, свързани с фини гребенчета в непълна мрежа.",
+      "habitat": "Ектомикоризна гъба с широколистни и иглолистни дървета, най-често бук (Fagus) и дъб (Quercus), както и габър (Carpinus), бреза (Betula) и смърч (Picea). Плододава върху свежи, умерено бедни на хранителни вещества, богати на бази кафяви почви върху варовик, мергел, базалт или богати на фелдшпат силикати, по-рядко върху кисели почви, в гори, по горски покрайнини, поляни, паркове и градини. Появява се от юли до ноември, с пик през септември и октомври.",
+      "uses": "В Западна, Централна и Южна Европа обикновено се смята за неядлива поради жилавото си месо и силно лютивия вкус. Макар да не е отровна, обикновеното накисване не премахва лютивината; в части от Източна Европа, Карпатите и Русия (включително Сибир) традиционно се прави годна за консумация чрез продължително накисване и млечнокисела ферментация в саламура, чрез варене около 20 минути преди осоляване или мариноване в оцет, или чрез нарязване на тънки резени и бързо изпържване.",
+      "confusion": "Lactifluus bertillonii е почти идентична на външен вид, но има силно лютив млечен сок дори когато се опита отделно от месото, а месото и млечният ѝ сок реагират бързо в оранжево до златистожълто с калиева основа (KOH). Lactifluus piperatus обикновено е по-дребна, със съразмерно по-дълго пънче, гладка вместо вълнесто-плъстена гугла и значително по-гъсти, тънки ламели. Lactifluus glaucescens има гладка гугла и млечен сок, който при засъхване или нараняване става сиво-зелен до синьо-зелен. Lactarius controversus расте предимно под тополи и върби, има отчетливо меснорозови ламели и често показва розови петна или зони по гуглата. Russula delica и Russula chloroides имат сходен едър бял фуниевиден облик, но изобщо не отделят млечен сок и не са силно лютиви.",
+      "notes": "Филогенетични изследвания отделиха този вид и няколко други едри, тебеширенобели вида от северната умерена зона от род Lactarius в предимно тропическия род Lactifluus, където той е най-близкородствен с Lactifluus bertillonii. Набитите плодни тела често поникват частично заровени под почвата и листната постилка, изнасяйки растителни остатъци върху гуглата, и се разлагат бавно поради твърдото си, плътно месо."
+    },
+    "cs": {
+      "description": "Velká, statná ektomykorhizní lupenatá houba, která plodí jednotlivě nebo v roztroušených skupinách na zemi v listnatých a smíšených lesích, přičemž se často prodírá půdou a opadaným listím. Je široce rozšířená a hojná v celé Evropě od Skandinávie a Británie až po Středomoří a byla zaznamenána také v severní Africe, na Kanárských ostrovech, v severní Asii a v Severní Americe.",
+      "cap": "8–25 cm v průměru (ojediněle od 5 cm nebo výjimečně až 30 cm), tlustomasý, tvrdý a pevný. V mládí sklenutý se silně podvinutým okrajem, brzy se rozprostírá a stává se široce vmáčklým až nálevkovitým s ostrým, zvlněným, nezónovaným okrajem. Suchý, matný povrch je výrazně vlnatě plstnatý až sametový, nejhustěji směrem k okraji, časem olysávající a za sucha někdy políčkovitě rozpraskaný; zpočátku křídově bílý až krémový, stářím se na něm objevují bledě žlutookrové až nahnědlé skvrny a plochy.",
+      "hymenium": "Lupeny jsou tlusté, tuhé, úzké (3–7 mm vysoké), přirostlé až krátce sbíhavé, středně řídké až dosti řídké, často vidličnatě větvené, prostřídané kratšími lupénky a občas propojené nevýraznými příčnými žilkami. V mládí bělavé až bledě krémové, stářím postupně přecházejí do bledě okrově žluté až růžově okrové a v místech poranění nebo zasychání mléka se nepravidelně skvrnitě zbarvují okrově hnědě. Bazidie měří 48–56 × 7–8 µm; vřetenovité až břichaté cystidy se zaoblenými vrcholy (80–100 × 6–9 µm) jsou hojné na plochách i ostřích lupenů, doprovázené četnými mléčnicemi.",
+      "stipe": "2–8 cm vysoký a 2–5 cm tlustý, krátký, statný, plný a tvrdý, středový nebo mírně výstředný, válcovitý nebo směrem k bázi mírně zúžený. Zbarvený křídově bíle až krémově nebo slabě citronově jako klobouk, po otlačení bledě okrově žlutohnědý, se suchým, jemně vlnatě plstnatým až sametovým povrchem, který stářím ohladne a občas vykazuje mělké jamky; na bázi spojuje humus bělošedé mycelium, prsten chybí.",
+      "flesh": "Tlustá, pevná, tvrdá a drobivě zrnitá, bílá, na řezu pomalu přecházející do bledě krémově žluté až žlutookrové, někdy se slabým růžovofialovým nádechem u okrajů. V mladých plodnicích roní hojné bílé mléko (v suchých nebo starých plodnicích slaběji), které na dužnině zůstává bílé, na skle zasychá bledě sírově žlutě a lupeny zbarvuje okrově hnědě; odděleně od dužniny chutná mléko téměř mírně až slabě nahořkle svíravě, zatímco samotná dužnina je intenzivně palčivá a ostrá. Hydroxid draselný (KOH) nevyvolává na dužnině ani na mléku žádnou reakci, guajaková tinktura dužninu okamžitě a trvale barví sytě zeleně a síran železnatý (FeSO₄) ji barví růžově, přičemž tmavne do špinavě karmínově růžové se šedohnědými plochami. Vůně je slabá, mírně nakyslá nebo připomínající Russula delica.",
+      "sporePrint": "Bílý. Bazidiospory jsou téměř kulovité až široce elipsoidní, 7–10(–12) × 5–8,5(–10) µm, s ornamentikou tvořenou nízkými amyloidními bradavkami propojenými jemnými hřebínky do neúplné síťky.",
+      "habitat": "Ektomykorhizní s listnatými i jehličnatými stromy, nejčastěji s bukem (Fagus) a dubem (Quercus), a také s habrem (Carpinus), břízou (Betula) a smrkem (Picea). Plodí na čerstvých, středně živinami chudých, bázemi bohatých hnědých půdách nad vápencem, slínem, čedičem nebo živci bohatými silikáty, méně často na kyselých půdách, v lesích, na okrajích lesů, na mýtinách, v parcích a zahradách. Objevuje se od července do listopadu s vrcholem v září a říjnu.",
+      "uses": "V západní, střední a jižní Evropě je obecně považována za nejedlou kvůli tuhé dužnině a prudce palčivé chuti. Ačkoliv není jedovatá, pouhé máčení palčivost neodstraní; v částech východní Evropy, v Karpatech a v Rusku (včetně Sibiře) se tradičně upravuje k jídlu dlouhodobým máčením a mléčným kvašením ve slaném nálevu, vařením přibližně 20 minut před solením nebo nakládáním do octa, případně nakrájením na tenké plátky a prudkým smažením.",
+      "confusion": "Lactifluus bertillonii je vzhledově téměř totožný, má však prudce palčivé mléko i při ochutnání odděleně od dužniny a jeho dužnina i mléko reagují s hydroxidem draselným (KOH) rychle oranžově až zlatožlutě. Lactifluus piperatus bývá obvykle menší s poměrně delším třeněm, hladkým, nikoli vlnatě plstnatým kloboukem a výrazně hustšími, tenkými lupeny. Lactifluus glaucescens má hladký klobouk a mléko, které při zasychání nebo po poranění mění barvu na šedozelenou až modrozelenou. Lactarius controversus roste především pod topoly a vrbami, má výrazně masově růžové lupeny a na klobouku často růžové skvrny nebo zóny. Russula delica a Russula chloroides mají podobný velký bílý nálevkovitý vzrůst, ale zcela postrádají mléko a nejsou prudce palčivé.",
+      "notes": "Fylogenetické studie oddělily tento druh a několik dalších velkých křídově bílých druhů mírného pásma severní polokoule z rodu Lactarius do převážně tropického rodu Lactifluus, kde je nejblíže příbuzný druhu Lactifluus bertillonii. Statné plodnice často vyrůstají částečně zanořené pod půdou a opadaným listím, vynášejí na klobouku zbytky opadu a díky tvrdé, husté dužnině se rozkládají pomalu."
+    },
+    "da": {
+      "description": "En stor, kraftig ektomykorrhizadannende lamelsvamp, der vokser enkeltvis eller i spredte grupper på jorden i løv- og blandingsskove, hvor den ofte bryder op gennem jord og løvlag. Den er vidt udbredt og almindelig i hele Europa fra Skandinavien og Storbritannien til Middelhavsområdet og er også registreret i Nordafrika, på De Kanariske Øer, i det nordlige Asien og i Nordamerika.",
+      "cap": "8–25 cm bred (lejlighedsvis fra 5 cm eller undtagelsesvis op til 30 cm), tykkødet, hård og stiv. Som ung hvælvet med stærkt indrullet rand, men hurtigt udbredt og bredt fordybet til tragtformet med skarp, bølget, uzonepræget rand. Den tørre, matte overflade er tydeligt uldent filtet til fløjlsagtig, særlig tæt mod randen, senere mere glat og i tørt vejr undertiden opsprækkende i felter; først kridhvid til cremefarvet, med alderen med blegt gulokker til brunlige pletter og skjolder.",
+      "hymenium": "Lamellerne er tykke, stive, smalle (3–7 mm høje), tilvoksede til kort nedløbende, middelstillede til ret fjerne, ofte gaffeldelte, med indskudte kortere lameller og lejlighedsvis forbundet af svage tværårer. Som unge hvidlige til blegt cremefarvede, gradvist blegt okkergule til rosaokker med alderen og med okkerbrune, uregelmæssige pletter efter tryk eller hvor mælkesaften tørrer ind. Basidierne måler 48–56 × 7–8 µm; tenformede til bugede cystider med afrundet spids (80–100 × 6–9 µm) forekommer talrigt på både lamelflader og lamelægge sammen med talrige mælkesafthyfer.",
+      "stipe": "2–8 cm høj og 2–5 cm tyk, kort, kraftig, fuld og hård, central eller let ekscentrisk, cylindrisk eller svagt afsmalnende mod basis. Kridhvid til cremefarvet eller svagt citrongult anløbet som hatten, anløbende blegt okkerbrunt ved tryk, med tør, fint uldent filtet til fløjlsagtig overflade, der bliver glat med alderen og undertiden viser flade gruber; hvidgråt mycelium binder humus ved basis, og der er ingen ring.",
+      "flesh": "Tykt, fast, hårdt og skørt-kornet, hvidt, som ved gennemskæring langsomt bliver blegt cremegult til gulokker, undertiden med et svagt rosaviolet skær langs randen. Udskiller rigelig hvid mælkesaft hos unge frugtlegemer (mere sparsom hos tørre eller ældre eksemplarer), som forbliver hvid på kødet, tørrer blegt svovlgult ind på glas og farver lamellerne okkerbrune; adskilt fra kødet smager mælkesaften næsten mildt til svagt bittert-snerpende, mens selve kødet er intenst brændende skarpt. Kaliumhydroxid (KOH) giver ingen reaktion på kød eller mælkesaft, guajak farver kødet øjeblikkeligt og vedvarende kraftigt grønt, og jern(II)sulfat (FeSO₄) farver det rosa, mørknende til snavset karminrosa med gråbrune partier. Lugten er svag, let syrlig eller minder om Russula delica.",
+      "sporePrint": "Hvidt. Basidiesporerne er næsten kugleformede til bredt ellipsoide, 7–10(–12) × 5–8,5(–10) µm, ornamenterede med lave amyloide vorter forbundet af fine lister, der danner et ufuldstændigt netværk.",
+      "habitat": "Ektomykorrhizadannende med løv- og nåletræer, hyppigst bøg (Fagus) og eg (Quercus), samt avnbøg (Carpinus), birk (Betula) og gran (Picea). Vokser på friske, moderat næringsfattige, baserige brunjorde over kalksten, mergel, basalt eller feldspatrige silikater, sjældnere på sure jorde, i skove, skovbryn, lysninger, parker og haver. Forekommer fra juli til november med tyngdepunkt i september og oktober.",
+      "uses": "Regnes generelt som uspiselig i Vest-, Central- og Sydeuropa på grund af det seje kød og den brændende skarpe smag. Selvom arten ikke er giftig, fjerner simpel udblødning ikke skarpheden; i dele af Østeuropa, Karpaterne og Rusland (herunder Sibirien) gøres den traditionelt spiselig ved langvarig udblødning og mælkesyregæring i saltlage, ved kogning i omkring 20 minutter før saltning eller syltning i eddike, eller ved at skære den i tynde skiver og stege den kraftigt.",
+      "confusion": "Lactifluus bertillonii er næsten identisk af udseende, men har brændende skarp mælkesaft selv når den smages adskilt fra kødet, og både kød og mælkesaft reagerer hurtigt orange til gyldengult med kaliumhydroxid (KOH). Lactifluus piperatus er som regel mindre med forholdsvis længere stok, glat snarere end uldent filtet hat og tydeligt tættere, tynde lameller. Lactifluus glaucescens har glat hat og mælkesaft, der bliver grågrøn til blågrøn ved indtørring eller tryk. Lactarius controversus vokser hovedsageligt ved poppel og pil, har tydeligt kødrøde lameller og viser ofte rosarøde pletter eller zoner på hatten. Russula delica og Russula chloroides har samme store, hvide, tragtformede vækstform, men mangler helt mælkesaft og er ikke brændende skarpe.",
+      "notes": "Fylogenetiske studier har udskilt denne art og flere andre store, kridhvide, nordligt tempererede mælkehatte fra Lactarius til den overvejende tropiske slægt Lactifluus, hvor den er nærmest beslægtet med Lactifluus bertillonii. De kraftige frugtlegemer bryder ofte frem delvist begravet under jord og løv, bærer ofte plantemateriale på hatten og nedbrydes langsomt på grund af det hårde, tætte kød."
+    },
+    "de": {
+      "description": "Ein großer, stämmiger ektomykorrhizabildender Blätterpilz, der einzeln oder in lockeren Gruppen auf dem Erdboden in Laub- und Mischwäldern fruktifiziert und sich dabei häufig durch Erde und Laubstreu schiebt. In ganz Europa von Skandinavien und Großbritannien bis zum Mittelmeerraum weit verbreitet und häufig, zudem auch aus Nordafrika, den Kanarischen Inseln, Nordasien und Nordamerika nachgewiesen.",
+      "cap": "8–25 cm breit (gelegentlich ab 5 cm oder ausnahmsweise bis 30 cm), dickfleischig, hart und starr. Jung gewölbt mit stark eingerolltem Rand, bald ausgebreitet und breit niedergedrückt bis trichterförmig mit scharfem, welligem, ungezontem Rand. Die trockene, matte Oberfläche ist deutlich wollig-filzig bis samtig, zum Rand hin besonders dicht, im Alter verkahlend und bei Trockenheit mitunter felderig aufreißend; anfangs kreideweiß bis cremefarben, im Alter mit blass gelblich-ockerfarbenen bis bräunlichen Flecken und Stellen.",
+      "hymenium": "Die Lamellen sind dick, starr, schmal (3–7 mm breit), angewachsen bis kurz herablaufend, mäßig entfernt bis recht weitstehend, häufig gegabelt, mit kürzeren Lamelletten untermischt und gelegentlich durch schwache Queradern verbunden. Jung weißlich bis blass cremefarben, im Alter allmählich blass ockergelb bis rosaocker nachdunkelnd und an Druckstellen oder beim Eintrocknen der Milch unregelmäßig ockerbraun fleckend. Die Basidien messen 48–56 × 7–8 µm; spindelige bis bauchige Zystiden mit abgerundeten Spitzen (80–100 × 6–9 µm) sind sowohl auf den Lamellenflächen als auch an den Schneiden reichlich vorhanden, begleitet von zahlreichen Milchhyphen.",
+      "stipe": "2–8 cm lang und 2–5 cm dick, kurz, stämmig, voll und hart, zentral oder leicht exzentrisch, zylindrisch oder zur Basis hin etwas verjüngt. Wie der Hut kreideweiß bis cremefarben oder schwach zitronengelblich getönt, bei Druck blass ockerbräunlich verfärbend, mit trockener, fein wollig-filziger bis samtiger Oberfläche, die im Alter glatt wird und gelegentlich flache Grübchen aufweist; weißlich-graues Myzel bindet an der Basis Humus, ein Ring fehlt.",
+      "flesh": "Dick, fest, hart und brüchig-körnig, weiß, im Anschnitt langsam blass cremegelb bis gelblich-ocker anlaufend, bisweilen mit einem schwachen rosa-violetten Schimmer an den Rändern. Sondert bei jungen Fruchtkörpern reichlich weiße Milch ab (bei trockenen oder alten Exemplaren spärlicher), die auf dem Fleisch weiß bleibt, auf Glas blass schwefelgelb eintrocknet und die Lamellen ockerbraun verfärbt; isoliert vom Fleisch schmeckt die Milch fast mild bis schwach bitterlich-zusammenziehend, während das Fleisch selbst äußerst scharf und brennend ist. Kalilauge (KOH) ergibt auf Fleisch und Milch keine Reaktion, Guajak färbt das Fleisch sofort und dauerhaft kräftig grün, und Eisen(II)-sulfat (FeSO₄) verfärbt es rosa, später zu schmutzig karminrosa mit graubraunen Bereichen nachdunkelnd. Der Geruch ist schwach, leicht säuerlich oder an Russula delica erinnernd.",
+      "sporePrint": "Weiß. Die Basidiosporen sind fast kugelig bis breit ellipsoid, 7–10(–12) × 5–8,5(–10) µm, ornamentiert mit niedrigen amyloiden Warzen, die durch feine Grate zu einem unvollständigen Netz verbunden sind.",
+      "habitat": "Ektomykorrhizabildend mit Laub- und Nadelbäumen, am häufigsten mit Buche (Fagus) und Eiche (Quercus), zudem mit Hainbuche (Carpinus), Birke (Betula) und Fichte (Picea). Fruktifiziert auf frischen, mäßig nährstoffarmen, basenreichen Braunerden über Kalk, Mergel, Basalt oder feldspatreichen Silikaten, seltener auf sauren Böden, in Wäldern, an Waldrändern, auf Lichtungen sowie in Parks und Gärten. Erscheint von Juli bis November mit einem Schwerpunkt im September und Oktober.",
+      "uses": "Gilt in West-, Mittel- und Südeuropa wegen des harten Fleisches und des brennend scharfen Geschmacks allgemein als ungenießbar. Obwohl nicht giftig, lässt sich die Schärfe durch einfaches Wässern nicht entfernen; in Teilen Osteuropas, in den Karpaten und in Russland (einschließlich Sibiriens) wird der Pilz traditionell durch langes Wässern und Milchsäuregärung in Salzlake, durch etwa 20-minütiges Abkochen vor dem Einsalzen oder Einlegen in Essig oder durch dünnes Aufschneiden und scharfes Anbraten genießbar gemacht.",
+      "confusion": "Lactifluus bertillonii ist im Aussehen nahezu identisch, besitzt jedoch auch getrennt vom Fleisch eine brennend scharfe Milch, und sein Fleisch sowie die Milch reagieren mit Kalilauge (KOH) rasch orange bis goldgelb. Lactifluus piperatus ist meist kleiner mit verhältnismäßig längerem Stiel, einem glatten statt wollig-filzigen Hut und deutlich gedrängteren, dünnen Lamellen. Lactifluus glaucescens hat einen glatten Hut und eine Milch, die beim Eintrocknen oder auf Druck graugrün bis blaugrün verfärbt. Lactarius controversus wächst vorwiegend bei Pappeln und Weiden, besitzt deutlich fleischrosa Lamellen und zeigt auf dem Hut oft rosafarbene Flecken oder Zonen. Russula delica und Russula chloroides teilen den großen weißen, trichterförmigen Habitus, führen jedoch keinerlei Milchsaft und sind nicht brennend scharf.",
+      "notes": "Phylogenetische Untersuchungen trennten diese Art sowie mehrere weitere große, kreideweiße Arten der nördlichen gemäßigten Breiten von Lactarius ab und stellten sie in die vorwiegend tropische Gattung Lactifluus, in der sie am engsten mit Lactifluus bertillonii verwandt ist. Die stämmigen Fruchtkörper brechen oft teilweise unter Erde und Laubstreu hervor, tragen dabei Substratteilchen auf dem Hut und zersetzen sich infolge des harten, dichten Fleisches nur langsam."
+    },
+    "es": {
+      "description": "Seta agaricoide grande, robusta y ectomicorrícica que fructifica de forma solitaria o en grupos dispersos sobre el suelo en bosques caducifolios y mixtos, a menudo abriéndose paso a través de la tierra y la hojarasca. Ampliamente distribuida y común en toda Europa, desde Escandinavia y Gran Bretaña hasta el Mediterráneo, y citada también en el norte de África, las islas Canarias, el norte de Asia y Norteamérica.",
+      "cap": "De 8–25 cm de diámetro (ocasionalmente desde 5 cm o excepcionalmente hasta 30 cm), de carne gruesa, duro y rígido. Convexo con el margen fuertemente enrollado de joven, pronto se extiende y se vuelve ampliamente deprimido hasta embudado, con un margen agudo, ondulado y sin zonas. La superficie seca y mate es claramente lanoso-fieltrada a aterciopelada, especialmente densa hacia el borde, volviéndose glabra con la edad y a veces agrietándose en placas en tiempo seco; blanco tiza a crema al principio, desarrolla con el tiempo manchas y áreas amarillo ocráceo pálido a parduzcas.",
+      "hymenium": "Láminas gruesas, rígidas, estrechas (3–7 mm de anchura), adnatas a cortamente decurrentes, moderadamente espaciadas a bastante distantes, a menudo bifurcadas, intercaladas con lamélulas más cortas y ocasionalmente unidas por tenues venas transversales. Blanquecinas a crema pálido de jóvenes, viran gradualmente a amarillo ocre pálido u ocre rosado con la edad y se manchan de pardo ocráceo en parches irregulares al roce o donde se seca el látex. Los basidios miden 48–56 × 7–8 µm; abundan los cistidios fusiformes a ventricosos con ápice redondeado (80–100 × 6–9 µm) tanto en las caras como en las aristas de las láminas, acompañados de numerosas hifas laticíferas.",
+      "stipe": "De 2–8 cm de altura y 2–5 cm de grosor, corto, robusto, macizo y duro, central o ligeramente excéntrico, cilíndrico o algo atenuado hacia la base. De color blanco tiza a crema o con un ligero tinte limón como el sombrero, manchándose de ocre leonado pálido al roce, con una superficie seca, finamente lanoso-fieltrada a aterciopelada que se vuelve lisa con la edad y ocasionalmente muestra depresiones someras; un micelio gris blanquecino aglutina el humus en la base y carece de anillo.",
+      "flesh": "Gruesa, firme, dura y quebradizo-granulosa, blanca, virando lentamente a amarillo crema pálido o amarillo ocráceo al corte, a veces con un tenue matiz rosa violáceo en los bordes. Exuda abundante látex blanco en los ejemplares jóvenes (más escaso en tiempo seco o en ejemplares viejos) que permanece blanco sobre la carne, se seca en amarillo azufre pálido sobre vidrio y mancha las láminas de pardo ocráceo; aislado de la carne, el látex sabe casi suave o ligeramente amargo-astringente, mientras que la carne en sí es intensamente picante y acre. El hidróxido potásico (KOH) no produce reacción ni en la carne ni en el látex, el guayaco tiñe la carne de forma inmediata y persistente de verde intenso, y el sulfato de hierro(II) (FeSO₄) la vuelve rosada, oscureciéndose a rosa carmín sucio con zonas pardo grisáceas. El olor es débil, ligeramente ácido o parecido al de Russula delica.",
+      "sporePrint": "Blanca. Las basidiosporas son subglobosas a ampliamente elipsoides, de 7–10(–12) × 5–8,5(–10) µm, ornamentadas con verrugas amiloides bajas conectadas por crestas finas que forman un retículo incompleto.",
+      "habitat": "Ectomicorrícica con frondosas y coníferas, más frecuentemente con haya (Fagus) y roble (Quercus), y también con carpe (Carpinus), abedul (Betula) y pícea (Picea). Fructifica en suelos pardos frescos, moderadamente pobres en nutrientes y ricos en bases sobre caliza, marga, basalto o silicatos ricos en feldespato, y con menor frecuencia en suelos ácidos, en bosques, linderos, claros, parques y jardines. Aparece de julio a noviembre, con un máximo en septiembre y octubre.",
+      "uses": "Generalmente considerada no comestible en Europa occidental, central y meridional debido a su carne dura y su sabor fieramente acre. Aunque no es tóxica, el simple remojo no elimina la acritud; en partes de Europa oriental, los Cárpatos y Rusia (incluida Siberia) se hace tradicionalmente comestible mediante remojo prolongado y fermentación láctica en salmuera, hirviéndola unos 20 minutos antes de salarla o conservarla en vinagre, o cortándola en láminas finas y friéndola a fuego vivo.",
+      "confusion": "Lactifluus bertillonii es casi idéntico en apariencia, pero tiene un látex fieramente acre incluso probado aparte de la carne, y tanto su carne como su látex reaccionan rápidamente a naranja o amarillo dorado con hidróxido potásico (KOH). Lactifluus piperatus suele ser más pequeño, con un pie proporcionalmente más largo, sombrero liso en lugar de lanoso-fieltrado y láminas notablemente más apretadas y delgadas. Lactifluus glaucescens tiene el sombrero liso y un látex que vira a verde grisáceo o verde azulado al secarse o al roce. Lactarius controversus crece principalmente bajo chopos y sauces, tiene láminas claramente de color rosa carne y a menudo presenta manchas o zonas rosadas en el sombrero. Russula delica y Russula chloroides comparten el porte grande, blanco y embudado, pero carecen por completo de látex y no son fieramente acres.",
+      "notes": "Estudios filogenéticos separaron esta especie y varias otras especies grandes y blanco tiza de las regiones templadas boreales del género Lactarius para situarlas en el género predominantemente tropical Lactifluus, donde su pariente más cercano es Lactifluus bertillonii. Los robustos cuerpos fructíferos emergen a menudo parcialmente enterrados bajo el suelo y la hojarasca, arrastrando restos sobre el sombrero, y se descomponen lentamente debido a su carne dura y densa."
+    },
+    "et": {
+      "description": "Suur, jässakas ektomükoriisat moodustav lehikseen, mis viljub üksikult või hajusate rühmadena maapinnal leht- ja segametsades, surudes end sageli läbi mulla ja lehekõdu. Laialt levinud ja sage kogu Euroopas Skandinaaviast ja Suurbritanniast Vahemereni ning teada ka Põhja-Aafrikast, Kanaari saartelt, Põhja-Aasiast ja Põhja-Ameerikast.",
+      "cap": "8–25 cm lai (vahel alates 5 cm või erandkorras kuni 30 cm), paksulihaline, kõva ja jäik. Noorena kumer ja tugevalt sisserullunud servaga, laieneb peagi ning muutub laialt nõgusaks kuni lehterjaks, terava, lainja ja vöödita servaga. Kuiv, matt pind on selgelt villjalt viltjas kuni sametine, eriti tihedalt serva pool, hiljem paljenev ja kuiva ilmaga mõnikord laikudeks lõhenev; algul kriitvalge kuni kreemikas, vananedes kahvatute kollakasookrite kuni pruunikate täppide ja laikudega.",
+      "hymenium": "Eoslehed on paksud, jäigad, kitsad (3–7 mm kõrged), külge kasvanud kuni lühidalt jalale laskuvad, mõõdukalt hõredad kuni üsna hõredad, sageli harunevad, vaheldumisi lühemate vahelehekestega ja kohati nõrkade põiksoontega ühendatud. Noorena valkjad kuni kahvatukreemjad, muutuvad vananedes järk-järgult kahvatult ookerkollaseks kuni roosakasookriks ning määrduvad vigastamisel või piimmahla kuivades korrapäratute ookerpruunide laikudega. Basiidiumid on 48–56 × 7–8 µm; käävjad kuni kõhukad ümardunud tipuga tsüstiidid (80–100 × 6–9 µm) esinevad rohkelt nii eoslehtede külgedel kui ka servadel koos arvukate piimmahlahüüfidega.",
+      "stipe": "2–8 cm pikk ja 2–5 cm jäme, lühike, jässakas, seest täis ja kõva, tsentraalne või veidi ekstsentriline, silindriline või aluse suunas kergelt ahenev. Kübaraga sarnaselt kriitvalge kuni kreemjas või õrnalt sidrunkollaka varjundiga, vigastamisel kahvatult ookerpruuniks tõmbuv, kuiva, peenelt villjalt viltja kuni sametise pinnaga, mis vananedes siledaks muutub ja millel leidub vahel madalaid lohke; alusel seob huumust valkjashall mütseel ning rõngas puudub.",
+      "flesh": "Paks, tugev, kõva ja hapralt teraline, valge, muutub lõikepinnal aeglaselt kahvatult kreemjaskollaseks kuni kollakasookriks, mõnikord servades õrna roosakasvioletse varjundiga. Eraldab noortes viljakehades rikkalikult valget piimmahla (kuivadel või vanadel viljakehadel napimalt), mis jääb seenelihal valgeks, kuivab klaasil kahvatult väävelkollaseks ja värvib eoslehed ookerpruuniks; seenelihast eraldi maitstuna on piimmahl peaaegu mahe kuni kergelt kibedalt kootav, samas kui seeneliha ise on ägedalt põletavalt kibe. Kaaliumhüdroksiid (KOH) ei anna seenelihal ega piimmahlal reaktsiooni, guajak värvib seeneliha kohe ja püsivalt tugevalt roheliseks ning raud(II)sulfaat (FeSO₄) värvib selle roosaks, mis tumeneb määrdunud karmiinroosaks hallikaspruunide aladega. Lõhn on nõrk, kergelt hapukas või meenutab liiki Russula delica.",
+      "sporePrint": "Valge. Basidiospoorid on peaaegu kerajad kuni laialt ellipsoidsed, 7–10(–12) × 5–8,5(–10) µm, kaetud madalate amüloidsete näsadega, mida ühendavad peened harjad mittetäielikuks võrgustikuks.",
+      "habitat": "Ektomükoriisat moodustav leht- ja okaspuudega, kõige sagedamini pöögi (Fagus) ja tammega (Quercus), samuti valgepöögi (Carpinus), kase (Betula) ja kuusega (Picea). Viljub värsketel, mõõdukalt toitainevaestel, aluselistel pruunmuldadel lubjakivil, merglil, basaldil või päevakivirikastel silikaatidel, harvemini happelistel muldadel, metsades, metsaservadel, lagendikel, parkides ja aedades. Esineb juulist novembrini, kõige rohkem septembris ja oktoobris.",
+      "uses": "Lääne-, Kesk- ja Lõuna-Euroopas peetakse üldiselt mittesöödavaks vintske seeneliha ja ägedalt kibeda maitse tõttu. Kuigi seen ei ole mürgine, ei eemalda lihtne leotamine kibedust; osas Ida-Euroopast, Karpaatides ja Venemaal (sealhulgas Siberis) muudetakse see traditsiooniliselt söödavaks pikaajalise leotamise ja piimhappekäärimisega soolvees, umbes 20-minutilise keetmisega enne soolamist või äädikaga marineerimist või õhukesteks viiludeks lõigatuna tugevalt praadides.",
+      "confusion": "Lactifluus bertillonii on välimuselt peaaegu identne, kuid selle piimmahl on ägedalt kibe ka seenelihast eraldi maitstuna ning nii seeneliha kui ka piimmahl reageerivad kaaliumhüdroksiidiga (KOH) kiiresti oranžiks kuni kuldkollaseks. Lactifluus piperatus on tavaliselt väiksem, proportsionaalselt pikema jalaga, sileda, mitte villjalt viltja kübaraga ning märgatavalt tihedamate õhukeste eoslehtedega. Lactifluus glaucescens on sileda kübaraga ja selle piimmahl muutub kuivades või vigastamisel hallikasroheliseks kuni sinakasroheliseks. Lactarius controversus kasvab peamiselt paplite ja pajudega, sellel on selgelt liharoosa tooniga eoslehed ning sageli roosakad laigud või vöödid kübaral. Russula delica ja Russula chloroides on samuti suured valged lehterjad seened, kuid neil puudub piimmahl täielikult ning nad ei ole ägedalt kibedad.",
+      "notes": "Fülogeneetilised uuringud eraldasid selle liigi ja mitmed teised suured kriitvalged põhjapoolse parasvöötme riisikad perekonnast Lactarius valdavalt troopilisse perekonda Lactifluus, kus tema lähim sugulane on Lactifluus bertillonii. Jässakad viljakehad kerkivad sageli esile osaliselt mulla ja lehekõdu alt, kandes kübaral varist, ning lagunevad oma kõva ja tiheda seeneliha tõttu aeglaselt."
+    },
+    "fa": {
+      "description": "قارچی تیغه‌دار، بزرگ، ستبر و اکتومیکوریز است که به‌صورت تکی یا در گروه‌های پراکنده روی زمین در جنگل‌های پهن‌برگ و مختلط می‌روید و اغلب هنگام بیرون آمدن، خاک و لاشبرگ را کنار می‌زند. در سراسر اروپا از اسکاندیناوی و بریتانیا تا حوزهٔ مدیترانه گسترده و فراوان است و در شمال آفریقا، جزایر قناری، شمال آسیا و آمریکای شمالی نیز گزارش شده است.",
+      "cap": "قطر کلاهک ۸–۲۵ سانتی‌متر (گاه از ۵ سانتی‌متر یا به‌طور استثنایی تا ۳۰ سانتی‌متر)، ضخیم‌گوشت، سخت و محکم است. در جوانی کوژ با لبه‌ای به‌شدت به درون خمیده است و به‌زودی باز شده و به‌شکل فرورفتهٔ پهن تا قیفی با لبه‌ای تیز، موج‌دار و بدون نوارهای هم‌مرکز درمی‌آید. سطح خشک و مات آن به‌وضوح پشمی-نمدی تا مخملی است، به‌ویژه در نزدیکی لبه متراکم‌تر است، با افزایش سن کم‌موتر می‌شود و در هوای خشک گاهی به قطعاتی ترک می‌خورد؛ در آغاز سفید گچی تا کرم است و با گذشت زمان لکه‌ها و بخش‌های زرد اخرایی کم‌رنگ تا قهوه‌ای‌رنگ روی آن پدیدار می‌شود.",
+      "hymenium": "تیغه‌ها ضخیم، سفت، باریک (با عمق ۳–۷ میلی‌متر)، چسبیده به ساقه تا اندکی پایین‌رونده، نسبتاً دور از هم تا کاملاً پراکنده، اغلب دوشاخه، در میان‌گرفته با تیغچه‌های کوتاه‌تر و گاه با رگه‌های عرضی کم‌رنگ به هم متصل‌اند. در جوانی سفیدفام تا کرم کم‌رنگ‌اند و به‌تدریج با افزایش سن به زرد اخرایی کم‌رنگ تا اخرایی صورتی‌فام تغییر رنگ می‌دهند و در محل کوفتگی یا خشک شدن شیرابه لکه‌های نامنظم قهوه‌ای اخرایی می‌گیرند. بازیدی‌ها ۴۸–۵۶ × ۷–۸ میکرومترند؛ سیستیدی‌های دوکی تا شکم‌دار با نوک گرد (۸۰–۱۰۰ × ۶–۹ میکرومتر) هم در سطح و هم در لبهٔ تیغه‌ها فراوان‌اند و ریسه‌های شیرابه‌دار متعددی نیز همراه آن‌ها هستند.",
+      "stipe": "ارتفاع ساقه ۲–۸ سانتی‌متر و ضخامت آن ۲–۵ سانتی‌متر است؛ کوتاه، ستبر، توپر و سخت، مرکزی یا اندکی خارج از مرکز، استوانه‌ای یا کمی باریک‌شونده به‌سمت پایه است. رنگ آن مانند کلاهک سفید گچی تا کرم یا با ته‌رنگ ملایم لیمویی است، در اثر کوفتگی به اخرایی حنایی کم‌رنگ درمی‌آید و سطح خشک، ظریفاً پشمی-نمدی تا مخملی دارد که با افزایش سن صاف می‌شود و گاه فرورفتگی‌های کم‌عمق نشان می‌دهد؛ میسلیوم سفید خاکستری در پایه، هوموس را به هم پیوند می‌دهد و حلقه وجود ندارد.",
+      "flesh": "ضخیم، سفت، سخت و خردشونده-دانه‌دار، سفیدرنگ است که هنگام برش به‌آرامی به زرد کرمی کم‌رنگ تا زرد اخرایی تغییر رنگ می‌دهد و گاهی در لبه‌ها ته‌رنگ ضعیف صورتی-بنفش دارد. در اندام‌های بارده جوان شیرابهٔ سفید فراوانی ترشح می‌کند (در نمونه‌های خشک یا پیر کمتر است) که روی گوشت سفید می‌ماند، روی شیشه به رنگ زرد گوگردی کم‌رنگ خشک می‌شود و تیغه‌ها را قهوه‌ای اخرایی لکه‌دار می‌کند؛ شیرابه به‌تنهایی و جدا از گوشت طعمی تقریباً ملایم تا اندکی تلخ و گس دارد، در حالی که خود گوشت به‌شدت تند و سوزاننده است. هیدروکسید پتاسیم (KOH) روی گوشت یا شیرابه واکنشی نشان نمی‌دهد، تنتور گایاک گوشت را فوراً و به‌طور پایدار به سبز پررنگ درمی‌آورد و سولفات آهن(II) (FeSO₄) آن را صورتی می‌کند که با بخش‌های خاکستری-قهوه‌ای به صورتی کارمینی تیره متمایل می‌شود. بوی آن ضعیف، اندکی ترش یا یادآور Russula delica است.",
+      "sporePrint": "سفید است. بازیدیوسپورها نیمه‌کروی تا بیضوی پهن، ۷–۱۰(–۱۲) × ۵–۸٫۵(–۱۰) میکرومترند و با زگیل‌های آمیلوئیدی کوتاه که به‌وسیلهٔ تیغه‌های ظریف به هم متصل شده و شبکه‌ای ناقص می‌سازند، آراسته‌اند.",
+      "habitat": "با درختان پهن‌برگ و سوزنی‌برگ، به‌ویژه راش (Fagus) و بلوط (Quercus) و نیز ممرز (Carpinus)، توس (Betula) و نوئل (Picea) همزیستی اکتومیکوریز دارد. روی خاک‌های قهوه‌ای مرطوب، نسبتاً کم‌مغذی و غنی از بازها بر بستر سنگ آهک، مارن، بازالت یا سیلیکات‌های غنی از فلدسپات، و کمتر روی خاک‌های اسیدی، در جنگل‌ها، حاشیهٔ جنگل‌ها، فضاهای باز جنگلی، پارک‌ها و باغ‌ها می‌روید. از ژوئیه تا نوامبر ظاهر می‌شود و اوج آن در سپتامبر و اکتبر است.",
+      "uses": "در اروپای غربی، مرکزی و جنوبی به‌دلیل گوشت سفت و طعم بسیار تند و سوزاننده عموماً غیرخوراکی به‌شمار می‌رود. اگرچه سمی نیست، خیساندن ساده تندی آن را از بین نمی‌برد؛ در بخش‌هایی از اروپای شرقی، کوه‌های کارپات و روسیه (از جمله سیبری) به‌طور سنتی با خیساندن طولانی و تخمیر لاکتیکی در آب‌نمک، جوشاندن حدود ۲۰ دقیقه پیش از نمک‌سود کردن یا ترشی انداختن در سرکه، یا برش نازک و سرخ کردن تند، آن را خوش‌خوراک می‌کنند.",
+      "confusion": "Lactifluus bertillonii از نظر ظاهری تقریباً یکسان است، اما شیرابهٔ آن حتی زمانی که جدا از گوشت چشیده شود به‌شدت تند است و گوشت و شیرابهٔ آن با هیدروکسید پتاسیم (KOH) به‌سرعت به نارنجی تا زرد طلایی واکنش می‌دهند. Lactifluus piperatus معمولاً کوچک‌تر است، ساقه‌ای به‌نسبت بلندتر، کلاهکی صاف به‌جای پشمی-نمدی و تیغه‌هایی به‌طور محسوس متراکم‌تر و نازک‌تر دارد. Lactifluus glaucescens کلاهک صاف و شیرابه‌ای دارد که هنگام خشک شدن یا کوفتگی به سبز خاکستری تا سبز مایل به آبی تغییر رنگ می‌دهد. Lactarius controversus عمدتاً در کنار صنوبرها و بیدها می‌روید، تیغه‌هایی به‌وضوح صورتی گوشتی دارد و اغلب لکه‌ها یا نوارهای صورتی روی کلاهک نشان می‌دهد. Russula delica و Russula chloroides ساختار بزرگ، سفید و قیفی مشابهی دارند، اما هیچ شیرابه‌ای ندارند و به‌شدت تند نیستند.",
+      "notes": "مطالعات تبارزایی این گونه و چند گونهٔ بزرگ و سفید گچی دیگر از مناطق معتدل شمالی را از جنس Lactarius جدا کرده و در جنس عمدتاً گرمسیری Lactifluus قرار داده است؛ جایی که نزدیک‌ترین خویشاوند آن Lactifluus bertillonii است. اندام‌های بارده ستبر اغلب به‌صورت نیمه‌مدفون زیر خاک و لاشبرگ بیرون می‌آیند، بقایای گیاهی را روی کلاهک حمل می‌کنند و به‌دلیل گوشت سخت و متراکم به‌آرامی پوسیده می‌شوند."
+    },
+    "fi": {
+      "description": "Suuri, tukeva ektomykorritsainen helttasieni, joka kasvaa yksittäin tai harvoina ryhminä maassa lehti- ja sekametsissä työntyessään usein maan ja lehtikarikkeen läpi. Se on laajalle levinnyt ja yleinen koko Euroopassa Skandinaviasta ja Britanniasta Välimerelle asti, ja sitä on tavattu myös Pohjois-Afrikassa, Kanariansaarilla, Pohjois-Aasiassa ja Pohjois-Amerikassa.",
+      "cap": "8–25 cm leveä (joskus jo 5 cm tai poikkeuksellisesti jopa 30 cm), paksimaltoinen, kova ja jäykkä. Nuorena kupera ja voimakkaasti sisäänkiertyneen reunan ympäröimä, pian laakeneva ja leveästi kuoppakeskustaisesta suppilomaiseksi muuttuva; reuna on terävä, aaltoileva ja vyöhykkeetön. Kuiva, himmeä pinta on selvästi villamaisen huopainen tai samettinen, erityisen tiheästi reunan lähellä, vanhemmiten kaljuuntuva ja kuivalla säällä toisinaan laikuiksi halkeileva; aluksi liidunvalkoinen tai kermanvalkoinen, iän myötä vaalean kellanokran tai rusehtavien täplien ja laikkujen kirjavoima.",
+      "hymenium": "Heltat ovat paksut, jäykät, kapeat (3–7 mm korkeat), tasatyviset tai lyhyesti johteiset, melko harvat tai harvat, usein haaraiset, lyhyempien välilehtien lomitse asettuneet ja toisinaan heikkojen poikkisuonten yhdistämät. Nuorena valkeahkot tai vaalean kermanväriset, vanhetessaan vähitellen vaalean okrankeltaisiksi tai vaaleanpunertavan okriksi muuttuvat ja vahingoittuneista kohdista tai maitiaisnesteen kuivuessa epäsäännöllisesti okranruskeiksi tahriutuvat. Basidit ovat 48–56 × 7–8 µm; sukkulamaisia tai pulleita, pyöreäkärkisiä kystidejä (80–100 × 6–9 µm) on runsaasti sekä helttojen pinnoilla että terillä lukuisten maitiaisrihmojen ohella.",
+      "stipe": "2–8 cm pitkä ja 2–5 cm paksu, lyhyt, tanakka, täyteinen ja kova, keskellä tai hieman epäkeskisesti sijaitseva, tasapaksu tai tyveä kohti lievästi suippeneva. Väriltään lakin tavoin liidunvalkoinen, kermanvärinen tai heikosti sitruunansävyinen, kolhiintuneista kohdista vaalean okranruskeaksi tummuva; kuiva, hienosti villahuopainen tai samettinen pinta silottuu iän myötä ja siinä on joskus matalia kuoppia; tyvellä valkeanharmaa rihmasto sitoo humusta, ja rengas puuttuu.",
+      "flesh": "Paksu, kiinteä, kova ja hauraan rakeinen, valkoinen, leikkauspinnalta hitaasti vaalean kermankeltaiseksi tai kellanokraksi muuttuva, joskus reunoilta heikosti ruusunvioletin vivahteinen. Erottaa nuorista itiöemistä runsaasti valkoista maitiaisnestettä (kuivissa tai vanhoissa yksilöissä niukemmin), joka pysyy mallolla valkoisena, kuivuu lasilla vaalean rikinkeltaiseksi ja värjää heltat okranruskeiksi; mallosta erillään maistettuna maitiaisneste on lähes mieto tai lievästi karvaan supistava, kun taas itse malto on voimakkaan polttavan kirpeää. Kaliumhydroksidi (KOH) ei aiheuta reaktiota mallossa eikä maitiaisnesteessä, guajakki värjää mallon välittömästi ja pysyvästi voimakkaan vihreäksi, ja rauta(II)sulfaatti (FeSO₄) värjää sen vaaleanpunaiseksi, joka tummuu likaiseksi karmiininpunaiseksi harmaanruskein kohdin. Tuoksu on heikko, hieman hapan tai muistuttaa Russula delica -lajia.",
+      "sporePrint": "Valkoinen. Basidiosporit ovat lähes pallomaisia tai leveän soikeita, 7–10(–12) × 5–8,5(–10) µm, ja niiden pinnalla on matalia amyloideja nystyjä, joita yhdistävät hienot harjut muodostaen epätäydellisen verkkokuvion.",
+      "habitat": "Ektomykorritsainen lehti- ja havupuiden kanssa, yleisimmin pyökin (Fagus) ja tammen (Quercus), mutta myös valkopyökin (Carpinus), koivun (Betula) ja kuusen (Picea) seurassa. Kasvaa tuoreilla, kohtalaisen niukkaravinteisilla, emäksisillä ruskomullilla kalkkikiven, merkelin, basaltin tai maasälpärikkaiden silikaattien päällä, harvemmin happamilla mailla, metsissä, metsänreunoilla, aukioilla, puistoissa ja puutarhoissa. Esiintyy heinäkuusta marraskuuhun, runsaimmin syys- ja lokakuussa.",
+      "uses": "Pidetään Länsi-, Keski- ja Etelä-Euroopassa yleisesti syötäväksi kelpaamattomana sitkeän maltonsa ja polttavan kirpeän makunsa vuoksi. Vaikka sieni ei ole myrkyllinen, pelkkä liotus ei poista kirpeyttä; osissa Itä-Eurooppaa, Karpaateilla ja Venäjällä (mukaan lukien Siperia) se tehdään perinteisesti syömäkelpoiseksi pitkällä liotuksella ja maitohappokäymisellä suolaliemessä, keittämällä noin 20 minuuttia ennen suolausta tai etikkasäilöntää taikka viipaloimalla ohuesti ja paistamalla nopeasti.",
+      "confusion": "Lactifluus bertillonii on ulkonäöltään lähes identtinen, mutta sen maitiaisneste on polttavan kirpeää myös mallosta erillään maistettuna, ja sekä sen malto että maitiaisneste reagoivat nopeasti oranssiksi tai kullankeltaiseksi kaliumhydroksidin (KOH) kanssa. Lactifluus piperatus on yleensä pienempi, sillä on suhteellisesti pidempi jalka, sileä eikä villahuopainen lakki sekä selvästi tiheämmät, ohuet heltat. Lactifluus glaucescens -lajilla on sileä lakki ja maitiaisneste, joka muuttuu kuivuessaan tai vahingoittuessaan harmaanvihreäksi tai sinivihreäksi. Lactarius controversus kasvaa pääasiassa poppelien ja pajujen seurassa, sillä on selvästi lihanpunaiset heltat ja lakissa usein ruusunpunaisia täpliä tai vyöhykkeitä. Russula delica ja Russula chloroides ovat samankaltaisia suuria valkoisia suppilomaisia sieniä, mutta niiltä puuttuu maitiaisneste kokonaan eivätkä ne ole polttavan kirpeitä.",
+      "notes": "Fylogeneettiset tutkimukset ovat erottaneet tämän lajin ja useita muita suuria, liidunvalkoisia pohjoisen lauhkean vyöhykkeen rouskuja Lactarius-suvusta pääosin trooppiseen Lactifluus-sukuun, jossa sen läheisin sukulainen on Lactifluus bertillonii. Tukevat itiöemät nousevat usein esiin osittain maan ja lehtikarikkeen alta kantaen roskia lakillaan, ja ne lahoavat hitaasti kovan, tiiviin maltonsa ansiosta."
+    },
+    "fr": {
+      "description": "Grand champignon à lames, trapu et ectomycorhizien, fructifiant isolément ou en groupes épars sur le sol des forêts feuillues et mixtes, en soulevant souvent la terre et la litière de feuilles. Largement répandu et commun dans toute l'Europe, de la Scandinavie et de la Grande-Bretagne jusqu'au bassin méditerranéen, il est également signalé en Afrique du Nord, aux îles Canaries, en Asie septentrionale et en Amérique du Nord.",
+      "cap": "De 8–25 cm de diamètre (parfois dès 5 cm ou atteignant exceptionnellement 30 cm), épais, dur et rigide. Convexe à marge fortement enroulée chez les jeunes sujets, il s'étale rapidement pour devenir largement déprimé à infundibuliforme, avec une marge aiguë, ondulée et non zonée. La surface sèche et mate est nettement laineuse-feutrée à veloutée, particulièrement dense vers le bord, glabrescente et parfois craquelée en plaques par temps sec ; blanc crayeux à crème au début, elle se tache avec l'âge de plages jaune ocracé pâle à brunâtres.",
+      "hymenium": "Lames épaisses, rigides, étroites (3–7 mm de hauteur), adnées à brièvement décurrentes, moyennement espacées à assez distantes, souvent fourchues, entrecoupées de lamellules plus courtes et parfois reliées par de fines veines transversales. Blanchâtres à crème pâle au début, elles virent progressivement au jaune ocre pâle ou à l'ocre rosé avec l'âge et se tachent irrégulièrement de brun ocracé au froissement ou là où le latex sèche. Les basides mesurent 48–56 × 7–8 µm ; des cystides fusiformes à ventrues à sommet arrondi (80–100 × 6–9 µm) abondent sur les faces comme sur les arêtes des lames, accompagnées de nombreuses hyphes laticifères.",
+      "stipe": "Haut de 2–8 cm et épais de 2–5 cm, court, trapu, plein et dur, central ou légèrement excentré, cylindrique ou légèrement atténué vers la base. Coloré blanc crayeux à crème ou faiblement teinté de citron comme le chapeau, brunissant en ocre fauve pâle au toucher, il présente une surface sèche, finement laineuse-feutrée à veloutée qui devient lisse avec l'âge et montre parfois de légères fossettes ; un mycélium gris blanchâtre agglomère l'humus à la base et il n'y a pas d'anneau.",
+      "flesh": "Épaisse, ferme, dure et grenue-cassante, blanche, virant lentement au jaune crème pâle ou au jaune ocracé à la coupe, parfois avec un faible reflet rose violacé sur les bords. Elle exsude chez les jeunes sporophores un latex blanc abondant (plus rare par temps sec ou chez les sujets âgés) qui reste blanc sur la chair, sèche en jaune soufre pâle sur le verre et tache les lames de brun ocracé ; goûté isolément, le latex est presque doux à légèrement amer-astringent, alors que la chair elle-même est intensément piquante et âcre. L'hydroxyde de potassium (KOH) ne donne aucune réaction sur la chair ni sur le latex, le gaïac colore immédiatement et durablement la chair en vert vif, et le sulfate de fer(II) (FeSO₄) la teinte de rose avant de foncer en rose carmin sale avec des zones gris-brun. L'odeur est faible, légèrement acidulée ou rappelant Russula delica.",
+      "sporePrint": "Blanche. Les basidiospores sont subglobuleuses à largement ellipsoïdes, 7–10(–12) × 5–8,5(–10) µm, ornées de basses verrues amyloïdes reliées par de fines crêtes formant un réseau incomplet.",
+      "habitat": "Ectomycorhizien avec des feuillus et des conifères, le plus souvent le hêtre (Fagus) et le chêne (Quercus), ainsi que le charme (Carpinus), le bouleau (Betula) et l'épicéa (Picea). Fructifie sur des sols bruns frais, modérément pauvres en nutriments et riches en bases, sur calcaire, marne, basalte ou silicates riches en feldspath, plus rarement sur sols acides, dans les forêts, lisières, clairières, parcs et jardins. Apparaît de juillet à novembre, avec un pic en septembre et octobre.",
+      "uses": "Généralement considéré comme non comestible en Europe occidentale, centrale et méridionale en raison de sa chair dure et de sa saveur violemment âcre. Bien que non toxique, un simple trempage ne suffit pas à éliminer l'âcreté ; dans certaines régions d'Europe de l'Est, des Carpates et de Russie (y compris en Sibérie), on le rend traditionnellement consommable par trempage prolongé et lactofermentation en saumure, par ébullition d'environ 20 minutes avant salage ou mise au vinaigre, ou en le tranchant finement pour le faire frire vivement.",
+      "confusion": "Lactifluus bertillonii est presque identique d'aspect, mais son latex est violemment âcre même goûté séparément de la chair, et sa chair comme son latex réagissent rapidement en orange à jaune d'or avec l'hydroxyde de potassium (KOH). Lactifluus piperatus est habituellement plus petit avec un pied proportionnellement plus long, un chapeau lisse plutôt que laineux-feutré et des lames nettement plus serrées et minces. Lactifluus glaucescens possède un chapeau lisse et un latex qui vire au gris-vert ou au bleu-vert en séchant ou à la blessure. Lactarius controversus pousse principalement sous les peupliers et les saules, présente des lames nettement rose chair et montre souvent des taches ou des zones rosées sur le chapeau. Russula delica et Russula chloroides partagent le port grand, blanc et infundibuliforme, mais sont totalement dépourvues de latex et ne sont pas violemment âcres.",
+      "notes": "Des études phylogénétiques ont séparé cette espèce et plusieurs autres grandes espèces blanc crayeux des régions tempérées boréales du genre Lactarius pour les placer dans le genre principalement tropical Lactifluus, où elle est le plus étroitement apparentée à Lactifluus bertillonii. Les sporophores trapus émergent souvent à demi enfouis sous la terre et la litière, emportant des débris sur le chapeau, et se décomposent lentement en raison de leur chair dure et dense."
+    },
+    "he": {
+      "description": "פטריית דפים אקטומיקוריזית גדולה ומוצקה, המניבה גופי פרי ביחידות או בקבוצות פזורות על הקרקע ביערות רחבי-עלים ומעורבים, ולעיתים קרובות בוקעת מבעד לאדמה ולנשר העלים. נפוצה ושכיחה ברחבי אירופה מסקנדינביה ובריטניה ועד אגן הים התיכון, ותועדה גם בצפון אפריקה, באיים הקנריים, בצפון אסיה ובצפון אמריקה.",
+      "cap": "קוטרו 8–25 ס\"מ (לעיתים החל מ-5 ס\"מ או במקרים חריגים עד 30 ס\"מ), עב-בשר, קשה ונוקשה. בצעירותו קמור בעל שוליים גלולים חזק פנימה, ומהר מאוד נפרש והופך לקעור רחב עד דמוי משפך עם שוליים חדים, גליים וללא טבעות צבע. פני השטח היבשים והעמומים צמריריים-לבדיים עד קטיפתיים בבירור, צפופים במיוחד לכיוון השוליים, מתקרחים עם הגיל ולעיתים נסדקים לקשקשים במזג אוויר יבש; צבעו לבן-גירי עד קרם בתחילה, ובהמשך מופיעים עליו כתמים ואזורים בצבע אוכרה-צהבהב חיוור עד חום בהיר.",
+      "hymenium": "הדפים עבים, נוקשים, צרים (עומקם 3–7 מ\"מ), צמודים לרגל עד יורדים עליה קצרות, מרווחים במידה בינונית עד רחבה למדי, לרוב מפוצלים, משולבים בדפי משנה קצרים יותר ולעיתים מחוברים בעורקי רוחב חלשים. לבנבנים עד קרם חיוור בצעירותם, משנים צבעם בהדרגה לצהוב-אוכרה חיוור עד אוכרה-ורדרד עם הגיל ומוכתמים בחום-אוכרה בכתמים לא סדירים במקום פגיעה או היכן שהמוהל החלבי מתייבש. הבסידיות בגודל 48–56 × 7–8 מיקרומטר; ציסטידות דמויות כישור עד תפוחות בעלות קצוות מעוגלים (80–100 × 6–9 מיקרומטר) מצויות בשפע הן על פני הדפים והן על שוליהם, בליווי קורים מפירי מוהל חלבי רבים.",
+      "stipe": "גובהה 2–8 ס\"מ ועוביה 2–5 ס\"מ, קצרה, מוצקה, מלאה וקשה, מרכזית או מעט אקסצנטרית, גלילית או מוצרת קלות כלפי הבסיס. צבעה לבן-גירי עד קרם או בעל גוון לימוני קלוש בדומה לכובע, והיא משחימה בפגיעה לאוכרה-חום חיוור; פני השטח יבשים, צמריריים-לבדיים עדינים עד קטיפתיים, הופכים לחלקים עם הגיל ולעיתים מראים שקעים רדודים; תפטיר לבן-אפרפר קושר רקבובית בבסיס, ואין טבעת.",
+      "flesh": "עבה, מוצק, קשה ופריך-גרגירי, לבן, המשנה את צבעו באיטיות בחתך לצהוב-קרם חיוור עד צהוב-אוכרה, לעיתים עם גוון ורוד-סגלגל קלוש בשוליים. מפריש מוהל חלבי לבן בשפע בגופי פרי צעירים (מועט יותר בפרטים יבשים או זקנים), הנשאר לבן על הבשר, מתייבש לצהוב-גופרית חיוור על זכוכית ומכתים את הדפים בחום-אוכרה; כאשר טועמים את המוהל בנפרד מהבשר טעמו כמעט עדין עד מריר-עפיץ קלות, ואילו הבשר עצמו חריף וצורב בעוצמה רבה. אשלגן הידרוקסידי (KOH) אינו גורם לתגובה על הבשר או המוהל, תמיסת גואיאק צובעת את הבשר מיד ובאופן ממושך לירוק עז, וברזל(II) גופרתי (FeSO₄) צובע אותו לוורוד המתכהה לוורוד-ארגמן מלוכלך עם אזורים אפורים-חומים. הריח חלש, חמצמץ קלות או מזכיר את Russula delica.",
+      "sporePrint": "לבן. הבסידיוספורים כמעט כדוריים עד אליפסואידיים רחבים, 7–10(–12) × 5–8.5(–10) מיקרומטר, מעוטרים ביבלות עמילואידים נמוכות המחוברות ברכסים עדינים היוצרים רשת לא שלמה.",
+      "habitat": "אקטומיקוריזית עם עצי רחבי-עלים ומחטניים, לרוב עם אשור (Fagus) ואלון (Quercus), וכן עם קרפינוס (Carpinus), שדר (Betula) ואשוחית (Picea). גדלה בקרקעות חומות לחות, עניות במתינות בנוטריינטים ועשירות בבסיסים מעל גיר, חוואר, בזלת או סיליקט עשיר בפלדספר, ולעיתים רחוקות יותר בקרקעות חומציות, ביערות, בשולי יערות, בקרחות יער, בפארקים ובגינות. מופיעה מיולי עד נובמבר, עם שיא בספטמבר ובאוקטובר.",
+      "uses": "נחשבת בדרך כלל ללא למאכל במערב, במרכז ובדרום אירופה בשל בשרה הקשה וטעמה החריף והצורב ביותר. אף שאינה רעילה, השריה פשוטה אינה מסירה את החריפות; בחלקים ממזרח אירופה, בהרי הקרפטים וברוסיה (כולל סיביר) נהוג להפוך אותה לאכילה באמצעות השריה ממושכת ותסיסה לקטית במי מלח, באמצעות הרתחה של כ-20 דקות לפני המלחה או כבישה בחומץ, או על ידי פריסה דקה וטיגון מהיר.",
+      "confusion": "Lactifluus bertillonii כמעט זהה במראהו, אך המוהל החלבי שלו חריף וצורב ביותר גם כשהוא נטעם בנפרד מהבשר, והבשר והמוהל שלו מגיבים במהירות בצבע כתום עד צהוב-זהוב עם אשלגן הידרוקסידי (KOH). Lactifluus piperatus קטן בדרך כלל יותר, בעל רגל ארוכה יותר באופן יחסי, כובע חלק במקום צמרירי-לבדי ודפים צפופים ודקים הרבה יותר. ל-Lactifluus glaucescens כובע חלק ומוהל ההופך לירוק-אפרפר עד ירוק-כחלחל בעת התייבשות או פגיעה. Lactarius controversus גדל בעיקר עם צפצפות וערבות, דפיו ורודים-בשריים בבירור ולעיתים קרובות יש לו כתמים או טבעות ורודות על הכובע. Russula delica ו-Russula chloroides חולקים את הצורה הגדולה, הלבנה והמשפכית, אך חסרים מוהל חלבי לחלוטין ואינם חריפים בעוצמה כזו.",
+      "notes": "מחקרים פילוגנטיים הפרידו מין זה וכמה מינים גדולים לבנים-גיריים נוספים מאזור האקלים הממוזג הצפוני מהסוג Lactarius אל הסוג Lactifluus, שרובו טרופי, ושם קרוב משפחתו הקרוב ביותר הוא Lactifluus bertillonii. גופי הפרי המוצקים בוקעים לעיתים קרובות כשהם קבורים חלקית תחת האדמה ונשר העלים, נושאים פסולת צמחית על הכובע ומתפרקים באיטיות הודות לבשרם הקשה והצפוף."
+    },
+    "hi": {
+      "description": "यह एक बड़ा, मजबूत और बाह्य-कवकमूल बनाने वाला छत्रक है, जो चौड़ी पत्ती वाले तथा मिश्रित वनों की भूमि पर अकेले या बिखरे हुए समूहों में उगता है और अक्सर मिट्टी व सूखी पत्तियों की परत को ऊपर उठाते हुए बाहर निकलता है। यह स्कैंडिनेविया और ब्रिटेन से लेकर भूमध्यसागरीय क्षेत्र तक पूरे यूरोप में व्यापक और सामान्य रूप से पाया जाता है, तथा उत्तरी अफ्रीका, कैनरी द्वीप समूह, उत्तरी एशिया और उत्तरी अमेरिका से भी दर्ज किया गया है।",
+      "cap": "टोपी 8–25 cm चौड़ी (कभी-कभी 5 cm से शुरू होकर अपवादस्वरूप 30 cm तक), मोटे गूदे वाली, सख्त और कठोर होती है। युवा अवस्था में यह उत्तल होती है और इसका किनारा अंदर की ओर मजबूती से मुड़ा रहता है; शीघ्र ही फैलकर यह चौड़े रूप से धंसी हुई से कीपाकार हो जाती है, जिसका किनारा तीखा, लहरदार और बिना धारियों वाला होता है। इसकी सूखी, चमकहीन सतह स्पष्ट रूप से ऊनी-रोएंदार से मखमली होती है, जो किनारे की ओर विशेष रूप से घनी रहती है; उम्र के साथ यह चिकनी होने लगती है और शुष्क मौसम में कभी-कभी टुकड़ों में चटक जाती है। आरंभ में यह चाक-सफेद से क्रीम रंग की होती है और उम्र बढ़ने पर इस पर हल्के पीले-गेरुए से भूरे धब्बे और चकत्ते उभर आते हैं।",
+      "hymenium": "गिल्स मोटे, कठोर, संकरे (3–7 mm गहरे), डंठल से जुड़े हुए से थोड़े नीचे की ओर उतरते हुए, मध्यम दूरी से काफी दूर-दूर स्थित, अक्सर द्विशाखित, छोटे उप-गिल्स से मिले हुए और कभी-कभी हल्की अनुप्रस्थ शिराओं से जुड़े होते हैं। युवा अवस्था में ये सफेद से हल्के क्रीम रंग के होते हैं, उम्र के साथ धीरे-धीरे हल्के गेरुए-पीले से गुलाबी-गेरुए हो जाते हैं, तथा चोट लगने या दूधिया रस सूखने पर अनियमित गेरुए-भूरे धब्बे पड़ जाते हैं। बेसिडियम 48–56 × 7–8 µm होते हैं; गोल सिरे वाले तर्कुकार से फूले हुए सिस्टिडिया (80–100 × 6–9 µm) गिल्स के दोनों फलकों और किनारों पर प्रचुर मात्रा में पाए जाते हैं, जिनके साथ अनेक दुग्धवाही कवकतंतु भी होते हैं।",
+      "stipe": "डंठल 2–8 cm लंबा और 2–5 cm मोटा, छोटा, मजबूत, ठोस और सख्त होता है, जो केंद्रीय या हल्का अपकेंद्रीय तथा बेलनाकार या आधार की ओर थोड़ा पतला होता है। इसका रंग टोपी की तरह चाक-सफेद से क्रीम या हल्की नींबू-पीली आभा वाला होता है और चोट लगने पर हल्का गेरुआ-भूरा पड़ जाता है। इसकी सूखी, महीन ऊनी-रोएंदार से मखमली सतह उम्र के साथ चिकनी हो जाती है और कभी-कभी इस पर उथले गड्ढे दिखते हैं; आधार पर सफेदी-स्लेटी कवकजाल ह्यूमस को बांधे रहता है, और डंठल पर कोई वलय नहीं होता।",
+      "flesh": "गूदा मोटा, दृढ़, सख्त और भुरभुरा-दानेदार तथा सफेद होता है, जो काटने पर धीरे-धीरे हल्का क्रीम-पीला से पीला-गेरुआ हो जाता है और कभी-कभी किनारों पर हल्की गुलाबी-बैंगनी झलक दिखाता है। युवा फलनकायों में प्रचुर मात्रा में सफेद दूधिया रस निकलता है (सूखे या पुराने नमूनों में कम), जो गूदे पर सफेद ही रहता है, कांच पर सूखने पर हल्का गंधक-पीला हो जाता है और गिल्स पर गेरुए-भूरे धब्बे छोड़ता है। गूदे से अलग चखने पर यह रस लगभग सौम्य से हल्का कड़वा-कसैला लगता है, जबकि गूदा स्वयं अत्यंत तीखा और चरपरा होता है। पोटैशियम हाइड्रॉक्साइड (KOH) गूदे या दूधिया रस पर कोई अभिक्रिया नहीं देता, ग्वायाक गूदे को तुरंत और स्थायी रूप से गहरा हरा कर देता है, तथा आयरन(II) सल्फेट (FeSO₄) इसे गुलाबी कर देता है, जो बाद में स्लेटी-भूरे हिस्सों के साथ मटमैले किरमिजी-गुलाबी रंग में गहरा हो जाता है। गंध हल्की, कुछ खट्टी या Russula delica जैसी होती है।",
+      "sporePrint": "सफेद। बेसिडियोबीजाणु लगभग गोलाकार से चौड़े अंडाकार, 7–10(–12) × 5–8.5(–10) µm होते हैं, जिनकी सतह पर महीन उभारों से जुड़े हुए नीची एमाइलॉइड गांठें होती हैं जो एक अपूर्ण जालिका बनाती हैं।",
+      "habitat": "यह चौड़ी पत्ती वाले और शंकुधारी वृक्षों के साथ बाह्य-कवकमूल बनाता है, जिनमें सबसे सामान्य बीच (Fagus) और ओक (Quercus) हैं, तथा हॉर्नबीम (Carpinus), बर्च (Betula) और स्प्रूस (Picea) के साथ भी मिलता है। यह चूना पत्थर, मार्ल, बेसाल्ट या फेल्डस्पार-समृद्ध सिलिकेट्स के ऊपर स्थित ताजी, मध्यम पोषक-न्यून और क्षार-समृद्ध भूरी मिट्टी पर, तथा कम बार अम्लीय मिट्टी पर वनों, वन किनारों, खुली जगहों, पार्कों और बगीचों में उगता है। यह जुलाई से नवंबर तक दिखाई देता है और सितंबर तथा अक्टूबर में चरम पर रहता है।",
+      "uses": "पश्चिमी, मध्य और दक्षिणी यूरोप में इसके सख्त गूदे और अत्यंत तीखे स्वाद के कारण इसे सामान्यतः अखाद्य माना जाता है। यद्यपि यह विषैला नहीं है, साधारण भिगोने से इसका तीखापन नहीं जाता; पूर्वी यूरोप के कुछ हिस्सों, कार्पेथियन क्षेत्र और रूस (साइबेरिया सहित) में इसे पारंपरिक रूप से लंबे समय तक भिगोकर और नमकीन घोल में लैक्टो-किण्वन करके, नमक लगाने या सिरके में अचार डालने से पहले लगभग 20 मिनट तक उबालकर, या पतले टुकड़ों में काटकर तेज आंच पर भूनकर खाने योग्य बनाया जाता है।",
+      "confusion": "Lactifluus bertillonii देखने में लगभग समान होता है, लेकिन उसका दूधिया रस गूदे से अलग चखने पर भी अत्यंत तीखा होता है, और उसका गूदा व रस पोटैशियम हाइड्रॉक्साइड (KOH) के साथ तेजी से नारंगी से सुनहरे-पीले रंग की अभिक्रिया देते हैं। Lactifluus piperatus सामान्यतः छोटा होता है, उसका डंठल अनुपात में अधिक लंबा होता है, टोपी ऊनी-रोएंदार न होकर चिकनी होती है, और गिल्स कहीं अधिक घने व पतले होते हैं। Lactifluus glaucescens की टोपी चिकनी होती है और उसका दूधिया रस सूखने या चोट लगने पर स्लेटी-हरा से नीला-हरा हो जाता है। Lactarius controversus मुख्यतः पॉपलर और विलो के साथ उगता है, इसके गिल्स स्पष्ट रूप से मांसल-गुलाबी होते हैं और टोपी पर अक्सर गुलाबी निशान या वलय दिखते हैं। Russula delica और Russula chloroides का बड़ा सफेद कीपाकार रूप इससे मिलता है, लेकिन उनमें दूधिया रस बिल्कुल नहीं होता और वे अत्यंत तीखे नहीं होते।",
+      "notes": "जातिवृत्तीय अध्ययनों ने इस प्रजाति और उत्तरी शीतोष्ण क्षेत्र की कई अन्य बड़ी चाक-सफेद दुग्ध-छत्रक प्रजातियों को Lactarius से अलग करके मुख्यतः उष्णकटिबंधीय वंश Lactifluus में रखा है, जहाँ यह Lactifluus bertillonii के सबसे निकट से संबंधित है। इसके मजबूत फलनकाय अक्सर मिट्टी और सूखी पत्तियों के नीचे आंशिक रूप से दबे हुए उगते हैं, जिससे टोपी पर मलबा चिपका रहता है, और सख्त व घने गूदे के कारण ये धीरे-धीरे सड़ते हैं।"
+    },
+    "hr": {
+      "description": "Krupna, zdepasta ektomikorizna gljiva s listićima koja plodonosi pojedinačno ili u raštrkanim skupinama na tlu u bjelogoričnim i mješovitim šumama, često se probijajući kroz zemlju i opalo lišće. Široko je rasprostranjena i česta diljem Europe od Skandinavije i Britanije do Sredozemlja, a zabilježena je i u Sjevernoj Africi, na Kanarskim otocima, u sjevernoj Aziji i Sjevernoj Americi.",
+      "cap": "Promjera 8–25 cm (povremeno od 5 cm ili iznimno do 30 cm), debelog mesa, tvrd i krut. U mladosti ispupčen sa snažno podvrnutim rubom, ubrzo se širi i postaje široko udubljen do ljevkast s oštrim, valovitim, nepojasnim rubom. Suha, mat površina izrazito je vunasto-pustenasta do baršunasta, osobito gusta prema rubu, s vremenom ogoli, a po suhom vremenu ponekad ispuca na polja; isprva kredastobijel do kremast, s dobi razvija blijedožućkastookerne do smećkaste mrlje i pjege.",
+      "hymenium": "Listići su debeli, kruti, uski (3–7 mm visoki), prirasli do kratko silazni, umjereno rijetki do prilično razmaknuti, često račvasti, isprepleteni kraćim listićima i povremeno povezani slabim poprečnim žilicama. U mladosti bjelkasti do blijedokremasti, s dobi postupno postaju blijedookernožuti do ružičastookerni, a na mjestima ozljede ili sušenja mliječnog soka dobivaju nepravilne okernosmeđe mrlje. Bazidiji su veličine 48–56 × 7–8 µm; vretenaste do trbušaste cistide sa zaobljenim vrhovima (80–100 × 6–9 µm) obilne su i na plohama i na oštricama listića, praćene brojnim mliječnim hifama.",
+      "stipe": "Visok 2–8 cm i debeo 2–5 cm, kratak, zdepast, pun i tvrd, središnji ili blago ekscentričan, valjkast ili se blago sužava prema dnu. Obojen kredastobijelo do kremasto ili sa slabim limunastim daškom poput klobuka, na pritisak postaje blijedookernoriđast, sa suhom, fino vunasto-pustenastom do baršunastom površinom koja s dobi postaje glatka i povremeno ima plitka udubljenja; bjelkastosivi micelij povezuje humus pri dnu, a prstena nema.",
+      "flesh": "Debelo, čvrsto, tvrdo i mrvičasto-zrnato, bijelo, na prerezu polako prelazi u blijedokremastožuto do žućkastookerno, ponekad sa slabim ružičastoljubičastim daškom uz rubove. U mladim plodnim tijelima izlučuje obilno bijelo mlijeko (oskudnije u suhim ili starim primjercima) koje na mesu ostaje bijelo, na staklu se suši blijedosumpornožuto, a listiće boji okernosmeđe; odvojeno od mesa mlijeko je gotovo blaga do blago gorko-trpka okusa, dok je samo meso izrazito ljuto i papreno. Kalijev hidroksid (KOH) ne daje reakciju na mesu ni na mlijeku, gvajak odmah i postojano boji meso intenzivno zeleno, a željezov(II) sulfat (FeSO₄) boji ga ružičasto, tamneći do prljavokarminružićaste sa sivkastosmeđim dijelovima. Miris je slab, blago kiselkast ili podsjeća na Russula delica.",
+      "sporePrint": "Bijel. Bazidiospore su gotovo kuglaste do široko elipsoidne, 7–10(–12) × 5–8,5(–10) µm, ukrašene niskim amiloidnim bradavicama povezanim finim grebenima u nepotpunu mrežu.",
+      "habitat": "Ektomikorizna s bjelogoričnim i crnogoričnim drvećem, najčešće s bukvom (Fagus) i hrastom (Quercus), a također s grabom (Carpinus), brezom (Betula) i smrekom (Picea). Plodonosi na svježim, umjereno hranjivima siromašnim, bazama bogatim smeđim tlima iznad vapnenca, lapora, bazalta ili silikata bogatih feldspatima, a rjeđe na kiselim tlima, u šumama, na šumskim rubovima, čistinama, u parkovima i vrtovima. Pojavljuje se od srpnja do studenoga, s vrhuncem u rujnu i listopadu.",
+      "uses": "U zapadnoj, srednjoj i južnoj Europi općenito se smatra nejestivom zbog žilava mesa i izrazito ljutog okusa. Iako nije otrovna, samo namakanje ne uklanja ljutinu; u dijelovima istočne Europe, Karpata i Rusije (uključujući Sibir) tradicionalno se čini jestivom dugotrajnim namakanjem i mliječno-kiselim vrenjem u salamuri, kuhanjem oko 20 minuta prije soljenja ili kiseljenja u octu, ili rezanjem na tanke ploške i brzim prženjem.",
+      "confusion": "Lactifluus bertillonii gotovo je identična izgledom, ali ima izrazito ljuto mlijeko čak i kada se kuša odvojeno od mesa, a njezino meso i mlijeko brzo reagiraju narančasto do zlatnožuto s kalijevim hidroksidom (KOH). Lactifluus piperatus obično je manja, s razmjerno duljim stručkom, glatkim umjesto vunasto-pustenastog klobuka te znatno gušćim, tankim listićima. Lactifluus glaucescens ima gladak klobuk i mlijeko koje pri sušenju ili ozljedi postaje sivkastozeleno do plavkastozeleno. Lactarius controversus raste ponajprije uz topole i vrbe, ima izrazito mesnatoružičaste listiće i često ružičaste mrlje ili pojaseve na klobuku. Russula delica i Russula chloroides dijele krupan bijeli ljevkasti izgled, ali uopće nemaju mliječni sok i nisu izrazito ljute.",
+      "notes": "Filogenetska istraživanja odvojila su ovu vrstu i nekoliko drugih krupnih, kredastobijelih vrsta sjevernog umjerenog pojasa iz roda Lactarius u pretežno tropski rod Lactifluus, u kojem je najsrodnija vrsti Lactifluus bertillonii. Zdepasta plodna tijela često izbijaju djelomično zakopana pod zemljom i šumskom steljom, noseći ostatke tla na klobuku, a sporo trule zahvaljujući tvrdom, gustom mesu."
+    },
+    "hu": {
+      "description": "Nagy termetű, zömök, ektomikorrhizás lemezes gomba, amely magányosan vagy szétszórt csoportokban terem a talajon lomb- és elegyes erdőkben, gyakran a talajon és az avaron keresztül előtörve. Európa-szerte elterjedt és gyakori Skandináviától és Nagy-Britanniától a Mediterráneumig, emellett Észak-Afrikából, a Kanári-szigetekről, Észak-Ázsiából és Észak-Amerikából is ismert.",
+      "cap": "8–25 cm átmérőjű (alkalmanként 5 cm-től vagy kivételesen 30 cm-ig), vastag húsú, kemény és merev. Fiatalon domború, erősen begöngyölt szélű, hamarosan kiterül és szélesen bemélyedővé, majd tölcséressé válik, éles, hullámos, zónázatlan széllel. Száraz, matt felszíne határozottan gyapjasan nemezes vagy bársonyos, különösen sűrűn a perem felé, idővel lekopaszodó, száraz időben néha foltokban felrepedező; kezdetben krétafehér vagy krémszínű, idősebben halvány sárgásokkeres vagy barnás foltokkal és árnyalatokkal.",
+      "hymenium": "A lemezek vastagok, merevek, keskenyek (3–7 mm magasak), tönkhöz nőttek vagy rövidre lefutók, mérsékelten ritkától meglehetősen ritkáig állók, gyakran villásan elágazók, rövidebb köztes lemezekkel váltakoznak, és olykor gyenge haránt-erek kötik össze őket. Fiatalon fehéresek vagy halvány krémszínűek, idővel fokozatosan halvány okkersárgára vagy rózsás okkerre színeződnek, nyomásra vagy a tejnedv beszáradásakor pedig szabálytalan okkerbarna foltok jelennek meg rajtuk. A bazídiumok 48–56 × 7–8 µm méretűek; az orsó alakútól hasasig terjedő, lekerekített csúcsú cisztídiumok (80–100 × 6–9 µm) bőségesen találhatók mind a lemezek oldalán, mind az élükön, számos tejnedves hifa kíséretében.",
+      "stipe": "2–8 cm magas és 2–5 cm vastag, rövid, zömök, tömör és kemény, központi vagy kissé excentrikus állású, hengeres vagy a töve felé enyhén elkeskenyedő. Színe a kalaphoz hasonlóan krétafehér, krémszínű vagy halvány citromsárgás árnyalatú, nyomásra halvány okkerbarnán foltosodik; száraz, finoman gyapjasan nemezes vagy bársonyos felszíne idősebben lekopaszodik, és olykor sekély bemélyedések láthatók rajta; tövénél fehéresszürke micélium köti össze a humuszt, gallérja nincs.",
+      "flesh": "Vastag, tömör, kemény és morzsalékosan szemcsés, fehér, vágásra lassan halvány krémsárgára vagy sárgásokkerre színeződik, néha a széleken halvány rózsásibolyás árnyalattal. Fiatal termőtestekből bőséges fehér tejnedvet ereszt (száraz vagy idős példányokból kevesebbet), amely a húson fehér marad, üvegen halvány kénsárgára szárad, a lemezeket pedig okkerbarnára festi; a hústól elkülönítve megkóstolva a tejnedv csaknem enyhe vagy enyhén kesernyés-fanyar, míg maga a hús erősen csípős és égető. A kálium-hidroxid (KOH) sem a húson, sem a tejnedven nem ad reakciót, a guajak a húst azonnal és tartósan élénkzöldre színezi, a vas(II)-szulfát (FeSO₄) pedig rózsaszínre, amely szürkésbarna foltokkal piszkos kárminrózsaszínűvé sötétedik. Szaga gyenge, kissé savanykás vagy a Russula delica fajéra emlékeztet.",
+      "sporePrint": "Fehér. A bazídiospórák majdnem gömbölyűek vagy szélesen ellipszoidok, 7–10(–12) × 5–8,5(–10) µm méretűek, alacsony amiloid szemölcsökkel díszítettek, amelyeket finom tarajok hiányos hálózattá kötnek össze.",
+      "habitat": "Lomb- és tűlevelű fákkal, leggyakrabban bükkel (Fagus) és tölggyel (Quercus), valamint gyertyánnal (Carpinus), nyírrel (Betula) és lucfenyővel (Picea) él ektomikorrhizás kapcsolatban. Mészkő, márga, bazalt vagy földpátban gazdag szilikátok feletti üde, mérsékelten tápanyagszegény, bázisokban gazdag barna talajokon, ritkábban savanyú talajokon terem erdőkben, erdőszéleken, tisztásokon, parkokban és kertekben. Júliustól novemberig jelenik meg, csúcsidőszaka szeptemberben és októberben van.",
+      "uses": "Nyugat-, Közép- és Dél-Európában szívós húsa és égetően csípős íze miatt általában nem ehetőnek tekintik. Bár nem mérgező, az egyszerű áztatás nem szünteti meg a csípősségét; Kelet-Európa egyes részein, a Kárpátokban és Oroszországban (Szibériát is beleértve) hagyományosan hosszas áztatással és sós lében történő tejsavas erjesztéssel, sózás vagy ecetes savanyítás előtti körülbelül 20 perces főzéssel, illetve vékonyra szeletelve és gyorsan kisütve teszik fogyaszthatóvá.",
+      "confusion": "A Lactifluus bertillonii megjelenésében szinte azonos, de tejnedve a hústól elkülönítve megkóstolva is égetően csípős, húsa és tejnedve pedig kálium-hidroxiddal (KOH) gyorsan narancs- vagy aranysárgára reagál. A Lactifluus piperatus rendszerint kisebb, arányaiban hosszabb tönkű, kalapja nem gyapjasan nemezes, hanem sima, lemezei pedig feltűnően sűrűbbek és vékonyak. A Lactifluus glaucescens kalapja sima, tejnedve pedig száradáskor vagy sérülésre szürkészöldre vagy kékeszöldre színeződik. A Lactarius controversus főként nyár- és fűzfák alatt nő, lemezei határozottan húsrózsaszínűek, kalapján pedig gyakran rózsaszínes foltok vagy zónák láthatók. A Russula delica és a Russula chloroides hasonlóan nagy, fehér, tölcséres termőtestűek, de tejnedvük egyáltalán nincs, és nem égetően csípősek.",
+      "notes": "Filogenetikai vizsgálatok ezt a fajt és több más nagy, krétafehér, északi mérsékelt övi tejelőgombát leválasztottak a Lactarius nemzetségről a túlnyomórészt trópusi Lactifluus nemzetségbe, amelyben legközelebbi rokona a Lactifluus bertillonii. Zömök termőtestei gyakran részben a talaj és az avar alól bújnak elő, kalapjukon törmeléket hordozva, és kemény, tömör húsuk miatt lassan bomlanak le."
+    },
+    "id": {
+      "description": "Jamur berlamela ektomikoriza berukuran besar dan kekar yang berbuah secara soliter atau dalam kelompok terpencar di atas tanah di hutan berdaun lebar dan hutan campuran, sering kali muncul dengan mendorong tanah dan serasah daun. Tersebar luas dan umum di seluruh Eropa mulai dari Skandinavia dan Britania hingga Mediterania, serta tercatat pula di Afrika Utara, Kepulauan Canaria, Asia bagian utara, dan Amerika Utara.",
+      "cap": "Diameter 8–25 cm (sesekali mulai dari 5 cm atau secara luar biasa mencapai 30 cm), berdaging tebal, keras, dan kaku. Saat muda berbentuk cembung dengan tepi yang menggulung kuat ke dalam, lalu segera melebar dan menjadi cekung lebar hingga berbentuk corong dengan tepi yang tajam, bergelombang, dan tidak berzona. Permukaannya kering dan kusam, tampak jelas berbulu seperti wol hingga menyerupai beludru, terutama lebat ke arah tepi, lambat laun menjadi gundul dan kadang retak membentuk bercak pada cuaca kering; mula-mula putih kapur hingga krem, lalu berkembang menjadi bintik dan bercak kuning oker pucat hingga kecokelatan seiring bertambahnya usia.",
+      "hymenium": "Lamela tebal, kaku, sempit (lebar 3–7 mm), melekat pada tangkai hingga sedikit menurun, agak jarang hingga cukup renggang, sering bercabang dua, diselingi lamela pendek, dan sesekali dihubungkan oleh urat melintang yang samar. Berwarna keputihan hingga krem pucat saat muda, perlahan berubah menjadi kuning oker pucat hingga oker merah muda seiring usia dan meninggalkan noda cokelat oker dalam bercak tak beraturan bila memar atau terkena getah yang mengering. Basidium berukuran 48–56 × 7–8 µm; sistidia berbentuk gelendong hingga menggelembung dengan ujung membulat (80–100 × 6–9 µm) melimpah pada sisi maupun tepi lamela, disertai banyak hifa penghasil getah.",
+      "stipe": "Tinggi 2–8 cm dan tebal 2–5 cm, pendek, kekar, padat, dan keras, terletak di tengah atau sedikit eksentrik, berbentuk silindris atau sedikit meruncing ke arah pangkal. Berwarna putih kapur hingga krem atau bersemburat kuning lemon samar seperti tudungnya, memar menjadi oker kecokelatan pucat, dengan permukaan kering yang berbulu halus seperti wol hingga menyerupai beludru lalu menjadi halus seiring usia dan sesekali memperlihatkan lekukan dangkal; miselium putih keabu-abuan mengikat humus di bagian pangkal, dan tidak terdapat cincin.",
+      "flesh": "Tebal, padat, keras, dan rapuh berbutir, berwarna putih, perlahan berubah menjadi kuning krem pucat hingga kuning oker saat dipotong, kadang dengan semburat merah muda keunguan samar di bagian tepi. Mengeluarkan getah putih melimpah pada tubuh buah muda (lebih sedikit pada spesimen kering atau tua) yang tetap putih di atas daging, mengering menjadi kuning belerang pucat di atas kaca, dan menodai lamela menjadi cokelat oker; bila dicicipi terpisah dari daging, getahnya terasa hampir tawar hingga sedikit pahit-sepat, sedangkan dagingnya sendiri sangat pedas dan getir. Kalium hidroksida (KOH) tidak menimbulkan reaksi pada daging maupun getah, guaiak segera mengubah daging menjadi hijau kuat secara persisten, dan besi(II) sulfat (FeSO₄) mengubahnya menjadi merah muda yang menggelap menjadi merah karmin kusam dengan area cokelat keabu-abuan. Baunya samar, sedikit asam atau mengingatkan pada Russula delica.",
+      "sporePrint": "Putih. Basidiospora agak membulat hingga elipsoid lebar, berukuran 7–10(–12) × 5–8,5(–10) µm, berornamen kutil amiloid rendah yang dihubungkan oleh bubungan halus membentuk jala yang tidak sempurna.",
+      "habitat": "Bersifat ektomikoriza dengan pohon berdaun lebar dan konifer, paling umum dengan beech (Fagus) dan ek (Quercus), serta hornbeam (Carpinus), birch (Betula), dan spruce (Picea). Berbuah di atas tanah cokelat yang segar, agak miskin hara, dan kaya basa di atas batu kapur, napal, basal, atau silikat kaya felspar, serta lebih jarang pada tanah asam, di hutan, tepi hutan, tanah lapang, taman, dan kebun. Muncul dari Juli hingga November, dengan puncak pada September dan Oktober.",
+      "uses": "Umumnya dianggap tidak dapat dimakan di Eropa Barat, Tengah, dan Selatan karena dagingnya yang keras dan rasanya yang sangat pedas getir. Meskipun tidak beracun, perendaman sederhana tidak menghilangkan rasa getirnya; di beberapa bagian Eropa Timur, Pegunungan Karpatia, dan Rusia (termasuk Siberia), jamur ini secara tradisional diolah agar dapat dinikmati melalui perendaman lama dan fermentasi asam laktat dalam larutan garam, direbus sekitar 20 menit sebelum diasinkan atau diasamkan dalam cuka, atau diiris tipis lalu digoreng cepat.",
+      "confusion": "Lactifluus bertillonii tampak hampir identik, tetapi memiliki getah yang sangat pedas getir bahkan ketika dicicipi terpisah dari dagingnya, serta daging dan getahnya bereaksi cepat menjadi jingga hingga kuning keemasan dengan kalium hidroksida (KOH). Lactifluus piperatus biasanya lebih kecil dengan tangkai yang secara proporsional lebih panjang, tudung yang halus alih-alih berbulu seperti wol, serta lamela yang jauh lebih rapat dan tipis. Lactifluus glaucescens memiliki tudung halus dan getah yang berubah menjadi hijau keabu-abuan hingga hijau kebiruan saat mengering atau memar. Lactarius controversus terutama tumbuh bersama poplar dan dedalu, memiliki lamela berwarna merah muda daging yang jelas, serta sering memperlihatkan bercak atau zona merah jambu pada tudungnya. Russula delica dan Russula chloroides memiliki perawakan besar berwarna putih berbentuk corong yang serupa, tetapi sama sekali tidak memiliki getah susu dan tidak terasa sangat pedas getir.",
+      "notes": "Studi filogenetik memisahkan spesies ini beserta beberapa jamur bergetah besar berwarna putih kapur dari kawasan beriklim sedang bagian utara keluar dari Lactarius ke dalam genus Lactifluus yang terutama bersifat tropis, di mana spesies ini berkerabat paling dekat dengan Lactifluus bertillonii. Tubuh buahnya yang kekar sering muncul sebagian terbenam di bawah tanah dan serasah daun sambil membawa serpihan di atas tudungnya, serta melapuk dengan lambat karena dagingnya yang keras dan padat."
+    },
+    "it": {
+      "description": "Grande fungo agaricoide robusto ed ectomicorrizico che fruttifica isolato o in gruppi sparsi sul terreno nei boschi di latifoglie e misti, facendosi spesso strada attraverso il suolo e la lettiera di foglie. Ampiamente diffuso e comune in tutta Europa, dalla Scandinavia e dalla Gran Bretagna fino al Mediterraneo, è segnalato anche in Nord Africa, nelle isole Canarie, nell'Asia settentrionale e in Nord America.",
+      "cap": "8–25 cm di diametro (occasionalmente da 5 cm o eccezionalmente fino a 30 cm), carnoso, duro e rigido. Convesso con margine fortemente involuto da giovane, si distende presto diventando ampiamente depresso fino a imbutiforme, con margine acuto, ondulato e non zonato. La superficie asciutta e opaca è nettamente lanoso-feltrata o vellutata, particolarmente fitta verso il bordo, glabrescente e talvolta screpolata in placche con tempo secco; inizialmente bianco gesso o crema, sviluppa con l'età macchie e chiazze giallo-ocracee pallide o brunastre.",
+      "hymenium": "Lamelle spesse, rigide, strette (3–7 mm di altezza), adnate o brevemente decorrenti, moderatamente spaziate fino ad abbastanza rade, spesso biforcate, intercalate da lamellule più corte e occasionalmente collegate da tenui venature trasversali. Biancastre o crema pallido da giovani, virano gradualmente al giallo ocra pallido o all'ocra rosato con l'età e si macchiano di bruno-ocraceo in chiazze irregolari al tocco o dove il latice si asciuga. I basidi misurano 48–56 × 7–8 µm; cistidi fusiformi o ventricosi con apice arrotondato (80–100 × 6–9 µm) sono abbondanti sia sulle facce sia sul filo lamellare, accompagnati da numerose ife laticifere.",
+      "stipe": "Alto 2–8 cm e spesso 2–5 cm, corto, tozzo, pieno e duro, centrale o leggermente eccentrico, cilindrico o leggermente attenuato verso la base. Colorato di bianco gesso o crema o con una lieve sfumatura limone come il cappello, si macchia di ocra fulvo pallido al tocco; presenta una superficie asciutta, finemente lanoso-feltrata o vellutata che diventa liscia con l'età e mostra talvolta fossette poco profonde; un micelio grigio-biancastro ingloba l'humus alla base e l'anello è assente.",
+      "flesh": "Spessa, soda, dura e granuloso-gessosa, bianca, che vira lentamente al giallo crema pallido o al giallo-ocraceo al taglio, talvolta con una lieve sfumatura rosa-violacea ai bordi. Essuda abbondante latice bianco nei carpofori giovani (più scarso in quelli secchi o vecchi) che rimane bianco sulla carne, asciuga in giallo zolfo pallido su vetro e macchia le lamelle di bruno-ocraceo; separato dalla carne il latice ha sapore quasi mite o leggermente amaro-astringente, mentre la carne stessa è intensamente piccante e acre. L'idrossido di potassio (KOH) non dà reazione né sulla carne né sul latice, il guaiaco colora la carne immediatamente e persistentemente di verde intenso, e il solfato di ferro(II) (FeSO₄) la colora di rosa, scurendosi in rosa carminio sporco con aree grigio-brune. L'odore è debole, leggermente acidulo o simile a quello di Russula delica.",
+      "sporePrint": "Bianca. Le basidiospore sono subglobose fino ad ampiamente ellissoidi, 7–10(–12) × 5–8,5(–10) µm, ornamentate da basse verruche amiloidi collegate da creste sottili a formare un reticolo incompleto.",
+      "habitat": "Ectomicorrizico con latifoglie e conifere, più comunemente faggio (Fagus) e quercia (Quercus), nonché carpino (Carpinus), betulla (Betula) e abete rosso (Picea). Fruttifica su suoli bruni freschi, moderatamente poveri di nutrienti e ricchi di basi su calcare, marna, basalto o silicati ricchi di feldspato, e più raramente su suoli acidi, nei boschi, ai margini forestali, nelle radure, nei parchi e nei giardini. Compare da luglio a novembre, con un picco in settembre e ottobre.",
+      "uses": "Generalmente considerato non commestibile nell'Europa occidentale, centrale e meridionale a causa della carne dura e del sapore ferocemente acre. Sebbene non sia tossico, il semplice ammollo non elimina l'acrità; in alcune parti dell'Europa orientale, nei Carpazi e in Russia (inclusa la Siberia) viene tradizionalmente reso commestibile mediante ammollo prolungato e lattofermentazione in salamoia, bollitura per circa 20 minuti prima della salagione o della conservazione sott'aceto, oppure affettandolo sottilmente e friggendolo a fuoco vivo.",
+      "confusion": "Lactifluus bertillonii è quasi identico nell'aspetto, ma possiede un latice ferocemente acre anche assaggiato separatamente dalla carne, e sia la carne sia il latice reagiscono rapidamente all'arancione o al giallo oro con idrossido di potassio (KOH). Lactifluus piperatus è di solito più piccolo, con gambo proporzionalmente più lungo, cappello liscio anziché lanoso-feltrato e lamelle nettamente più fitte e sottili. Lactifluus glaucescens ha il cappello liscio e un latice che vira al grigio-verde o al verde-bluastro essiccando o alla lesione. Lactarius controversus cresce principalmente con pioppi e salici, ha lamelle nettamente rosa carne e mostra spesso macchie o zone rosate sul cappello. Russula delica e Russula chloroides condividono il grande portamento bianco imbutiforme, ma sono completamente prive di latice e non sono ferocemente acri.",
+      "notes": "Studi filogenetici hanno separato questa specie e diverse altre grandi specie bianco gesso delle regioni temperate settentrionali dal genere Lactarius per collocarle nel genere prevalentemente tropicale Lactifluus, dove è più strettamente imparentata con Lactifluus bertillonii. I robusti carpofori emergono spesso parzialmente interrati sotto il suolo e la lettiera, portando residui sul cappello, e si decompongono lentamente a causa della carne dura e compatta."
+    },
+    "ja": {
+      "description": "広葉樹林や混交林の地上に単生または散生する大型で頑丈な外生菌根性のキノコで、しばしば土壌や落ち葉を押し上げて発生します。スカンジナビアやイギリスから地中海地域に至るヨーロッパ全域に広く一般的に分布し、北アフリカ、カナリア諸島、北アジア、北アメリカからも記録されています。",
+      "cap": "傘の直径は8–25 cm（まれに5 cm程度から、例外的に30 cmに達することもあります）で、肉厚で硬くしっかりしています。幼菌時はまんじゅう形で縁が強く内側に巻いていますが、すぐに開いて中央が広くくぼんだ漏斗状になり、縁は鋭く波打ち、環紋はありません。表面は乾いて光沢がなく、特に縁に向かって密生する明瞭な綿毛状〜ビロード状の毛に覆われ、のちに無毛化し、乾燥した天候では斑状にひび割れることがあります。はじめチョーク白色からクリーム色ですが、老成すると淡い黄土色から褐色の斑点やしみが生じます。",
+      "hymenium": "ひだは厚くて硬く、幅は狭く（3–7 mm）、直生からやや垂生し、やや疎からかなり疎に並び、しばしば分岐し、小ひだを交え、まれにかすかな脈状の連絡があります。幼時は白色から淡クリーム色ですが、成熟とともに次第に淡い黄土色から帯桃黄土色になり、傷ついた部分や乳液が乾いた箇所は不規則な斑状に黄土褐色に染まります。担子器は48–56 × 7–8 µmで、先端が丸い紡錘形から膨らんだシスチジア（80–100 × 6–9 µm）がひだの側面と縁の両方に多数見られ、多数の乳管菌糸を伴います。",
+      "stipe": "柄は高さ2–8 cm、太さ2–5 cmで、短く頑丈で中実かつ硬く、中心生またはやや偏心生、円柱形または基部に向かってやや細くなります。傘と同様にチョーク白色からクリーム色、あるいはわずかにレモン色を帯び、傷つくと淡い黄土褐色になります。表面は乾いて細かい綿毛状からビロード状ですが、老成すると平滑になり、まれに浅いくぼみが見られます。基部には灰白色の菌糸体が腐植を絡め取り、つばはありません。",
+      "flesh": "肉は厚くて締まり、硬くもろい粒状で白色を呈し、切るとゆっくりと淡いクリーム黄色から黄土色に変わり、縁にわずかな帯桃紫色の色調が出ることがあります。若い子実体からは多量の白色乳液を分泌しますが（乾燥時や老菌では少なくなります）、乳液は肉の上では白色のまま保たれ、ガラス上で乾くと淡い硫黄色になり、ひだを黄土褐色に染めます。肉から分離して味わうと乳液はほぼ温和からわずかに苦渋い程度ですが、肉自体は極めて強い辛味があります。水酸化カリウム（KOH）は肉にも乳液にも反応を示さず、グアヤクチンキは肉を即座に持続的な濃い緑色に変え、硫酸鉄(II)（FeSO₄）は肉を桃色に変え、のちに灰褐色の部分を伴うくすんだ洋紅桃色に暗色化します。においは弱く、わずかに酸味があるかRussula delicaに似ています。",
+      "sporePrint": "白色です。担子胞子は亜球形から広楕円形で7–10(–12) × 5–8.5(–10) µm、細い隆起線で結ばれた低いアミロイド性のいぼを備え、不完全な網目模様を形成します。",
+      "habitat": "広葉樹および針葉樹と外生菌根を形成し、最も一般的にはブナ属（Fagus）やコナラ属（Quercus）のほか、クマシデ属（Carpinus）、カバノキ属（Betula）、トウヒ属（Picea）とも共生します。石灰岩、泥灰岩、玄武岩、長石に富むケイ酸塩岩上の適度に湿潤でやや貧栄養・塩基に富む褐色土に発生し、酸性土壌では比較的少なく、森林内や林縁、伐採跡地、公園、庭園などに見られます。7月から11月にかけて発生し、9月と10月に最盛期を迎えます。",
+      "uses": "硬い肉質と極めて強い辛味のため、西ヨーロッパ・中央ヨーロッパ・南ヨーロッパでは一般に不食とみなされています。毒はありませんが、単純な水さらしでは辛味が抜けません。東ヨーロッパの一部やカルパティア山脈地域、ロシア（シベリアを含む）では、長時間の水さらしと塩水による乳酸発酵、塩漬けや酢漬け前の約20分間の茹でこぼし、あるいは薄切りにして強火で手早く炒めるといった伝統的な方法で食用にされています。",
+      "confusion": "Lactifluus bertilloniiは外見がほぼ同一ですが、肉から分離して味わっても乳液自体に極めて強い辛味があり、肉と乳液が水酸化カリウム（KOH）で速やかに橙色から黄金色に反応します。Lactifluus piperatusは通常より小型で柄が相対的に長く、傘は綿毛状ではなく平滑で、ひだがはるかに密で薄いです。Lactifluus glaucescensは傘が平滑で、乳液が乾燥や傷によって灰緑色から青緑色に変わります。Lactarius controversusは主にポプラ類やヤナギ類の下に発生し、ひだが明瞭な肉桃色で、傘にしばしばバラ色の斑紋や環紋が見られます。Russula delicaとRussula chloroidesは大型で白色の漏斗状という姿が共通していますが、乳液をまったく分泌せず、強烈な辛味もありません。",
+      "notes": "分子系統学的研究により、本種および北温帯に産する大型でチョーク白色のチチタケ類数種はLactariusから主に熱帯性の属であるLactifluusへと分離され、本種はその中でLactifluus bertilloniiに最も近縁です。頑丈な子実体はしばしば土壌や落ち葉の下に半ば埋もれた状態で現れ、傘の上に落葉や土を載せており、硬く緻密な肉質のため腐敗は緩やかです。"
+    },
+    "ko": {
+      "description": "활엽수림과 혼효림의 땅 위에서 홀로 또는 흩어져 무리 지어 발생하는 크고 튼튼한 외생균근성 주름버섯으로, 종종 흙과 낙엽층을 밀어 올리며 돋아납니다. 스칸디나비아와 영국에서 지중해에 이르기까지 유럽 전역에 널리 흔하게 분포하며, 북아프리카, 카나리아 제도, 북아시아, 북아메리카에서도 기록되어 있습니다.",
+      "cap": "갓의 지름은 8–25 cm(때때로 5 cm부터 나타나거나 예외적으로 30 cm에 이르기도 합니다)이며, 살이 두껍고 단단하며 뻣뻣합니다. 어릴 때는 반구형 내지 볼록형이고 가장자리가 안쪽으로 강하게 말려 있으나, 곧 펴지면서 가운데가 넓게 오목해져 깔때기 모양이 되며 가장자리는 날카롭고 물결 모양이며 고리 무늬가 없습니다. 건조하고 광택이 없는 표면은 뚜렷하게 양모상 펠트질에서 벨벳상을 띠고 특히 가장자리 쪽이 빽빽하며, 점차 털이 없어지고 건조한 날씨에는 종종 조각처럼 갈라집니다. 처음에는 분필 같은 흰색에서 크림색이지만 나이가 들면서 옅은 황토색에서 갈색의 반점과 얼룩이 생깁니다.",
+      "hymenium": "주름살은 두껍고 뻣뻣하며 폭이 좁고(3–7 mm), 붙은형에서 짧은 내린형이며, 성긴 편에서 꽤 성기게 배열되고 자주 갈라지며 짧은 주름살이 섞여 있고 때로는 희미한 가로맥으로 연결됩니다. 어릴 때는 흰색에서 옅은 크림색이나 나이가 들면서 점차 옅은 황토노란색에서 분홍황토색으로 변하며, 상처가 나거나 유액이 마른 자리에는 불규칙한 황토갈색 얼룩이 생깁니다. 담자기는 48–56 × 7–8 µm이며, 끝이 둥근 방추형에서 배가 부른 모양의 낭상체(80–100 × 6–9 µm)가 주름살의 측면과 날 모두에 풍부하고 다수의 유관균사가 함께 관찰됩니다.",
+      "stipe": "대는 높이 2–8 cm, 굵기 2–5 cm로 짧고 튼튼하며 속이 차고 단단하며, 중심생 또는 약간 편심생이고 원통형이거나 밑동 쪽으로 약간 가늘어집니다. 갓과 마찬가지로 분필 같은 흰색에서 크림색 또는 희미한 레몬빛을 띠며 상처가 나면 옅은 황토갈색으로 변합니다. 건조하고 고운 양모상 펠트질에서 벨벳상인 표면은 나이가 들면서 매끄러워지고 때로 얕은 오목한 자국이 나타나며, 밑동에는 회백색 균사체가 부엽토를 감싸고 있고 턱받이는 없습니다.",
+      "flesh": "살은 두껍고 치밀하며 단단하고 부스러지기 쉬운 입자상으로 흰색이며, 자르면 서서히 옅은 크림노란색에서 황토색으로 변하고 때로는 가장자리에 희미한 분홍보라색 기운이 돕니다. 어린 자실체에서는 흰색 유액이 풍부하게 나오지만(건조하거나 늙은 개체에서는 적습니다), 유액은 살 위에서는 흰색을 유지하고 유리 위에서 마르면 옅은 유황노란색이 되며 주름살을 황토갈색으로 물들입니다. 살과 분리하여 맛보면 유액은 거의 순하거나 약간 쓰고 떫은 정도이지만, 살 자체는 극도로 맵고 아립니다. 수산화칼륨(KOH)은 살이나 유액에 반응을 보이지 않으며, 구아야크는 살을 즉시 그리고 지속적으로 진한 녹색으로 바꾸고, 황산철(II)(FeSO₄)은 분홍색으로 변하게 한 뒤 회갈색 부위가 섞인 탁한 연지분홍색으로 짙어집니다. 냄새는 약하고 약간 시큼하거나 Russula delica를 연상시킵니다.",
+      "sporePrint": "흰색입니다. 담자포자는 아구형에서 넓은 타원형으로 7–10(–12) × 5–8.5(–10) µm이며, 가는 능선으로 연결된 낮은 아밀로이드성 사마귀가 불완전한 그물무늬를 이룹니다.",
+      "habitat": "활엽수 및 침엽수와 외생균근을 형성하며, 가장 흔하게는 너도밤나무속(Fagus)과 참나무속(Quercus), 그리고 서어나무속(Carpinus), 자작나무속(Betula), 가문비나무속(Picea)과 공생합니다. 석회암, 이회암, 현무암 또는 장석이 풍부한 규산염 암반 위의 신선하고 양분이 다소 적으며 염기가 풍부한 갈색토에서 자라고, 산성 토양에서는 덜 흔하며, 숲, 숲 가장자리, 개활지, 공원, 정원에서 발생합니다. 7월부터 11월까지 나타나며 9월과 10월에 절정을 이룹니다.",
+      "uses": "질긴 살과 극도로 매운맛 때문에 서유럽, 중부유럽, 남유럽에서는 일반적으로 식용 부적합으로 여겨집니다. 독성은 없으나 단순한 물 불림만으로는 매운맛이 제거되지 않으며, 동유럽 일부 지역과 카르파티아 지역, 러시아(시베리아 포함)에서는 오랫동안 물에 담근 뒤 소금물에 젖산 발효시키거나, 소금에 절이거나 식초에 절이기 전에 약 20분간 끓이거나, 얇게 썰어 센 불에 빠르게 볶는 전통적인 방식으로 먹기 좋게 가공합니다.",
+      "confusion": "Lactifluus bertillonii는 겉모습이 거의 동일하지만 살과 따로 맛보아도 유액이 극도로 매우며, 살과 유액이 수산화칼륨(KOH)과 빠르게 반응하여 주황색에서 황금색으로 변합니다. Lactifluus piperatus는 보통 더 작고 대가 비율상 길며, 갓이 양모상 펠트질이 아니라 매끄럽고 주름살이 훨씬 촘촘하고 얇습니다. Lactifluus glaucescens는 갓이 매끄럽고 유액이 마르거나 상처가 나면 회녹색에서 청녹색으로 변합니다. Lactarius controversus는 주로 사시나무류와 버드나무류 아래에서 자라며 주름살이 뚜렷한 살구분홍색이고 갓에 종종 장미빛 무늬나 고리 무늬가 나타납니다. Russula delica와 Russula chloroides는 크고 흰 깔때기 모양의 외형이 비슷하지만 젖 같은 유액이 전혀 없고 극도로 맵지도 않습니다.",
+      "notes": "계통유전학 연구를 통해 이 종과 북반구 온대 지역의 대형 분필빛 흰색 젖버섯류 몇 종이 Lactarius에서 주로 열대성인 Lactifluus속으로 분리되었으며, 이 속 안에서 Lactifluus bertillonii와 가장 가까운 유연관계를 가집니다. 튼튼한 자실체는 종종 흙과 낙엽 아래에 일부 묻힌 채로 올라와 갓 위에 부스러기를 얹고 있으며, 단단하고 치밀한 살 덕분에 부패가 매우 느립니다."
+    },
+    "lt": {
+      "description": "Stambus, kresnas ektomikorizinis lakštabudinis grybas, augantis pavieniui arba pasklidusiomis grupėmis ant žemės lapuočių ir mišriuosiuose miškuose, dažnai prasiskverbiantis pro dirvožemį ir nukritusius lapus. Plačiai paplitęs ir dažnas visoje Europoje nuo Skandinavijos ir Britanijos iki Viduržemio jūros regiono, taip pat aptinkamas Šiaurės Afrikoje, Kanarų salose, šiaurinėje Azijoje ir Šiaurės Amerikoje.",
+      "cap": "8–25 cm skersmens (kartais nuo 5 cm, o išimtiniais atvejais pasiekia 30 cm), storamėsė, kieta ir standi. Jauna būna išgaubta su stipriai užsirietusiu kraštu, netrukus išsiskleidžia ir tampa plačiai įdubusi arba piltuvėlio formos, aštriu, banguotu, nerievuotu ir be koncentrinių zonų kraštu. Sausas, matinis paviršius ryškiai veltiniškai pūkuotas arba aksomiškas, ypač tankiai ties kraštu, senstant apnykstantis, o sausu oru kartais suskeldėjantis lopais; iš pradžių kreidos baltumo arba kreminis, vėliau pasidengia blyškiai gelsvai ochrinėmis arba rusvomis dėmėmis ir lopais.",
+      "hymenium": "Lakšteliai stori, standūs, siauri (3–7 mm pločio), priaugtiniai arba trumpai nuaugtiniai, vidutiniškai reti arba gana reti, dažnai šakoti, su įsiterpusiais trumpesniais lakšteliukais, kartais sujungti neryškiomis skersinėmis gyslelėmis. Jauni balsvi arba blyškiai kreminiai, senstant pamažu tampa blyškiai ochriškai geltoni arba rausvai ochriniai, o pažeistose vietose ar išdžiūvus pieniškoms sultims nusidažo ochriškai rudomis netaisyklingomis dėmėmis. Bazidijos 48–56 × 7–8 µm; verpstiškos arba pilvotos cistidės apvalėjančiomis viršūnėmis (80–100 × 6–9 µm) gausios tiek lakštelių šonuose, tiek pakraščiuose, kartu su gausiomis pieninėmis hifomis.",
+      "stipe": "2–8 cm aukščio ir 2–5 cm storio, trumpas, kresnas, pilnaviduris ir kietas, centrinis arba šiek tiek ekscentrinis, cilindriškas arba nežymiai siaurėjantis į pagrindą. Kreidos baltumo, kreminis arba švelniai citrininio atspalvio kaip kepurėlė, pažeistas paruduoja iki blyškiai ochriškai rudos spalvos; paviršius sausas, smulkiai veltiniškai pūkuotas arba aksomiškas, senstant išsilyginantis, kartais su negiliomis duobutėmis; ties pagrindu balkšvai pilka grybiena suriša humusą, žiedo nėra.",
+      "flesh": "Stora, tvirta, kieta ir trapi, grūdėtos struktūros, balta, perpjovus lėtai tampa blyškiai kreminiškai geltona arba gelsvai ochrinė, kartais su neryškiu rausvai violetiniu atspalviu pakraščiuose. Jauni vaisiakūniai išskiria gausias baltas pieniškas sultis (sausuose ar senuose egzemplioriuose jų mažiau), kurios ant tramos lieka baltos, ant stiklo džiūdamos tampa blyškiai sieros geltonumo, o lakštelius nudažo ochriškai rudai; atskirai nuo tramos paragautos sultys yra beveik švelnios arba silpnai karčiai sutraukiančios, o pati trama – labai deginanti ir aitri. Kalio hidroksidas (KOH) su trama ir sultimis nereaguoja, gvajako tinktūra tramą tuoj pat ir ilgam nudažo ryškiai žaliai, o geležies(II) sulfatas (FeSO₄) – rožine spalva, kuri tamsėja iki nešvariai karminiškai rožinės su pilkšvai rudais plotais. Kvapas silpnas, šiek tiek rūgštokas arba primenantis Russula delica.",
+      "sporePrint": "Baltas. Bazidiosporos beveik rutuliškos arba plačiai elipsiškos, 7–10(–12) × 5–8,5(–10) µm, apaugusios žemomis amiloidinėmis karpelėmis, sujungtomis plonomis briaunelėmis į neuždarą tinklelį.",
+      "habitat": "Ektomikorizinis grybas, sudarantis mikorizę su lapuočiais ir spygliuočiais medžiais, dažniausiai su bukais (Fagus) ir ąžuolais (Quercus), taip pat skroblais (Carpinus), beržais (Betula) ir eglėmis (Picea). Auga drėgnokuose, vidutiniškai skurdžiuose, bazėmis turtinguose rudžemiuose ant klinties, mergelio, bazalto ar feldšpatingų silikatų, rečiau rūgščiuose dirvožemiuose, miškuose, pamiškėse, aikštelėse, parkuose ir soduose. Dygsta nuo liepos iki lapkričio, gausiausiai rugsėjį ir spalį.",
+      "uses": "Vakarų, Vidurio ir Pietų Europoje paprastai laikomas nevalgomu dėl kietos tramos ir itin aitraus skonio. Nors grybas nenuodingas, paprastas mirkymas aitrumo nepašalina; dalyje Rytų Europos, Karpatuose ir Rusijoje (įskaitant Sibirą) jis tradiciškai paruošiamas vartojimui ilgai mirkant ir rauginant sūryme, verdant apie 20 minučių prieš sūdant ar marinuojant acte, arba plonai supjaustant ir greitai apkepant.",
+      "confusion": "Lactifluus bertillonii išvaizda beveik identiškas, tačiau jo pieniškos sultys itin aitrios net paragautos atskirai nuo tramos, o trama ir sultys su kalio hidroksidu (KOH) greitai nusidažo oranžine arba aukso geltonumo spalva. Lactifluus piperatus paprastai būna smulkesnis, proporcingai ilgesniu kotu, lygia, o ne veltiniškai pūkuota kepurėle ir gerokai tankesniais, plonais lakšteliais. Lactifluus glaucescens turi lygią kepurėlę ir pieniškas sultis, kurios džiūdamos ar pažeistos tampa pilkšvai žalios arba melsvai žalios. Lactarius controversus auga daugiausia po tuopomis ir gluosniais, pasižymi ryškiai kūno rožiniais lakšteliais ir dažnai turi rausvų dėmių ar zonų ant kepurėlės. Russula delica ir Russula chloroides panašūs stambiu baltu piltuvėlio formos vaisiakūniu, bet visiškai neturi pieniškų sulčių ir nėra taip stipriai aitrūs.",
+      "notes": "Filogenetiniai tyrimai šią rūšį ir keletą kitų stambių, kreidos baltumo šiaurės vidutinių platumų rūšių atskyrė nuo Lactarius ir priskyrė daugiausia tropinei Lactifluus genčiai, kurioje ji artimiausia Lactifluus bertillonii. Kresni vaisiakūniai dažnai išauga iš dalies pasislėpę po dirvožemiu ir lapų paklote, todėl ant kepurėlės neretai lieka miško nuokritų, o dėl kietos, tankios tramos jie pūva lėtai."
+    },
+    "lv": {
+      "description": "Liela, drukna ektomikorizas lapiņu sēne, kas aug pa vienai vai izkliedētās grupās uz augsnes lapu koku un jauktajos mežos, bieži izspiežoties cauri augsnei un lapu nobirām. Plaši izplatīta un bieža visā Eiropā no Skandināvijas un Britānijas līdz Vidusjūras reģionam, konstatēta arī Ziemeļāfrikā, Kanāriju salās, Āzijas ziemeļdaļā un Ziemeļamerikā.",
+      "cap": "8–25 cm plata (dažkārt no 5 cm vai izņēmuma gadījumos sasniedzot 30 cm), biezsienaina, cieta un stingra. Jauna ir izliekta ar stipri ieritinātu malu, drīz izplešas un kļūst plaši ieliekta līdz piltuvveidīga ar asu, viļņainu, bezjoslainu malu. Sausā, matētā virsma ir izteikti vilnaini tūbaina līdz samtaina, īpaši bieza pie malas, vecumā kļūst gludāka un sausā laikā reizēm saplaisā laukumos; sākumā krītbalti balta līdz krēmkrāsas, ar vecumu uz tās parādās bāli dzeltenīgi okera līdz brūngani plankumi un laukumi.",
+      "hymenium": "Lapiņas ir biezas, stingras, šauras (3–7 mm platas), pieaugušas līdz īsi nolaidenas, mēreni retas līdz diezgan retas, bieži zarotas, starp tām ir īsākas starplapiņas, un reizēm tās savieno vājas šķērsdzīslas. Jaunas baltganas līdz bāli krēmkrāsas, ar vecumu pakāpeniski kļūst bāli okerdzeltenas līdz sārtgani okerkrāsas un iespiedumu vai izžuvušas piensulas vietās iekrāsojas okerbrūnos neregulāros plankumos. Bazīdijas ir 48–56 × 7–8 µm; vārpstveida līdz vēderainas cistīdas ar noapaļotiem galiem (80–100 × 6–9 µm) ir bagātīgi sastopamas gan uz lapiņu sāniem, gan šķautnēm, kopā ar daudzām piensulas hifām.",
+      "stipe": "2–8 cm augsts un 2–5 cm resns, īss, drukns, blīvs un ciets, centrāls vai nedaudz ekscentrisks, cilindrisks vai viegli sašaurināts pie pamata. Krītbalti balts līdz krēmkrāsas vai ar vieglu citrondzeltenu nokrāsu kā cepurīte, iespiedumos iekrāsojas bāli okerbrūns; virsma sausa, smalki vilnaini tūbaina līdz samtaina, vecumā kļūst gluda un reizēm ar seklām iedobēm; baltgani pelēks micēlijs pie pamata saista trūdvielas, gredzena nav.",
+      "flesh": "Biezs, blīvs, ciets un drupani graudains, balts, griezumā lēnām kļūst bāli krēmdzeltens līdz dzeltenīgi okerkrāsas, reizēm ar vāju sārti violetu nokrāsu pie malām. Jauni augļķermeņi bagātīgi izdala baltu piensulu (sausos vai vecos eksemplāros tās ir mazāk), kas uz mīkstuma paliek balta, uz stikla žūstot kļūst bāli sērdzeltena, bet lapiņas iekrāso okerbrūnas; atsevišķi no mīkstuma nogaršota piensula ir gandrīz maiga līdz viegli rūgti savelkoša, savukārt pats mīkstums ir ļoti dedzinošs un sīvs. Kālija hidroksīds (KOH) ar mīkstumu un piensulu nereaģē, gvajaka tinktūra mīkstumu tūlīt un noturīgi iekrāso spilgti zaļu, bet dzelzs(II) sulfāts (FeSO₄) to iekrāso sārtu, kas satumst līdz netīri karmīnsārtam tonim ar pelēkbrūniem laukumiem. Smarža vāja, viegli skābena vai atgādina Russula delica.",
+      "sporePrint": "Balts. Bazīdijsporas ir gandrīz lodveida līdz plati elipsoīdas, 7–10(–12) × 5–8,5(–10) µm, ar zemām amiloīdām kārpiņām, ko savieno smalkas ribiņas, veidojot nepilnīgu tīklojumu.",
+      "habitat": "Ektomikorizas veidotājs ar lapu kokiem un skujkokiem, visbiežāk ar dižskābardi (Fagus) un ozolu (Quercus), kā arī skābardi (Carpinus), bērzu (Betula) un egli (Picea). Aug svaigās, mēreni nabadzīgās, bāzēm bagātās brūnaugsnēs virs kaļķakmens, merģeļa, bazalta vai laukšpatiem bagātiem silikātiem, retāk skābās augsnēs, mežos, mežmalās, izcirtumos, parkos un dārzos. Parādās no jūlija līdz novembrim, visbagātīgāk septembrī un oktobrī.",
+      "uses": "Rietumeiropā, Centrāleiropā un Dienvideiropā parasti uzskatīta par neēdamu cietā mīkstuma un ārkārtīgi sīvās garšas dēļ. Lai gan sēne nav indīga, parasta mērcēšana sīvumu nenoņem; daļā Austrumeiropas, Karpatos un Krievijā (tostarp Sibīrijā) to tradicionāli padara ēdamu ar ilgstošu mērcēšanu un pienskābo raudzēšanu sālsūdenī, vārot aptuveni 20 minūtes pirms sālīšanas vai marinēšanas etiķī, vai arī plāni sagriežot un strauji apcepot.",
+      "confusion": "Lactifluus bertillonii pēc izskata ir gandrīz identisks, taču tā piensula ir ārkārtīgi sīva pat nogaršota atsevišķi no mīkstuma, un tā mīkstums un piensula ar kālija hidroksīdu (KOH) ātri iekrāsojas oranži līdz zeltaini dzelteni. Lactifluus piperatus parasti ir mazāks ar proporcionāli garāku kātiņu, gludu, nevis vilnaini tūbainu cepurīti un ievērojami ciešākām, plānām lapiņām. Lactifluus glaucescens ir gluda cepurīte un piensula, kas žūstot vai iespiedumos kļūst pelēkzaļa līdz zilganzaļa. Lactarius controversus aug galvenokārt pie papelēm un vītoliem, tam ir izteikti miesassārtas lapiņas un uz cepurītes bieži redzami sārti plankumi vai joslas. Russula delica un Russula chloroides ir līdzīgs liels balts piltuvveida augļķermenis, taču tiem vispār nav piensulas un tie nav tik izteikti sīvi.",
+      "notes": "Filoģenētiskie pētījumi šo sugu un vairākas citas lielas, krītbaltas ziemeļu mērenās joslas sugas nodalīja no Lactarius un iekļāva pārsvarā tropiskajā Lactifluus ģintī, kur tā ir vistuvāk radniecīga Lactifluus bertillonii. Druknie augļķermeņi bieži izaug daļēji ierakti zem augsnes un lapu nobirām, uz cepurītes paceļot meža gružus, un cietā, blīvā mīkstuma dēļ tie sadalās lēni."
+    },
+    "nl": {
+      "description": "Een grote, stevige ectomycorrhizavormende plaatjeszwam die alleenstaand of in verspreide groepen op de grond vruchtlichamen vormt in loof- en gemengde bossen, waarbij hij zich vaak door aarde en strooisel heen drukt. Wijdverspreid en algemeen in heel Europa van Scandinavië en Groot-Brittannië tot het Middellandse Zeegebied, en ook gemeld uit Noord-Afrika, de Canarische Eilanden, Noord-Azië en Noord-Amerika.",
+      "cap": "8–25 cm breed (soms vanaf 5 cm of bij uitzondering tot 30 cm), dikvlezig, hard en stug. Jong gewelfd met een sterk ingerolde rand, al snel uitspreidend en breed verdiept tot trechtervormig met een scherpe, gegolfde, ongezoneerde rand. Het droge, matte oppervlak is duidelijk wollig-viltig tot fluwelig, vooral dicht bij de rand, later kalend en bij droog weer soms in velden openbarstend; aanvankelijk krijtwit tot roomwit, met de leeftijd met bleek geeloker tot bruinachtige vlekken en plekken.",
+      "hymenium": "De plaatjes zijn dik, stug, smal (3–7 mm hoog), aangehecht tot kort aflopend, matig wijd tot vrij wijd uiteenstaand, vaak gevorkt, afgewisseld met kortere tussenplaatjes en soms verbonden door zwakke dwarsaderen. Jong witachtig tot bleek roomkleurig, met de leeftijd geleidelijk bleek okergeel tot roze-oker wordend en okerbruin vlekkend in onregelmatige plekken na kneuzing of waar melksap opdroogt. De basidiën meten 48–56 × 7–8 µm; spoelvormige tot buikige cystiden met afgeronde toppen (80–100 × 6–9 µm) zijn talrijk op zowel de zijden als de sneden van de plaatjes, vergezeld van talrijke melksaphyfen.",
+      "stipe": "2–8 cm lang en 2–5 cm dik, kort, stevig, vol en hard, centraal of licht excentrisch, cilindrisch of zwak versmallend naar de voet. Krijtwit tot roomkleurig of zwak citroengeel getint zoals de hoed, bij kneuzing bleek okerbruin verkleurend, met een droog, fijn wollig-viltig tot fluwelig oppervlak dat met de leeftijd glad wordt en soms ondiepe deukjes vertoont; witgrijs mycelium bindt humus aan de voet en een ring ontbreekt.",
+      "flesh": "Dik, stevig, hard en brokkelig-korrelig, wit, bij doorsnijden langzaam bleek roomgeel tot geeloker verkleurend, soms met een zwakke rozerood-violette tint aan de randen. Scheidt bij jonge vruchtlichamen overvloedig wit melksap af (schaarser bij droge of oude exemplaren) dat op het vlees wit blijft, op glas bleek zwavelgeel opdroogt en de plaatjes okerbruin kleurt; los van het vlees geproefd smaakt het melksap bijna mild tot licht bitter-samentrekkend, terwijl het vlees zelf intens scherp en brandend is. Kaliumhydroxide (KOH) geeft geen reactie op vlees of melksap, guajak kleurt het vlees onmiddellijk en blijvend krachtig groen, en ijzer(II)sulfaat (FeSO₄) kleurt het roze, naderhand donkerend tot vuil karmijnroze met grijsbruine plekken. De geur is zwak, licht zuur of doet denken aan Russula delica.",
+      "sporePrint": "Wit. De basidiosporen zijn bijna bolvormig tot breed ellipsoïde, 7–10(–12) × 5–8,5(–10) µm, geornamenteerd met lage amyloïde wratten die door fijne lijsten tot een onvolledig netwerk verbonden zijn.",
+      "habitat": "Ectomycorrhizavormend met loof- en naaldbomen, het vaakst met beuk (Fagus) en eik (Quercus), maar ook met haagbeuk (Carpinus), berk (Betula) en spar (Picea). Groeit op frisse, matig voedselarme, basenrijke bruine bodems op kalksteen, mergel, basalt of veldspaatrijke silicaten, en minder vaak op zure bodems, in bossen, bosranden, open plekken, parken en tuinen. Verschijnt van juli tot november, met een piek in september en oktober.",
+      "uses": "Wordt in West-, Midden- en Zuid-Europa algemeen als niet eetbaar beschouwd vanwege het taaie vlees en de fel scherpe smaak. Hoewel de paddenstoel niet giftig is, verwijdert eenvoudig weken de scherpte niet; in delen van Oost-Europa, de Karpaten en Rusland (met inbegrip van Siberië) wordt hij traditioneel eetbaar gemaakt door langdurig weken en melkzuurfermentatie in pekel, door ongeveer 20 minuten te koken alvorens in te zouten of in azijn in te maken, of door hem in dunne plakken te snijden en krachtig te bakken.",
+      "confusion": "Lactifluus bertillonii is uiterlijk vrijwel identiek, maar heeft ook los van het vlees fel scherp melksap, en zowel het vlees als het melksap reageren snel oranje tot goudgeel met kaliumhydroxide (KOH). Lactifluus piperatus is meestal kleiner met een naar verhouding langere steel, een gladde in plaats van wollig-viltige hoed en duidelijk dichter opeenstaande, dunne plaatjes. Lactifluus glaucescens heeft een gladde hoed en melksap dat bij opdrogen of kneuzing grijsgroen tot blauwgroen verkleurt. Lactarius controversus groeit voornamelijk bij populieren en wilgen, heeft duidelijk vleesroze plaatjes en vertoont vaak rozerode vlekken of zones op de hoed. Russula delica en Russula chloroides hebben dezelfde grote witte trechtervormige verschijning, maar missen melksap volledig en zijn niet fel scherp.",
+      "notes": "Fylogenetisch onderzoek heeft deze soort en enkele andere grote, krijtwitte melkzwammen uit de noordelijke gematigde zone afgesplitst van Lactarius naar het overwegend tropische geslacht Lactifluus, waarbinnen hij het nauwst verwant is aan Lactifluus bertillonii. De stevige vruchtlichamen komen vaak gedeeltelijk onder aarde en bladstrooisel vandaan, dragen daarbij strooisel op de hoed en vergaan door het harde, dichte vlees slechts langzaam."
+    },
+    "no": {
+      "description": "En stor, kraftig ektomykorrhizadannende skivesopp som fruktifiserer enkeltvis eller i spredte grupper på bakken i løv- og blandingsskog, der den ofte presser seg opp gjennom jord og løvstrø. Den er vidt utbredt og vanlig over hele Europa fra Skandinavia og Storbritannia til Middelhavsområdet, og er også registrert i Nord-Afrika, på Kanariøyene, i Nord-Asia og i Nord-Amerika.",
+      "cap": "8–25 cm bred (av og til fra 5 cm eller unntaksvis opptil 30 cm), tykkjøttet, hard og stiv. Som ung hvelvet med sterkt innrullet hattkant, snart utbredt og bredt nedtrykt til traktformet med skarp, bølget, usonert kant. Den tørre, matte overflaten er tydelig ullen-filtet til fløyelsaktig, særlig tett mot kanten, senere glattere og i tørt vær av og til oppsprukket i felter; kritthvit til kremfarget først, med blekt gulokker til brunlige flekker og skjolder med alderen.",
+      "hymenium": "Skivene er tykke, stive, smale (3–7 mm høye), tilvokste til kort nedløpende, middels tette til ganske fjerne, ofte gaffeldelte, med kortere mellomskiver og av og til forbundet med svake tverrårer. Hvitaktige til blekt kremfargede som unge, gradvis blekt okergule til rosaokker med alderen og med okerbrune, uregelmessige flekker ved trykk eller der melkesaften tørker inn. Basidiene måler 48–56 × 7–8 µm; spoleformede til bukete cystider med avrundet spiss (80–100 × 6–9 µm) finnes rikelig på både skiveflater og skiveegger sammen med tallrike melkesafthyfer.",
+      "stipe": "2–8 cm høy og 2–5 cm tykk, kort, kraftig, kompakt og hard, sentral eller svakt eksentrisk, sylindrisk eller svakt avsmalnende mot basis. Kritthvit til kremfarget eller svakt sitrongult anløpt som hatten, med blekt okerbrune trykkflekker, og med tørr, fint ullen-filtet til fløyelsaktig overflate som blir glatt med alderen og av og til har grunne groper; hvitgrått mycel binder humus ved basis, og den mangler ring.",
+      "flesh": "Tykt, fast, hardt og sprøtt-kornete, hvitt, som ved gjennomsnitt langsomt blir blekt kremgult til gulokker, av og til med et svakt rosafiolett skjær langs kantene. Skiller ut rikelig hvit melkesaft hos unge fruktlegemer (mer sparsomt hos tørre eller eldre eksemplarer) som forblir hvit på kjøttet, tørker blekt svovelgult på glass og farger skivene okerbrune; skilt fra kjøttet smaker melkesaften nesten mildt til svakt bittert-snerpende, mens selve kjøttet er intenst brennende skarpt. Kaliumhydroksid (KOH) gir ingen reaksjon på kjøtt eller melkesaft, guajak farger kjøttet umiddelbart og varig kraftig grønt, og jern(II)sulfat (FeSO₄) farger det rosa, senere mørknende til skittent karminrosa med gråbrune partier. Lukten er svak, lett syrlig eller minner om Russula delica.",
+      "sporePrint": "Hvitt. Basidiesporene er nesten kulerunde til bredt ellipsoide, 7–10(–12) × 5–8,5(–10) µm, ornamentert med lave amyloide vorter forbundet av fine lister som danner et ufullstendig nettverk.",
+      "habitat": "Ektomykorrhizadannende med løv- og bartrær, hyppigst bøk (Fagus) og eik (Quercus), og også agnbøk (Carpinus), bjørk (Betula) og gran (Picea). Vokser på frisk, moderat næringsfattig, baserik brunjord over kalkstein, mergel, basalt eller feltspatrike silikater, sjeldnere på sur jord, i skog, skogkanter, lysninger, parker og hager. Forekommer fra juli til november, med hovedsesong i september og oktober.",
+      "uses": "Regnes generelt som ikke matsopp i Vest-, Sentral- og Sør-Europa på grunn av det seige kjøttet og den brennende skarpe smaken. Selv om soppen ikke er giftig, fjerner ikke enkel utvanning skarpheten; i deler av Øst-Europa, Karpatene og Russland (inkludert Sibir) gjøres den tradisjonelt spiselig ved langvarig utvanning og melkesyregjæring i saltlake, ved koking i omkring 20 minutter før salting eller sylting i eddik, eller ved å skjære den i tynne skiver og steke den raskt på sterk varme.",
+      "confusion": "Lactifluus bertillonii er nesten identisk av utseende, men har brennende skarp melkesaft selv når den smakes atskilt fra kjøttet, og både kjøtt og melkesaft reagerer raskt oransje til gullgult med kaliumhydroksid (KOH). Lactifluus piperatus er vanligvis mindre med forholdsvis lengre stilk, glatt fremfor ullen-filtet hatt og tydelig tettere, tynne skiver. Lactifluus glaucescens har glatt hatt og melkesaft som blir grågrønn til blågrønn ved inntørking eller trykk. Lactarius controversus vokser hovedsakelig ved poppel og vier, har tydelig kjøttrosa skiver og viser ofte rosarøde flekker eller soner på hatten. Russula delica og Russula chloroides har samme store, hvite, traktformede vekstform, men mangler helt melkesaft og er ikke brennende skarpe.",
+      "notes": "Fylogenetiske studier har skilt ut denne arten og flere andre store, kritthvite, nordlig tempererte risker fra Lactarius til den overveiende tropiske slekten Lactifluus, der den er nærmest beslektet med Lactifluus bertillonii. De kraftige fruktlegemene bryter ofte frem delvis begravet under jord og løvstrø, bærer strø på hatten og brytes langsomt ned på grunn av det harde, tette kjøttet."
+    },
+    "pl": {
+      "description": "Duży, krępy grzyb ektomikoryzowy o blaszkowatym hymenoforze, owocnikujący pojedynczo lub w rozproszonych grupach na ziemi w lasach liściastych i mieszanych, często wypychający się spod gleby i opadłej ściółki. Szeroko rozpowszechniony i pospolity w całej Europie od Skandynawii i Wielkiej Brytanii po basen Morza Śródziemnego, notowany także w Afryce Północnej, na Wyspach Kanaryjskich, w północnej Azji oraz w Ameryce Północnej.",
+      "cap": "Średnicy 8–25 cm (sporadycznie od 5 cm lub wyjątkowo do 30 cm), grubomięsisty, twardy i sztywny. Za młodu wypukły z silnie podwiniętym brzegiem, wkrótce rozpościerający się i stający szeroko wgłębiony aż po lejkowaty, z ostrym, falistym, niestrefowanym brzegiem. Sucha, matowa powierzchnia jest wyraźnie wełnisto-filcowata do aksamitnej, szczególnie gęsto ku brzegowi, z czasem łysiejąca i w czasie suszy niekiedy pękająca na poletka; początkowo kredowobiała do kremowej, z wiekiem pokrywająca się bladożółtoochrowymi do brązowawych plamami i zaciekami.",
+      "hymenium": "Blaszki grube, sztywne, wąskie (wysokości 3–7 mm), przyrośnięte do krótko zbiegających, średnio rzadkie do dość rzadkich, często rozwidlone, poprzeplatane krótszymi blaszeczkami i niekiedy połączone delikatnymi żyłkami poprzecznymi. Za młodu białawe do bladokremowych, z wiekiem stopniowo przebarwiają się na bladoochrowożółto do różowoochrowo, a w miejscach uciśnięcia lub wysychania mleczka plamią się nieregularnie na ochrowobrązowo. Podstawki mają wymiary 48–56 × 7–8 µm; wrzecionowate do brzuchatych cystydy o zaokrąglonych wierzchołkach (80–100 × 6–9 µm) występują licznie zarówno na bokach, jak i na ostrzach blaszek, wraz z licznymi strzępkami mlecznymi.",
+      "stipe": "Wysokości 2–8 cm i grubości 2–5 cm, krótki, krępy, pełny i twardy, osadzony centralnie lub nieco ekscentrycznie, walcowaty albo lekko zwężający się ku podstawie. Zabarwiony kredowobiało do kremowego lub z delikatnym cytrynowym odcieniem jak kapelusz, po uciśnięciu przebarwiający się bladoochrowopłowo, o suchej, drobno wełnisto-filcowatej do aksamitnej powierzchni, która z wiekiem wygładza się i niekiedy wykazuje płytkie wgłębienia; białawoszara grzybnia spaja próchnicę u podstawy, pierścienia brak.",
+      "flesh": "Gruby, jędrny, twardy i krucho-ziarnisty, biały, po przekrojeniu wolno żółknący na bladokremowożółto do żółtoochrowego, niekiedy z delikatnym różowofioletowym nabiegnięciem przy krawędziach. W młodych owocnikach wydziela obfite białe mleczko (skąpsze u suchych lub starych okazów), które na miąższu pozostaje białe, na szkle wysycha bladosiarkowożółto, a blaszki barwi na ochrowobrązowo; oddzielone od miąższu mleczko ma smak niemal łagodny do lekko gorzko-cierpkiego, podczas gdy sam miąższ jest niezwykle ostry i piekący. Wodorotlenek potasu (KOH) nie daje reakcji ani na miąższu, ani na mleczku, nalewka gwajakowa barwi miąższ natychmiast i trwale na intensywnie zielono, a siarczan żelaza(II) (FeSO₄) zabarwia go na różowo, ciemniejąco do brudnokarminoworóżowego z szarobrązowymi plamami. Zapach słaby, lekko kwaskowaty lub przypominający Russula delica.",
+      "sporePrint": "Biały. Zarodniki podstawkowe niemal kuliste do szerokoelipsoidalnych, 7–10(–12) × 5–8,5(–10) µm, pokryte niskimi amyloidalnymi brodawkami połączonymi cienkimi grzbietami tworzącymi niepełną siateczkę.",
+      "habitat": "Ektomikoryzowy z drzewami liściastymi i iglastymi, najczęściej z bukiem (Fagus) i dębem (Quercus), a także z grabem (Carpinus), brzozą (Betula) i świerkiem (Picea). Owocnikuje na świeżych, umiarkowanie ubogich w składniki pokarmowe, zasobnych w zasady glebach brunatnych na podłożu wapiennym, marglistym, bazaltowym lub na krzemianach bogatych w skalenie, rzadziej na glebach kwaśnych, w lasach, na skrajach lasów, polanach, w parkach i ogrodach. Pojawia się od lipca do listopada, ze szczytem owocnikowania we wrześniu i październiku.",
+      "uses": "W Europie Zachodniej, Środkowej i Południowej uchodzi na ogół za niejadalny z powodu twardego miąższu i bardzo piekącego smaku. Chociaż nie jest trujący, samo moczenie nie usuwa ostrości; w części Europy Wschodniej, w Karpatach oraz w Rosji (w tym na Syberii) tradycyjnie czyni się go zdatnym do spożycia przez długotrwałe moczenie i kiszenie w solance, przez gotowanie przez około 20 minut przed soleniem lub marynowaniem w occie, albo przez pokrojenie w cienkie plastry i szybkie usmażenie.",
+      "confusion": "Lactifluus bertillonii jest niemal identyczny z wyglądu, ale ma silnie piekące mleczko nawet przy próbowaniu osobno bez miąższu, a jego miąższ i mleczko szybko reagują pomarańczowo do złocistożółto z wodorotlenkiem potasu (KOH). Lactifluus piperatus jest zwykle mniejszy, o proporcjonalnie dłuższym trzonie, gładkim zamiast wełnisto-filcowatego kapeluszu oraz wyraźnie gęstszych, cienkich blaszkach. Lactifluus glaucescens ma gładki kapelusz i mleczko, które przy wysychaniu lub uszkodzeniu zmienia barwę na szarozieloną do niebieskozielonej. Lactarius controversus rośnie przede wszystkim pod topolami i wierzbami, ma wyraźnie mięsnoróżowe blaszki i często różowe plamy lub strefowanie na kapeluszu. Russula delica i Russula chloroides mają podobny duży, biały, lejkowaty pokrój, lecz w ogóle nie wydzielają mleczka i nie są silnie piekące.",
+      "notes": "Badania filogenetyczne wydzieliły ten gatunek oraz kilka innych dużych, kredowobiałych gatunków strefy umiarkowanej półkuli północnej z rodzaju Lactarius do przeważnie tropikalnego rodzaju Lactifluus, w którym jest najbliżej spokrewniony z Lactifluus bertillonii. Krępe owocniki często wyrastają częściowo zagłębione w glebie i ściółce, wynosząc na kapeluszu szczątki podłoża, a dzięki twardemu, zbitemu miąższowi rozkładają się powoli."
+    },
+    "pt": {
+      "description": "Cogumelo agaricoide grande, robusto e ectomicorrízico que frutifica isoladamente ou em grupos dispersos no solo em bosques de folhosas e mistos, rompendo frequentemente através da terra e da manta morta de folhas. Amplamente distribuído e comum em toda a Europa, da Escandinávia e Grã-Bretanha até ao Mediterrâneo, sendo também registado no Norte de África, nas ilhas Canárias, no norte da Ásia e na América do Norte.",
+      "cap": "8–25 cm de diâmetro (ocasionalmente a partir de 5 cm ou atingindo excecionalmente 30 cm), de carne espessa, duro e rígido. Convexo com margem fortemente enrolada quando jovem, expande-se rapidamente e torna-se amplamente deprimido a infundibuliforme, com margem aguda, ondulada e não zonada. A superfície seca e mate é distintamente lanoso-feltrada a aveludada, especialmente densa junto à margem, glabrescente e por vezes gretada em placas em tempo seco; branco-giz a creme inicialmente, desenvolve com a idade manchas e áreas amarelo-ocráceas pálidas a acastanhadas.",
+      "hymenium": "Lâminas espessas, rígidas, estreitas (3–7 mm de altura), adnatas a curtamente decorrentes, moderadamente espaçadas a bastante distantes, frequentemente bifurcadas, intercaladas por lamélulas mais curtas e ocasionalmente ligadas por ténues nervuras transversais. Esbranquiçadas a creme-pálidas quando jovens, passam gradualmente a amarelo-ocre pálido ou ocre-rosado com a idade e mancham-se de castanho-ocráceo em placas irregulares ao toque ou onde o látex seca. Os basídios medem 48–56 × 7–8 µm; cistídios fusiformes a ventricosos de ápice arredondado (80–100 × 6–9 µm) são abundantes tanto nas faces como nas arestas das lâminas, acompanhados por numerosas hifas laticíferas.",
+      "stipe": "2–8 cm de altura e 2–5 cm de espessura, curto, robusto, maciço e duro, central ou ligeiramente excêntrico, cilíndrico ou ligeiramente atenuado para a base. Com coloração branco-giz a creme ou levemente matizada de limão como o chapéu, manchando-se de ocre-fulvo pálido ao toque, apresenta superfície seca, finamente lanoso-feltrada a aveludada que se torna lisa com a idade e exibe ocasionalmente depressões pouco profundas; um micélio branco-acinzentado aglutina o húmus na base e não existe anel.",
+      "flesh": "Espessa, firme, dura e granuloso-quebradiça, branca, passando lentamente a amarelo-creme pálido ou amarelo-ocráceo ao corte, por vezes com um ténue matiz rosa-violáceo nos bordos. Exsuda abundante látex branco nos exemplares jovens (mais escasso em exemplares secos ou velhos) que permanece branco sobre a carne, seca em amarelo-enxofre pálido sobre vidro e mancha as lâminas de castanho-ocráceo; isolado da carne, o látex tem sabor quase suave a ligeiramente amargo-adstringente, ao passo que a carne em si é intensamente picante e acre. O hidróxido de potássio (KOH) não produz reação na carne nem no látex, o guaiaco torna a carne imediata e persistentemente verde-intenso e o sulfato de ferro(II) (FeSO₄) torna-a rosada, escurecendo para rosa-carmim sujo com áreas castanho-acinzentadas. O odor é fraco, ligeiramente ácido ou semelhante ao de Russula delica.",
+      "sporePrint": "Branca. Os basidiósporos são subglobosos a amplamente elipsoides, 7–10(–12) × 5–8,5(–10) µm, ornamentados com verrugas amiloides baixas ligadas por cristas finas que formam um retículo incompleto.",
+      "habitat": "Ectomicorrízico com folhosas e coníferas, mais frequentemente faia (Fagus) e carvalho (Quercus), e também carpino (Carpinus), bétula (Betula) e espruce (Picea). Frutifica em solos pardos frescos, moderadamente pobres em nutrientes e ricos em bases sobre calcário, marga, basalto ou silicatos ricos em feldspato, e menos frequentemente em solos ácidos, em bosques, orlas florestais, clareiras, parques e jardins. Surge de julho a novembro, com pico em setembro e outubro.",
+      "uses": "Geralmente considerado não comestível na Europa ocidental, central e meridional devido à carne dura e ao sabor ferozmente acre. Embora não seja tóxico, a simples demolha não elimina a acridez; em partes da Europa de Leste, nos Cárpatos e na Rússia (incluindo a Sibéria), é tradicionalmente tornado palatável mediante demolha prolongada e fermentação láctica em salmoura, fervura durante cerca de 20 minutos antes de salgar ou conservar em vinagre, ou cortando-o em fatias finas e fritando-o em lume forte.",
+      "confusion": "Lactifluus bertillonii é quase idêntico no aspeto, mas apresenta látex ferozmente acre mesmo quando provado separadamente da carne, e tanto a carne como o látex reagem rapidamente a laranja ou amarelo-dourado com hidróxido de potássio (KOH). Lactifluus piperatus é habitualmente menor, com estipe proporcionalmente mais comprido, chapéu liso em vez de lanoso-feltrado e lâminas acentuadamente mais cerradas e finas. Lactifluus glaucescens tem o chapéu liso e um látex que passa a verde-acinzentado ou verde-azulado ao secar ou ao toque. Lactarius controversus cresce sobretudo com choupos e salgueiros, possui lâminas distintamente rosa-carne e apresenta frequentemente manchas ou zonas rosadas no chapéu. Russula delica e Russula chloroides partilham o porte grande, branco e infundibuliforme, mas não possuem qualquer látex e não são ferozmente acres.",
+      "notes": "Estudos filogenéticos separaram esta espécie e várias outras grandes espécies branco-giz das regiões temperadas setentrionais do género Lactarius para o género predominantemente tropical Lactifluus, onde está mais estreitamente relacionada com Lactifluus bertillonii. Os robustos corpos frutíferos emergem frequentemente parcialmente enterrados sob o solo e a manta morta, transportando detritos sobre o chapéu, e decompõem-se lentamente devido à sua carne dura e densa."
+    },
+    "ro": {
+      "description": "O ciupercă agaricoidă ectomicorizică mare și robustă, care fructifică solitar sau în grupuri răsfirate pe sol, în păduri de foioase și de amestec, împingând adesea pământul și litiera de frunze la ieșire. Larg răspândită și comună în toată Europa, din Scandinavia și Marea Britanie până în regiunea mediteraneană, fiind semnalată și în Africa de Nord, Insulele Canare, nordul Asiei și America de Nord.",
+      "cap": "Are 8–25 cm în diametru (ocazional de la 5 cm sau atingând excepțional 30 cm), fiind cărnoasă, tare și rigidă. În tinerețe este convexă, cu marginea puternic răsfrântă spre interior, dar se întinde curând și devine larg adâncită până la în formă de pâlnie, cu marginea ascuțită, ondulată și nezonată. Suprafața uscată și mată este distinct lânoasă-pâsloasă până la catifelată, deosebit de deasă spre margine, devenind mai netedă cu vârsta și crăpând uneori în plăci pe vreme uscată; inițial alb-cretoasă până la crem, capătă cu timpul pete și zone galben-ocru pal până la brunii.",
+      "hymenium": "Lamelele sunt groase, rigide, înguste (3–7 mm înălțime), adnate până la scurt decurente, moderat distanțate până la destul de rare, adesea bifurcate, intercalate cu lamelule mai scurte și unite uneori prin nervuri transversale slabe. Albicioase până la crem pal în tinerețe, devin treptat galben-ocru pal până la roz-ocru odată cu vârsta și se pătează neregulat în ocru-brun la atingere sau acolo unde se usucă latexul. Bazidiile măsoară 48–56 × 7–8 µm; cistidele fusiforme până la ventricose, cu vârfuri rotunjite (80–100 × 6–9 µm), sunt abundente atât pe fețele, cât și pe muchiile lamelelor, fiind însoțite de numeroase hife laticifere.",
+      "stipe": "Are 2–8 cm înălțime și 2–5 cm grosime, fiind scurt, robust, plin și tare, central sau ușor excentric, cilindric ori ușor subțiat spre bază. Este colorat alb-cretos până la crem sau cu o ușoară nuanță gălbuie-lămâie, la fel ca pălăria, pătându-se ocru-roșcat pal la atingere, cu o suprafață uscată, fin lânoasă-pâsloasă până la catifelată, care devine netedă cu vârsta și prezintă uneori adâncituri superficiale; miceliul albicios-cenușiu leagă humusul la bază, iar inelul lipsește.",
+      "flesh": "Groasă, fermă, tare și sfărâmicioasă-granulară, albă, devenind lent galben-crem pal până la galben-ocru la tăiere, uneori cu o ușoară tentă roz-violacee la margini. Exudă un latex alb abundent la exemplarele tinere (mai puțin bogat la cele uscate sau bătrâne), care rămâne alb pe carne, se usucă galben-sulf pal pe sticlă și pătează lamelele în ocru-brun; gustat separat de carne, latexul este aproape blând până la ușor amar-astringent, în timp ce carnea însăși este intens iute și arzătoare. Hidroxidul de potasiu (KOH) nu produce nicio reacție pe carne sau pe latex, tinctura de guaiac colorează carnea imediat și persistent în verde intens, iar sulfatul de fier(II) (FeSO₄) o colorează în roz, care se închide spre roz-carmin murdar cu zone cenușiu-brune. Mirosul este slab, ușor acrișor sau asemănător cu cel al speciei Russula delica.",
+      "sporePrint": "Albă. Bazidiosporii sunt subglobuloși până la larg elipsoidali, 7–10(–12) × 5–8,5(–10) µm, ornamentați cu veruci joase amiloide unite prin creste fine într-un reticul incomplet.",
+      "habitat": "Ectomicorizică cu arbori de foioase și conifere, cel mai frecvent cu fagul (Fagus) și stejarul (Quercus), dar și cu carpenul (Carpinus), mesteacănul (Betula) și molidul (Picea). Fructifică pe soluri brune reavene, moderat sărace în nutrienți și bogate în baze, peste calcar, marnă, bazalt sau silicați bogați în feldspat, mai rar pe soluri acide, în păduri, la liziera pădurilor, în poieni, parcuri și grădini. Apare din iulie până în noiembrie, cu un vârf în septembrie și octombrie.",
+      "uses": "Este considerată în general necomestibilă în Europa de Vest, Centrală și de Sud din cauza cărnii tari și a gustului extrem de iute. Deși nu este toxică, simpla înmuiere nu îndepărtează iuțeala; în unele părți din Europa de Est, Carpați și Rusia (inclusiv Siberia), este făcută comestibilă în mod tradițional prin înmuiere prelungită și fermentare lactică în saramură, prin fierbere timp de aproximativ 20 de minute înainte de sărare sau marinare în oțet, ori prin tăiere în felii subțiri și prăjire rapidă.",
+      "confusion": "Lactifluus bertillonii este aproape identic la înfățișare, dar are un latex extrem de iute chiar și gustat separat de carne, iar carnea și latexul său reacționează rapid cu hidroxidul de potasiu (KOH) colorându-se în portocaliu până la galben-auriu. Lactifluus piperatus este de obicei mai mic, cu un picior proporțional mai lung, o pălărie netedă în loc de lânoasă-pâsloasă și lamele vizibil mai dese și mai subțiri. Lactifluus glaucescens are pălăria netedă și un latex care devine verde-cenușiu până la verde-albăstrui la uscare sau la lovire. Lactarius controversus crește în principal sub plopi și sălcii, are lamele distinct roz-carne și prezintă adesea pete sau zone rozalii pe pălărie. Russula delica și Russula chloroides au același aspect mare, alb, în formă de pâlnie, dar sunt complet lipsite de latex și nu sunt extrem de iuți.",
+      "notes": "Studiile filogenetice au separat această specie și alte câteva specii mari, alb-cretoase din zona temperată nordică din genul Lactarius în genul predominant tropical Lactifluus, unde este cel mai strâns înrudită cu Lactifluus bertillonii. Corpurile de fructificație robuste ies adesea parțial îngropate sub pământ și litieră, purtând resturi vegetale pe pălărie, și se descompun lent datorită cărnii tari și dense."
+    },
+    "ru": {
+      "description": "Крупный, коренастый эктомикоризный пластинчатый гриб, плодоносящий одиночно или рассеянными группами на почве в лиственных и смешанных лесах, нередко пробиваясь сквозь слой земли и листового опада. Широко распространен и обычен по всей Европе от Скандинавии и Великобритании до Средиземноморья; отмечен также в Северной Африке, на Канарских островах, в Северной Азии и Северной Америке.",
+      "cap": "Диаметром 8–25 см (изредка от 5 см или в исключительных случаях до 30 см), толстомясистая, твердая и жесткая. У молодых плодовых тел выпуклая с сильно подвернутым краем, вскоре раскрывается и становится широко вдавленной до воронковидной с острым, волнистым, незональным краем. Сухая, матовая поверхность отчетливо шерстисто-войлочная до бархатистой, особенно густо опушенная ближе к краю, с возрастом оголяется и в сухую погоду иногда растрескивается на участки; сначала меловидно-белая до кремовой, со временем покрывается бледно-желтовато-охристыми до буроватых пятнами и разводами.",
+      "hymenium": "Пластинки толстые, жесткие, узкие (высотой 3–7 мм), приросшие или коротко нисходящие, умеренно редкие до довольно редких, часто разветвленные, чередуются с более короткими пластиночками и иногда соединены слабыми поперечными перемычками. У молодых грибов беловатые до бледно-кремовых, с возрастом постепенно приобретают бледно-охристо-желтый до розовато-охристого оттенок, а в местах повреждений или высыхания млечного сока покрываются неправильными охристо-бурыми пятнами. Базидии 48–56 × 7–8 мкм; веретеновидные до вздутых цистиды с закругленными вершинами (80–100 × 6–9 мкм) обильны как на гранях, так и на краях пластинок и сопровождаются многочисленными млечными гифами.",
+      "stipe": "Высотой 2–8 см и толщиной 2–5 см, короткая, толстая, сплошная и твердая, центральная или слегка эксцентрическая, цилиндрическая либо слегка сужающаяся к основанию. Окрашена в меловидно-белый, кремовый или слегка лимонный оттенок в тон шляпке, при надавливании становится бледно-охристо-рыжеватой; поверхность сухая, тонко шерстисто-войлочная до бархатистой, с возрастом сглаживается и иногда несет неглубокие вмятины. В основании беловато-серый мицелий скрепляет гумус; кольца нет.",
+      "flesh": "Толстая, плотная, твердая и зернисто-ломкая, белая, на разрезе медленно желтеет до бледно-кремово-желтой или желтовато-охристой, иногда со слабым розовато-фиолетовым оттенком по краям. У молодых плодовых тел выделяет обильный белый млечный сок (более скудный у сухих или старых экземпляров), который на мякоти остается белым, на стекле высыхает бледно-серно-желтым, а пластинки окрашивает в охристо-бурый цвет; отдельно от мякоти млечный сок почти пресный до слегка горьковато-вяжущего, тогда как сама мякоть чрезвычайно едкая и жгучая. Гидроксид калия (KOH) не дает реакции ни на мякоти, ни на млечном соке, гваяк мгновенно и стойко окрашивает мякоть в насыщенно-зеленый цвет, а сульфат железа(II) (FeSO₄) — в розовый, темнеющий до грязно-карминно-розового с серовато-бурыми участками. Запах слабый, слегка кисловатый или напоминающий Russula delica.",
+      "sporePrint": "Белый. Базидиоспоры почти шаровидные до широкоэллипсоидных, 7–10(–12) × 5–8,5(–10) мкм, орнаментированы невысокими амилоидными бородавками, соединенными тонкими гребнями в неполную сеточку.",
+      "habitat": "Эктомикоризный гриб, связанный с лиственными и хвойными деревьями, чаще всего с буком (Fagus) и дубом (Quercus), а также с грабом (Carpinus), березой (Betula) и елью (Picea). Плодоносит на свежих, умеренно бедных питательными веществами, богатых основаниями бурых почвах на известняках, мергелях, базальтах или богатых полевым шпатом силикатах, реже на кислых почвах, в лесах, на лесных опушках, полянах, в парках и садах. Появляется с июля по ноябрь с пиком в сентябре и октябре.",
+      "uses": "В Западной, Центральной и Южной Европе обычно считается несъедобным из-за жесткой мякоти и чрезвычайно едкого вкуса. Хотя гриб не ядовит, простое вымачивание не устраняет жгучесть; в ряде районов Восточной Европы, Карпат и России (включая Сибирь) его традиционно делают съедобным путем длительного вымачивания и молочнокислого квашения в рассоле, отваривания около 20 минут перед засолкой или маринованием в уксусе, либо нарезают тонкими ломтиками и быстро обжаривают.",
+      "confusion": "Lactifluus bertillonii внешне почти неотличим, однако его млечный сок остается резко едким даже при пробе отдельно от мякоти, а мякоть и млечный сок быстро окрашиваются от гидроксида калия (KOH) в оранжевый до золотисто-желтого цвет. Lactifluus piperatus обычно мельче, с пропорционально более длинной ножкой, гладкой, а не шерстисто-войлочной шляпкой и заметно более частыми, тонкими пластинками. Lactifluus glaucescens имеет гладкую шляпку и млечный сок, который при высыхании или повреждении становится серовато-зеленым до синевато-зеленого. Lactarius controversus растет преимущественно под тополями и ивами, отличается отчетливо телесно-розовыми пластинками и нередко имеет розоватые пятна или зоны на шляпке. Russula delica и Russula chloroides схожи крупным белым воронковидным обликом, но полностью лишены млечного сока и не обладают сильной едкостью.",
+      "notes": "Филогенетические исследования выделили этот вид и несколько других крупных меловидно-белых видов умеренной зоны Северного полушария из рода Lactarius в преимущественно тропический род Lactifluus, где он наиболее близок к Lactifluus bertillonii. Коренастые плодовые тела часто появляются частично скрытыми под слоем почвы и опада, вынося лесной мусор на шляпке, и благодаря твердой плотной мякоти разлагаются медленно."
+    },
+    "sk": {
+      "description": "Veľká, statná ektomykorízna lupeňovitá huba, ktorá plodí jednotlivo alebo v roztrúsených skupinách na pôde v listnatých a zmiešaných lesoch, pričom sa často prediera cez zeminu a opadané lístie. Je široko rozšírená a hojná v celej Európe od Škandinávie a Británie až po Stredomorie a zaznamenaná bola aj v severnej Afrike, na Kanárskych ostrovoch, v severnej Ázii a v Severnej Amerike.",
+      "cap": "8–25 cm široký (príležitostne od 5 cm alebo výnimočne až 30 cm), hrubomäsitý, tvrdý a pevný. Za mladi klenutý so silne podvinutým okrajom, čoskoro sa rozprestiera a stáva sa široko vtlačeným až lievikovitým s ostrým, zvlneným, nezónovaným okrajom. Suchý, matný povrch je výrazne vlnato-plstnatý až zamatový, najhustejšie smerom k okraju, neskôr olysávajúci a za suchého počasia niekedy políčkovito popukaný; spočiatku kriedovobiely až krémový, vekom sa na ňom tvoria bledo žltookrasto až hnedasto sfarbené škvrny a fľaky.",
+      "hymenium": "Lupene sú hrubé, pevné, úzke (3–7 mm vysoké), prirastené až krátko zbiehavé, stredne riedke až dosť riedke, často vidlicovito rozkonárené, prestúpené kratšími lupienkami a príležitostne pospájané slabými priečnymi žilkami. Za mladi belavé až bledokrémové, vekom postupne prechádzajú do bledo okrovožltej až ružovookrovej farby a na poranených miestach alebo po zaschnutí mlieka sa nepravidelne škvrnito sfarbujú do okrovohneda. Bazídiá merajú 48–56 × 7–8 µm; vretenovité až bruškaté cystidy so zaoblenými vrcholmi (80–100 × 6–9 µm) sú hojné na plochách aj ostriach lupeňov, sprevádzané početnými mliečnicami.",
+      "stipe": "2–8 cm vysoký a 2–5 cm hrubý, krátky, statný, plný a tvrdý, stredový alebo mierne výstredný, valcovitý alebo smerom k báze mierne zúžený. Sfarbený rovnako ako klobúk, kriedovobiely až krémový alebo so slabým citrónovým nádychom, po otlačení bledo okrovohnedastý, so suchým, jemne vlnato-plstnatým až zamatovým povrchom, ktorý vekom ohladne a občas vykazuje plytké jamky; na báze bielošedé mycélium spája humus, prsteň chýba.",
+      "flesh": "Hrubá, pevná, tvrdá a drobivo zrnitá, biela, na reze pomaly prechádza do bledo krémovožltej až žltookrastej farby, niekedy so slabým ružovofialovým nádychom pri okrajoch. V mladých plodniciach roní hojné biele mlieko (v suchých alebo starých plodniciach redšie), ktoré na dužine zostáva biele, na skle zasychá do bledo sírovožlta a lupene sfarbuje okrovohnedo; izolované od dužiny chutí mlieko takmer mierne až slabo horkasto-zvieravo, zatiaľ čo samotná dužina je intenzívne štipľavá a pálivá. Hydroxid draselný (KOH) nevyvoláva na dužine ani na mlieku žiadnu reakciu, guajaková tinktúra dužinu okamžite a trvalo sfarbuje sýtozeleno a síran železnatý (FeSO₄) ju sfarbuje ružovo, pričom tmavne do špinavo karmínovoružovej so sivohnedými plochami. Vôňa je slabá, mierne kyslastá alebo pripomínajúca Russula delica.",
+      "sporePrint": "Biely. Bazídiospóry sú takmer guľovité až široko elipsoidné, 7–10(–12) × 5–8,5(–10) µm, s ornamentikou z nízkych amyloidných bradaviek pospájaných jemnými hrebienkami do neúplnej sieťky.",
+      "habitat": "Ektomykorízna s listnatými aj ihličnatými stromami, najčastejšie s bukom (Fagus) a dubom (Quercus), ďalej aj s hrabom (Carpinus), brezou (Betula) a smrekom (Picea). Plodí na čerstvých, stredne chudobných, bázami bohatých hnedých pôdach nad vápencom, slieňom, čadičom alebo živcami bohatými kremičitanmi, menej často na kyslých pôdach, v lesoch, na okrajoch lesov, na čistinkách, v parkoch a záhradách. Objavuje sa od júla do novembra s vrcholom v septembri a októbri.",
+      "uses": "V západnej, strednej a južnej Európe sa všeobecne považuje za nejedlú pre svoju tvrdú dužinu a prudko štipľavú chuť. Hoci nie je jedovatá, samotné máčanie štipľavosť neodstráni; v častiach východnej Európy, v Karpatoch a v Rusku (vrátane Sibíri) sa tradične upravuje na konzumáciu dlhodobým máčaním a mliečnym kvasením v slanom náleve, varením približne 20 minút pred solením alebo nakladaním do octu, prípadne nakrájaním na tenké plátky a prudkým opečením.",
+      "confusion": "Lactifluus bertillonii je vzhľadom takmer totožný, má však prudko štipľavé mlieko aj pri ochutnaní oddelene od dužiny a jeho dužina aj mlieko reagujú s hydroxidom draselným (KOH) rýchlo na oranžovo až zlatožlto. Lactifluus piperatus býva zvyčajne menší s pomerne dlhším hlúbikom, hladkým, nie vlnato-plstnatým klobúkom a výrazne hustejšími, tenkými lupeňmi. Lactifluus glaucescens má hladký klobúk a mlieko, ktoré pri zasychaní alebo po poranení mení farbu na sivozelenú až modrozelenú. Lactarius controversus rastie predovšetkým pod topoľmi a vŕbami, má výrazne mäsovoružové lupene a na klobúku často ružovkasté škvrny alebo zóny. Russula delica a Russula chloroides zdieľajú veľký biely lievikovitý vzrast, ale úplne im chýba mlieko a nie sú prudko štipľavé.",
+      "notes": "Fylogenetické štúdie oddelili tento druh a niekoľko ďalších veľkých kriedovobielych druhov mierneho pásma severnej pologule z rodu Lactarius do prevažne tropického rodu Lactifluus, v ktorom je najbližšie príbuzný druhu Lactifluus bertillonii. Statné plodnice často vyrastajú čiastočne zakryté pod zeminou a opadaným lístím, na klobúku si vynášajú zvyšky podkladu a vďaka tvrdej, hustej dužine sa rozkladajú pomaly."
+    },
+    "sl": {
+      "description": "Velika, čokata ektomikorizna lističarka, ki uspeva posamič ali v razpršenih skupinah na tleh v listnatih in mešanih gozdovih ter se pogosto preriva skozi prst in listni opad. Široko razširjena in pogosta je po vsej Evropi od Skandinavije in Britanije do Sredozemlja, zabeležena pa je tudi v Severni Afriki, na Kanarskih otokih, v severni Aziji in Severni Ameriki.",
+      "cap": "Premera 8–25 cm (občasno od 5 cm ali izjemoma do 30 cm), debelomesnat, trd in tog. Mlad je izbočen z močno podvihanim robom, kmalu se razpre in postane široko udrt do lijakast z ostrim, valovitim, nekolobarjastim robom. Suha, nesvetleča površina je izrazito volnato-polstena do žametasta, zlasti gosto proti robu, s starostjo ogladi in v suhem vremenu včasih razpoka v zaplate; sprva kredasto bel do smetanast, s starostjo dobi bledo rumenkasto okraste do rjavkaste lise in zaplate.",
+      "hymenium": "Lističi so debeli, togi, ozki (3–7 mm visoki), prirasli do kratko porasli po betu, zmerno redki do precej razmaknjeni, pogosto viličasti, pomešani s krajšimi vmesnimi lističi in občasno povezani s šibkimi prečnimi žilicami. Mladi so belkasti do bledo smetanasti, s starostjo postopoma preidejo v bledo okrasto rumene do rožnato okraste, na mestih poškodb ali sušenja mlečka pa dobijo nepravilne okrasto rjave madeže. Bazidiji merijo 48–56 × 7–8 µm; vretenaste do trebušaste cistide z zaobljenimi vrhovi (80–100 × 6–9 µm) so številne tako na ploskvah kot na ostrinkah lističev, spremljajo pa jih številne mlečne hife.",
+      "stipe": "Visok 2–8 cm in debel 2–5 cm, kratek, čokat, poln in trd, osrednji ali rahlo izsreden, valjast ali rahlo zožen proti dnišču. Obarvan je kredasto belo do smetanasto ali z rahlim limonastim pridihom kakor klobuk, na pritisk postane bledo okrasto rjavkast, s suho, drobno volnato-polsteno do žametasto površino, ki s starostjo ogladi in ima občasno plitve vdolbine; belkasto siv micelij v dnišču veže humus, obročka pa ni.",
+      "flesh": "Debelo, čvrsto, trdo in drobljivo-zrnato, belo, na prerezu počasi prehaja v bledo smetanasto rumeno do rumenkasto okrasto, včasih z rahlim rožnato vijoličastim nadihom ob robovih. Pri mladih trosnjakih izloča obilen bel mleček (skromnejši pri suhih ali starih primerkih), ki na mesu ostane bel, na steklu se posuši bledo žvepleno rumeno, lističe pa obarva okrasto rjavo; ločeno od mesa ima mleček skoraj blag do rahlo grenko-trpek okus, samo meso pa je izrazito pekoče in ostro. Kalijev hidroksid (KOH) ne da reakcije na mesu niti na mlečku, gvajak meso takoj in trajno obarva močno zeleno, železov(II) sulfat (FeSO₄) pa ga obarva rožnato, pri čemer potemni v umazano karminasto rožnato s sivkasto rjavimi predeli. Vonj je šibak, rahlo kiselkast ali spominja na Russula delica.",
+      "sporePrint": "Bel. Bazidiospore so skoraj okrogle do široko elipsoidne, 7–10(–12) × 5–8,5(–10) µm, okrašene z nizkimi amiloidnimi bradavicami, ki jih drobni grebeni povezujejo v nepopolno mrežo.",
+      "habitat": "Ektomikorizna je z listavci in iglavci, najpogosteje z bukvijo (Fagus) in hrastom (Quercus), pa tudi z gabrom (Carpinus), brezo (Betula) in smreko (Picea). Uspeva na svežih, zmerno s hranili revnih, z bazami bogatih rjavih tleh nad apnencem, laporjem, bazaltom ali s feldspati bogatimi silikati, redkeje na kislih tleh, v gozdovih, na gozdnih robovih, jasah, v parkih in vrtovih. Pojavlja se od julija do novembra z vrhuncem septembra in oktobra.",
+      "uses": "V zahodni, srednji in južni Evropi na splošno velja za neužitno zaradi žilavega mesa in močno pekočega okusa. Čeprav ni strupena, preprosto namakanje pekočine ne odstrani; v delih vzhodne Evrope, Karpatov in Rusije (vključno s Sibirijo) jo tradicionalno naredijo užitno z dolgotrajnim namakanjem in mlečnokislinskim vrenjem v slanici, s približno 20-minutnim kuhanjem pred soljenjem ali vlaganjem v kis ali pa jo narežejo na tanke rezine in na hitro popečejo.",
+      "confusion": "Lactifluus bertillonii je po videzu skoraj enaka, vendar ima izrazito pekoč mleček tudi tedaj, ko ga poskusimo ločeno od mesa, njeno meso in mleček pa s kalijevim hidroksidom (KOH) hitro reagirata oranžno do zlato rumeno. Lactifluus piperatus je navadno manjša, s sorazmerno daljšim betom, gladkim namesto volnato-polstenega klobuka ter opazno gostejšimi, tankimi lističi. Lactifluus glaucescens ima gladek klobuk in mleček, ki ob sušenju ali poškodbi postane sivkasto zelen do modrikasto zelen. Lactarius controversus raste predvsem pod topoli in vrbami, ima izrazito mesnato rožnate lističe in pogosto rožnate lise ali kolobarje na klobuku. Russula delica in Russula chloroides imata podobno veliko belo lijakasto obliko, vendar sploh nimata mlečka in nista močno pekoči.",
+      "notes": "Filogenetske raziskave so to vrsto in več drugih velikih, kredasto belih vrst severnega zmernega pasu izločile iz rodu Lactarius v pretežno tropski rod Lactifluus, kjer je najbližje sorodna vrsti Lactifluus bertillonii. Čokati trosnjaki pogosto poženejo deloma zakopani pod prstjo in listnim opadom ter na klobuku nosijo delce podlage, zaradi trdega, gostega mesa pa razpadajo počasi."
+    },
+    "sr": {
+      "description": "Крупна, здепаста ектомикоризна гљива са листићима која плодоноси појединачно или у раштрканим групама на земљишту у листопадним и мешовитим шумама, често се пробијајући кроз земљу и опало лишће. Широко је распрострањена и честа широм Европе од Скандинавије и Британије до Средоземља, а забележена је и у Северној Африци, на Канарским острвима, у северној Азији и Северној Америци.",
+      "cap": "Пречника 8–25 cm (повремено од 5 cm или изузетно до 30 cm), дебелог меса, тврд и крут. У младости испупчен са снажно подвијеном ивицом, убрзо се шири и постаје широко удубљен до левкаст са оштром, таласастом, непојасном ивицом. Сува, мат површина изразито је вунасто-пустенаста до сомотаста, нарочито густа ка ивици, са старењем оголи, а по сувом времену понекад испуца на поља; у почетку кредастобео до кремаст, временом развија бледожућкастоокерне до смеђкасте мрље и пеге.",
+      "hymenium": "Листићи су дебели, крути, уски (3–7 mm високи), прирасли до кратко силазни, умерено ретки до прилично размакнути, често рачвасти, испреплетани краћим листићима и повремено повезани слабим попречним жилицама. У младости беличасти до бледокремасти, са старењем постепено прелазе у бледоокерножуте до ружичастоокерне, а на местима озледе или сушења млечног сока добијају неправилне окерносмеђе мрље. Базидије су димензија 48–56 × 7–8 µm; вретенасте до трбушасте цистиде са заобљеним врховима (80–100 × 6–9 µm) обилне су и на површинама и на оштрицама листића, праћене бројним млечним хифама.",
+      "stipe": "Висока 2–8 cm и дебела 2–5 cm, кратка, здепаста, пуна и тврда, централна или благо ексцентрична, ваљкаста или се благо сужава ка основи. Обојена кредастобело до кремасто или са благим лимунастим дашком попут шешира, на притисак постаје бледоокернориђкаста, са сувом, фино вунасто-пустенастом до сомотастом површином која са старењем постаје глатка и повремено показује плитка удубљења; беличастосиви мицелијум везује хумус при основи, а прстена нема.",
+      "flesh": "Дебело, чврсто, тврдо и мрвичасто-зрнасто, бело, на пресеку полако прелази у бледокремастожуто до жућкастоокерно, понекад са слабим ружичастољубичастим дашком уз ивице. У младим плодним телима излучује обилно бело млеко (оскудније код сувих или старих примерака) које на месу остаје бело, на стаклу се суши бледосумпорножуто, а листиће боји окерносмеђе; одвојено од меса млеко је готово благог до благо горко-трпког укуса, док је само месо изразито љуто и папрено. Калијум-хидроксид (KOH) не даје реакцију на месу ни на млеку, гвајак одмах и постојано боји месо интензивно зелено, а гвожђе(II)-сулфат (FeSO₄) боји га ружичасто, тамнећи до прљавокарминружичасте са сивкастосмеђим деловима. Мирис је слаб, благо киселкаст или подсећа на Russula delica.",
+      "sporePrint": "Бео. Базидиоспоре су готово лоптасте до широко елипсоидне, 7–10(–12) × 5–8,5(–10) µm, украшене ниским амилоидним брадавицама повезаним финим гребенима у непотпуну мрежу.",
+      "habitat": "Ектомикоризна са листопадним и четинарским дрвећем, најчешће са буквом (Fagus) и храстом (Quercus), а такође са грабом (Carpinus), брезом (Betula) и смрчом (Picea). Плодоноси на свежим, умерено сиромашним хранљивим материјама, базама богатим смеђим земљиштима изнад кречњака, лапорца, базалта или силиката богатих фелдспатима, а ређе на киселим земљиштима, у шумама, на шумским ободима, пропланцима, у парковима и баштама. Појављује се од јула до новембра, са врхунцем у септембру и октобру.",
+      "uses": "У западној, средњој и јужној Европи генерално се сматра нејестивом због жилавог меса и изразито љутог укуса. Иако није отровна, једноставно намакање не уклања љутину; у деловима источне Европе, Карпата и Русије (укључујући Сибир) традиционално се чини јестивом дуготрајним намакањем и млечнокиселим врењем у саламури, кувањем око 20 минута пре сољења или кисељења у сирћету, или сечењем на танке кришке и брзим пржењем.",
+      "confusion": "Lactifluus bertillonii готово је идентична по изгледу, али има изразито љуто млеко чак и када се проба одвојено од меса, а њено месо и млеко брзо реагују наранџасто до златножуто са калијум-хидроксидом (KOH). Lactifluus piperatus обично је мања, са сразмерно дужом дршком, глатким уместо вунасто-пустенастог шешира и знатно гушћим, танким листићима. Lactifluus glaucescens има гладак шешир и млеко које при сушењу или озледи постаје сивкастозелено до плавкастозелено. Lactarius controversus расте пре свега уз тополе и врбе, има изразито меснаторужичасте листиће и често показује ружичасте мрље или појасеве на шеширу. Russula delica и Russula chloroides деле крупан бели левкасти изглед, али уопште немају млечни сок и нису изразито љуте.",
+      "notes": "Филогенетска истраживања одвојила су ову врсту и неколико других крупних, кредастобелих врста северног умереног појаса из рода Lactarius у претежно тропски род Lactifluus, где је најсроднија врсти Lactifluus bertillonii. Здепаста плодна тела често избијају делимично затрпана под земљом и шумском стељом, износећи остатке подлоге на шеширу, а споро труле захваљујући тврдом, густом месу."
+    },
+    "sv": {
+      "description": "En stor, kraftig ektomykorrhizabildande skivling som växer enstaka eller i spridda grupper på marken i löv- och blandskogar, där den ofta tränger upp genom jord och lövförna. Den är vitt utbredd och vanlig i hela Europa från Skandinavien och Storbritannien till Medelhavsområdet, och är även rapporterad från Nordafrika, Kanarieöarna, norra Asien och Nordamerika.",
+      "cap": "8–25 cm bred (ibland från 5 cm eller undantagsvis upp till 30 cm), tjockköttig, hård och styv. Som ung välvd med starkt inrullad kant, men breder snart ut sig och blir brett nedtryckt till trattformad med skarp, vågig, ozonerad kant. Den torra, matta ytan är tydligt ulligt filtad till sammetslen, särskilt tätt mot kanten, med åldern kalnande och i torrt väder ibland uppsprickande i rutor; först kritvit till gräddvit, med åldern med blekt gulockra till brunaktiga fläckar och partier.",
+      "hymenium": "Skivorna är tjocka, styva, smala (3–7 mm höga), vidväxta till kort nedlöpande, måttligt glesa till ganska glest ställda, ofta gaffelgrenade, uppblandade med kortare mellanskivor och ibland förbundna med svaga tvärådror. Vitaktiga till blekt gräddvita som unga, gradvis blekt ockragula till rosaockra med åldern och ockrabrunt fläckiga i oregelbundna partier vid tryck eller där mjölksaften torkar in. Basidierna mäter 48–56 × 7–8 µm; spolformiga till bukiga cystider med rundad spets (80–100 × 6–9 µm) förekommer rikligt på både skivsidor och skiveggar tillsammans med talrika mjölksaftshyfer.",
+      "stipe": "2–8 cm hög och 2–5 cm tjock, kort, kraftig, kompakt och hård, central eller svagt excentrisk, cylindrisk eller svagt avsmalnande mot basen. Kritvit till gräddvit eller svagt citrongult tonad liksom hatten, med blekt ockrabruna tryckfläckar, och med torr, fint ulligt filtad till sammetslen yta som blir slät med åldern och ibland visar grunda gropar; vitgrått mycel binder humus vid basen och ring saknas.",
+      "flesh": "Tjockt, fast, hårt och sprött-kornigt, vitt, som vid snitt långsamt blir blekt gräddgult till gulockra, ibland med en svag rosaviolett anstrykning längs kanterna. Utsöndrar rikligt med vit mjölksaft hos unga fruktkroppar (mer sparsamt hos torra eller äldre exemplar) som förblir vit på köttet, torkar blekt svavelgult på glas och färgar skivorna ockrabruna; avskild från köttet smakar mjölksaften nästan milt till svagt bittert-sammandragande, medan själva köttet är intensivt brännande skarpt. Kaliumhydroxid (KOH) ger ingen reaktion på kött eller mjölksaft, guajak färgar köttet omedelbart och ihållande kraftigt grönt, och järn(II)sulfat (FeSO₄) färgar det rosa, mörknande till smutsigt karminrosa med gråbruna partier. Doften är svag, lätt syrlig eller påminner om Russula delica.",
+      "sporePrint": "Vitt. Basidiesporerna är nästan klotrunda till brett ellipsoida, 7–10(–12) × 5–8,5(–10) µm, ornamenterade med låga amyloida vårtor förbundna av fina åsar som bildar ett ofullständigt nätverk.",
+      "habitat": "Ektomykorrhizabildande med löv- och barrträd, vanligast bok (Fagus) och ek (Quercus), samt avenbok (Carpinus), björk (Betula) och gran (Picea). Växer på friska, måttligt näringsfattiga, basrika brunjordar över kalksten, märgel, basalt eller fältspatrika silikater, mer sällan på sura jordar, i skogar, skogsbryn, gläntor, parker och trädgårdar. Förekommer från juli till november med högsäsong i september och oktober.",
+      "uses": "Betraktas allmänt som oätlig i Västeuropa, Centraleuropa och Sydeuropa på grund av det sega köttet och den brännande skarpa smaken. Även om arten inte är giftig tar enkel blötläggning inte bort skärpan; i delar av Östeuropa, Karpaterna och Ryssland (inklusive Sibirien) görs den traditionellt ätlig genom långvarig blötläggning och mjölksyrning i saltlake, genom kokning i omkring 20 minuter före saltning eller inläggning i ättika, eller genom att skivas tunt och stekas hastigt på hög värme.",
+      "confusion": "Lactifluus bertillonii är nästan identisk till utseendet, men har brännande skarp mjölksaft även när den smakas avskild från köttet, och både kött och mjölksaft reagerar snabbt orange till guldgult med kaliumhydroxid (KOH). Lactifluus piperatus är vanligtvis mindre med proportionellt längre fot, slät snarare än ulligt filtad hatt och tydligt tätare, tunna skivor. Lactifluus glaucescens har slät hatt och mjölksaft som blir grågrön till blågrön vid intorkning eller tryck. Lactarius controversus växer främst med popplar och viden, har tydligt köttrosa skivor och uppvisar ofta rosaröda fläckar eller zoner på hatten. Russula delica och Russula chloroides har samma stora, vita, trattformade växtsätt men saknar helt mjölksaft och är inte brännande skarpa.",
+      "notes": "Fylogenetiska studier har skilt ut denna art och flera andra stora, kritvita, nordligt tempererade riskor från Lactarius till det övervägande tropiska släktet Lactifluus, där den är närmast släkt med Lactifluus bertillonii. De kraftiga fruktkropparna tränger ofta fram delvis begravda under jord och lövförna, bär skräp på hatten och förmultnar långsamt på grund av sitt hårda, täta kött."
+    },
+    "tr": {
+      "description": "Geniş yapraklı ve karışık ormanlarda toprakta tek tek ya da dağınık gruplar hâlinde meyve veren, çıkarken çoğu zaman toprağı ve yaprak döküntülerini iterek yükselen iri, tıknaz bir ektomikorizal lamelli mantardır. İskandinavya ve Britanya'dan Akdeniz'e kadar Avrupa genelinde yaygın ve boldur; ayrıca Kuzey Afrika, Kanarya Adaları, Kuzey Asya ve Kuzey Amerika'dan da kaydedilmiştir.",
+      "cap": "8–25 cm çapında (bazen 5 cm'den başlayan, istisnai olarak 30 cm'ye ulaşan), kalın etli, sert ve katıdır. Gençken dışbükey ve kenarı güçlü biçimde içe kıvrıktır; kısa sürede açılarak keskin, dalgalı ve halkasız kenarlı, genişçe çökük ya da huni biçimli bir şekil alır. Kuru ve mat yüzeyi belirgin biçimde yünlü-keçemsi ila kadifemsidir, özellikle kenara doğru daha yoğundur; yaşlandıkça tüylerini kaybeder ve kurak havalarda yer yer çatlayabilir; başlangıçta tebeşir beyazı ila krem rengindedir, yaşlandıkça soluk sarımsı hardal-okre ila kahverengimsi leke ve yamalar oluşur.",
+      "hymenium": "Lameller kalın, sert, dar (3–7 mm derinliğinde), sapa genişçe bitişik ila kısa inik, orta seyrek ila oldukça seyrek, sıkça çatallı, aralarında daha kısa ara lameller bulunan ve zaman zaman zayıf enine damarlarla birbirine bağlanan yapıdadır. Gençken beyazımsı ila soluk krem rengindedir, yaşlandıkça yavaş yavaş soluk okre sarısı ila pembemsi okreye döner; zedelendiğinde veya sütü kuruduğunda düzensiz okre-kahverengi lekeler oluşturur. Bazidiyumlar 48–56 × 7–8 µm boyutlarındadır; uçları yuvarlak, iğsi ila şişkin sistidyumlar (80–100 × 6–9 µm) hem lamel yüzeylerinde hem de kenarlarında bolca bulunur ve bunlara çok sayıda lateksli hif eşlik eder.",
+      "stipe": "2–8 cm boyunda ve 2–5 cm kalınlığında, kısa, tıknaz, içi dolu ve sert, merkezî veya hafifçe eksantrik, silindirik ya da tabana doğru hafifçe incelen yapıdadır. Şapka gibi tebeşir beyazı ila krem renginde ya da hafif limon sarısı tonludur, zedelendiğinde soluk okre-kızıl kahverengiye çalar; kuru, ince yünlü-keçemsi ila kadifemsi yüzeyi yaşlandıkça düzleşir ve bazen sığ çukurlar gösterir; tabanda beyazımsı gri miselyum humusu sarar, yüzük bulunmaz.",
+      "flesh": "Kalın, sıkı, sert ve kırılgan-taneli, beyaz renklidir; kesildiğinde yavaşça soluk krem sarısı ila sarımsı okreye döner, bazen kenarlarda hafif pembemsi mor bir ton görülür. Genç mantarlarda bol miktarda beyaz süt (lateks) çıkarır (kuru ya da yaşlı örneklerde daha azdır); süt etli kısım üzerinde beyaz kalır, cam üzerinde soluk kükürt sarısı renginde kurur ve lamelleri okre-kahverengiye boyar; etten ayrı olarak tadıldığında süt neredeyse yumuşak ila hafif acımsı-buruktur, oysa etli kısmın kendisi son derece yakıcı ve acıdır. Potasyum hidroksit (KOH) etli kısım veya süt üzerinde tepki vermez, guayak tentürü eti anında ve kalıcı olarak koyu yeşile boyar, demir(II) sülfat (FeSO₄) ise pembeye çevirerek gri-kahverengi alanlarla birlikte kirli karmin pembeye koyulaştırır. Kokusu zayıftır, hafifçe ekşimsi veya Russula delica'yı andırır.",
+      "sporePrint": "Beyazdır. Bazidiyosporlar neredeyse küresel ila geniş elipsoit, 7–10(–12) × 5–8,5(–10) µm boyutlarındadır ve ince sırtlarla birbirine bağlanarak eksik bir ağ oluşturan alçak amiloit siğillerle süslüdür.",
+      "habitat": "Geniş yapraklı ve ibreli ağaçlarla, en sık kayın (Fagus) ve meşe (Quercus) ile, ayrıca gürgen (Carpinus), huş (Betula) ve ladin (Picea) ile ektomikorizaldir. Kireçtaşı, marn, bazalt veya feldispatça zengin silikatlar üzerindeki taze, besin maddesince orta derecede fakir, bazca zengin kahverengi topraklarda, daha seyrek olarak da asidik topraklarda; ormanlarda, orman kenarlarında, açıklıklarda, parklarda ve bahçelerde meyve verir. Temmuzdan kasıma kadar görülür, eylül ve ekim aylarında doruğa ulaşır.",
+      "uses": "Sert etli yapısı ve son derece yakıcı tadı nedeniyle Batı, Orta ve Güney Avrupa'da genellikle yenmez kabul edilir. Zehirli olmamasına karşın basit suda bekletme yakıcılığı gidermez; Doğu Avrupa'nın bazı bölgelerinde, Karpatlar'da ve Rusya'da (Sibirya dâhil) geleneksel olarak uzun süre suda bekletilip salamura içinde laktik fermantasyona bırakılarak, tuzlamadan veya sirkede turşulamadan önce yaklaşık 20 dakika haşlanarak ya da ince dilimlenip hızlıca kızartılarak yenilebilir hâle getirilir.",
+      "confusion": "Lactifluus bertillonii görünüş olarak neredeyse aynıdır ancak sütü etli kısımdan ayrı tadıldığında bile son derece yakıcıdır ve hem eti hem de sütü potasyum hidroksit (KOH) ile hızla turuncu ila altın sarısına tepki verir. Lactifluus piperatus genellikle daha küçüktür, orantılı olarak daha uzun bir sapa, yünlü-keçemsi yerine düz bir şapkaya ve belirgin biçimde daha sık, ince lamellere sahiptir. Lactifluus glaucescens düz bir şapkaya ve kuruduğunda ya da zedelendiğinde grimsi yeşile ila mavimsi yeşile dönen süte sahiptir. Lactarius controversus başlıca kavak ve söğütlerle birlikte yetişir, belirgin biçimde et pembesi lamelleri vardır ve şapkasında sıkça gül pembesi leke veya halkalar görülür. Russula delica ve Russula chloroides iri, beyaz, huni biçimli görünümü paylaşır ancak hiç süt salgılamaz ve bu kadar yakıcı değildir.",
+      "notes": "Filogenetik çalışmalar bu türü ve kuzey ılıman kuşağın diğer birkaç iri, tebeşir beyazı sütlü mantar türünü Lactarius cinsinden ayırarak ağırlıklı olarak tropikal olan Lactifluus cinsine aktarmıştır; bu cinste en yakın akrabası Lactifluus bertillonii'dir. Tıknaz meyve gövdeleri çoğu zaman toprak ve yaprak döküntüsünün altında kısmen gömülü hâlde çıkarak şapka üzerinde döküntü taşır ve sert, yoğun etli yapıları nedeniyle yavaş çürür."
+    },
+    "uk": {
+      "description": "Великий, кремезний ектомікоризний пластинчастий гриб, що плодоносить поодинці або розсіяними групами на ґрунті в листяних і мішаних лісах, нерідко виштовхуючись з-під землі та опалого листя. Широко поширений і звичайний по всій Європі від Скандинавії та Великої Британії до Середземномор'я; також зафіксований у Північній Африці, на Канарських островах, у Північній Азії та Північній Америці.",
+      "cap": "Діаметром 8–25 см (інколи від 5 см або у виняткових випадках до 30 см), товстом'ясиста, тверда і жорстка. У молодих плодових тіл опукла із сильно підгорнутим краєм, згодом розгортається і стає широко втисненою до лійкоподібної з гострим, хвилястим, незональним краєм. Суха, матова поверхня виразно вовнисто-повстиста до оксамитової, особливо густо опушена ближче до краю, з віком оголюється, а в суху погоду інколи розтріскується на ділянки; спочатку крейдяно-біла до кремової, з віком вкривається блідо-жовтувато-охристими до коричнюватих плямами й латками.",
+      "hymenium": "Пластинки товсті, жорсткі, вузькі (3–7 мм завширшки), прирослі до коротко східних, помірно рідкі до досить рідких, часто розгалужені, чергуються з коротшими пластиночками та інколи з'єднані слабкими поперечними жилками. У молодих грибів білуваті до блідо-кремових, з віком поступово стають блідо-охристо-жовтими до рожевувато-охристих, а в місцях пошкодження або висихання молочного соку вкриваються нерівними охристо-коричневими плямами. Базидії розміром 48–56 × 7–8 мкм; веретеноподібні до здутих цистиди із заокругленими верхівками (80–100 × 6–9 мкм) численні як на боках, так і на краях пластинок, у супроводі численних молочних гіф.",
+      "stipe": "Заввишки 2–8 см і завтовшки 2–5 см, коротка, кремезна, суцільна і тверда, центральна або злегка ексцентрична, циліндрична чи дещо звужена до основи. Забарвлена крейдяно-біло до кремового або зі слабким лимонним відтінком, як шапинка, у місцях натискання набуває блідо-охристо-рудуватого кольору; поверхня суха, тонко вовнисто-повстиста до оксамитової, з віком вирівнюється та інколи має неглибокі вм'ятини. Білувато-сірий міцелій скріплює гумус при основі; кільця немає.",
+      "flesh": "Товстий, щільний, твердий і крихко-зернистий, білий, на зрізі повільно змінює колір на блідо-кремово-жовтий до жовтувато-охристого, інколи зі слабким рожево-фіолетовим відтінком по краях. У молодих плодових тіл виділяє рясний білий молочний сік (убогіший у сухих або старих зразків), який на м'якуші залишається білим, на склі висихає блідо-сірчано-жовтим, а пластинки забарвлює в охристо-коричневий колір; відокремлений від м'якуша молочний сік майже лагідний до злегка гіркувато-терпкого на смак, тоді як сам м'якуш надзвичайно пекучий і їдкий. Гідроксид калію (KOH) не дає реакції ні на м'якуші, ні на молочному соку, гваяк миттєво й стійко забарвлює м'якуш у насичений зелений колір, а сульфат заліза(II) (FeSO₄) робить його рожевим, що темніє до брудно-карміново-рожевого із сірувато-коричневими ділянками. Запах слабкий, злегка кислуватий або нагадує Russula delica.",
+      "sporePrint": "Білий. Базидіоспори майже кулясті до широко-еліпсоїдних, 7–10(–12) × 5–8,5(–10) мкм, орнаментовані низькими амілоїдними бородавками, з'єднаними тонкими гребінцями в неповну сіточку.",
+      "habitat": "Ектомікоризний гриб, що утворює мікоризу з листяними та хвойними деревами, найчастіше з буком (Fagus) і дубом (Quercus), а також із грабом (Carpinus), березою (Betula) та ялиною (Picea). Плодоносить на свіжих, помірно бідних на поживні речовини, багатих на основи бурих ґрунтах на вапняках, мергелях, базальтах або багатих на польовий шпат силікатах, рідше на кислих ґрунтах, у лісах, на узліссях, галявинах, у парках і садах. З'являється з липня по листопад із піком у вересні та жовтні.",
+      "uses": "У Західній, Центральній та Південній Європі зазвичай вважається неїстівним через жорсткий м'якуш і вкрай пекучий смак. Хоча гриб не отруйний, просте вимочування не усуває їдкості; у частині Східної Європи, Карпатах і Росії (включно із Сибіром) його традиційно роблять придатним до споживання шляхом тривалого вимочування та молочнокислого квашення в розсолі, відварювання близько 20 хвилин перед солінням або маринуванням в оцті, або нарізають тонкими скибками й швидко обсмажують.",
+      "confusion": "Lactifluus bertillonii зовні майже ідентичний, але його молочний сік залишається різко пекучим навіть при куштуванні окремо від м'якуша, а м'якуш і молочний сік швидко реагують оранжевим до золотисто-жовтого забарвленням на гідроксид калію (KOH). Lactifluus piperatus зазвичай дрібніший, із пропорційно довшою ніжкою, гладенькою, а не вовнисто-повстистою шапинкою та помітно густішими, тонкими пластинками. Lactifluus glaucescens має гладеньку шапинку й молочний сік, який при висиханні або пошкодженні стає сірувато-зеленим до синювато-зеленого. Lactarius controversus росте переважно під тополями та вербами, має виразно тілесно-рожеві пластинки й часто рожеві плями або зони на шапинці. Russula delica і Russula chloroides схожі великим білим лійкоподібним габітусом, але взагалі не мають молочного соку й не є різко їдкими.",
+      "notes": "Філогенетичні дослідження відокремили цей вид і кілька інших великих крейдяно-білих видів помірної зони Північної півкулі з роду Lactarius до переважно тропічного роду Lactifluus, у межах якого він є найближчим родичем Lactifluus bertillonii. Кремезні плодові тіла часто з'являються частково заглибленими в ґрунт і підстилку, виносячи на шапинці лісове сміття, і повільно розкладаються завдяки твердому, щільному м'якушу."
+    },
+    "zh": {
+      "description": "大型、粗壯的外生菌根傘菌，單生或散生於闊葉林及混交林地面，常頂破土壤與落葉層而出。廣泛且常見於歐洲各地，從斯堪地那維亞與不列顛延伸至地中海地區，在北非、加那利群島、北亞及北美洲亦有紀錄。",
+      "cap": "菌蓋直徑8–25 cm（偶爾小至5 cm，罕見可達30 cm），肉厚、堅硬且挺實。幼時呈半球形至凸圓形，邊緣強烈內捲；不久即展開並中央寬凹至漏斗狀，邊緣銳利、呈波浪狀且無環紋。表面乾燥無光澤，具明顯的綿毛狀氈毛至絨毛，尤以近邊緣處最為密實，老熟後漸脫毛，乾燥天氣下有時龜裂成塊狀；初為粉白色至乳白色，隨成熟出現淡黃赭色至褐色的斑點與斑塊。",
+      "hymenium": "菌褶厚實、堅硬、窄（寬3–7 mm），直生至略延生，中度稀疏至頗稀疏，常分叉，間雜有短小菌褶，偶爾具不明顯的橫脈相連。幼時呈白色至淡乳白色，隨成熟逐漸轉為淡赭黃色至粉赭色，碰傷或乳汁乾涸處呈不規則赭褐色斑塊。擔子大小48–56 × 7–8 µm；具圓鈍頂端的紡錘形至膨大狀囊狀體（80–100 × 6–9 µm）在菌褶側面與邊緣均甚豐富，並伴生大量乳管菌絲。",
+      "stipe": "菌柄高2–8 cm、粗2–5 cm，短而粗壯、中實堅硬，中生或略偏生，呈圓柱形或向基部略漸細。色澤與菌蓋相同，為粉白色至乳白色或略帶檸檬黃調，碰傷後轉淡赭黃褐色；表面乾燥，具細密綿毛狀氈毛至絨毛，老熟後轉平滑，偶見淺凹痕；基部有灰白色菌絲體纏結腐殖質，無菌環。",
+      "flesh": "菌肉厚實、緊密、堅硬且脆而呈顆粒狀，白色，切開後緩慢轉為淡乳黃色至黃赭色，邊緣有時略帶淡粉紫色調。幼嫩子實體分泌大量白色乳汁（乾燥或老熟個體較少），在菌肉上保持白色，於玻璃上乾燥後呈淡硫黃色，並將菌褶染成赭褐色；單獨品嚐乳汁幾乎溫和至略帶苦澀，而菌肉本身則極為辛辣刺舌。氫氧化鉀（KOH）對菌肉與乳汁皆無反應，癒創木脂可使菌肉立即且持久地轉為深綠色，硫酸亞鐵（FeSO₄）則使其變粉紅色，隨後加深為帶灰褐斑區的暗洋紅粉紅色。氣味微弱，略帶酸味或類似Russula delica。",
+      "sporePrint": "白色。擔孢子近球形至寬橢圓形，大小7–10(–12) × 5–8.5(–10) µm，表面具低矮的澱粉質疣突，由細脊相連形成不完整的網紋。",
+      "habitat": "與闊葉樹及針葉樹形成外生菌根，最常見於山毛櫸屬（Fagus）與櫟屬（Quercus），亦見於鵝耳櫪屬（Carpinus）、樺木屬（Betula）及雲杉屬（Picea）。生長於石灰岩、泥灰岩、玄武岩或富含長石之矽酸鹽岩上發育的新鮮、中度貧瘠且富含鹽基的棕色土壤，較少見於酸性土壤，分布於林地、林緣、林間空地、公園及庭園。出菇期為7月至11月，以9月及10月最盛。",
+      "uses": "因菌肉堅硬且味極辛辣，在西歐、中歐及南歐普遍被視為不可食。雖無毒性，但單純浸泡無法去除辣味；在東歐部分地區、喀爾巴阡地區及俄羅斯（包括西伯利亞），傳統上會透過長時間浸泡並以鹽水乳酸發酵、醃漬或醋漬前先水煮約20分鐘，或切成薄片大火快炒等方式使其適口。",
+      "confusion": "Lactifluus bertillonii外觀幾乎完全相同，但即便將乳汁與菌肉分開品嚐仍極為辛辣，且其菌肉與乳汁遇氫氧化鉀（KOH）會迅速呈現橙色至金黃色反應。Lactifluus piperatus體型通常較小，菌柄比例較長，菌蓋平滑而非綿毛狀氈毛，且菌褶明顯更密集而薄。Lactifluus glaucescens菌蓋平滑，乳汁乾燥或碰傷後轉為灰綠色至藍綠色。Lactarius controversus主要與楊屬及柳屬共生，菌褶呈明顯肉粉紅色，菌蓋常具玫瑰粉紅色斑紋或環帶。Russula delica與Russula chloroides雖同樣具大型白色漏斗狀外形，但完全不具乳汁，亦不具強烈辛辣味。",
+      "notes": "親緣系統學研究將本種與數種北溫帶大型粉白色乳菇類自Lactarius分出，歸入以熱帶物種為主的Lactifluus屬，其中本種與Lactifluus bertillonii親緣關係最為接近。其粗壯的子實體常半埋於土壤與落葉下萌發，菌蓋表面常附著碎屑，且因菌肉堅硬緻密而腐爛緩慢。"
+    },
+    "zh-hans": {
+      "description": "大型、粗壮的外生菌根伞菌，单生或散生于阔叶林及混交林地面，常顶破土壤与落叶层而出。广泛且常见于欧洲各地，从斯堪的纳维亚和不列颠延伸至地中海地区，在北非、加那利群岛、北亚及北美洲也有记录。",
+      "cap": "菌盖直径8–25 cm（偶尔小至5 cm，罕见可达30 cm），肉厚、坚硬且挺实。幼时呈半球形至凸圆形，边缘强烈内卷；不久即展开并中央宽凹至漏斗状，边缘锐利、呈波浪状且无环纹。表面干燥无光泽，具明显的绵毛状毡毛至绒毛，尤以近边缘处最为密实，老熟后渐脱毛，干燥天气下有时龟裂成块状；初为粉白色至乳白色，随成熟出现淡黄赭色至褐色的斑点与斑块。",
+      "hymenium": "菌褶厚实、坚硬、窄（宽3–7 mm），直生至略延生，中度稀疏至颇稀疏，常分叉，间杂有短小菌褶，偶尔具不明显的横脉相连。幼时呈白色至淡乳白色，随成熟逐渐转为淡赭黄色至粉赭色，碰伤或乳汁干涸处呈不规则赭褐色斑块。担子大小48–56 × 7–8 µm；具圆钝顶端的纺锤形至膨大状囊状体（80–100 × 6–9 µm）在菌褶侧面与边缘均甚丰富，并伴生大量乳管菌丝。",
+      "stipe": "菌柄高2–8 cm、粗2–5 cm，短而粗壮、中实坚硬，中生或略偏生，呈圆柱形或向基部略渐细。色泽与菌盖相同，为粉白色至乳白色或略带柠檬黄调，碰伤后转淡赭黄褐色；表面干燥，具细密绵毛状毡毛至绒毛，老熟后转平滑，偶见浅凹痕；基部有灰白色菌丝体缠结腐殖质，无菌环。",
+      "flesh": "菌肉厚实、紧密、坚硬且脆而呈颗粒状，白色，切开后缓慢转为淡乳黄色至黄赭色，边缘有时略带淡粉紫色调。幼嫩子实体分泌大量白色乳汁（干燥或老熟个体较少），在菌肉上保持白色，于玻璃上干燥后呈淡硫黄色，并将菌褶染成赭褐色；单独品尝乳汁几乎温和至略带苦涩，而菌肉本身则极为辛辣刺舌。氢氧化钾（KOH）对菌肉与乳汁皆无反应，愈创木脂可使菌肉立即且持久地转为深绿色，硫酸亚铁（FeSO₄）则使其变粉红色，随后加深为带灰褐斑区的暗洋红粉红色。气味微弱，略带酸味或类似Russula delica。",
+      "sporePrint": "白色。担孢子近球形至宽椭圆形，大小7–10(–12) × 5–8.5(–10) µm，表面具低矮的淀粉质疣突，由细脊相连形成不完整的网纹。",
+      "habitat": "与阔叶树及针叶树形成外生菌根，最常见于水青冈属（Fagus）与栎属（Quercus），也见于鹅耳枥属（Carpinus）、桦木属（Betula）及云杉属（Picea）。生长于石灰岩、泥灰岩、玄武岩或富含长石的硅酸盐岩上发育的新鲜、中度贫瘠且富含盐基的棕色土壤，较少见于酸性土壤，分布于林地、林缘、林间空地、公园及庭园。出菇期为7月至11月，以9月及10月最盛。",
+      "uses": "因菌肉坚硬且味极辛辣，在西欧、中欧及南欧普遍被视为不可食。虽无毒性，但单纯浸泡无法去除辣味；在东欧部分地区、喀尔巴阡地区及俄罗斯（包括西伯利亚），传统上会通过长时间浸泡并以盐水乳酸发酵、腌渍或醋渍前先水煮约20分钟，或切成薄片大火快炒等方式使其适口。",
+      "confusion": "Lactifluus bertillonii外观几乎完全相同，但即便将乳汁与菌肉分开品尝仍极为辛辣，且其菌肉与乳汁遇氢氧化钾（KOH）会迅速呈现橙色至金黄色反应。Lactifluus piperatus体型通常较小，菌柄比例较长，菌盖平滑而非绵毛状毡毛，且菌褶明显更密集而薄。Lactifluus glaucescens菌盖平滑，乳汁干燥或碰伤后转为灰绿色至蓝绿色。Lactarius controversus主要与杨属及柳属共生，菌褶呈明显肉粉红色，菌盖常具玫瑰粉红色斑纹或环带。Russula delica与Russula chloroides虽同样具大型白色漏斗状外形，但完全不具乳汁，也不具强烈辛辣味。",
+      "notes": "系统发育研究将本种与数种北温带大型粉白色乳菇类自Lactarius分出，归入以热带物种为主的Lactifluus属，其中本种与Lactifluus bertillonii亲缘关系最为接近。其粗壮的子实体常半埋于土壤与落叶下萌发，菌盖表面常附着碎屑，且因菌肉坚硬致密而腐烂缓慢。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus vellereus",
+      "author": "Fr.",
+      "year": 1821,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Lactarius vellereus",
+      "author": "(Fr.) Fr.",
+      "year": 1838,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Galorrheus vellereus",
+      "author": "(Fr.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Lactarius velutinus",
+      "author": "Bertill.",
+      "year": 1868,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactarius vellereus var. velutinus",
+      "author": "(Bertill.) Bataille",
+      "year": 1908,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactarius hometii",
+      "author": "Gillet",
+      "year": 1884,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactarius vellereus var. hometii",
+      "author": "(Gillet) Boud.",
+      "year": 1905,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactarius aspideus var. hometii",
+      "author": "(Gillet) Nüesch",
+      "year": 1921,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactifluus hometii",
+      "author": "(Gillet) C. Hahn",
+      "year": 2020,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactifluus vellereus var. hometii",
+      "author": "(Gillet) C. Hahn",
+      "year": 2020,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactifluus vellereus var. hometii",
+      "author": "Blanco-Dios",
+      "year": 2021,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactarius vellereus var. trifurcatus",
+      "author": "R. Schulz",
+      "year": 1927,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactarius vellereus var. boudieri",
+      "author": "J. Blum",
+      "year": 1965,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactarius vellereus var. fuscescens",
+      "author": "J. Blum",
+      "year": 1966,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactarius vellereus var. queletii",
+      "author": "J. Blum",
+      "year": 1966,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactarius vellereus var. odorans",
+      "author": "J. Blum",
+      "year": 1966,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactarius vellereus var. virescens",
+      "author": "Hesler & A.H. Sm.",
+      "year": 1979,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactarius albivellus",
+      "author": "Romagn.",
+      "year": 1980,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactifluus albivellus",
+      "author": "(Romagn.) Courtec.",
+      "year": 2019,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false
+},
+{
+  "id": 359,
+  "name": "Russula paludosa",
+  "author": "Britzelm.",
+  "citation": "Hymenomyc. Südbayern 10: 11 (1891)",
+  "family": "Russulaceae",
+  "genus": "Russula",
+  "order": "Russulales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Russulales",
+    "Russulaceae",
+    "Russula"
+  ],
+  "summary": [
+    "Russulales",
+    "Russulaceae",
+    "Russula"
+  ],
+  "edibility": "edible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "red",
+    "yellow"
+  ],
+  "capFrom": 5.0,
+  "capTo": 15.0,
+  "stipeHeightFrom": 4.0,
+  "stipeHeightTo": 15.0,
+  "stipeThickFrom": 1.0,
+  "stipeThickTo": 3.0,
+  "fruitingFrom": 7,
+  "fruitingTo": 10,
+  "label": {
+    "en": "hintapink brittlegill",
+    "cs": "holubinka jahodová",
+    "da": "prægtig skørhat",
+    "de": "Apfel-Täubling",
+    "et": "soopilvik",
+    "fi": "isohapero",
+    "fr": "russule des marais",
+    "hu": "lápi galambgomba",
+    "lt": "pelkinė ūmėdė",
+    "lv": "purva bērzlape",
+    "nl": "appelrussula",
+    "no": "storkremle",
+    "pl": "gołąbek błotny",
+    "ru": "сыроежка болотная",
+    "sk": "plávka jahodovočervená",
+    "sl": "jagodna golobica",
+    "sv": "storkremla",
+    "uk": "сироїжка болотяна",
+    "zh": "沼澤紅菇",
+    "zh-hans": "沼泽红菇"
+  },
+  "names": {
+    "en": [
+      "hintapink"
+    ],
+    "cs": [
+      "holubinka vláhomilná"
+    ],
+    "de": [
+      "Apfeltäubling"
+    ],
+    "fr": [
+      "russule écarlate",
+      "russule palustre"
+    ]
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=206457",
+        "detail": "206457"
+      },
+      {
+        "group": "name",
+        "name": "Species Fungorum",
+        "href": "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=206457",
+        "detail": "206457"
+      },
+      {
+        "group": "name",
+        "name": "MycoBank",
+        "href": "https://www.mycobank.org/page/Name%20details%20page/206457"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      },
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.checklistbank.org/dataset/3LR/taxon/4TSCX"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Russula_paludosa"
+      },
+      {
+        "group": "name",
+        "name": "Wikidata",
+        "href": "https://www.wikidata.org/wiki/Q618295"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Russula_paludosa"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/russula-paludosa.php"
+      },
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Russula-paludosa/"
+      },
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Russula&espece=paludosa"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Apfel-T%C3%A4ubling",
+        "detail": "German"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Appelrussula",
+        "detail": "Dutch"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Go%C5%82%C4%85bek_b%C5%82otny",
+        "detail": "Polish"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ru.wikipedia.org/wiki/%D0%A1%D1%8B%D1%80%D0%BE%D0%B5%D0%B6%D0%BA%D0%B0_%D0%B1%D0%BE%D0%BB%D0%BE%D1%82%D0%BD%D0%B0%D1%8F",
+        "detail": "Russian"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fi.wikipedia.org/wiki/Isohapero",
+        "detail": "Finnish"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Storkremla",
+        "detail": "Swedish"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/L%C3%A1pi_galambgomba",
+        "detail": "Hungarian"
+      }
+    ],
+    "ar": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%B3%D9%88%D9%84%D8%A7_%D8%B3%D8%A8%D8%AE%D9%8A%D8%A9"
+      }
+    ],
+    "cs": [
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Russula-paludosa/"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://cs.wikipedia.org/wiki/Holubinka_jahodov%C3%A1"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Russula_paludosa"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "da": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "de": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Apfel-T%C3%A4ubling"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Russula_paludosa"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "es": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://es.wikipedia.org/wiki/Russula_paludosa"
+      }
+    ],
+    "et": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://et.wikipedia.org/wiki/Soopilvik"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Russula_paludosa"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "fa": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fa.wikipedia.org/wiki/%D8%B1%D9%88%D8%B3%D9%88%D9%84%D8%A7_%D9%BE%D8%A7%D9%84%D9%88%D8%AF%D9%88%D8%B3%D8%A7"
+      }
+    ],
+    "fi": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fi.wikipedia.org/wiki/Isohapero"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Russula_paludosa"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "fr": [
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Russula&espece=paludosa"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "hu": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/L%C3%A1pi_galambgomba"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Russula_paludosa"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "it": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://it.wikipedia.org/wiki/Russula_paludosa"
+      }
+    ],
+    "lt": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://lt.wikipedia.org/wiki/Pelkin%C4%97_%C5%ABm%C4%97d%C4%97"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Russula_paludosa"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "lv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://lv.wikipedia.org/wiki/Purva_b%C4%93rzlape"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "nl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Appelrussula"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Russula_paludosa"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "no": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://no.wikipedia.org/wiki/Storkremle"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "pl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Go%C5%82%C4%85bek_b%C5%82otny"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Russula_paludosa"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "ru": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ru.wikipedia.org/wiki/%D0%A1%D1%8B%D1%80%D0%BE%D0%B5%D0%B6%D0%BA%D0%B0_%D0%B1%D0%BE%D0%BB%D0%BE%D1%82%D0%BD%D0%B0%D1%8F"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Russula_paludosa"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "sk": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "sl": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "sv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Storkremla"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Russula_paludosa"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "uk": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%BE%D1%97%D0%B6%D0%BA%D0%B0_%D0%B1%D0%BE%D0%BB%D0%BE%D1%82%D1%8F%D0%BD%D0%B0"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "zh": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ],
+    "zh-hans": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2551201",
+        "detail": "2551201"
+      }
+    ]
+  },
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_paludosa/Russula_paludosa@1600.webp",
+  "plateCredit": {
+    "author": "Gemini",
+    "license": "Generated with Gemini",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_paludosa/Russula_paludosa@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_paludosa/Russula_paludosa_1.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Russula_paludosa_a1.JPG"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_paludosa/Russula_paludosa_2.webp",
+      "author": "Bff",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Russula_paludosa20130728_107.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_paludosa/Russula_paludosa_3.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Russula_paludosa_T13.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_paludosa/Russula_paludosa_4.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Russula_paludosa_F5.JPG"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_paludosa/Russula_paludosa_5.webp",
+      "author": "Walt Sturgeon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Russula_paludosa_Britzelm_695633.jpg"
+    }
+  ],
+  "added": "2026-12-14",
+  "text": {
+    "en": {
+      "description": "A large, stout ectomycorrhizal agaric fruiting solitarily or in groups on damp, acidic ground in mossy coniferous woodlands and peat bogs. Widespread across temperate and boreal Europe—most abundant in Fennoscandia and central European uplands—and extending into northern Asia (from the Caucasus to Kamchatka) and North America.",
+      "cap": "5–15 cm across (occasionally reaching 20 cm), thick-fleshed, hemispherical when young, then convex, and eventually broadly expanded to flattened with a shallow central depression (rarely with a low umbo). Coloured bright blood-red, strawberry-red, carmine, or orange-red, often darker at the centre and fading with age to pale orange, yellowish-ochre, or whitish patches. The margin is initially slightly incurved and smooth, becoming shortly striate in age. The cuticle is glossy and slightly viscid when wet, matte to slightly shiny with a faintly hammered texture when dry, and peels to about half or slightly more than half the radius.",
+      "hymenium": "Gills are crowded when young, becoming somewhat more spaced with age, 5–12 mm deep, brittle, thin, adnexed to narrowly attached, occasionally forked near the stipe, and interspersed with few to numerous lamellulae. White to cream at first, maturing to pale ochre or butter-yellow, with smooth edges that are often flushed reddish near the cap margin. Basidia are clavate, 40–55 × 9–13.5 µm, mostly four-spored (rarely one- or two-spored). Cheilocystidia measure 40–65 × 6–10 µm and are sparse and variable in shape (cylindrical, fusiform, or subulate, sometimes appendiculate); pleurocystidia are numerous, 55–120 × 7–13 µm, and react weakly or not at all with sulfobenzaldehyde.",
+      "stipe": "4–15 cm tall and 1–3 cm thick (occasionally up to 4 cm), sturdy and notably tall for the genus, cylindrical to slightly clavate, firm and solid when young, becoming spongy-stuffed to almost hollow with age. The surface is longitudinally wrinkled, white, and frequently flushed pale pink or reddish (especially towards the lower half), sometimes bruising slightly yellowish and greying faintly from the base in age; there is no ring.",
+      "flesh": "Firm and brittle in young fruit bodies, becoming soft and spongy with age, white, and distinctly reddish to pink immediately beneath the cap cuticle; largely unchanging when cut, though older or waterlogged specimens may grey slightly. Odour is faint, indistinct, or subtly fruity, developing a smell of dried apple slices on drying. Taste is mild, occasionally faintly bitter-astringent or very slightly acrid in young gills. With iron(II) sulphate (FeSO₄) the flesh turns greyish-pink, with phenol brown, and with guaiac variably olive-green to slowly blue or almost negative.",
+      "sporePrint": "Pale ochre to ochre (IIIb on the Romagnesi scale). Basidiospores are subglobose to broadly ellipsoid, 7.5–10.5(–12) × 6.3–8.5(–10) µm, amyloid, ornamented with rounded to slightly elongated warts up to 1–1.2 µm tall joined by fine connecting lines into an incomplete reticulum.",
+      "habitat": "Ectomycorrhizal with conifers, principally spruce (Picea) and pine (Pinus), less often fir (Abies), larch (Larix), or birch (Betula) in northern regions. Fruits on moist to wet, acidic, base- and nutrient-poor soils—typically below pH 4.5—in mossy coniferous forests, bog woodlands, and peat bogs, frequently among Sphagnum moss and bilberry (Vaccinium myrtillus), and rarely in acidic beech woodland. Appears from July to October (occasionally from June in parts of central Europe, and mainly August to October in Britain and Ireland).",
+      "uses": "A well-regarded edible mushroom with a mild flavour and firm texture when young, widely gathered across Scandinavia, Finland—where it is commonly sold in markets—and central and eastern Europe. It requires no parboiling and can be cooked directly, dried, or frozen, though careful identification is essential because acrid, toxic red-capped Russula species share the same mossy conifer habitats.",
+      "confusion": "Russula emetica shares the same wet, mossy conifer and peat-bog habitats and bright red cap, but is usually smaller and more fragile, has a purely white stipe without reddish flushes, a white spore print, and fiercely acrid flesh. Russula decolorans also grows in damp spruce and pine forests, but its flesh and stipe distinctly grey to blacken with age or bruising, its stipe lacks reddish tones, and its spores are larger. Russula badia has a darker reddish-brown cap, a resinous odour in dry weather, and intensely acrid flesh after a delay. Russula rhodopus grows under spruce, has a more intensely red, glossy cap and strongly red-flushed stipe, and bitter-acrid flesh. Russula velenovskyi is smaller, associates more often with broadleaf trees as well as pine, and has nearly isolated spiny spores. Russula nobilis grows primarily with beech, remains more convex at maturity, has a purely white stipe, white spore print, and fiercely acrid taste.",
+      "notes": "A 2019 global assessment rates it Least Concern, though it is uncommon in Britain and Ireland and listed as threatened on some national red lists, including in the Netherlands and Hungary. It is one of the largest mild-tasting red Russula species in Europe, avoiding calcareous ground and reaching elevations up to 2,090 m in the Alps. Adults of the pleasing fungus beetle Tritoma angulata have been recorded on its fruit bodies."
+    },
+    "ar": {
+      "description": "فطر خيشومي كبير وقوي البنية ذو جذر فطري خارجي (إكتوميكوريزا)، ينمو منفرداً أو في مجموعات على التربة الرطبة والحمضية في الغابات الصنوبرية المغطاة بالطحالب ومستنقعات الخث. ينتشر على نطاق واسع في أنحاء أوروبا المعتدلة والشمالية — ويكون أكثر وفرة في فينوسكانديا ومرتفعات أوروبا الوسطى — ويمتد إلى شمال آسيا (من القوقاز إلى كامتشاتكا) وأمريكا الشمالية.",
+      "cap": "يبلغ قطر القبعة ٥–١٥ سم (وقد يصل أحياناً إلى ٢٠ سم)، ذات لحم سميك، نصف كروية الشكل في البداية ثم محدبة، وتنبسط تدريجياً لتصبح مسطحة مع انخفاض مركزي ضحل (ونادراً ما تحمل سناماً منخفضاً). لونها أحمر دموي زاهٍ أو أحمر فراولي أو قرمزي أو أحمر برتقالي، وغالباً ما تكون أغمق في المركز وتبهت مع التقدم في العمر إلى برتقالي باهت أو أصفر مغري أو بقع مبيضة. الحافة تكون منحنية قليلاً إلى الداخل وملساء في البداية، ثم تصبح مخططة قليلاً عند النضج. البشرة لامعة ولزجة قليلاً عندما تكون رطبة، ومطفأة إلى قليلة اللمعان ذات ملمس مطروق خفيف عندما تكون جافة، ويمكن تقشيرها حتى نحو نصف نصف القطر أو أكثر بقليل.",
+      "hymenium": "الصفائح متقاربة في البداية ثم تصبح أكثر تباعداً مع التقدم في العمر، بعرض ٥–١٢ مم، هشة، رقيقة، ملتصقة جزئياً أو بشكل ضيق بالساق، وتتفرع أحياناً قرب الساق، وتتخللها صفائح قصيرة قليلة إلى كثيرة. لونها أبيض إلى كريمي في البداية، وتتحول عند النضج إلى مغري باهت أو أصفر زبدي، وحوافها ملساء وغالباً ما تشوبها حمرة قرب حافة القبعة. الدعامات (البازيديا) هراوية الشكل، أبعادها ٤٠–٥٥ × ٩–١٣٫٥ ميكرومتر، وغالباً ما تكون رباعية الأبواغ (ونادراً ما تكون أحادية أو ثنائية الأبواغ). الخلايا العقيمة الحافية قياسها ٤٠–٦٥ × ٦–١٠ ميكرومتر، متناثرة ومتنوعة الشكل (أسطوانية أو مغزلية أو مخرزية، وأحياناً ذات زائدة)، بينما الخلايا العقيمة الوجهية كثيرة، قياسها ٥٥–١٢٠ × ٧–١٣ ميكرومتر، وتتفاعل بشكل ضعيف أو لا تتفاعل إطلاقاً مع السلفوبنزالدهيد.",
+      "stipe": "الساق بطول ٤–١٥ سم وسماكة ١–٣ سم (وأحياناً حتى ٤ سم)، متينة وطويلة بشكل ملحوظ بالنسبة لهذا الجنس، أسطوانية إلى هراوية قليلاً، صلبة وممتلئة في البداية ثم تصبح إسفنجية الحشو حتى شبه مجوفة مع التقدم في العمر. سطحها مجعد طولياً، أبيض اللون، وكثيراً ما تشوبه مسحة وردية باهتة أو محمرة (لا سيما نحو النصف السفلي)، وقد يصفر قليلاً عند الكدم ويميل إلى الرمادي الخفيف من القاعدة مع التقدم في العمر، ولا توجد حلقة.",
+      "flesh": "اللحم صلب وهش في الأجسام الثمرية الفتية، ويصبح ليناً وإسفنجياً مع التقدم في العمر، أبيض اللون، ومحمر إلى وردي بشكل واضح تحت بشرة القبعة مباشرة؛ ولا يتغير لونه إلى حد كبير عند القطع، وإن كانت العينات المسنة أو المشبعة بالماء قد تميل قليلاً إلى الرمادي. الرائحة خفيفة أو غير مميزة أو ذات طابع فاكهي خفيف، وتكتسب عند التجفيف رائحة شرائح التفاح المجفف. الطعم لطيف، وأحياناً يكون مراً قابضاً بدرجة طفيفة جداً أو لاذعاً بخفة شديدة في الصفائح الفتية. يتلون اللحم مع كبريتات الحديد الثنائي (FeSO₄) بالوردي الرمادي، ومع الفينول بالبني، ومع الغاياك بدرجات متفاوتة من الأخضر الزيتوني إلى الأزرق البطيء أو شبه سلبي.",
+      "sporePrint": "طبعة الأبواغ مغرية باهتة إلى مغرية (IIIb على مقياس رومانيزي). الأبواغ الدعامية شبه كروية إلى بيضوية عريضة، أبعادها ٧٫٥–١٠٫٥(–١٢) × ٦٫٣–٨٫٥(–١٠) ميكرومتر، أميلويدية، ومزينة بثآليل مستديرة إلى مستطيلة قليلاً يصل ارتفاعها إلى ١–١٫٢ ميكرومتر تتصل بخطوط دقيقة مكونة شبكة غير مكتملة.",
+      "habitat": "فطر ذو جذر فطري خارجي مع الأشجار الصنوبرية، ولا سيما التنوب (Picea) والصنوبر (Pinus)، وبدرجة أقل الشوح (Abies) والأرزية (Larix) أو البتولا (Betula) في المناطق الشمالية. ينمو على التربة الرطبة إلى المبللة والحمضية والفقيرة بالقواعد والمغذيات — وعادةً ما يكون رقمها الهيدروجيني أقل من ٤٫٥ — في الغابات الصنوبرية الطحلبية وغابات المستنقعات ومستنقعات الخث، وغالباً بين طحلب الإسفاغنوم (Sphagnum) والعنبية الآسية (Vaccinium myrtillus)، ونادراً في غابات الزان الحمضية. يظهر من يوليو إلى أكتوبر (وأحياناً منذ يونيو في أجزاء من أوروبا الوسطى، وبشكل رئيسي من أغسطس إلى أكتوبر في بريطانيا وأيرلندا).",
+      "uses": "فطر صالح للأكل يحظى بتقدير جيد بفضل طعمه اللطيف وقوامه المتماسك عندما يكون فتياً، ويُجمع على نطاق واسع في الدول الإسكندنافية وفنلندا — حيث يُباع عادةً في الأسواق — وفي وسط أوروبا وشرقها. لا يحتاج إلى السلق المسبق ويمكن طهيه مباشرة أو تجفيفه أو تجميده، غير أن التمييز الدقيق ضروري لأن أنواع Russula حمراء القبعة اللاذعة والسامة تشاركه نفس الموائل الصنوبرية الطحلبية.",
+      "confusion": "يتشارك Russula emetica معه في الموائل الصنوبرية الرطبة الطحلبية ومستنقعات الخث وفي القبعة الحمراء الزاهية، لكنه عادةً أصغر وأكثر هشاشة، وساقه بيضاء نقية بلا مسحات محمرة، وطبعة أبواغه بيضاء، ولحمه لاذع بشدة. كما ينمو Russula decolorans في غابات التنوب والصنوبر الرطبة، لكن لحمه وساقه يتحولان بوضوح إلى الرمادي ثم الأسود مع العمر أو الكدم، وتخلو ساقه من الدرجات المحمرة، وأبواغه أكبر حجماً. أما Russula badia فقبعته بنية محمرة داكنة أكثر، ورائحته راتنجية في الطقس الجاف، ولحمه لاذع بشدة بعد برهة. وينمو Russula rhodopus تحت أشجار التنوب، وقبعته أكثر حمرة ولمعاناً وساقه مشوبة بقوة باللون الأحمر، ولحمه مر ولاذع. ويتميز Russula velenovskyi بصغر حجمه وارتباطه المتكرر بالأشجار عريضة الأوراق إضافة إلى الصنوبر، وبأن أبواغه ذات أشواك شبه منفصلة. بينما ينمو Russula nobilis أساساً مع الزان، ويبقى أكثر تحدباً عند النضج، وساقه بيضاء نقية، وطبعة أبواغه بيضاء، وطعمه لاذع بشدة.",
+      "notes": "صنفه تقييم عالمي عام ٢٠١٩ ضمن فئة غير مهدد (Least Concern)، غير أنه مدرج كنوع مهدد في بعض القوائم الحمراء الوطنية، بما في ذلك هولندا والمجر. وهو من أكبر أنواع Russula الحمراء ذات الطعم اللطيف في أوروبا، ويتجنب الأراضي الكلسية، ويصل إلى ارتفاعات تبلغ ٢٬٠٩٠ م في جبال الألب. وقد سُجل وجود بالغات خنفساء الفطريات Tritoma angulata على أجسامه الثمرية."
+    },
+    "bg": {
+      "description": "Едра, масивна ектомикоризна пластинчеста гъба, която плододава единично или на групи върху влажна, кисела почва в мъхести иглолистни гори и торфища. Широко разпространена е в умерената и бореалната зона на Европа – най-изобилно във Феноскандия и централноевропейските възвишения – и достига до Северна Азия (от Кавказ до Камчатка) и Северна Америка.",
+      "cap": "5–15 cm в диаметър (понякога до 20 cm), дебеломесеста, в младост полукълбовидна, след това изпъкнала и накрая широко разперена до плоска с плитка централна вдлъбнатина (рядко с ниска гърбица). Оцветена е ярко кървавочервено, ягодовочервено, карминено или оранжево-червено, често по-тъмна в центъра и с възрастта избледняваща до бледооранжеви, жълто-охрени или белезникави петна. Ръбът отначало е леко подвит и гладък, а при застаряване става късо набразден. Кожицата е лъскава и леко лепкава при влажно време, матова до слабо блестяща с фино изкована текстура при сухо време и се обелва приблизително до половината или малко над половината от радиуса.",
+      "hymenium": "Ламелите са гъсти в младост, с възрастта стават малко по-разредени, широки 5–12 mm, крехки, тънки, прираснали до тясно прикрепени, понякога раздвоени край пънчето и редуващи се с малко до много по-къси ламелули. Отначало са бели до кремави, при узряване стават бледоохрени до масленожълти, с гладки ръбове, които край периферията на гуглата често са червеникаво обагрени. Базидиите са бухалковидни, 40–55 × 9–13,5 µm, предимно четириспорови (рядко едно- или двуспорови). Хейлоцистидиите са 40–65 × 6–10 µm, оскъдни и променливи по форма (цилиндрични, вретеновидни или шиловидни, понякога с придатък); плевроцистидиите са многобройни, 55–120 × 7–13 µm, и реагират слабо или никак със сулфобензалдехид.",
+      "stipe": "4–15 cm високо и 1–3 cm дебело (понякога до 4 cm), здраво и забележимо високо за рода, цилиндрично до леко бухалковидно, в младост твърдо и плътно, с възрастта гъбесто изпълнено до почти кухо. Повърхността е надлъжно набръчкана, бяла и често с бледорозов или червеникав оттенък (особено в долната половина), при натиск понякога леко пожълтява, а при застаряване слабо посивява от основата; пръстен липсва.",
+      "flesh": "В младите плодни тела е твърдо и крехко, с възрастта става меко и гъбесто, бяло и отчетливо червеникаво до розово непосредствено под кожицата на гуглата; при разрязване като цяло не се променя, макар че по-старите или напоени с вода екземпляри могат леко да посивеят. Миризмата е слаба, неясна или леко плодова, като при сушене придобива аромат на сушени ябълкови резени. Вкусът е мек, в младите ламели понякога слабо горчиво-стипчив или едва доловимо лютив. С железен(II) сулфат (FeSO₄) месото се оцветява сиво-розово, с фенол – кафяво, а с гваякова тинктура – променливо маслиненозелено до бавно синьо или почти без реакция.",
+      "sporePrint": "Бледоохрен до охрен (IIIb по скалата на Романези). Базидиоспорите са почти кълбовидни до широко елипсоидни, 7,5–10,5(–12) × 6,3–8,5(–10) µm, амилоидни, орнаментирани със заоблени до леко удължени брадавички с височина до 1–1,2 µm, свързани с фини линии в непълна мрежичка.",
+      "habitat": "Образува ектомикориза с иглолистни дървета, главно със смърч (Picea) и бор (Pinus), по-рядко с ела (Abies), лиственица (Larix) или в северните райони с бреза (Betula). Плододава върху влажни до мокри, кисели, бедни на основи и хранителни вещества почви – обикновено под pH 4,5 – в мъхести иглолистни гори, заблатени гори и торфища, често сред торфен мъх (Sphagnum) и черна боровинка (Vaccinium myrtillus), а рядко в кисели букови гори. Появява се от юли до октомври (в части от Централна Европа понякога още от юни).",
+      "uses": "Ценена ядлива гъба с мек вкус и стегнато в младост месо, широко събирана в Скандинавия, във Финландия – където редовно се продава на пазарите – както и в Централна и Източна Европа. Не изисква предварително изваряване и може да се готви директно, да се суши или замразява, но внимателното определяне е задължително, тъй като в същите мъхести иглолистни местообитания растат и лютиви, отровни видове от род Russula с червени гугли.",
+      "confusion": "Russula emetica споделя същите влажни, мъхести иглолистни гори и торфища и има яркочервена гугла, но обикновено е по-дребна и по-крехка, има чисто бяло пънче без червеникави оттенъци, бял споров прашец и силно лютиво месо. Russula decolorans също расте във влажни смърчови и борови гори, но месото и пънчето ѝ отчетливо посивяват до почерняват с възрастта или при нараняване, пънчето ѝ няма червеникави тонове, а спорите ѝ са по-едри. Russula badia има по-тъмна червеникаво-кафява гугла, смолиста миризма при сухо време и интензивно лютиво месо след кратко забавяне. Russula rhodopus расте под смърчове, има по-наситено червена, лъскава гугла, силно червеникаво обагрено пънче и горчиво-лютиво месо. Russula velenovskyi е по-дребна, по-често се свързва и с широколистни дървета наред с бора и има почти изолирани шипчести спори. Russula nobilis расте предимно под бук, остава по-изпъкнала при узряване, има чисто бяло пънче, бял споров прашец и силно лютив вкус.",
+      "notes": "Глобална оценка от 2019 г. я класифицира като незастрашен вид (Least Concern), макар че е включена като застрашена в някои национални червени списъци, включително в Нидерландия и Унгария. Тя е един от най-едрите видове червени гъби от род Russula с мек вкус в Европа, избягва варовити почви и в Алпите достига надморска височина до 2 090 m. Върху плодните ѝ тела са регистрирани възрастни екземпляри на бръмбара Tritoma angulata."
+    },
+    "cs": {
+      "description": "Velká, statná ektomykorhizní lupenatá houba plodící jednotlivě nebo ve skupinách na vlhké, kyselé půdě v mechových jehličnatých lesích a na rašeliništích. Je rozšířena v mírném a boreálním pásmu Evropy – nejhojněji ve Fennoskandii a ve středoevropských pohořích – a zasahuje také do severní Asie (od Kavkazu po Kamčatku) a Severní Ameriky.",
+      "cap": "5–15 cm široký (vzácně až 20 cm), silně masitý, v mládí polokulovitý, poté vyklenutý a nakonec ploše rozprostřený s mělkou středovou prohlubní (vzácně s nízkým hrbolem). Je zbarven jasně krvavě červeně, jahodově červeně, karmínově nebo oranžově červeně, ve středu bývá tmavší a stářím bledne do světle oranžových, žlutookrových nebo bělavých skvrn. Okraj je zpočátku mírně podvinutý a hladký, ve stáří krátce rýhovaný. Pokožka je za vlhka lesklá a mírně slizká, za sucha matná až slabě lesklá s jemně tepanou strukturou a lze ji sloupnout přibližně do poloviny až mírně za polovinu poloměru klobouku.",
+      "hymenium": "Lupeny jsou v mládí husté, stářím poněkud řidší, 5–12 mm vysoké, křehké, tenké, připojené až úzce přirostlé, u třeně občas vidličnatě větvené a prostoupené malým až velkým počtem kratších lupénků. Zpočátku jsou bílé až krémové, dozráváním světle okrové až máslově žluté, s hladkým ostřím, které bývá při okraji klobouku často načervenale naběhlé. Bazidie jsou kyjovité, 40–55 × 9–13,5 µm, převážně čtyřvýtrusé (vzácně jedno- nebo dvouvýtrusé). Cheilocystidy měří 40–65 × 6–10 µm, jsou řídké a tvarově proměnlivé (válcovité, vřetenovité nebo šídlovité, někdy s přívěskem); pleurocystidy jsou četné, 55–120 × 7–13 µm, a se sulfobenzaldehydem reagují slabě nebo vůbec.",
+      "stipe": "4–15 cm vysoký a 1–3 cm tlustý (vzácně až 4 cm), statný a na poměry rodu nápadně vysoký, válcovitý až mírně kyjovitý, v mládí pevný a plný, stářím houbovitě vycpaný až téměř dutý. Povrch je podélně vrásčitý, bílý a často světle růžově nebo načervenale naběhlý (zejména ve spodní polovině), po otlačení někdy slabě žloutne a stářím od báze mírně šedne; prsten chybí.",
+      "flesh": "V mladých plodnicích je pevná a křehká, stářím měkne a stává se houbovitou, je bílá a bezprostředně pod pokožkou klobouku zřetelně načervenalá až růžová; na řezu se převážně nemění, starší nebo nasáklé plodnice však mohou slabě šednout. Vůně je slabá, nevýrazná nebo jemně ovocná a při sušení připomíná sušená jablka. Chuť je mírná, v mladých lupenech občas slabě nahořkle trpká nebo jen velmi nepatrně palčivá. Se síranem železnatým (FeSO₄) se dužnina zbarvuje šedorůžově, s fenolem hnědě a s guajakovou tinkturou proměnlivě olivově zeleně až pomalu modře nebo téměř nereaguje.",
+      "sporePrint": "Světle okrový až okrový (IIIb podle Romagnesiho stupnice). Bazidiospory jsou téměř kulovité až široce elipsoidní, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amyloidní, ornamentované zaoblenými až mírně protáhlými bradavkami vysokými do 1–1,2 µm, propojenými jemnými spojkami do neúplné síťky.",
+      "habitat": "Tvoří ektomykorhizu s jehličnany, především se smrkem (Picea) a borovicí (Pinus), méně často s jedlí (Abies), modřínem (Larix) nebo v severních oblastech s břízou (Betula). Roste na vlhkých až mokrých, kyselých, na báze a živiny chudých půdách – obvykle pod pH 4,5 – v mechových jehličnatých lesích, podmáčených lesích a na rašeliništích, často v rašeliníku (Sphagnum) a borůvčí (Vaccinium myrtillus), vzácně také v kyselých bučinách. Objevuje se od července do října (v některých částech střední Evropy občas již od června).",
+      "uses": "Ceněná jedlá houba s mírnou chutí a pevnou dužninou v mládí, hojně sbíraná ve Skandinávii, ve Finsku – kde se běžně prodává na trzích – i ve střední a východní Evropě. Nevyžaduje předvařování a lze ji přímo tepelně upravovat, sušit nebo mrazit, nezbytné je však pečlivé určení, protože na stejných mechových jehličnatých stanovištích rostou i palčivé a jedovaté červenoklobouké druhy rodu Russula.",
+      "confusion": "Russula emetica sdílí stejná vlhká mechová jehličnatá stanoviště i rašeliniště a jasně červený klobouk, bývá však menší a křehčí, má čistě bílý třeň bez načervenalého nádechu, bílý výtrusný prach a prudce palčivou dužninu. Russula decolorans roste rovněž ve vlhkých smrkových a borových lesích, její dužnina i třeň však stářím nebo po poranění zřetelně šednou až černají, třeň postrádá načervenalé tóny a výtrusy jsou větší. Russula badia má tmavší červenohnědý klobouk, za sucha pryskyřičnou vůni a po chvíli intenzivně palčivou dužninu. Russula rhodopus roste pod smrky, má sytěji červený lesklý klobouk, výrazně červeně naběhlý třeň a hořce palčivou dužninu. Russula velenovskyi je menší, váže se častěji i na listnáče vedle borovic a má téměř izolovaně ostnité výtrusy. Russula nobilis roste především pod buky, v dospělosti zůstává vyklenutější, má čistě bílý třeň, bílý výtrusný prach a prudce palčivou chuť.",
+      "notes": "Globální hodnocení z roku 2019 ji řadí mezi málo dotčené druhy (Least Concern), na některých národních červených seznamech včetně Nizozemska a Maďarska je však vedena jako ohrožená. Patří k největším mírně chutnajícím červeným druhům rodu Russula v Evropě, vyhýbá se vápnitým půdám a v Alpách vystupuje až do nadmořské výšky 2 090 m. Na jejích plodnicích byli zaznamenáni dospělci brouka Tritoma angulata."
+    },
+    "da": {
+      "description": "En stor, kraftig ektomykorrhizadannende bladhat, der sætter frugtlegemer enkeltvis eller i grupper på fugtig, sur bund i mosrige nåleskove og højmoser. Vidt udbredt i tempereret og borealt Europa — talrigst i Fennoskandien og de mellemeuropæiske bjergområder — og strækker sig desuden ind i Nordasien (fra Kaukasus til Kamtjatka) og Nordamerika.",
+      "cap": "5–15 cm i diameter (af og til op til 20 cm), tykkødet, halvkugleformet som ung, derefter hvælvet og til sidst bredt udbredt til affladet med en lav fordybning i midten (sjældent med en lav pukkel). Farvet klart blodrød, jordbærrød, karminrød eller orangerød, ofte mørkere i midten og med alderen blegnende til blegt orange, gulokker eller hvidlige pletter. Randen er først svagt indbøjet og glat, men bliver kort stribet med alderen. Hathuden er blank og let klæbrig i fugtigt vejr, mat til svagt skinnende med en fint hamret overflade i tørt vejr, og kan trækkes af omtrent halvvejs eller lidt over halvvejs mod midten.",
+      "hymenium": "Lamellerne er tætstillede som unge og bliver noget fjernere med alderen, 5–12 mm høje, skøre, tynde, smalt tilhæftede til næsten frie, af og til gaffeldelte nær stokken og blandet med få til talrige mellemlameller. Først hvide til cremefarvede, senere modnende til bleg okker eller smørgule, med glatte ægge, der ofte er rødligt anløbne nær hatranden. Basidierne er kølleformede, 40–55 × 9–13,5 µm, oftest firesporede (sjældent en- eller tosporede). Cheilocystiderne måler 40–65 × 6–10 µm og er spredte og varierende i form (cylindriske, tenformede eller sylformede, undertiden med vedhæng); pleurocystiderne er talrige, 55–120 × 7–13 µm, og reagerer svagt eller slet ikke med sulfobenzaldehyd.",
+      "stipe": "4–15 cm høj og 1–3 cm tyk (af og til op til 4 cm), kraftig og bemærkelsesværdigt høj for slægten, cylindrisk til svagt kølleformet, fast og massiv som ung, senere svampet-marvet til næsten hul med alderen. Overfladen er længderynket, hvid og hyppigt anløbet blegt rosa eller rødlig (især på den nederste halvdel), undertiden let gulnende ved tryk og svagt grånende fra basis med alderen; ring mangler.",
+      "flesh": "Fast og skørt i unge frugtlegemer, blødt og svampet med alderen, hvidt og tydeligt rødligt til rosa umiddelbart under hathuden; stort set uforanderligt ved gennemskæring, selvom ældre eller vanddrukne eksemplarer kan gråne let. Lugten er svag, ubestemmelig eller let frugtig, og ved tørring udvikles en duft af tørrede æbleskiver. Smagen er mild, af og til svagt bitter-snerpende eller ganske let skarp i unge lameller. Med jern(II)sulfat (FeSO₄) farves kødet grårosa, med fenol brunt og med guajak varierende olivengrønt til langsomt blåt eller næsten negativt.",
+      "sporePrint": "Bleg okker til okker (IIIb på Romagnesis skala). Basidiesporerne er næsten kuglerunde til bredt ellipsoidiske, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amyloide, ornamenterede med afrundede til let aflange vorter op til 1–1,2 µm høje, forbundet af fine linjer til et ufuldstændigt netværk.",
+      "habitat": "Ektomykorrhizadannende med nåletræer, hovedsagelig gran (Picea) og fyr (Pinus), sjældnere ædelgran (Abies), lærk (Larix) eller birk (Betula) i nordlige egne. Vokser på fugtig til våd, sur, base- og næringsfattig jord — typisk under pH 4,5 — i mosrige nåleskove, moseskove og højmoser, hyppigt blandt tørvemos (Sphagnum) og blåbær (Vaccinium myrtillus), og sjældent i sur bøgeskov. Fremkommer fra juli til oktober (af og til allerede fra juni i dele af Mellemeuropa, og hovedsagelig fra august til oktober i Storbritannien og Irland).",
+      "uses": "En vellidt spisesvamp med mild smag og fast konsistens som ung, der indsamles i stort omfang i Skandinavien, Finland — hvor den almindeligvis sælges på markeder — samt i Central- og Østeuropa. Den kræver ikke afkogning og kan tilberedes direkte, tørres eller fryses, men omhyggelig bestemmelse er afgørende, fordi skarpe, giftige rødhattede Russula-arter deler de samme mosrige nåleskovshabitater.",
+      "confusion": "Russula emetica deler de samme våde, mosrige nåleskovs- og højmosehabitater samt den klart røde hat, men er normalt mindre og mere spinkel, har en rent hvid stok uden rødlige toner, hvidt sporeaftryk og brændende skarpt kød. Russula decolorans vokser ligeledes i fugtige gran- og fyrreskove, men dens kød og stok gråner til sortner tydeligt med alderen eller ved tryk, stokken mangler rødlige nuancer, og sporerne er større. Russula badia har en mørkere rødbrun hat, harpiksagtig lugt i tørt vejr og intenst skarpt kød efter en forsinkelse. Russula rhodopus vokser under gran, har en mere intenst rød, blank hat, kraftigt rødanløben stok og bittert-skarpt kød. Russula velenovskyi er mindre, er oftere knyttet til løvtræer ud over fyr og har næsten isolerede piggede sporer. Russula nobilis vokser hovedsagelig under bøg, forbliver mere hvælvet ved modenhed og har en rent hvid stok, hvidt sporeaftryk og brændende skarp smag.",
+      "notes": "En global vurdering fra 2019 klassificerer den som Ikke truet (Least Concern), selvom den er opført som truet på enkelte nationale rødlister, herunder i Nederlandene og Ungarn. Den er en af de største mildtsmagende røde Russula-arter i Europa, undgår kalkrig bund og når op i 2090 m højde i Alperne. Voksne individer af svampebillen Tritoma angulata er registreret på dens frugtlegemer."
+    },
+    "de": {
+      "description": "Ein großer, kräftiger, ektomykorrhizabildender Blätterpilz, der einzeln oder gesellig auf feuchtem, saurem Boden in moosreichen Nadelwäldern und Hochmooren fruktifiziert. Er ist in den gemäßigten und borealen Zonen Europas weit verbreitet – am häufigsten in Fennoskandien und den mitteleuropäischen Mittelgebirgen – und reicht bis nach Nordasien (vom Kaukasus bis Kamtschatka) sowie nach Nordamerika.",
+      "cap": "5–15 cm breit (gelegentlich bis 20 cm), dickfleischig, jung halbkugelig, dann gewölbt und schließlich ausgebreitet bis verflacht mit flacher zentraler Vertiefung (selten mit niedrigem Buckel). Leuchtend blutrot, erdbeerrot, karminrot oder orangerot gefärbt, in der Mitte oft dunkler und im Alter zu blassorangenen, gelbockrigen oder weißlichen Flecken ausblassend. Der Rand ist anfangs leicht eingerollt und glatt, im Alter kurz gerieft. Die Huthaut ist bei Feuchtigkeit glänzend und leicht schmierig, trocken matt bis schwach glänzend mit fein gehämmerter Oberfläche und etwa bis zur Hälfte oder etwas darüber hinaus abziehbar.",
+      "hymenium": "Die Lamellen stehen jung gedrängt, im Alter etwas entfernter, sind 5–12 mm breit, spröde, dünn, angeheftet bis schmal angewachsen, am Stiel gelegentlich gegabelt und mit wenigen bis zahlreichen Lamelletten untermischt. Anfangs weiß bis cremefarben, reifend blassocker bis buttergelb, mit glatten Schneiden, die nahe dem Hutrand oft rötlich überhaucht sind. Die Basidien sind keulig, 40–55 × 9–13,5 µm groß und meist viersporig (selten ein- oder zweisporig). Cheilozystiden messen 40–65 × 6–10 µm, sind spärlich und vielgestaltig (zylindrisch, spindelförmig oder pfriemlich, mitunter mit Anhängsel); Pleurozystiden sind zahlreich, 55–120 × 7–13 µm groß und reagieren mit Sulfobenzaldehyd schwach oder gar nicht.",
+      "stipe": "4–15 cm hoch und 1–3 cm dick (gelegentlich bis 4 cm), kräftig und für die Gattung auffallend lang, zylindrisch bis leicht keulig, jung fest und voll, im Alter schwammig ausgestopft bis fast hohl. Die Oberfläche ist längsrunzelig, weiß und häufig blassrosa oder rötlich überhaucht (besonders in der unteren Hälfte), bei Druck zuweilen leicht gilbend und im Alter von der Basis her schwach grauend; ein Ring fehlt.",
+      "flesh": "In jungen Fruchtkörpern fest und spröde, im Alter weich und schwammig, weiß und unmittelbar unter der Huthaut deutlich rötlich bis rosa; im Schnitt weitgehend unveränderlich, wobei ältere oder wassergesättigte Exemplare leicht grauen können. Der Geruch ist schwach, unauffällig oder leicht fruchtig und erinnert beim Trocknen an getrocknete Apfelringe. Der Geschmack ist mild, in jungen Lamellen gelegentlich schwach bitterlich-zusammenziehend oder sehr leicht schärflich. Mit Eisen(II)-sulfat (FeSO₄) verfärbt sich das Fleisch graurosa, mit Phenol braun und mit Guajak variabel olivgrün bis langsam blau oder fast negativ.",
+      "sporePrint": "Blassocker bis ockerfarben (IIIb nach Romagnesi). Die Basidiosporen sind fast kugelig bis breit ellipsoid, 7,5–10,5(–12) × 6,3–8,5(–10) µm groß, amyloid und mit abgerundeten bis leicht verlängerten, bis 1–1,2 µm hohen Warzen besetzt, die durch feine Verbindungslinien zu einem unvollständigen Netz verbunden sind.",
+      "habitat": "Ektomykorrhizabildend mit Nadelbäumen, vor allem Fichte (Picea) und Kiefer (Pinus), seltener Tanne (Abies), Lärche (Larix) oder in nördlichen Regionen Birke (Betula). Fruktifiziert auf feuchten bis nassen, sauren, basen- und nährstoffarmen Böden – typischerweise unter pH 4,5 – in moosreichen Nadelwäldern, Moorwäldern und Hochmooren, häufig zwischen Torfmoos (Sphagnum) und Heidelbeere (Vaccinium myrtillus), selten auch in sauren Buchenwäldern. Erscheint von Juli bis Oktober (in Teilen Mitteleuropas gelegentlich schon ab Juni).",
+      "uses": "Ein geschätzter Speisepilz mit mildem Geschmack und jung festem Fleisch, der in Skandinavien, in Finnland – wo er häufig auf Märkten verkauft wird – sowie in Mittel- und Osteuropa viel gesammelt wird. Er muss nicht abgekocht werden und lässt sich direkt zubereiten, trocknen oder einfrieren; eine sorgfältige Bestimmung ist jedoch unerlässlich, da scharfe, giftige rotkappige Russula-Arten dieselben moosreichen Nadelwaldstandorte bewohnen.",
+      "confusion": "Russula emetica besiedelt dieselben feuchten, moosreichen Nadelwälder und Hochmoore und besitzt ebenfalls einen leuchtend roten Hut, ist jedoch meist kleiner und zerbrechlicher, hat einen rein weißen Stiel ohne Rottöne, weißes Sporenpulver und brennend scharfes Fleisch. Russula decolorans wächst ebenfalls in feuchten Fichten- und Kiefernwäldern, doch grauen bis schwärzen Fleisch und Stiel im Alter oder bei Verletzung deutlich, dem Stiel fehlen rötliche Töne und die Sporen sind größer. Russula badia hat einen dunkler rotbraunen Hut, bei trockenem Wetter einen harzigen Geruch und nach kurzer Verzögerung intensiv scharfes Fleisch. Russula rhodopus wächst unter Fichten, hat einen intensiver roten, glänzenden Hut, einen kräftig rot überhauchten Stiel und bitter-scharfes Fleisch. Russula velenovskyi ist kleiner, häufiger auch mit Laubbäumen neben Kiefern vergesellschaftet und besitzt fast isoliert stachelige Sporen. Russula nobilis wächst vorwiegend bei Buchen, bleibt reif stärker gewölbt, hat einen rein weißen Stiel, weißes Sporenpulver und brennend scharfen Geschmack.",
+      "notes": "Eine globale Bewertung aus dem Jahr 2019 stuft die Art als nicht gefährdet (Least Concern) ein, doch ist sie auf einigen nationalen Roten Listen – unter anderem in den Niederlanden und in Ungarn – als gefährdet aufgeführt. Sie zählt zu den größten mild schmeckenden roten Russula-Arten Europas, meidet kalkhaltige Böden und steigt in den Alpen bis in Höhenlagen von 2090 m auf. Auf den Fruchtkörpern wurden Imagines des Pilzkäfers Tritoma angulata nachgewiesen."
+    },
+    "es": {
+      "description": "Seta ectomicorrícica de láminas, grande y robusta, que fructifica en solitario o en grupos sobre suelos húmedos y ácidos en bosques musgosos de coníferas y turberas. Ampliamente distribuida por la Europa templada y boreal —con mayor abundancia en Fenoscandia y las zonas montañosas de Europa central—, se extiende además hacia el norte de Asia (desde el Cáucaso hasta Kamchatka) y Norteamérica.",
+      "cap": "De 5–15 cm de diámetro (ocasionalmente hasta 20 cm), de carne gruesa, hemisférico de joven, luego convexo y finalmente ampliamente extendido a aplanado con una ligera depresión central (rara vez con un mamelón bajo). De color rojo sangre vivo, rojo fresa, carmín o rojo anaranjado, a menudo más oscuro en el centro y decolorándose con la edad en manchas naranja pálido, ocre amarillentas o blanquecinas. El margen es inicialmente algo incurvado y liso, volviéndose brevemente estriado en la madurez. La cutícula es brillante y ligeramente viscosa en tiempo húmedo, mate o ligeramente lustrosa con una textura tenuemente martilleada en seco, y se desprende hasta aproximadamente la mitad o algo más de la mitad del radio.",
+      "hymenium": "Las láminas son apretadas de joven y algo más espaciadas con la edad, de 5–12 mm de anchura, quebradizas, delgadas, adnexas a estrechamente adnatas, ocasionalmente bifurcadas cerca del pie e intercaladas con lamélulas de escasas a numerosas. Blancas a crema al principio, maduran a ocre pálido o amarillo mantequilla, con aristas lisas a menudo teñidas de rojizo cerca del margen del sombrero. Los basidios son claviformes, de 40–55 × 9–13,5 µm, en su mayoría tetraspóricos (rara vez mono- o bispóricos). Los queilocistidios miden 40–65 × 6–10 µm y son escasos y de forma variable (cilíndricos, fusiformes o subulados, a veces apendiculados); los pleurocistidios son numerosos, de 55–120 × 7–13 µm, y reaccionan débilmente o nada con el sulfobenzaldehído.",
+      "stipe": "De 4–15 cm de altura y 1–3 cm de grosor (ocasionalmente hasta 4 cm), robusto y notablemente alto para el género, cilíndrico a ligeramente claviforme, firme y macizo de joven, volviéndose esponjoso-meduloso hasta casi hueco con la edad. La superficie es rugosa longitudinalmente, blanca y con frecuencia teñida de rosa pálido o rojizo (especialmente hacia la mitad inferior), a veces amarilleando ligeramente al roce y agrisándose tenuemente desde la base con la edad; carece de anillo.",
+      "flesh": "Firme y quebradiza en los ejemplares jóvenes, blanda y esponjosa en la madurez, blanca y claramente rojiza a rosada justo bajo la cutícula del sombrero; en gran medida inmutable al corte, aunque los ejemplares viejos o empapados pueden agrisarse ligeramente. El olor es débil, indistinto o sutilmente afrutado, desarrollando un aroma a rodajas de manzana seca al desecarse. El sabor es dulce, ocasionalmente algo amargo-astringente o muy ligeramente picante en las láminas jóvenes. Con sulfato de hierro(II) (FeSO₄) la carne se torna rosa grisáceo, con fenol pardo y con guayaco de forma variable de verde oliva a lentamente azul o casi negativa.",
+      "sporePrint": "Ocre pálido a ocre (IIIb en la escala de Romagnesi). Las basidiosporas son subglobosas a ampliamente elipsoides, de 7,5–10,5(–12) × 6,3–8,5(–10) µm, amiloides, ornamentadas con verrugas redondeadas a ligeramente alargadas de hasta 1–1,2 µm de altura unidas por finas líneas conectoras en un retículo incompleto.",
+      "habitat": "Ectomicorrícica con coníferas, principalmente pícea (Picea) y pino (Pinus), con menor frecuencia con abeto (Abies), alerce (Larix) o abedul (Betula) en regiones septentrionales. Fructifica sobre suelos húmedos a encharcados, ácidos y pobres en bases y nutrientes —por lo general por debajo de pH 4,5— en bosques musgosos de coníferas, bosques pantanosos y turberas, frecuentemente entre esfagno (Sphagnum) y arándano (Vaccinium myrtillus), y rara vez en hayedos ácidos. Aparece de julio a octubre (ocasionalmente desde junio en zonas de Europa central, y principalmente de agosto a octubre en Gran Bretaña e Irlanda).",
+      "uses": "Seta comestible apreciada por su sabor suave y textura firme cuando es joven, ampliamente recolectada en Escandinavia, Finlandia —donde se vende habitualmente en los mercados— y Europa central y oriental. No requiere precocción y puede cocinarse directamente, desecarse o congelarse, aunque es imprescindible identificarla con cuidado porque especies picantes y tóxicas de Russula de sombrero rojo comparten los mismos hábitats musgosos de coníferas.",
+      "confusion": "Russula emetica comparte los mismos hábitats húmedos de coníferas musgosas y turberas así como el sombrero rojo vivo, pero suele ser más pequeña y frágil, tiene un pie puramente blanco sin tonos rojizos, esporada blanca y carne intensamente picante. Russula decolorans también crece en bosques húmedos de píceas y pinos, pero su carne y su pie se agrisan claramente hasta ennegrecer con la edad o el roce, su pie carece de tonos rojizos y sus esporas son más grandes. Russula badia presenta un sombrero pardo rojizo más oscuro, olor resinoso en tiempo seco y carne intensamente picante tras unos instantes. Russula rhodopus crece bajo píceas, tiene un sombrero rojo más intenso y brillante, un pie fuertemente teñido de rojo y carne amargo-picante. Russula velenovskyi es más pequeña, se asocia con mayor frecuencia a frondosas además de pinos y posee esporas espinosas casi aisladas. Russula nobilis crece principalmente con hayas, permanece más convexa en la madurez y presenta pie puramente blanco, esporada blanca y sabor intensamente picante.",
+      "notes": "Una evaluación mundial de 2019 la clasifica en la categoría de Preocupación menor (Least Concern), aunque figura como amenazada en algunas listas rojas nacionales, incluidas las de los Países Bajos y Hungría. Es una de las especies europeas más grandes de Russula rojas de sabor suave, evita los terrenos calcáreos y alcanza altitudes de hasta 2090 m en los Alpes. Se han registrado adultos del coleóptero fungívoro Tritoma angulata sobre sus cuerpos fructíferos."
+    },
+    "et": {
+      "description": "Suur ja kogukas ektomükoriisat moodustav lehikseen, mis kasvab üksikult või rühmadena niiskel happelisel pinnasel samblarikkas okasmetsas ja rabades. Liik on laialt levinud parasvöötme ja boreaalses Euroopas — kõige arvukamalt Fennoskandias ja Kesk-Euroopa kõrgustikel — ning ulatub Põhja-Aasiasse (Kaukaasiast Kamtšatkani) ja Põhja-Ameerikasse.",
+      "cap": "Kübar on 5–15 cm laiune (vahel kuni 20 cm), paksulihaline, noorena poolkerajas, seejärel kumer ning lõpuks laialt avanenud kuni lame, keskosas madala lohuga (harva madala kühmuga). Värvus on ere-veripunane, maasikapunane, karmiinpunane või oranžikaspunane, keskelt sageli tumedam ja vananedes kahvatuoranžide, kollakasookrite või valkjate laikudena pleekuv. Serv on algul veidi sissepoole pööratud ja sile, vanemas eas lühidalt rihveljas. Kübaranahk on niiskena läikiv ja kergelt limane, kuivana matt kuni nõrgalt läikiv ning õrnalt vasardatud tekstuuriga, eraldudes umbes poole või veidi üle poole raadiuse ulatuses.",
+      "hymenium": "Eoslehed on noorena tihedad, vananedes mõnevõrra hõredamad, 5–12 mm laiad, haprad, õhukesed, jalale külge kasvanud kuni kitsalt kinnitunud, jala lähedal vahel harunenud ning vahelduvad väheste kuni arvukate vaheeoslehtedega. Algul valged kuni kreemjad, küpsedes kahvatuookrid või võikollased, sileda servaga, mis on kübara serva lähedal sageli punaka varjundiga. Basiidiumid on nuiakujulised, 40–55 × 9–13,5 µm, enamasti neljaeosega (harva ühe- või kaheeosega). Keilotsüstiidid on 40–65 × 6–10 µm, hõredad ja varieeruva kujuga (silindrilised, käävjad või naaskeljad, vahel jätkega); pleurotsüstiidid on arvukad, 55–120 × 7–13 µm, ning reageerivad sulfobensaldehüüdiga nõrgalt või üldse mitte.",
+      "stipe": "Jalg on 4–15 cm pikk ja 1–3 cm jäme (vahel kuni 4 cm), tugev ja perekonna kohta märkimisväärselt pikk, silindriline kuni kergelt nuiakujuline, noorena kõva ja täis, vananedes käsnjalt täidetud kuni peaaegu õõnes. Pind on pikikortsuline, valge ja sageli kahvaturoosa või punaka varjundiga (eriti alumises pooles), vahel vigastuskohas kergelt kolletuv ning vanemas eas aluselt nõrgalt hallinev; rõngas puudub.",
+      "flesh": "Seeneliha on noortes viljakehades kõva ja habras, vananedes pehme ja käsnjas, valge ning vahetult kübaranaha all selgelt punakas kuni roosa; lõikepinnal üldiselt värvi ei muuda, kuigi vanemad või vettinud viljakehad võivad kergelt hallineda. Lõhn on nõrk, ebamäärane või õrnalt puuviljane, kuivamisel tekib kuivatatud õunaviilude lõhn. Maitse on mahe, noortel eoslehtedel vahel kergelt kibe-kootav või õrnalt kibe. Raud(II)sulfaadiga (FeSO₄) muutub seeneliha hallikasroosaks, fenooliga pruuniks ja guajakiga varieeruvalt oliivrohelisest aeglaselt siniseks või peaaegu negatiivseks.",
+      "sporePrint": "Eosetolm on kahvatuooker kuni ooker (IIIb Romagnesi skaalal). Basidiospoorid on peaaegu kerajad kuni laialt ellipsoidsed, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amüloidsed, kaetud ümarate kuni veidi piklike, kuni 1–1,2 µm kõrguste näsadega, mida peened ühendusjooned seovad ebatäielikuks võrgustikuks.",
+      "habitat": "Moodustab ektomükoriisat okaspuudega, peamiselt kuuse (Picea) ja männiga (Pinus), harvem nulu (Abies), lehise (Larix) või põhjapoolsetel aladel kasega (Betula). Viljub niiskel kuni märjal, happelisel, aluse- ja toitainevaesel pinnasel — tavaliselt alla pH 4,5 — samblarikastes okasmetsades, soometsades ja rabades, sageli turbasambla (Sphagnum) ja hariliku mustika (Vaccinium myrtillus) seas, harva ka happelises pöögimetsas. Esineb juulist oktoobrini (Kesk-Euroopa mõnes piirkonnas vahel juba juunist ning Suurbritannias ja Iirimaal peamiselt augustist oktoobrini).",
+      "uses": "Hinnatud söögiseen maheda maitse ja noorena tugeva tekstuuriga, mida korjatakse laialdaselt Skandinaavias, Soomes — kus seda müüakse sageli turgudel — ning Kesk- ja Ida-Euroopas. See ei vaja kupatamist ning sobib otse toiduks valmistamiseks, kuivatamiseks või külmutamiseks, kuid hoolikas määramine on hädavajalik, sest samades samblarikastes okasmetsades kasvavad kibedad ja mürgised punakübaralised Russula liigid.",
+      "confusion": "Russula emetica kasvab samades märgades samblarikastes okasmetsades ja rabades ning tal on erepunane kübar, kuid ta on tavaliselt väiksem ja hapram, tal on puhtvalge punaka varjundita jalg, valge eosetolm ja põletavalt kibe seeneliha. Russula decolorans kasvab samuti niisketes kuuse- ja männimetsades, kuid tema seeneliha ja jalg hallinevad või mustuvad vananedes või vigastamisel selgelt, jalal puuduvad punakad toonid ja eosed on suuremad. Russula badia kübar on tumedam punakaspruun, kuiva ilmaga vaigulõhnaga ning seeneliha muutub viivitusega tugevalt kibedaks. Russula rhodopus kasvab kuuse all, tema kübar on intensiivsemalt punane ja läikiv, jalg tugevalt punaka varjundiga ning seeneliha mõrkjas-kibe. Russula velenovskyi on väiksem, kasvab sagedamini lehtpuude ja männi all ning tema eostel on peaaegu eraldiseisvad ogad. Russula nobilis kasvab peamiselt pöögiga, jääb küpsedes kumeramaks ning tal on puhtvalge jalg, valge eosetolm ja põletavalt kibe maitse.",
+      "notes": "2019. aasta ülemaailmses hindamises on liik arvatud soodsas seisundis (Least Concern) kategooriasse, kuigi see on kantud ohustatud liikide hulka mõnedes riiklikes punastes nimestikes, sealhulgas Hollandis ja Ungaris. See on üks Euroopa suurimaid mahedamaitselisi punaseid Russula liike, mis väldib lubjarikast pinnast ja tõuseb Alpides kuni 2090 m kõrgusele. Tema viljakehadel on täheldatud seeneõgilase Tritoma angulata valmikuid."
+    },
+    "fa": {
+      "description": "قارچ تیغه‌دار بزرگ و تنومند اکتومیکوریز است که به‌صورت تکی یا گروهی روی خاک‌های مرطوب و اسیدی در جنگل‌های سوزنی‌برگ خزه‌پوش و باتلاق‌های پیت می‌روید. این گونه در سراسر اروپای معتدل و شمالی — به‌ویژه با فراوانی بیشتر در فنواسکاندیا و ارتفاعات اروپای مرکزی — پراکنش گسترده‌ای دارد و تا شمال آسیا (از قفقاز تا کامچاتکا) و آمریکای شمالی نیز گسترش یافته است.",
+      "cap": "کلاهک به قطر ۵–۱۵ سانتی‌متر (و گاهی تا ۲۰ سانتی‌متر)، ضخیم‌گوشت، در جوانی نیم‌کروی، سپس محدب و سرانجام گسترده تا تخت با فرورفتگی کم‌عمق مرکزی (و به‌ندرت دارای برآمدگی کم‌ارتفاع) است. رنگ آن قرمز خونی روشن، قرمز توت‌فرنگی، زرشکی یا قرمز-نارنجی است که اغلب در مرکز تیره‌تر بوده و با افزایش سن به نارنجی کمرنگ، زرد اخرایی یا لکه‌های مایل به سفید کم‌رنگ می‌شود. لبه کلاهک در ابتدا کمی به داخل برگشته و صاف است و در پیری شیاردار کوتاه می‌شود. پوستک کلاهک در حالت مرطوب براق و کمی چسبناک و در حالت خشک مات تا کمی براق با بافتی اندک چکشی است و تا حدود نصف یا کمی بیش از نصف شعاع کلاهک جدا می‌شود.",
+      "hymenium": "تیغه‌ها در جوانی متراکم و با افزایش سن کمی فاصله‌دارتر می‌شوند، به عرض ۵–۱۲ میلی‌متر، شکننده، نازک، نیمه‌پیوسته تا باریک‌پیوسته به ساقه، گاهی در نزدیکی ساقه دوشاخه و همراه با تعداد اندک تا فراوانی از تیغچه‌های کوتاه هستند. رنگ آن‌ها در ابتدا سفید تا کرم است و در بلوغ به اخرایی کمرنگ یا زرد کره‌ای می‌رسد و لبه‌های صاف آن‌ها اغلب در نزدیکی حاشیه کلاهک ته‌رنگ قرمز دارد. بازیدی‌ها گرزمانند، به ابعاد ۴۰–۵۵ × ۹–۱۳٫۵ میکرومتر و بیشتر چهارهاگی (و به‌ندرت یک یا دوهاگی) هستند. کیلُسیستیدی‌ها ۴۰–۶۵ × ۶–۱۰ میکرومتر، پراکنده و دارای شکل‌های گوناگون (استوانه‌ای، دوکی یا درفشی، گاهی زائده‌دار) هستند؛ پلوروسیستیدی‌ها فراوان، به ابعاد ۵۵–۱۲۰ × ۷–۱۳ میکرومتر بوده و با سولفوبنزآلدهید واکنش ضعیفی دارند یا اصلاً واکنش نشان نمی‌دهند.",
+      "stipe": "ساقه به ارتفاع ۴–۱۵ سانتی‌متر و ضخامت ۱–۳ سانتی‌متر (گاهی تا ۴ سانتی‌متر)، محکم و نسبت به این سرده به‌طور محسوسی بلند، استوانه‌ای تا کمی گرزمانند، در جوانی سفت و توپر و با افزایش سن اسفنجی-پرشده تا تقریباً توخالی است. سطح آن دارای چین‌خوردگی‌های طولی، سفید و اغلب دارای ته‌رنگ صورتی کمرنگ یا متمایل به قرمز (به‌ویژه در نیمه پایینی) است که گاهی در اثر کوفتگی کمی زرد می‌شود و در پیری از پایه اندکی خاکستری می‌گردد؛ حلقه وجود ندارد.",
+      "flesh": "گوشت در اندام‌های بارده جوان سفت و شکننده است و با افزایش سن نرم و اسفنجی می‌شود؛ سفیدرنگ است و درست در زیر پوستک کلاهک به‌وضوح قرمز تا صورتی دیده می‌شود و هنگام برش تغییر رنگ چندانی ندارد، هرچند نمونه‌های مسن یا آبدار ممکن است کمی خاکستری شوند. بو ضعیف، نامشخص یا اندکی میوه‌ای است و هنگام خشک شدن بوی برگه‌های سیب خشک پیدا می‌کند. طعم ملایم است و گاهی در تیغه‌های جوان اندکی تلخ-گس یا بسیار خفیف تند احساس می‌شود. گوشت با سولفات آهن(II) (FeSO₄) به صورتی خاکستری، با فنل به قهوه‌ای و با گایاک به‌طور متغیر به سبز زیتونی تا آبی آهسته یا تقریباً منفی تغییر رنگ می‌دهد.",
+      "sporePrint": "نقش هاگ اخرایی کمرنگ تا اخرایی (درجه IIIb در مقیاس رومانیزی) است. بازیدیوسپورها نیمه‌کروی تا بیضوی پهن، به ابعاد ۷٫۵–۱۰٫۵(–۱۲) × ۶٫۳–۸٫۵(–۱۰) میکرومتر، آمیلوئید و مزین به زگیل‌های گرد تا کمی کشیده به بلندی ۱–۱٫۲ میکرومتر هستند که با خطوط ظریف به هم پیوسته و شبکه‌ای ناقص می‌سازند.",
+      "habitat": "با درختان سوزنی‌برگ، عمدتاً نوئل (Picea) و کاج (Pinus) و کمتر با نراد (Abies)، سیاه‌کاج (Larix) یا توس (Betula) در مناطق شمالی همزیستی اکتومیکوریز دارد. روی خاک‌های مرطوب تا خیس، اسیدی و فقیر از باز و مواد مغذی — معمولاً با pH کمتر از ۴٫۵ — در جنگل‌های سوزنی‌برگ خزه‌پوش، جنگل‌های باتلاقی و باتلاق‌های پیت، اغلب در میان خزه Sphagnum و قره‌قاط (Vaccinium myrtillus) و به‌ندرت در جنگل‌های اسیدی راش می‌روید. از ژوئیه تا اکتبر ظاهر می‌شود (گاهی از ژوئن در بخش‌هایی از اروپای مرکزی و عمدتاً از اوت تا اکتبر در بریتانیا و ایرلند).",
+      "uses": "قارچی خوراکی و خوش‌نام با طعم ملایم و بافت سفت در جوانی است که در سراسر اسکاندیناوی، فنلاند — که در آن به‌طور رایج در بازارها فروخته می‌شود — و اروپای مرکزی و شرقی به‌گستردگی جمع‌آوری می‌گردد. نیازی به نیم‌پز کردن ندارد و می‌توان آن را مستقیماً پخت، خشک یا منجمد کرد، اما شناسایی دقیق ضروری است زیرا گونه‌های تند و سمی Russula با کلاهک قرمز در همین زیستگاه‌های سوزنی‌برگ خزه‌پوش می‌رویند.",
+      "confusion": "گونه Russula emetica در همان زیستگاه‌های مرطوب سوزنی‌برگ خزه‌پوش و باتلاق‌های پیت می‌روید و کلاهک قرمز روشن دارد، اما معمولاً کوچک‌تر و شکننده‌تر است، ساقه‌ای کاملاً سفید بدون ته‌رنگ قرمز، نقش هاگ سفید و گوشتی به‌شدت تند دارد. گونه Russula decolorans نیز در جنگل‌های مرطوب نوئل و کاج می‌روید، اما گوشت و ساقه آن با افزایش سن یا کوفتگی به‌وضوح خاکستری تا سیاه می‌شود، ساقه‌اش فاقد ته‌رنگ قرمز است و هاگ‌های بزرگ‌تری دارد. گونه Russula badia کلاهک قهوه‌ای-قرمز تیره‌تر، بوی صمغی در هوای خشک و گوشتی با تندی شدید پس از مکث کوتاه دارد. گونه Russula rhodopus زیر نوئل می‌روید، کلاهک قرمزتر و براق‌تر، ساقه‌ای با ته‌رنگ قرمز قوی و گوشتی تلخ و تند دارد. گونه Russula velenovskyi کوچک‌تر است، بیشتر با درختان پهن‌برگ و همچنین کاج همراهی دارد و هاگ‌های خاردار تقریباً جدا از هم دارد. گونه Russula nobilis عمدتاً همراه با راش می‌روید، در بلوغ محدب‌تر باقی می‌ماند، ساقه کاملاً سفید، نقش هاگ سفید و طعم به‌شدت تند دارد.",
+      "notes": "ارزیابی جهانی سال ۲۰۱۹ آن را در رده کمترین نگرانی (Least Concern) قرار داده است، هرچند در برخی فهرست‌های سرخ ملی، از جمله در هلند و مجارستان، در زمره گونه‌های تهدیدشده ثبت شده است. این قارچ یکی از بزرگ‌ترین گونه‌های قرمز و خوش‌طعم Russula در اروپا است، از خاک‌های آهکی دوری می‌کند و در کوه‌های آلپ تا ارتفاع ۲٬۰۹۰ متر بالا می‌رود. حشرات بالغ سوسک قارچ‌دوست Tritoma angulata روی اندام‌های بارده آن ثبت شده‌اند."
+    },
+    "fi": {
+      "description": "Suuri ja tukeva ektomykorritsainen helttasieni, joka kasvaa yksittäin tai ryhminä kostealla, happamalla maalla sammaleisissa havumetsissä ja soilla. Laji on laajalle levinnyt lauhkeassa ja boreaalisessa Euroopassa — runsaimmillaan Fennoskandiassa ja Keski-Euroopan vuoristo- ja ylänköalueilla — ja sen levinneisyys ulottuu Pohjois-Aasiaan (Kaukasukselta Kamtšatkalle) sekä Pohjois-Amerikkaan.",
+      "cap": "Lakki on 5–15 cm leveä (joskus jopa 20 cm), paksulihainen, nuorena puolipallomainen, myöhemmin kupera ja lopulta laakeaksi laajeneva, keskeltä matalasti kuoppainen (harvoin matalakohoumainen). Väri on kirkkaan verenpunainen, mansikanpunainen, karmiininpunainen tai oranssinpunainen, keskeltä usein tummempi ja ikääntyessään vaaleanoransseiksi, kellanokriksi tai valkeahkoiksi laikuiksi haalistuva. Reuna on aluksi hieman sisäänkiertynyt ja sileä, vanhemmiten lyhyelti uurteinen. Pintakelmu on kosteana kiiltävä ja lievästi tahmea, kuivana himmeä tai heikosti kiiltävä sekä hennosti vasaroidun tuntuinen, ja se irtoaa noin puoleen tai hieman yli puoleen säteestä.",
+      "hymenium": "Heltat ovat nuorena tiheässä, vanhemmiten hieman harvemmassa, 5–12 mm leveät, hauraat, ohuet, kolotyviset tai kapealti jalkaan kiinnittyneet, jalan läheltä toisinaan haarautuvat, ja niiden välissä on niukasti tai runsaasti välihelttoja. Ne ovat aluksi valkoisia tai kermanvalkoisia, kypsyessään vaaleanokria tai voinkeltaisia, ja niiden sileä terä on usein punasävyinen lakin reunan lähellä. Basidit ovat nuijamaisia, 40–55 × 9–13,5 µm, enimmäkseen neli-itiöisiä (harvoin yksi- tai kaksi-itiöisiä). Keilokystidit ovat 40–65 × 6–10 µm, harvalukuisia ja muodoltaan vaihtelevia (lieriömäisiä, sukkulamaisia tai äimämäisiä, joskus kärkilisäkkeisiä); pleurokystidit ovat runsaita, 55–120 × 7–13 µm, ja reagoivat heikosti tai eivät lainkaan sulfobentsaldehydin kanssa.",
+      "stipe": "Jalka on 4–15 cm pitkä ja 1–3 cm paksu (joskus jopa 4 cm), tukeva ja suvulleen huomattavan pitkä, lieriömäinen tai hieman nuijamainen, nuorena kiinteä ja täyteinen, vanhemmiten hohkamaisen pehmeä tai lähes ontto. Pinta on pitkittäisuurteinen, valkoinen ja usein vaaleanpunaisen tai punertavan häivähdyksen sävyttämä (erityisesti alaosastaan), joskus kolhiintuessaan lievästi kellertyvä ja vanhana tyvestä heikosti harmaantuva; rengasta ei ole.",
+      "flesh": "Malto on nuorissa itiöemissä kiinteää ja haurasta, vanhemmiten pehmeää ja hohkamaista, valkoista ja heti lakin pintakelmun alta selvästi punertavaa tai vaaleanpunaista; leikkauspinta on pääosin muuttumaton, vaikka vanhat tai vettyneet itiöemät voivat harmaantua lievästi. Haju on heikko, epämääräinen tai hennosti hedelmäinen, ja kuivuessaan siihen kehittyy kuivattujen omenaviipaleiden tuoksu. Maku on mieto, nuorissa heltoissa toisinaan häivähdyksen verran karvaan supistava tai hyvin lievästi kirpeä. Rauta(II)sulfaatilla (FeSO₄) malto värjäytyy harmaanvaaleanpunaiseksi, fenolilla ruskeaksi ja guajakilla vaihtelevasti oliivinvihreästä hitaasti siniseksi tai lähes negatiiviseksi.",
+      "sporePrint": "Itiöpöly on vaaleanokraa tai okraa (IIIb Romagnesin asteikolla). Basidioitiöt ovat lähes pallomaisia tai leveän ellipsoidimaisia, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amyloideja, ja niiden pinnalla on pyöristyneitä tai hieman pitkulaisia, enintään 1–1,2 µm korkeita nystyjä, joita hienot yhdysjuovat liittävät epätäydelliseksi verkkokuvioksi.",
+      "habitat": "Ektomykorritsainen havupuiden, pääasiassa kuusen (Picea) ja männyn (Pinus), harvemmin pihdan (Abies), lehtikuusen (Larix) tai pohjoisilla alueilla koivun (Betula) kanssa. Kasvaa kostealla tai märällä, happamalla, emäs- ja ravinneniukalla maaperällä — tyypillisesti alle pH 4,5 — sammaleisissa havumetsissä, rämemetsissä ja soilla, usein rahkasammalen (Sphagnum) ja mustikan (Vaccinium myrtillus) joukossa sekä harvoin happamissa pyökkimetsissä. Itiöemiä esiintyy heinäkuusta lokakuuhun (paikoin Keski-Euroopassa jo kesäkuusta alkaen ja Britteinsaarilla pääasiassa elokuusta lokakuuhun).",
+      "uses": "Arvostettu ruokasieni, jonka maku on mieto ja rakenne nuorena kiinteä; sitä kerätään laajalti Skandinaviassa, Suomessa — missä sitä myydään yleisesti toreilla — sekä Keski- ja Itä-Euroopassa. Se ei vaadi ryöppäämistä, ja sen voi valmistaa suoraan ruoaksi, kuivata tai pakastaa, mutta huolellinen tunnistaminen on välttämätöntä, koska samoissa sammaleisissa havumetsissä kasvaa kirpeitä ja myrkyllisiä punalakkisia Russula-lajeja.",
+      "confusion": "Russula emetica kasvaa samoissa kosteissa, sammaleisissa havumetsissä ja soilla ja sillä on kirkkaanpunainen lakki, mutta se on yleensä pienempi ja hauraampi, sen jalka on puhtaan valkoinen ilman punertavia sävyjä, itiöpöly on valkoista ja malto polttavan kirpeää. Russula decolorans kasvaa myös kosteissa kuusi- ja mäntymetsissä, mutta sen malto ja jalka harmaantuvat tai mustuvat selvästi vanhetessaan tai vahingoittuessaan, jalasta puuttuvat punertavat sävyt ja itiöt ovat suurempia. Russula badia on lakiltaan tummemman punaruskea, tuoksuu kuivalla säällä pihkaiselta ja sen malto on viiveellä polttavan kirpeää. Russula rhodopus kasvaa kuusen seurassa, sen lakki on syvemmän punainen ja kiiltävä, jalka voimakkaammin punasävyinen ja malto karvaan kirpeää. Russula velenovskyi on pienempi, kasvaa useammin lehtipuiden kuin pelkän männyn seurassa ja sen itiöiden piikit ovat lähes erillisiä. Russula nobilis kasvaa pääasiassa pyökin kanssa, pysyy vanhemmiten kuperampana, ja sillä on puhtaan valkoinen jalka, valkoinen itiöpöly sekä polttavan kirpeä maku.",
+      "notes": "Vuoden 2019 maailmanlaajuisessa arvioinnissa laji on luokiteltu elinvoimaiseksi (Least Concern), vaikka se on merkitty uhanalaiseksi joissakin kansallisissa punaisissa kirjoissa, muun muassa Alankomaissa ja Unkarissa. Se on yksi Euroopan suurimmista miedonmakuisista punalakkisista Russula-lajeista; se karttaa kalkkipitoista maaperää ja nousee Alpeilla jopa 2 090 m korkeuteen. Sen itiöemillä on havaittu aikuisia Tritoma angulata -sienikuoriaisia."
+    },
+    "fr": {
+      "description": "Grand champignon ectomycorhizien robuste à lames, fructifiant isolément ou en groupes sur sol humide et acide, dans les forêts de conifères moussues et les tourbières. Largement répandu en Europe tempérée et boréale — surtout abondant en Fennoscandie et dans les régions montagneuses d'Europe centrale —, il s'étend également vers le nord de l'Asie (du Caucase au Kamtchatka) et l'Amérique du Nord.",
+      "cap": "De 5–15 cm de diamètre (atteignant parfois 20 cm), charnu, hémisphérique chez le jeune sujet, puis convexe, avant de s'étaler largement et de s'aplanir avec une légère dépression centrale (rarement muni d'un mamelon bas). Coloré de rouge sang vif, rouge fraise, carmin ou rouge orangé, souvent plus sombre au centre et pâlissant avec l'âge par plages orange pâle, ocre jaunâtre ou blanchâtres. La marge est d'abord légèrement incurvée et lisse, devenant brièvement striée en vieillissant. La cuticule est brillante et légèrement visqueuse par temps humide, mate à faiblement luisante avec un aspect finement martelé par temps sec, et se pèle sur environ la moitié ou un peu plus de la moitié du rayon.",
+      "hymenium": "Les lames sont serrées dans la jeunesse, devenant un peu plus espacées avec l'âge, hautes de 5–12 mm, cassantes, fines, adnexées à étroitement adnées, parfois fourchues près du pied, et entremêlées de lamellules peu nombreuses à nombreuses. D'abord blanches à crème, elles deviennent ocre pâle ou jaune beurre à maturité, avec une arête lisse souvent lavée de rougeâtre près de la marge du chapeau. Les basides sont clavées, de 40–55 × 9–13,5 µm, le plus souvent tétrasporiques (rarement mono- ou bisporiques). Les cheilocystides mesurent 40–65 × 6–10 µm et sont éparses et de forme variable (cylindriques, fusiformes ou subulées, parfois appendiculées) ; les pleurocystides sont nombreuses, de 55–120 × 7–13 µm, et réagissent faiblement ou pas du tout au sulfobenzaldéhyde.",
+      "stipe": "Haut de 4–15 cm et épais de 1–3 cm (parfois jusqu'à 4 cm), robuste et remarquablement élancé pour le genre, cylindrique à légèrement clavé, ferme et plein chez les jeunes exemplaires, devenant spongieux-farci à presque creux avec l'âge. La surface est ridée longitudinalement, blanche et fréquemment lavée de rose pâle ou de rougeâtre (en particulier vers la moitié inférieure), se tachant parfois légèrement de jaunâtre et grisonnant faiblement à partir de la base en vieillissant ; il n'y a pas d'anneau.",
+      "flesh": "Ferme et cassante dans les jeunes carpophores, devenant molle et spongieuse avec l'âge, blanche et nettement rougeâtre à rose juste sous la cuticule du chapeau ; largement immuable à la coupe, bien que les spécimens âgés ou gorgés d'eau puissent grisonner légèrement. L'odeur est faible, indistincte ou subtilement fruitée, développant une senteur de tranches de pomme séchées au séchage. La saveur est douce, parfois faiblement amère-astringente ou très légèrement âcre dans les jeunes lames. Au sulfate de fer(II) (FeSO₄), la chair vire au rose grisâtre, au phénol au brun, et au gaïac de façon variable au vert olive, puis lentement au bleu ou presque négativement.",
+      "sporePrint": "Ocre pâle à ocre (IIIb sur l'échelle de Romagnesi). Les basidiospores sont subglobuleuses à largement ellipsoïdes, de 7,5–10,5(–12) × 6,3–8,5(–10) µm, amyloïdes, ornées de verrues arrondies à légèrement allongées atteignant 1–1,2 µm de hauteur, reliées par de fins connectifs en un réticulum incomplet.",
+      "habitat": "Ectomycorhizien des conifères, principalement l'épicéa (Picea) et le pin (Pinus), plus rarement le sapin (Abies), le mélèze (Larix) ou le bouleau (Betula) dans les régions septentrionales. Fructifie sur sols humides à détrempés, acides, pauvres en bases et en nutriments — généralement à un pH inférieur à 4,5 — dans les forêts de conifères moussues, les bois tourbeux et les tourbières, fréquemment parmi les sphaignes (Sphagnum) et la myrtille (Vaccinium myrtillus), et rarement en hêtraie acide. Apparaît de juillet à octobre (parfois dès juin dans certaines parties d'Europe centrale, et surtout d'août à octobre en Grande-Bretagne et en Irlande).",
+      "uses": "Champignon comestible apprécié pour sa saveur douce et sa chair ferme lorsqu'il est jeune, largement récolté en Scandinavie, en Finlande — où il est couramment vendu sur les marchés — ainsi qu'en Europe centrale et orientale. Il ne nécessite pas de blanchiment et peut être cuisiné directement, séché ou congelé, mais une identification attentive est indispensable car des espèces de Russula à chapeau rouge, âcres et toxiques, partagent les mêmes habitats de conifères moussus.",
+      "confusion": "Russula emetica partage les mêmes habitats humides de conifères moussus et de tourbières ainsi que le chapeau rouge vif, mais elle est généralement plus petite et plus fragile, possède un pied purement blanc sans nuances rougeâtres, une sporée blanche et une chair violemment âcre. Russula decolorans pousse également dans les forêts humides d'épicéas et de pins, mais sa chair et son pied grisonnent nettement jusqu'à noircir avec l'âge ou au froissement, son pied est dépourvu de teintes rougeâtres et ses spores sont plus grandes. Russula badia a un chapeau brun-rouge plus sombre, une odeur résineuse par temps sec et une chair intensément âcre après un court délai. Russula rhodopus pousse sous épicéa, présente un chapeau d'un rouge plus intense et brillant, un pied fortement lavé de rouge et une chair amère-âcre. Russula velenovskyi est plus petite, s'associe plus souvent aux feuillus en plus du pin et possède des spores épineuses presque isolées. Russula nobilis pousse principalement sous hêtre, reste plus convexe à maturité et présente un pied purement blanc, une sporée blanche et une saveur violemment âcre.",
+      "notes": "Une évaluation mondiale de 2019 la classe en Préoccupation mineure (Least Concern), bien qu'elle figure comme menacée sur certaines listes rouges nationales, notamment aux Pays-Bas et en Hongrie. C'est l'une des plus grandes espèces européennes de Russula rouges à saveur douce, évitant les terrains calcaires et atteignant 2 090 m d'altitude dans les Alpes. Des adultes du coléoptère mycophage Tritoma angulata ont été observés sur ses carpophores."
+    },
+    "he": {
+      "description": "פטריית דפים גדולה וחסונה, אקטומיקוריזית, הגדלה ביחידות או בקבוצות על קרקע לחה וחומצית ביערות מחטניים עתירי טחב ובביצות כבול. נפוצה ברחבי אירופה הממוזגת והבוריאלית — בשכיחות הגבוהה ביותר בפנוסקנדיה ובהרי מרכז אירופה — ומתפשטת גם לצפון אסיה (מהקווקז ועד קמצ'טקה) ולצפון אמריקה.",
+      "cap": "קוטר הכובע 5–15 ס\"מ (ולעיתים עד 20 ס\"מ), בשרני ועבה, חצי-כדורי בצעירותו, בהמשך קמור, ולבסוף פרוס לרוחב ושטוח עם שקע מרכזי רדוד (ולעיתים נדירות עם פטם נמוך). צבעו אדום-דם עז, אדום-תות, ארגמן או אדום-כתום, לרוב כהה יותר במרכז ודוהה עם ההתבגרות לכתום חיוור, צהוב-אוכרה או כתמים לבנבנים. השוליים כפופים מעט פנימה וחלקים בתחילה, והופכים מפוספסים קצרות עם הגיל. קליפת הכובע מבריקה ודביקה מעט כשהיא רטובה, מט עד מבריקה קלות ובעלת מרקם מרוקע עדין כשהיא יבשה, ומתקלפת עד כמחצית הרדיוס או מעט יותר.",
+      "hymenium": "הדפים צפופים בצעירותם והופכים מרווחים מעט יותר עם הגיל, ברוחב 5–12 מ\"מ, שבירים, דקים, נספחים או מחוברים בצרות לרגל, לעיתים מתפצלים בקרבת הרגל, וביניהם משולבים דפונים קצרים מעטים עד רבים. צבעם לבן עד קרם בתחילה, ובהבשלה הם הופכים לאוכרה חיוור או צהוב-חמאה, עם קצוות חלקים שגונם לרוב אדמדם בקרבת שולי הכובע. הבסידיות דמויות אלה, בגודל 40–55 × 9–13.5 µm, בעיקר בעלות ארבעה נבגים (לעיתים נדירות נבג אחד או שניים). הכיילוציסטידיות בגודל 40–65 × 6–10 µm, דלילות ובעלות צורה משתנה (גלילית, כישורית או מרצעית, לעיתים עם תוספת בקצה); הפלאורוציסטידיות רבות, בגודל 55–120 × 7–13 µm, ומגיבות חלשות או כלל אינן מגיבות לסולפובנזאלדהיד.",
+      "stipe": "הרגל בגובה 4–15 ס\"מ ובעובי 1–3 ס\"מ (לעיתים עד 4 ס\"מ), יציבה וגבוהה במיוחד עבור הסוג, גלילית עד מעט דמוית אלה, מוצקה ומלאה בצעירותה, והופכת ספוגית-ממולאת עד כמעט חלולה עם הגיל. פני השטח מקומטים לאורכם, לבנים, ולעיתים קרובות בעלי גוון ורדרד חיוור או אדמדם (בעיקר בחצי התחתון), לעיתים מצהיבים מעט בפגיעה ומאפירים קלות מהבסיס בגיל מבוגר; אין טבעת.",
+      "flesh": "הבשר מוצק ושביר בגופי פרי צעירים, והופך רך וספוגי עם ההתבגרות, לבן, ואדמדם עד ורוד באופן בולט מיד מתחת לקליפת הכובע; לרוב אינו משנה את צבעו בחתך, אם כי פרטים מבוגרים או רוויי מים עשויים להאפיר מעט. הריח חלש, בלתי מובחן או פירותי עדין, ובהתייבשות מתפתח ריח של פלחי תפוח מיובשים. הטעם עדין, ולעיתים מריר-עפיץ קלות או חריף מעט מאוד בדפים צעירים. במגע עם ברזל(II) סולפט (FeSO₄) הבשר הופך לוורוד-אפרפר, עם פנול לחום, ועם גוואיאק לירוק-זית משתנה עד כחול איטי או כמעט ללא תגובה.",
+      "sporePrint": "הדפס הנבגים בצבע אוכרה חיוור עד אוכרה (דרגה IIIb בסולם רומניזי). הבסידיוספורות תת-כדוריות עד אליפסואידיות רחבות, בגודל 7.5–10.5(–12) × 6.3–8.5(–10) µm, עמילואידית, מעוטרות ביבלות מעוגלות עד מוארכות מעט בגובה של עד 1–1.2 µm המחוברות בקווים דקים לרשת בלתי שלמה.",
+      "habitat": "אקטומיקוריזית עם עצי מחט, בעיקר אשוחית (Picea) ואורן (Pinus), ולעיתים רחוקות יותר עם אשוח (Abies), ארזית (Larix) או שדר (Betula) באזורים צפוניים. גדלה על קרקעות לחות עד רטובות, חומציות ועניות בבסיסים ובחומרי הזנה — לרוב ב-pH מתחת ל-4.5 — ביערות מחטניים עתירי טחב, בחורשות ביצה ובביצות כבול, לעיתים קרובות בין טחב כבול (Sphagnum) ואוכמנית (Vaccinium myrtillus), ולעיתים נדירות ביערות אשור חומציים. מופיעה מיולי עד אוקטובר (לעיתים כבר מיוני בחלקים ממרכז אירופה, ובעיקר מאוגוסט עד אוקטובר בבריטניה ובאירלנד).",
+      "uses": "פטרייה אכילה ומוערכת בעלת טעם עדין ומרקם מוצק בצעירותה, הנאספת בהרחבה ברחבי סקנדינביה, בפינלנד — שם היא נמכרת באופן שכיח בשווקים — ובמרכז אירופה ובמזרחה. היא אינה דורשת חליטה מוקדמת וניתן לבשלה ישירות, לייבשה או להקפיאה, אך נדרש זיהוי קפדני משום שמיני Russula אדומי-כובע חריפים ורעילים חולקים את אותם בתי גידול מחטניים עתירי טחב.",
+      "confusion": "המין Russula emetica חולק את אותם בתי גידול לחים של מחטניים, טחב וביצות כבול ואת הכובע האדום הבוהק, אך הוא לרוב קטן ושביר יותר, רגלו לבנה לגמרי ללא גוונים אדמדמים, הדפס הנבגים שלו לבן ובשרו חריף ביותר. המין Russula decolorans גדל אף הוא ביערות אשוחית ואורן לחים, אך בשרו ורגלו מאפירים עד משחירים בבירור עם הגיל או בפגיעה, רגלו חסרת גוונים אדמדמים ונבגיו גדולים יותר. ל-Russula badia כובע חום-אדמדם כהה יותר, ריח שרפי במזג אוויר יבש ובשר חריף מאוד לאחר השהיה. המין Russula rhodopus גדל תחת אשוחית, כובעו אדום עז ומבריק יותר, רגלו שטופה באדום עז ובשרו מר-חריף. המין Russula velenovskyi קטן יותר, נקשר לעיתים קרובות יותר לעצים רחבי-עלים וכן לאורן, ונבגיו בעלי קוצים כמעט מבודדים. המין Russula nobilis גדל בעיקר עם אשור, נותר קמור יותר בבגרותו, רגלו לבנה לגמרי, הדפס הנבגים שלו לבן וטעמו חריף ביותר.",
+      "notes": "הערכה עולמית משנת 2019 מדרגת את המין במצב ללא חשש (Least Concern), אם כי הוא רשום כמאוים בחלק מהרשימות האדומות הלאומיות, כולל בהולנד ובהונגריה. זהו אחד המינים הגדולים ביותר של Russula אדומים ועדיני-טעם באירופה; הוא נמנע מקרקע גירנית ומגיע לגובה של עד 2,090 מ' בהרי האלפים. פרטים בוגרים של החיפושית Tritoma angulata תועדו על גופי הפרי שלו."
+    },
+    "hi": {
+      "description": "एक बड़ा, मजबूत बाह्यकवकमूलीय गिल्स वाला मशरूम, जो काई से ढके शंकुधारी जंगलों और पीट दलदलों की नम, अम्लीय भूमि पर अकेले या समूहों में उगता है। यह समशीतोष्ण और बोरियल यूरोप में व्यापक रूप से पाया जाता है — फेनोस्कैंडिया और मध्य यूरोपीय उच्चभूमियों में सबसे अधिक — और उत्तरी एशिया (काकेशस से कामचटका तक) तथा उत्तरी अमेरिका तक फैला हुआ है।",
+      "cap": "टोपी 5–15 cm व्यास की (कभी-कभी 20 cm तक), मोटे गूदे वाली होती है, जो युवा अवस्था में अर्धगोलाकार, फिर उत्तल और अंततः व्यापक रूप से फैलकर चपटी हो जाती है तथा मध्य में उथला गड्ढा होता है (शायद ही कभी एक नीचा उभार होता है)। इसका रंग चमकीला रक्त-लाल, स्ट्रॉबेरी-लाल, किरमिजी या नारंगी-लाल होता है, जो प्रायः मध्य में गहरा होता है और उम्र बढ़ने पर हल्के नारंगी, पीले-गेरुए या सफेदी लिए धब्बों में फीका पड़ जाता है। किनारा शुरू में हल्का अंदर की ओर मुड़ा हुआ और चिकना होता है, जो उम्र के साथ थोड़ा धारीदार हो जाता है। ऊपरी त्वचा गीली होने पर चमकदार और हल्की चिपचिपी, तथा सूखने पर मंद से हल्की चमकदार और मामूली हथौड़े जैसी बनावट वाली होती है, और त्रिज्या के लगभग आधे या आधे से कुछ अधिक हिस्से तक छिल जाती है।",
+      "hymenium": "गिल्स युवा अवस्था में सटे हुए होते हैं और उम्र के साथ कुछ अधिक दूर-दूर हो जाते हैं, 5–12 mm चौड़े, भंगुर, पतले, डंठल से आंशिक या संकीर्ण रूप से जुड़े होते हैं, कभी-कभी डंठल के पास द्विशाखित होते हैं, और इनके बीच कम से लेकर अनेक छोटे गिल्स (लैमेलुली) होते हैं। शुरू में सफेद से क्रीम रंग के होते हैं और परिपक्व होने पर हल्के गेरुए या मक्खन जैसे पीले हो जाते हैं; इनके चिकने किनारों पर प्रायः टोपी के किनारे के पास लालिमा होती है। बेसिडिया गदाकार, 40–55 × 9–13.5 µm, अधिकतर चार-बीजाणु वाले (शायद ही कभी एक या दो बीजाणु वाले) होते हैं। काइलोसिस्टिडिया 40–65 × 6–10 µm होते हैं, जो विरल और विभिन्न आकारों (बेलनाकार, तर्कुरूपी या सूच्याकार, कभी-कभी उपांगयुक्त) के होते हैं; प्ल्यूरोसिस्टिडिया अनेक होते हैं, 55–120 × 7–13 µm, और सल्फोबेंजाल्डिहाइड के साथ बहुत हल्की या कोई प्रतिक्रिया नहीं देते।",
+      "stipe": "डंठल 4–15 cm लंबा और 1–3 cm मोटा (कभी-कभी 4 cm तक), इस वंश के लिए उल्लेखनीय रूप से लंबा और मजबूत, बेलनाकार से हल्का गदाकार, युवा अवस्था में सख्त और ठोस होता है, जो उम्र बढ़ने पर स्पंजी-भरा हुआ से लगभग खोखला हो जाता है। सतह लंबाई में झुर्रीदार, सफेद और अक्सर हल्के गुलाबी या लालिमा लिए हुए होती है (विशेषकर निचले आधे भाग में), कभी-कभी चोट लगने पर हल्की पीली पड़ती है और उम्र के साथ आधार से हल्की धूसर हो जाती है; कोई वलय नहीं होता।",
+      "flesh": "युवा फलनकायों में गूदा सख्त और भंगुर होता है, जो उम्र के साथ नरम और स्पंजी हो जाता है; यह सफेद होता है और टोपी की त्वचा के ठीक नीचे स्पष्ट रूप से लालिमा लिए से गुलाबी होता है। काटने पर रंग अधिकतर अपरिवर्तित रहता है, हालांकि पुराने या जलभराव वाले नमूने हल्के धूसर हो सकते हैं। गंध हल्की, अस्पष्ट या सूक्ष्म रूप से फल जैसी होती है, और सूखने पर सूखे सेब के टुकड़ों जैसी सुगंध आती है। स्वाद सौम्य होता है, कभी-कभी युवा गिल्स में हल्का कड़वा-कसैला या बहुत मामूली तीखा हो सकता है। आयरन(II) सल्फेट (FeSO₄) के साथ गूदा धूसर-गुलाबी, फिनॉल के साथ भूरा, और गुआएक के साथ परिवर्तनशील रूप से जैतूनी-हरा से धीरे-धीरे नीला या लगभग नकारात्मक प्रतिक्रिया देता है।",
+      "sporePrint": "बीजाणु छाप हल्की गेरुआ से गेरुआ (रोमानेसी पैमाने पर IIIb) होती है। बेसिडियोबीजाणु उपगोलाकार से चौड़े दीर्घवृत्ताकार, 7.5–10.5(–12) × 6.3–8.5(–10) µm, एमाइलॉइड होते हैं, जिन पर 1–1.2 µm तक ऊंचे गोल से हल्के लंबे मस्से होते हैं जो महीन जोड़ने वाली रेखाओं द्वारा एक अधूरे जाल में जुड़े रहते हैं।",
+      "habitat": "यह शंकुधारी वृक्षों, मुख्यतः स्प्रूस (Picea) और चीड़ (Pinus), तथा उत्तरी क्षेत्रों में कम बार फर (Abies), लार्च (Larix) या भोजपत्र (Betula) के साथ बाह्यकवकमूलीय संबंध बनाता है। यह काई से ढके शंकुधारी वनों, दलदली वनों और पीट दलदलों में नम से गीली, अम्लीय, क्षार- व पोषक-तत्व-विहीन मिट्टी — सामान्यतः pH 4.5 से कम — पर उगता है, प्रायः Sphagnum काई और बिलबेरी (Vaccinium myrtillus) के बीच, तथा शायद ही कभी अम्लीय बीच वनों में। यह जुलाई से अक्टूबर तक दिखाई देता है (मध्य यूरोप के कुछ भागों में कभी-कभी जून से, और ब्रिटेन व आयरलैंड में मुख्यतः अगस्त से अक्टूबर तक)।",
+      "uses": "यह एक सम्मानित खाद्य मशरूम है जिसका स्वाद सौम्य और युवा अवस्था में बनावट सख्त होती है; इसे स्कैंडिनेविया, फिनलैंड — जहाँ यह बाजारों में सामान्यतः बेचा जाता है — तथा मध्य और पूर्वी यूरोप में व्यापक रूप से एकत्र किया जाता है। इसे पहले से उबालने की आवश्यकता नहीं होती और इसे सीधे पकाया, सुखाया या जमाया जा सकता है, हालांकि सटीक पहचान आवश्यक है क्योंकि तीखे, विषाक्त लाल-टोपी वाले Russula प्रजातियाँ इन्हीं काईयुक्त शंकुधारी आवासों में उगती हैं।",
+      "confusion": "Russula emetica उन्हीं गीले, काईयुक्त शंकुधारी और पीट-दलदल आवासों तथा चमकीली लाल टोपी को साझा करता है, लेकिन सामान्यतः छोटा और अधिक नाजुक होता है, इसका डंठल बिना किसी लालिमा के शुद्ध सफेद होता है, बीजाणु छाप सफेद होती है और गूदा अत्यंत तीखा होता है। Russula decolorans भी नम स्प्रूस और चीड़ के जंगलों में उगता है, लेकिन इसका गूदा और डंठल उम्र या चोट के साथ स्पष्ट रूप से धूसर से काले पड़ जाते हैं, इसके डंठल में लालिमा नहीं होती और इसके बीजाणु बड़े होते हैं। Russula badia की टोपी अधिक गहरे लाल-भूरे रंग की होती है, शुष्क मौसम में राल जैसी गंध होती है और थोड़ी देर बाद गूदा अत्यंत तीखा लगता है। Russula rhodopus स्प्रूस के नीचे उगता है, इसकी टोपी अधिक गहरे लाल व चमकदार होती है, डंठल पर गहरा लाल रंग होता है और गूदा कड़वा-तीखा होता है। Russula velenovskyi छोटा होता है, चीड़ के साथ-साथ चौड़ी पत्ती वाले वृक्षों से भी अधिक जुड़ता है और इसके बीजाणु लगभग अलग-थलग कांटेदार होते हैं। Russula nobilis मुख्य रूप से बीच के साथ उगता है, परिपक्वता पर अधिक उत्तल रहता है, इसका डंठल शुद्ध सफेद, बीजाणु छाप सफेद और स्वाद अत्यंत तीखा होता है।",
+      "notes": "2019 के एक वैश्विक मूल्यांकन में इसे संकटमुक्त (Least Concern) श्रेणी में रखा गया है, हालांकि नीदरलैंड और हंगरी सहित कुछ राष्ट्रीय लाल सूचियों में इसे संकटग्रस्त के रूप में सूचीबद्ध किया गया है। यह यूरोप की सबसे बड़ी सौम्य-स्वाद वाली लाल Russula प्रजातियों में से एक है, जो चूनायुक्त भूमि से बचती है और आल्प्स में 2,090 m की ऊंचाई तक पहुँचती है। इसके फलनकायों पर कवक-प्रेमी भृंग Tritoma angulata के वयस्क दर्ज किए गए हैं।"
+    },
+    "hr": {
+      "description": "Velika, krepka ektomikorizna gljiva s listićima koja plodonosi pojedinačno ili u skupinama na vlažnom, kiselom tlu u mahovnatim crnogoričnim šumama i na tresetištima. Široko je rasprostranjena u umjerenoj i borealnoj Europi – najbrojnija u Fenoskandiji i srednjoeuropskim gorjima – a dopire i do sjeverne Azije (od Kavkaza do Kamčatke) te Sjeverne Amerike.",
+      "cap": "Promjera 5–15 cm (ponekad do 20 cm), debelog mesa, u mladosti polukuglast, zatim izbočen te naposljetku široko raširen do ravan s plitkim središnjim udubljenjem (rijetko s niskim ispupčenjem). Obojen je jarko krvavocrveno, jagodastocrveno, karminski ili narančastocrveno, u sredini često tamniji, a sa starošću blijedi u blijedonarančaste, žutookeraste ili bjelkaste mrlje. Rub je isprva blago podvijen i gladak, u starosti kratko narebran. Kožica je po vlažnom vremenu sjajna i blago ljepljiva, po suhom mat do slabo sjajna s nježno kovanim izgledom te se može oguliti otprilike do polovice ili malo preko polovice polumjera klobuka.",
+      "hymenium": "Listići su u mladosti gusti, sa starošću nešto rjeđi, visoki 5–12 mm, krhki, tanki, prirasli do usko prirasli, uz stručak ponekad račvasti i pomiješani s malo do mnogo kraćih listića. Isprva su bijeli do kremasti, zrenjem blijedookerasti do maslačnožuti, s glatkim oštricama koje su uz rub klobuka često crvenkasto nahukane. Bazidiji su batinasti, 40–55 × 9–13,5 µm, uglavnom s po četiri spore (rijetko s jednom ili dvije). Heilocistide mjere 40–65 × 6–10 µm, rijetke su i promjenjiva oblika (valjkaste, vretenaste ili šilaste, ponekad s nastavkom); pleurocistide su brojne, 55–120 × 7–13 µm, te sa sulfobenzaldehidom reagiraju slabo ili nimalo.",
+      "stipe": "Visok 4–15 cm i debeo 1–3 cm (ponekad do 4 cm), krepak i za rod upadljivo visok, valjkast do blago batinast, u mladosti čvrst i pun, sa starošću spužvasto ispunjen do gotovo šupalj. Površina je uzdužno naborana, bijela i često blijedoružičasto ili crvenkasto nahukana (osobito u donjoj polovici), na dodir ponekad blago požuti, a u starosti od osnove slabo posivi; nema vjenčića.",
+      "flesh": "U mladih plodnih tijela čvrsto je i krhko, sa starošću postaje meko i spužvasto, bijelo te neposredno ispod kožice klobuka izrazito crvenkasto do ružičasto; na presjeku uglavnom ne mijenja boju, iako stariji ili vodom natopljeni primjerci mogu blago posivjeti. Miris je slab, neizrazit ili blago voćni, a sušenjem razvija miris suhih jabuka. Okus je blag, u mladim listićima ponekad blago gorkasto-trpak ili jedva primjetno ljut. Sa željezovim(II) sulfatom (FeSO₄) meso postaje sivoružičasto, s fenolom smeđe, a s gvajakovom tinkturom promjenjivo maslinastozeleno do sporo plavo ili gotovo bez reakcije.",
+      "sporePrint": "Blijedookerast do okerast (IIIb prema Romagnesijevoj ljestvici). Bazidiospore su gotovo kuglaste do široko elipsoidne, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amiloidne, ukrašene zaobljenim do blago izduženim bradavicama visokima do 1–1,2 µm, povezanim finim spojnicama u nepotpunu mrežicu.",
+      "habitat": "Tvori ektomikorizu s četinjačama, prvenstveno sa smrekom (Picea) i borom (Pinus), rjeđe s jelom (Abies), arišem (Larix) ili u sjevernim područjima s brezom (Betula). Plodonosi na vlažnim do mokrim, kiselim, bazama i hranjivima siromašnim tlima – obično ispod pH 4,5 – u mahovnatim crnogoričnim šumama, močvarnim šumama i na tresetištima, često među mahom tresetarom (Sphagnum) i borovnicom (Vaccinium myrtillus), a rijetko u kiselim bukovim šumama. Pojavljuje se od srpnja do listopada (u dijelovima srednje Europe povremeno već od lipnja).",
+      "uses": "Cijenjena jestiva gljiva blagog okusa i u mladosti čvrstog mesa, široko brana diljem Skandinavije, u Finskoj – gdje se redovito prodaje na tržnicama – te u srednjoj i istočnoj Europi. Ne zahtijeva prokuhavanje te se može izravno pripremati, sušiti ili zamrzavati, no nužno je pažljivo prepoznavanje jer na istim mahovnatim crnogoričnim staništima rastu i ljute, otrovne vrste roda Russula s crvenim klobukom.",
+      "confusion": "Russula emetica dijeli ista vlažna, mahovnata crnogorična staništa i tresetišta te jarkocrveni klobuk, ali je obično manja i krhkija, ima čisto bijeli stručak bez crvenkastog tona, bijeli otisak spora i izrazito ljuto meso. Russula decolorans također raste u vlažnim smrekovim i borovim šumama, ali joj meso i stručak sa starošću ili na ozljedu izrazito posive do pocrne, stručak nema crvenkastih tonova, a spore su veće. Russula badia ima tamniji crvenosmeđi klobuk, po suhom vremenu smolast miris i nakon kratke zadrške intenzivno ljuto meso. Russula rhodopus raste pod smrekama, ima intenzivnije crven, sjajan klobuk, snažno crvenkasto nahukan stručak i gorko-ljuto meso. Russula velenovskyi je manja, češće se osim uz bor veže i uz bjelogoricu te ima gotovo izolirane bodljikave spore. Russula nobilis raste ponajprije pod bukvama, u zrelosti ostaje izbočenija, ima čisto bijeli stručak, bijeli otisak spora i izrazito ljut okus.",
+      "notes": "Globalna procjena iz 2019. godine svrstava je u najmanje zabrinjavajuće vrste (Least Concern), no na nekim nacionalnim crvenim popisima, uključujući Nizozemsku i Mađarsku, navedena je kao ugrožena. Jedna je od najvećih blagih crvenih vrsta roda Russula u Europi, izbjegava vapnenačka tla, a u Alpama dopire do 2090 m nadmorske visine. Na njezinim su plodnim tijelima zabilježene odrasle jedinke kornjaša Tritoma angulata."
+    },
+    "hu": {
+      "description": "Nagy termetű, zömök, ektomikorrhizás lemezes gomba, amely magányosan vagy csoportosan terem nyirkos, savanyú talajon, mohás fenyvesekben és tőzeglápokban. Európa mérsékelt övi és boreális területein széles körben elterjedt – leggyakrabban Fennoskandiában és a közép-európai középhegységekben –, elterjedése pedig Észak-Ázsiáig (a Kaukázustól Kamcsatkáig) és Észak-Amerikáig terjed.",
+      "cap": "5–15 cm átmérőjű (ritkán 20 cm-ig), vastag húsú, fiatalon félgömb alakú, majd domború, végül kiterülő, lapos, közepén sekélyen bemélyedő (ritkán alacsony púppal). Élénk vérvörös, eperpiros, kárminpiros vagy narancsvörös színű, középen gyakran sötétebb, idősebben pedig halványnarancs, okkersárgás vagy fehéres foltokban kifakul. Széle kezdetben enyhén begöngyölt és sima, idősen röviden bordás. A kalapbőr nedvesen fényes és kissé nyálkás, szárazon matt vagy enyhén fénylő, finoman kalapált felületű, és a kalap sugarának nagyjából a feléig vagy kissé azon túl lehúzható.",
+      "hymenium": "A lemezek fiatalon sűrűk, idősebben valamivel ritkábbak, 5–12 mm szélesek, törékenyek, vékonyak, tönkhöz nőttek vagy keskenyen érintők, a tönk közelében néha villásan elágazók, kevés vagy sok féllemezzel váltakozva. Eleinte fehérek vagy krémszínűek, éretten halványokker vagy vajsárga árnyalatúak, élük sima, a kalap széléhez közel gyakran vörösesen futtatott. A bazídiumok bunkó alakúak, 40–55 × 9–13,5 µm méretűek, többnyire négyspórásak (ritkán egy- vagy kétspórásak). A keilocisztídiumok 40–65 × 6–10 µm-esek, ritkásak és változatos alakúak (hengeresek, orsósak vagy ár alakúak, néha függelékesek); a pleurocisztídiumok számosak, 55–120 × 7–13 µm-esek, és szulfobenzaldehiddel gyengén reagálnak vagy nem mutatnak reakciót.",
+      "stipe": "4–15 cm magas és 1–3 cm vastag (ritkán 4 cm-ig), erőteljes és a nemzetségben feltűnően magas, hengeres vagy kissé bunkós, fiatalon kemény és telt, idősen szivacsosan kitöltött, végül csaknem üreges. Felszíne hosszanti ráncolt, fehér, és gyakran halvány rózsaszínű vagy vöröses árnyalattal futtatott (különösen az alsó felén); nyomásra néha kissé sárgul, idősen pedig a bázis felől enyhén szürkül; gallérja nincs.",
+      "flesh": "Fiatal termőtestekben kemény és törékeny, idősen puha és szivacsos, fehér, a kalapbőr alatt közvetlenül feltűnően vöröses vagy rózsaszínű; elvágva többnyire nem változik, bár az idős vagy vízzel átitatott példányok enyhén szürkülhetnek. Szaga gyenge, jellegtelen vagy enyhén gyümölcsös, száradáskor aszalt almára emlékeztető. Íze enyhe, fiatal lemezekben néha enyhén kesernyés-fanyar vagy alig érezhetően csípős. Vas(II)-szulfáttal (FeSO₄) a hús szürkésrózsaszínre, fenollal barnára, guajakkal pedig változóan olívazöldre, lassan kékre vagy csaknem negatívan reagál.",
+      "sporePrint": "Halványokker vagy okker színű (IIIb a Romagnesi-skálán). A bazidiospórák közel gömbölydedek vagy szélesen ellipszoidok, 7,5–10,5(–12) × 6,3–8,5(–10) µm méretűek, amiloidok, legfeljebb 1–1,2 µm magas, lekerekített vagy kissé megnyúlt szemölcsökkel díszítettek, amelyeket finom összekötő vonalak hiányos hálózattá kapcsolnak össze.",
+      "habitat": "Fenyőfélékkel képez ektomikorrhizát, elsősorban lucfenyővel (Picea) és erdeifenyővel (Pinus), ritkábban jegenyefenyővel (Abies), vörösfenyővel (Larix), északi vidékeken pedig nyírrel (Betula). Nyirkos vagy nedves, savanyú, bázis- és tápanyagszegény talajokon – jellemzően pH 4,5 alatt – terem mohás fenyvesekben, láperdőkben és tőzeglápokban, gyakran tőzegmoha (Sphagnum) és fekete áfonya (Vaccinium myrtillus) között, ritkán savanyú bükkösökben is. Júliustól októberig jelenik meg (Közép-Európa egyes részein alkalmanként már júniustól).",
+      "uses": "Nagyra becsült ehető gomba, amely fiatalon enyhe ízű és kemény húsú; széles körben gyűjtik Skandináviában, Finnországban – ahol piacokon is gyakran árusítják –, valamint Közép- és Kelet-Európában. Nem igényel előfőzést, közvetlenül elkészíthető, szárítható vagy fagyasztható, de gondos meghatározás szükséges, mivel ugyanazokon a mohás fenyőerdei élőhelyeken csípős, mérgező, piros kalapú Russula-fajok is élnek.",
+      "confusion": "A Russula emetica ugyanazokat a nedves, mohás fenyveseket és tőzeglápokat kedveli, és szintén élénkpiros kalapú, de rendszerint kisebb és törékenyebb, tönkje tiszta fehér, vöröses árnyalat nélküli, spórapora fehér, húsa pedig égetően csípős. A Russula decolorans ugyancsak nyirkos luc- és erdeifenyvesekben él, de húsa és tönkje idősödve vagy sérülésre határozottan szürkül-feketedik, tönkjén nincs vöröses árnyalat, spórái pedig nagyobbak. A Russula badia sötétebb vörösesbarna kalapú, száraz időben gyantaszagú, húsa pedig rövid késleltetéssel erősen csípős. A Russula rhodopus lucfenyő alatt nő, kalapja élénkebb vörös és fényes, tönkje erősen vörösesen futtatott, húsa pedig keserűen csípős. A Russula velenovskyi kisebb termetű, a fenyők mellett gyakrabban lombos fákhoz is kötődik, spórái pedig szinte elszigetelten tüskések. A Russula nobilis elsősorban bükk alatt terem, éretten is domborúbb marad, tönkje tiszta fehér, spórapora fehér, íze pedig égetően csípős.",
+      "notes": "A 2019-es globális értékelés nem fenyegetett (Least Concern) kategóriába sorolja, ugyanakkor több nemzeti vörös listán – köztük Hollandiában és Magyarországon – veszélyeztetettként szerepel. Európa egyik legnagyobb, enyhe ízű vörös Russula-faja, kerüli a meszes talajokat, az Alpokban pedig 2 090 m tengerszint feletti magasságig hatol fel. Termőtestein a Tritoma angulata gombabogár imágóit is megfigyelték."
+    },
+    "id": {
+      "description": "Jamur berlamela ektomikoriza yang besar dan kokoh, tumbuh soliter atau berkelompok di tanah asam yang lembap di hutan konifer berlumut dan rawa gambut. Tersebar luas di Eropa beriklim sedang dan boreal — paling melimpah di Fennoskandia dan dataran tinggi Eropa Tengah — serta meluas hingga Asia Utara (dari Kaukasus sampai Kamchatka) dan Amerika Utara.",
+      "cap": "Tudung berdiameter 5–15 cm (kadang mencapai 20 cm), berdaging tebal, berbentuk setengah bola saat muda, kemudian cembung, dan akhirnya melebar hingga mendatar dengan cekungan tengah yang dangkal (jarang memiliki tonjolan rendah). Warnanya merah darah cerah, merah stroberi, merah karmin, atau merah jingga, sering lebih gelap di bagian tengah dan memudar seiring usia menjadi bercak jingga pucat, kuning oker, atau keputihan. Tepinya mula-mula sedikit melengkung ke dalam dan halus, lalu menjadi beralur pendek saat tua. Kutikula mengilap dan sedikit lengket saat basah, kusam hingga sedikit mengilap dengan tekstur agak berlesung halus saat kering, serta dapat dikupas hingga sekitar setengah atau sedikit lebih dari setengah jari-jari tudung.",
+      "hymenium": "Lamela rapat saat muda dan menjadi agak lebih renggang seiring usia, lebar 5–12 mm, rapuh, tipis, melekat sempit hingga hampir bebas, kadang bercabang di dekat tangkai, dan diselingi sedikit hingga banyak lamelula. Mula-mula putih hingga krem, lalu matang menjadi oker pucat atau kuning mentega, dengan tepi halus yang sering bernuansa kemerahan di dekat tepi tudung. Basidium berbentuk gada, 40–55 × 9–13,5 µm, umumnya berspora empat (jarang berspora satu atau dua). Keilosistidia berukuran 40–65 × 6–10 µm, jarang, dan bentuknya bervariasi (silindris, gelendong, atau meruncing, kadang bertaju); pleurosistidia banyak, 55–120 × 7–13 µm, serta bereaksi lemah atau tidak bereaksi sama sekali terhadap sulfobenzaldehida.",
+      "stipe": "Tangkai setinggi 4–15 cm dan setebal 1–3 cm (kadang hingga 4 cm), kokoh dan tergolong tinggi untuk marganya, silindris hingga agak berbentuk gada, padat dan keras saat muda, lalu menjadi berongga seperti spons hingga hampir berlubang seiring usia. Permukaannya berkerut memanjang, putih, dan sering bernuansa merah muda pucat atau kemerahan (terutama ke arah separuh bawah), kadang agak menguning bila memar dan sedikit mengabu dari pangkal saat tua; tidak terdapat cincin.",
+      "flesh": "Daging padat dan rapuh pada tubuh buah muda, menjadi lunak dan seperti spons seiring usia, berwarna putih, dan jelas kemerahan hingga merah muda tepat di bawah kutikula tudung; sebagian besar tidak berubah warna saat dipotong, meskipun spesimen tua atau yang terendam air dapat sedikit mengabu. Baunya lemah, tidak khas, atau samar-samar seperti buah, dan memunculkan aroma irisan apel kering saat dikeringkan. Rasanya lembut, kadang agak pahit-sepat atau sangat sedikit pedas pada lamela muda. Dengan besi(II) sulfat (FeSO₄), daging berubah menjadi merah muda keabu-abuan, dengan fenol menjadi cokelat, dan dengan guaiak bervariasi dari hijau zaitun hingga perlahan membiru atau hampir negatif.",
+      "sporePrint": "Jejak spora berwarna oker pucat hingga oker (IIIb pada skala Romagnesi). Basidiospora hampir bulat hingga elipsoid lebar, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amiloid, berhiaskan kutil membulat hingga agak memanjang setinggi hingga 1–1,2 µm yang dihubungkan oleh garis-garis halus membentuk jala tidak sempurna.",
+      "habitat": "Membentuk ektomikoriza dengan tumbuhan runjung, terutama cemara Picea dan pinus (Pinus), lebih jarang dengan fir (Abies), larch (Larix), atau birch (Betula) di wilayah utara. Tumbuh di tanah lembap hingga basah yang asam serta miskin basa dan hara — umumnya di bawah pH 4,5 — di hutan konifer berlumut, hutan rawa, dan rawa gambut, sering di antara lumut Sphagnum dan bilberi (Vaccinium myrtillus), serta jarang di hutan beech yang asam. Muncul dari Juli hingga Oktober (kadang sejak Juni di sebagian Eropa Tengah, dan terutama Agustus hingga Oktober di Britania Raya dan Irlandia).",
+      "uses": "Jamur yang dapat dimakan dan dihargai karena rasanya yang lembut serta teksturnya yang padat saat muda; banyak dikumpulkan di Skandinavia, Finlandia — tempat jamur ini lazim dijual di pasar — serta Eropa Tengah dan Timur. Jamur ini tidak perlu direbus awal dan dapat langsung dimasak, dikeringkan, atau dibekukan, namun identifikasi yang cermat sangat penting karena spesies Russula bertudung merah yang pedas dan beracun tumbuh di habitat konifer berlumut yang sama.",
+      "confusion": "Russula emetica berbagi habitat konifer berlumut basah dan rawa gambut yang sama serta tudung merah cerah, tetapi biasanya lebih kecil dan lebih rapuh, memiliki tangkai putih murni tanpa semburat kemerahan, jejak spora putih, dan daging yang sangat pedas. Russula decolorans juga tumbuh di hutan Picea dan pinus yang lembap, namun daging dan tangkainya jelas mengabu hingga menghitam seiring usia atau bila memar, tangkainya tidak memiliki rona kemerahan, dan sporanya lebih besar. Russula badia memiliki tudung cokelat kemerahan yang lebih gelap, bau seperti resin saat cuaca kering, dan daging yang sangat pedas setelah beberapa saat. Russula rhodopus tumbuh di bawah Picea, memiliki tudung merah mengilap yang lebih pekat, tangkai yang kuat bernuansa merah, dan daging pahit-pedas. Russula velenovskyi lebih kecil, lebih sering berasosiasi dengan pohon berdaun lebar selain pinus, serta memiliki spora berduri yang hampir terpisah. Russula nobilis terutama tumbuh bersama beech, tetap lebih cembung saat dewasa, memiliki tangkai putih murni, jejak spora putih, dan rasa yang sangat pedas.",
+      "notes": "Penilaian global tahun 2019 menetapkannya dalam kategori Risiko Rendah (Least Concern), meskipun tercantum sebagai terancam pada beberapa daftar merah nasional, termasuk di Belanda dan Hungaria. Jamur ini merupakan salah satu spesies Russula merah berasa lembut terbesar di Eropa, menghindari tanah berkapur dan mencapai ketinggian hingga 2.090 m di Pegunungan Alpen. Kumbang jamur dewasa Tritoma angulata pernah tercatat ditemukan pada tubuh buahnya."
+    },
+    "it": {
+      "description": "Grande e robusto fungo ectomicorrizico a lamelle, che fruttifica isolato o in gruppi su terreni umidi e acidi in boschi muschiosi di conifere e torbiere. Ampiamente diffuso nell'Europa temperata e boreale — più abbondante in Fennoscandia e nei rilievi dell'Europa centrale — si estende anche nell'Asia settentrionale (dal Caucaso alla Kamčatka) e nel Nord America.",
+      "cap": "5–15 cm di diametro (occasionalmente fino a 20 cm), carnoso, emisferico da giovane, poi convesso e infine ampiamente disteso fino ad appianato con una leggera depressione centrale (raramente con un basso umbone). Colorato di rosso sangue vivace, rosso fragola, carminio o rosso-arancio, spesso più scuro al centro e schiarente con l'età in chiazze arancio pallido, ocra giallastre o biancastre. Il margine è inizialmente leggermente involuto e liscio, divenendo brevemente striato a maturità. La cuticola è lucida e leggermente viscida con il tempo umido, opaca o debolmente lucida con una superficie finemente martellata a tempo secco, e si separa per circa la metà o poco più della metà del raggio.",
+      "hymenium": "Le lamelle sono fitte da giovani, poi un po' più spaziate con l'età, alte 5–12 mm, fragili, sottili, adnesse o strettamente adnate, occasionalmente forcate presso il gambo e intercalate da lamellule da scarse a numerose. Dapprima bianche o crema, maturano all'ocra pallido o giallo burro, con filo liscio spesso sfumato di rossastro vicino al margine del cappello. I basidi sono clavati, 40–55 × 9–13,5 µm, per lo più tetrasporici (raramente mono- o bisporici). I cheilocistidi misurano 40–65 × 6–10 µm e sono sparsi e di forma variabile (cilindrici, fusiformi o subulati, talvolta appendicolati); i pleurocistidi sono numerosi, 55–120 × 7–13 µm, e reagiscono debolmente o affatto con la solfobenzaldeide.",
+      "stipe": "Alto 4–15 cm e spesso 1–3 cm (occasionalmente fino a 4 cm), robusto e notevolmente slanciato per il genere, cilindrico o leggermente clavato, sodo e pieno da giovane, divenendo spugnoso-farcito fino a quasi cavo con l'età. La superficie è rugosa longitudinalmente, bianca e frequentemente sfumata di rosa pallido o rossastro (soprattutto verso la metà inferiore), talvolta leggermente ingiallente al tocco e debolmente ingrigente dalla base in vecchiaia; l'anello è assente.",
+      "flesh": "Soda e fragile nei giovani carpofori, molle e spugnosa con l'età, bianca e nettamente rossastra o rosata subito sotto la cuticola del cappello; sostanzialmente immutabile al taglio, benché gli esemplari vecchi o impregnati d'acqua possano ingrigire leggermente. L'odore è debole, indistinto o leggermente fruttato, sviluppando un profumo di fettine di mela essiccate durante l'essiccazione. Il sapore è dolce, occasionalmente appena amarognolo-astringente o lievemente acre nelle lamelle giovani. Con il solfato di ferro(II) (FeSO₄) la carne vira al rosa grigiastro, con il fenolo al bruno e con il guaiaco in modo variabile al verde oliva, poi lentamente al blu o quasi negativamente.",
+      "sporePrint": "Ocra pallido fino a ocra (IIIb nella scala di Romagnesi). Le basidiospore sono subglobose o ampiamente ellissoidi, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amiloidi, ornate da verruche arrotondate o leggermente allungate alte fino a 1–1,2 µm, collegate da sottili connettivi a formare un reticolo incompleto.",
+      "habitat": "Ectomicorrizico con conifere, principalmente abete rosso (Picea) e pino (Pinus), meno spesso abete bianco (Abies), larice (Larix) o betulla (Betula) nelle regioni settentrionali. Fruttifica su suoli da umidi a bagnati, acidi, poveri di basi e nutrienti — tipicamente con pH inferiore a 4,5 — in boschi muschiosi di conifere, boschi paludosi e torbiere, frequentemente tra sfagno (Sphagnum) e mirtillo nero (Vaccinium myrtillus), e raramente in faggete acide. Compare da luglio a ottobre (occasionalmente già da giugno in alcune zone dell'Europa centrale, e soprattutto da agosto a ottobre in Gran Bretagna e Irlanda).",
+      "uses": "Fungo commestibile apprezzato per il sapore dolce e la consistenza soda da giovane, ampiamente raccolto in Scandinavia, in Finlandia — dove è comunemente venduto nei mercati — e nell'Europa centrale e orientale. Non richiede sbollentatura e può essere cucinato direttamente, essiccato o congelato, ma è indispensabile una determinazione accurata poiché specie acri e velenose di Russula a cappello rosso condividono gli stessi ambienti muschiosi di conifere.",
+      "confusion": "Russula emetica condivide gli stessi ambienti umidi di conifere muschiose e torbiere e il cappello rosso vivo, ma è di solito più piccola e fragile, ha un gambo puramente bianco senza sfumature rossastre, impronta sporale bianca e carne violentemente acre. Russula decolorans cresce anch'essa in boschi umidi di abete rosso e pino, ma carne e gambo ingrigiscono nettamente fino ad annerire con l'età o alla manipolazione, il gambo è privo di toni rossastri e le spore sono più grandi. Russula badia ha un cappello bruno-rossastro più scuro, odore resinoso a tempo secco e carne intensamente acre dopo qualche istante. Russula rhodopus cresce sotto abete rosso, ha un cappello di un rosso più intenso e lucido, un gambo fortemente sfumato di rosso e carne amaro-acre. Russula velenovskyi è più piccola, si associa più spesso alle latifoglie oltre che al pino e ha spore spinose quasi isolate. Russula nobilis cresce principalmente con il faggio, rimane più convessa a maturità e presenta gambo puramente bianco, impronta sporale bianca e sapore violentemente acre.",
+      "notes": "Una valutazione globale del 2019 la classifica come Rischio minimo (Least Concern), sebbene sia inserita come minacciata in alcune liste rosse nazionali, tra cui quelle dei Paesi Bassi e dell'Ungheria. È una delle più grandi specie europee di Russula rosse a sapore dolce, evita i terreni calcarei e raggiunge quote fino a 2090 m nelle Alpi. Adulti del coleottero micofago Tritoma angulata sono stati segnalati sui suoi carpofori."
+    },
+    "ja": {
+      "description": "苔むした針葉樹林や泥炭湿原の湿った酸性土壌に、単生または群生する大型で頑丈な外生菌根性のハラタケ型キノコです。温帯から亜寒帯のヨーロッパ全域に広く分布し、特にフェノスカンジアと中央ヨーロッパの高地で多く見られ、北アジア（コーカサスからカムチャツカまで）および北アメリカにも分布が広がっています。",
+      "cap": "傘の直径は5–15 cm（まれに20 cmに達します）で肉厚です。幼菌時は半球形、のちにまんじゅう形となり、最終的には広く開いて平らになり、中央部が浅くくぼみます（まれに低い中高があります）。色は鮮やかな血赤色、イチゴ赤色、深紅色、または橙赤色で、中央部がより濃いことが多く、老成すると淡い橙色、黄土色、あるいは白っぽい斑点状に退色します。縁部は当初わずかに内巻きで平滑ですが、老成すると短い条線を生じます。表皮は湿時に光沢とわずかな粘性があり、乾時はつや消しかわずかに光沢があってかすかに槌目状の質感を帯び、半径の半分または半分よりやや多く剥けます。",
+      "hymenium": "ひだは幼菌時に密で、老成するとやや疎になり、幅は5–12 mm、もろくて薄く、柄に上生または狭く直生します。柄の近くでまれに分岐し、少数から多数の小ひだを交えます。最初は白色からクリーム色ですが、成熟すると淡い黄土色またはバター黄色になり、平滑な縁部は傘の縁付近でしばしば赤みを帯びます。担子器はこん棒形で40–55 × 9–13.5 µm、多くは4胞子性（まれに1胞子性または2胞子性）です。縁シスチジアは40–65 × 6–10 µmで疎らにあり、形状は円筒形、紡錘形、または錐形など変化に富み、ときに付属突起を持ちます。側シスチジアは多数あり、55–120 × 7–13 µmで、スルホベンズアルデヒドに対して弱く反応するか、まったく反応しません。",
+      "stipe": "柄は高さ4–15 cm、太さ1–3 cm（まれに4 cmまで）で、この属としては際立って背が高く頑丈です。円筒形からわずかにこん棒形で、幼菌時は硬く中実ですが、老成するとスポンジ状に髄が詰まった状態からほぼ中空になります。表面には縦じわがあり白色で、しばしば淡い桃色または赤みを帯びます（特に下半部）。傷つくとわずかに黄変することがあり、老成すると基部からかすかに灰色を帯びます。つばはありません。",
+      "flesh": "肉は幼菌時には硬くもろいですが、老成すると柔らかくスポンジ状になります。白色で、傘の表皮直下は明らかに赤みから桃色を帯びます。切断してもほとんど変色しませんが、老菌や水を含んだ標本ではわずかに灰色を帯びることがあります。においは弱く不明瞭か、かすかにフルーティーで、乾燥させると干しリンゴの薄切りのような香りが生じます。味は温和で、若いひだではまれにかすかな苦味と渋味、またはごく弱い辛味を感じることがあります。硫酸鉄(II)（FeSO₄）で肉は灰桃色になり、フェノールで褐色、グアヤクではオリーブ緑色からゆっくり青変するか、ほぼ陰性まで変化します。",
+      "sporePrint": "胞子紋は淡い黄土色から黄土色（ロマニェジ尺度でIIIb）です。担子胞子は類球形から広楕円形で、7.5–10.5(–12) × 6.3–8.5(–10) µm、アミロイド性を示し、高さ1–1.2 µmまでの丸い〜やや細長いいぼに覆われ、いぼ同士が細い連絡線で結ばれて不完全な網目を形成します。",
+      "habitat": "針葉樹、主にトウヒ属（Picea）およびマツ属（Pinus）と外生菌根を形成し、北方地域ではまれにモミ属（Abies）、カラマツ属（Larix）、またはカバノキ属（Betula）とも共生します。苔むした針葉樹林、湿地林、泥炭湿原の、湿潤から多湿で酸性が強く塩基や栄養分に乏しい土壌（通常pH 4.5未満）に発生し、ミズゴケ属（Sphagnum）やビルベリー（Vaccinium myrtillus）の間に多く見られ、まれに酸性のブナ林にも生えます。7月から10月にかけて発生します（中央ヨーロッパの一部では6月から見られることもあり、イギリスおよびアイルランドでは主に8月から10月です）。",
+      "uses": "温和な風味と幼菌時のしっかりした食感が高く評価されている食用キノコで、スカンジナビア全域、市場で一般的に販売されているフィンランド、ならびに中央・東ヨーロッパで広く採取されています。下茹では不要で、そのまま調理したり、乾燥・冷凍保存したりできますが、同じ苔むした針葉樹林の環境には辛味のある有毒な赤傘のRussula属菌も発生するため、慎重な同定が不可欠です。",
+      "confusion": "Russula emeticaは同じ湿った苔むした針葉樹林や泥炭湿原に発生し鮮やかな赤い傘を持ちますが、通常より小型でもろく、柄は赤みを帯びない純白で、胞子紋は白色、肉は強烈な辛味があります。Russula decoloransも湿ったトウヒ林やマツ林に生えますが、老成や傷によって肉と柄が明らかに灰色から黒色に変色し、柄に赤みがなく、胞子がより大型です。Russula badiaは傘がより暗い赤褐色で、乾燥した天候では樹脂のようなにおいがし、しばらくしてから強い辛味が出ます。Russula rhodopusはトウヒの下に生え、より濃い赤色で光沢のある傘と強く赤みを帯びた柄を持ち、肉は苦味と辛味があります。Russula velenovskyiはより小型で、マツのほか広葉樹と共生することが多く、胞子のとげがほぼ孤立しています。Russula nobilisは主にブナと共生し、成熟してもよりまんじゅう形を保ち、柄は純白、胞子紋は白色で、味は強烈に辛いです。",
+      "notes": "2019年の世界評価では低懸念（Least Concern）とされていますが、オランダやハンガリーなど一部の国のレッドリストでは絶滅危惧種として掲載されています。ヨーロッパで最大級の温和な味を持つ赤色系Russula属の一種で、石灰質の土壌を避け、アルプス山脈では標高2,090 mまで分布します。子実体上からはオオキノコムシ科の甲虫Tritoma angulataの成虫が記録されています。"
+    },
+    "ko": {
+      "description": "이끼가 낀 침엽수림과 이탄 습지의 습하고 산성인 땅에서 단생하거나 군생하는 크고 튼튼한 외생균근성 주름버섯입니다. 온대 및 아한대 유럽 전역에 널리 분포하며 특히 페노스칸디아와 중부 유럽 고지대에서 가장 흔하고, 북아시아(캅카스에서 캄차카까지)와 북아메리카까지 분포합니다.",
+      "cap": "갓의 지름은 5–15 cm(드물게 20 cm까지)이며 살이 두껍고, 어릴 때는 반구형에서 점차 볼록형으로 변한 뒤 넓게 펴져 편평해지며 가운데가 얕게 오목해집니다(드물게 낮은 봉오리가 있습니다). 색은 선명한 핏빛 적색, 딸기적색, 심홍색 또는 주황적색을 띠며 가운데가 더 어두운 경우가 많고, 노숙하면 연한 주황색, 황토색 또는 희끗한 반점으로 퇴색합니다. 가장자리는 처음에 약간 안쪽으로 말려 있고 매끄러우며, 노숙하면 짧은 줄무늬가 생깁니다. 표피는 젖었을 때 광택이 있고 약간 점성이 있으며, 마르면 무광에서 약한 광택을 띠고 희미하게 망치로 두드린 듯한 질감이 나타나며 반지름의 절반 또는 그보다 약간 더 벗겨집니다.",
+      "hymenium": "주름살은 어릴 때 빽빽하다가 노숙하면서 다소 성글어지며, 폭은 5–12 mm로 부서지기 쉽고 얇으며 대에 끝붙은형 또는 좁게 붙은형입니다. 대 근처에서 가끔 갈라지고 소수에서 다수의 짧은주름살이 섞여 있습니다. 처음에는 흰색에서 크림색이지만 성숙하면 연한 황토색이나 버터 노란색이 되며, 매끄러운 날은 갓 가장자리 부근에서 종종 붉은빛을 띱니다. 담자기는 곤봉형으로 40–55 × 9–13.5 µm이며 대부분 4포자성입니다(드물게 1포자성 또는 2포자성). 연낭상체는 40–65 × 6–10 µm로 드문드문 분포하며 원통형, 방추형, 송곳형 등 형태가 다양하고 때때로 부속돌기를 가집니다. 측낭상체는 다수 존재하며 55–120 × 7–13 µm이고 설포벤즈알데하이드에 약하게 반응하거나 전혀 반응하지 않습니다.",
+      "stipe": "대는 높이 4–15 cm, 굵기 1–3 cm(간혹 4 cm까지)로 이 속에서는 유난히 키가 크고 튼튼하며, 원통형에서 약간 곤봉형이고 어릴 때는 단단하고 속이 차 있으나 노숙하면 해면질로 채워지다가 거의 속이 비게 됩니다. 표면에는 세로 주름이 있고 흰색이며, 종종 연한 분홍색이나 붉은빛을 띱니다(특히 아래쪽 절반). 상처를 입으면 약간 누렇게 변하기도 하고 노숙하면 밑동부터 희미하게 회색빛을 띠며, 턱받이는 없습니다.",
+      "flesh": "살은 어린 자실체에서 단단하고 부서지기 쉬우며 노숙하면 부드럽고 해면질이 됩니다. 흰색이며 갓 표피 바로 아래는 뚜렷하게 붉은색에서 분홍색을 띱니다. 자를 때 색 변화는 거의 없으나 오래되거나 물에 젖은 개체는 약간 회색빛을 띨 수 있습니다. 냄새는 약하거나 뚜렷하지 않으며 은은한 과일 향이 나고, 건조하면 말린 사과 조각 냄새가 납니다. 맛은 순하며 어린 주름살에서는 간혹 미세하게 쓰면서 떫거나 아주 약한 매운맛이 느껴질 수 있습니다. 황산철(II)(FeSO₄)에 살이 회분홍색으로 변하고, 페놀에는 갈색, 구아야크에는 올리브녹색에서 서서히 청색으로 변하거나 거의 음성 반응을 보입니다.",
+      "sporePrint": "포자문은 연한 황토색에서 황토색(로마녜시 척도 IIIb)입니다. 담자포자는 아구형에서 넓은 타원형으로 7.5–10.5(–12) × 6.3–8.5(–10) µm이며 아밀로이드 반응을 보이고, 높이 1–1.2 µm의 둥글거나 약간 길쭉한 사마귀 돌기가 가는 연결선으로 이어져 불완전한 그물무늬를 이룹니다.",
+      "habitat": "침엽수, 주로 가문비나무속(Picea) 및 소나무속(Pinus)과 외생균근을 형성하며, 북부 지역에서는 드물게 전나무속(Abies), 잎갈나무속(Larix) 또는 자작나무속(Betula)과도 공생합니다. 이끼 낀 침엽수림, 습지림, 이탄 습지의 습하거나 젖은 산성·빈영양·염기 부족 토양(보통 pH 4.5 미만)에서 자라며, 물이끼속(Sphagnum)과 빌베리(Vaccinium myrtillus) 사이에서 흔히 발견되고 드물게 산성 너도밤나무 숲에서도 자랍니다. 7월부터 10월까지 발생합니다(중부 유럽 일부에서는 6월부터 나타나기도 하며 영국과 아일랜드에서는 주로 8월부터 10월입니다).",
+      "uses": "어릴 때 순한 맛과 단단한 식감으로 호평받는 식용 버섯으로, 스칸디나비아 전역과 시장에서 흔히 판매되는 핀란드, 그리고 중부·동부 유럽에서 널리 채취됩니다. 데칠 필요 없이 바로 조리하거나 건조·냉동할 수 있으나, 같은 이끼 낀 침엽수 서식지에 맵고 독성이 있는 붉은 갓의 Russula 종들이 함께 자라므로 정확한 동정이 필수적입니다.",
+      "confusion": "Russula emetica는 같은 습하고 이끼 낀 침엽수림과 이탄 습지 서식지 및 선명한 붉은 갓을 공유하지만, 보통 더 작고 부서지기 쉬우며 대가 붉은빛 없이 순백색이고 포자문이 흰색이며 살이 매우 맵습니다. Russula decolorans 역시 습한 가문비나무와 소나무 숲에서 자라지만, 노숙하거나 상처를 입으면 살과 대가 뚜렷하게 회색에서 검은색으로 변하고 대에 붉은빛이 없으며 포자가 더 큽니다. Russula badia는 갓이 더 어두운 적갈색이고 건조한 날씨에 수지 냄새가 나며 잠시 뒤 살에서 강한 매운맛이 올라옵니다. Russula rhodopus는 가문비나무 아래에서 자라며 갓이 더 진한 붉은색에 광택이 있고 대에 강한 붉은빛이 돌며 살이 쓰고 맵습니다. Russula velenovskyi는 더 작고 소나무뿐 아니라 활엽수와도 더 자주 공생하며 포자의 가시가 거의 독립적입니다. Russula nobilis는 주로 너도밤나무와 공생하며 성숙해도 더 볼록한 형태를 유지하고 대가 순백색이며 포자문이 흰색이고 맛이 매우 맵습니다.",
+      "notes": "2019년 세계 평가에서 최소관심(Least Concern) 등급으로 분류되었으나, 네덜란드와 헝가리를 비롯한 일부 국가 적색목록에는 위협종으로 등재되어 있습니다. 유럽에서 가장 큰 순한 맛의 붉은 Russula 종 중 하나로, 석회질 토양을 피하며 알프스에서는 해발 2,090 m까지 분포합니다. 자실체 위에서 버섯벌레류인 Tritoma angulata 성충이 기록되었습니다."
+    },
+    "lt": {
+      "description": "Stambus, tvirtas ektomikorizinis lakštabudinis grybas, augantis pavieniui arba grupėmis drėgnoje, rūgščioje dirvoje samanotuose spygliuočių miškuose ir pelkėse. Plačiai paplitęs vidutinio klimato ir borealinėje Europoje — gausiausias Fenoskandijoje ir Vidurio Europos aukštumose — taip pat siekia Šiaurės Aziją (nuo Kaukazo iki Kamčiatkos) ir Šiaurės Ameriką.",
+      "cap": "Kepurėlė 5–15 cm skersmens (kartais siekia 20 cm), mėsinga, jauna pusrutuliška, vėliau iškili, o galiausiai plačiai išsiskleidusi iki plokščios su negiliu įdubimu centre (retai su žemu gūbreliu). Spalva ryškiai kraujo raudonumo, braškių raudonumo, karmino arba oranžiškai raudona, centre dažnai tamsesnė, o senstant blunkanti į šviesiai oranžines, gelsvai ochrines arba balkšvas dėmes. Kraštas iš pradžių šiek tiek užlenktas žemyn ir lygus, senstant trumpai rievėtas. Odelė drėgnu oru blizgi ir šiek tiek gliti, sausu oru matinė arba silpnai blizgi, lengvai nelygaus paviršiaus, lupasi maždaug iki pusės arba šiek tiek daugiau nei pusės spindulio.",
+      "hymenium": "Lakšteliai jauni tankūs, senstant kiek retesni, 5–12 mm pločio, trapūs, ploni, priaugę siaurai arba beveik laisvi, prie koto kartais šakoti, su negausiais arba gausiais trumpesniais lakšteliukais. Iš pradžių balti ar kreminiai, bręstant tampa šviesiai ochriniai arba sviesto geltonumo, lygiais pakraščiais, kurie prie kepurėlės krašto dažnai būna rausvo atspalvio. Bazidijos buožiškos, 40–55 × 9–13,5 µm, dažniausiai ketursporės (retai vienasporės ar dvisporės). Cheilocistidės 40–65 × 6–10 µm, retos ir įvairios formos (cilindriškos, verpstiškos arba yliškos, kartais su priedėliu); pleurocistidės gausios, 55–120 × 7–13 µm, su sulfobenzaldehidu reaguoja silpnai arba visai nereaguoja.",
+      "stipe": "Kotas 4–15 cm aukščio ir 1–3 cm storio (kartais iki 4 cm), tvirtas ir šiai genčiai neįprastai aukštas, cilindriškas arba šiek tiek buožiškas, jaunas kietas ir pilnaviduris, senstant tampa purus iki beveik tuščiavidurio. Paviršius išilgai raukšlėtas, baltas, dažnai su šviesiai rausvu ar raudonu atspalviu (ypač apatinėje pusėje), kartais paspaustas šiek tiek pagelsta, o senstant nuo pagrindo lengvai papilkėja; rinkio neturi.",
+      "flesh": "Trama jaunuose vaisiakūniuose tvirta ir trapi, senstant tampa minkšta ir puri, balta, o po kepurėlės odele ryškiai rausva ar rožinė; perpjovus iš esmės nekinta, nors senesni ar permirkę egzemplioriai gali šiek tiek papilkėti. Kvapas silpnas, neaiškus arba švelniai vaisiškas, o džiūstant atsiranda džiovintų obuolių skiltelių kvapas. Skonis švelnus, jaunuose lakšteliuose kartais lengvai karčiai sutraukiantis arba labai silpnai aitrus. Su geležies(II) sulfatu (FeSO₄) trama nusidažo pilkšvai rausvai, su fenoliu — rudai, o su gvajaku — nevienodai, nuo alyvuogių žalumo iki lėtai mėlynuojančios ar beveik neigiamos reakcijos.",
+      "sporePrint": "Sporų atspaudas šviesiai ochrinis arba ochrinis (IIIb pagal Romagnesi skalę). Bazidiosporos beveik rutuliškos arba plačiai elipsiškos, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amiloidinės, papuoštos apvaliomis ar kiek pailgomis iki 1–1,2 µm aukščio karputėmis, kurias plonos jungiamosios linijos sujungia į nepilną tinklelį.",
+      "habitat": "Sudaro ektomikorizą su spygliuočiais, daugiausia eglėmis (Picea) ir pušimis (Pinus), rečiau su kėniais (Abies), maumedžiais (Larix), o šiauriniuose regionuose — su beržais (Betula). Vaisiakūnius augina drėgnoje ar šlapioje, rūgščioje, bazių ir maisto medžiagų stokojančioje dirvoje — paprastai žemiau pH 4,5 — samanotuose spygliuočių miškuose, pelkiniuose miškuose ir pelkėse, dažnai tarp kiminų (Sphagnum) ir mėlynių (Vaccinium myrtillus), o retai ir rūgščiuose bukų miškuose. Dygsta nuo liepos iki spalio (kai kuriose Vidurio Europos dalyse kartais nuo birželio, o Didžiojoje Britanijoje ir Airijoje daugiausia nuo rugpjūčio iki spalio).",
+      "uses": "Vertinamas valgomas grybas, pasižymintis švelniu skoniu ir tvirta tekstūra jauname amžiuje, plačiai renkamas Skandinavijoje, Suomijoje — kur dažnai parduodamas turguose — bei Vidurio ir Rytų Europoje. Jo nereikia apvirti: galima ruošti iš karto, džiovinti arba šaldyti, tačiau būtinas kruopštus atpažinimas, nes tose pačiose samanotose spygliuočių augavietėse auga aitrios, nuodingos raudonkepurės Russula rūšys.",
+      "confusion": "Russula emetica auga tose pačiose šlapiose, samanotose spygliuočių ir pelkių augavietėse bei turi ryškiai raudoną kepurėlę, tačiau paprastai yra smulkesnė ir trapesnė, turi grynai baltą kotą be rausvų atspalvių, baltą sporų atspaudą ir deginančiai aitrią tramą. Russula decolorans taip pat auga drėgnuose eglynuose ir pušynuose, bet jos trama ir kotas senstant ar pažeidus aiškiai pilkėja iki juodumo, kotas neturi rausvų tonų, o sporos didesnės. Russula badia pasižymi tamsesne rausvai ruda kepurėle, sausu oru jaučiamu sakų kvapu ir po pauzės pasireiškiančiu itin aitriu tramos skoniu. Russula rhodopus auga po eglėmis, turi sodriau raudoną, blizgią kepurėlę, ryškiai raudonai nuspalvintą kotą ir karčiai aitrią tramą. Russula velenovskyi yra smulkesnė, dažniau auga su lapuočiais ir pušimis, o jos sporų dygliukai beveik pavieniai. Russula nobilis auga daugiausia su bukais, subrendusi išlieka labiau iškili, turi grynai baltą kotą, baltą sporų atspaudą ir deginančiai aitrų skonį.",
+      "notes": "2019 m. pasauliniame vertinime rūšis priskirta prie nekeliančių susirūpinimo (Least Concern), nors kai kuriuose nacionaliniuose raudonuosiuose sąrašuose, įskaitant Nyderlandus ir Vengriją, ji įrašyta kaip nykstanti. Tai viena stambiausių švelnaus skonio raudonųjų Russula rūšių Europoje, vengianti kalkingos dirvos ir Alpėse pakylanti iki 2090 m aukščio. Ant jos vaisiakūnių užfiksuoti suaugę grybavabaliai Tritoma angulata."
+    },
+    "lv": {
+      "description": "Liela, drukna ektomikorizas lapiņu sēne, kas aug pa vienai vai grupās mitrā, skābā augsnē sūnainos skujkoku mežos un purvos. Plaši izplatīta mērenajā un boreālajā Eiropā — visbagātīgāk Fenoskandijā un Centrāleiropas augstienēs — un sniedzas līdz Ziemeļāzijai (no Kaukāza līdz Kamčatkai) un Ziemeļamerikai.",
+      "cap": "Cepurīte ir 5–15 cm plata (reizēm sasniedz 20 cm), biezmiesaina, jaunībā puslodes veida, vēlāk izliekta un beidzot plaši izplesta līdz plakanai ar seklu iedobumu centrā (reti ar zemu pauguru). Krāsa ir koši asinsarkana, zemeņsarkana, karmīnsarkana vai oranžsarkana, centrā bieži tumšāka un vecumā izbalējoša līdz gaiši oranžiem, dzeltenīgi okerkrāsas vai bālganiem plankumiem. Mala sākumā nedaudz ieritināta un gluda, vecumā īsi rievota. Virsmiziņa mitrā laikā ir spīdīga un nedaudz gļotaina, sausā laikā matēta līdz viegli spīdīga ar smalki grubuļotu faktūru, un nolobās apmēram līdz pusei vai nedaudz vairāk nekā pusei no rādiusa.",
+      "hymenium": "Lapiņas jaunībā ir ciešas, vecumā kļūst nedaudz retākas, 5–12 mm platas, trauslas, plānas, šauri pieaugušas, pie kātiņa reizēm zarotas, ar nedaudzām līdz daudzām starplapiņām. Sākumā baltas līdz krēmkrāsas, nogatavojoties kļūst gaiši okerkrāsas vai sviesta dzeltenas, ar gludām šķautnēm, kas pie cepurītes malas bieži iekrāsotas sārtas. Bazīdijas ir vālesveida, 40–55 × 9–13,5 µm, pārsvarā četrsporu (reti viensporu vai divsporu). Heilocistīdas ir 40–65 × 6–10 µm, retas un mainīgas formas (cilindriskas, vārpstveida vai īlenveida, reizēm ar piedēkli); pleirocistīdas ir daudzas, 55–120 × 7–13 µm, un ar sulfobenzaldehīdu reaģē vāji vai nemaz.",
+      "stipe": "Kātiņš ir 4–15 cm garš un 1–3 cm resns (reizēm līdz 4 cm), drukns un ģintij neparasti garš, cilindrisks līdz viegli vālesveida, jaunībā stingrs un blīvs, vecumā kļūst sūkļaini pildīts līdz gandrīz dobam. Virsma ir gareniski krunkota, balta un bieži ar gaiši rozā vai sārtu nokrāsu (īpaši apakšējā pusē), reizēm iespiedumos viegli dzeltē un vecumā no pamatnes nedaudz pelēko; gredzena nav.",
+      "flesh": "Mīkstums jaunos augļķermeņos ir stingrs un trausls, vecumā kļūst mīksts un sūkļains, balts un tieši zem cepurītes virsmiziņas izteikti sārts līdz rozā; griezumā pārsvarā nemainās, lai gan vecāki vai pārmirkuši eksemplāri var viegli pelēkot. Smarža ir vāja, nenoteikta vai viegli augļaina, žūstot parādās žāvētu ābolu šķēlīšu aromāts. Garša ir maiga, jaunās lapiņās reizēm viegli rūgteni savelkoša vai pavisam nedaudz sīva. Ar dzelzs(II) sulfātu (FeSO₄) mīkstums iekrāsojas pelēcīgi rozā, ar fenolu — brūns, bet ar gvajaku — mainīgi no olīvzaļa līdz lēnām zilējošam vai gandrīz negatīvam.",
+      "sporePrint": "Sporu nospiedums ir gaiši okerkrāsas līdz okerkrāsas (IIIb pēc Romagnesi skalas). Bazīdijsporas ir gandrīz lodveida līdz plati elipsoīdas, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amiloīdas, klātas ar noapaļotām līdz nedaudz iegarenām, līdz 1–1,2 µm augstām kārpiņām, kuras smalkas savienojošas līnijas apvieno nepilnīgā tīklojumā.",
+      "habitat": "Ektomikorizas veidotājs ar skujkokiem, galvenokārt egli (Picea) un priedi (Pinus), retāk ar baltegli (Abies), lapegli (Larix) vai ziemeļu reģionos ar bērzu (Betula). Aug mitrā līdz slapjā, skābā, bāzēm un barības vielām nabadzīgā augsnē — parasti zem pH 4,5 — sūnainos skujkoku mežos, purvainos mežos un purvos, bieži starp sfagniem (Sphagnum) un mellenēm (Vaccinium myrtillus), reti arī skābos dižskābaržu mežos. Parādās no jūlija līdz oktobrim (Centrāleiropas daļā reizēm jau no jūnija, bet Lielbritānijā un Īrijā galvenokārt no augusta līdz oktobrim).",
+      "uses": "Augsti vērtēta ēdama sēne ar maigu garšu un jaunībā stingru tekstūru, plaši vākta Skandināvijā, Somijā — kur to bieži pārdod tirgos — kā arī Centrālajā un Austrumeiropā. Tai nav nepieciešama novārīšana, un to var gatavot tieši, žāvēt vai sasaldēt, taču ir nepieciešama rūpīga noteikšana, jo tajos pašos sūnainajos skujkoku biotopos aug sīvas, indīgas sarkancepuru Russula sugas.",
+      "confusion": "Russula emetica aug tajos pašos mitrajos, sūnainajos skujkoku un purvu biotopos un tai ir koši sarkana cepurīte, taču tā parasti ir mazāka un trauslāka, ar tīri baltu kātiņu bez sārtas nokrāsas, baltu sporu nospiedumu un dedzinoši sīvu mīkstumu. Russula decolorans arī aug mitros egļu un priežu mežos, taču tās mīkstums un kātiņš vecumā vai iespiedumos izteikti pelēko līdz melnē, kātiņam trūkst sārtu toņu un sporas ir lielākas. Russula badia ir tumšāka sarkanbrūna cepurīte, sausā laikā sveķaina smarža un pēc brīža ļoti sīva garša. Russula rhodopus aug zem eglēm, tai ir intensīvāk sarkana, spīdīga cepurīte, spēcīgi sārts kātiņš un rūgti sīvs mīkstums. Russula velenovskyi ir mazāka, biežāk aug ar lapkokiem un priedi, un tās sporām ir gandrīz atsevišķi dzelonīši. Russula nobilis aug galvenokārt ar dižskābardi, nobriedusi saglabājas izliektāka, ar tīri baltu kātiņu, baltu sporu nospiedumu un dedzinoši sīvu garšu.",
+      "notes": "2019. gada globālajā novērtējumā suga klasificēta kā neapdraudēta (Least Concern), lai gan atsevišķos valstu sarkanajos sarakstos, tostarp Nīderlandē un Ungārijā, tā iekļauta kā apdraudēta. Tā ir viena no lielākajām maigas garšas sarkanajām Russula sugām Eiropā, kas izvairās no kaļķainām augsnēm un Alpos sasniedz līdz 2090 m augstumu. Uz tās augļķermeņiem reģistrēti pieauguši sēņgraužu vaboles Tritoma angulata īpatņi."
+    },
+    "nl": {
+      "description": "Een grote, stevige ectomycorrhizavormende plaatjeszwam die alleenstaand of in groepen vruchtlichamen vormt op vochtige, zure grond in bemoste naaldbossen en hoogvenen. Wijdverspreid in gematigd en boreaal Europa — het talrijkst in Fennoscandinavië en de Midden-Europese gebergten — en verder voorkomend tot in Noord-Azië (van de Kaukasus tot Kamtsjatka) en Noord-Amerika.",
+      "cap": "5–15 cm breed (soms tot 20 cm), dikvlezig, jong halfbolvormig, daarna gewelfd en uiteindelijk breed uitgespreid tot vlak met een ondiepe centrale indeuking (zelden met een lage bult). Helder bloedrood, aardbeirood, karmijnrood of oranjerood gekleurd, vaak donkerder in het midden en met de ouderdom verblekend tot lichtoranje, geelachtig okerkleurige of witachtige vlekken. De rand is aanvankelijk licht ingerold en glad, maar wordt bij ouderdom kort gestreept. De hoedhuid is glanzend en licht kleverig bij vochtig weer, mat tot licht glanzend met een zwak gehamerde structuur bij droogte, en is tot ongeveer de helft of iets meer dan de helft van de straal aftrekbaar.",
+      "hymenium": "De plaatjes staan jong dicht opeen en worden bij ouderdom iets wijder, zijn 5–12 mm hoog, broos, dun, aangehecht tot smal aangehecht, soms gevorkt nabij de steel en afgewisseld met weinig tot talrijke tussenplaatjes. Aanvankelijk wit tot crèmekleurig, later rijpend tot licht okerkleurig of botergeel, met gladde sneden die nabij de hoedrand vaak roodachtig aangelopen zijn. De basidiën zijn knotsvormig, 40–55 × 9–13,5 µm, meestal viersporig (zelden een- of tweesporig). De cheilocystiden meten 40–65 × 6–10 µm en zijn schaars en variabel van vorm (cilindrisch, spoelvormig of priemvormig, soms met een aanhangsel); de pleurocystiden zijn talrijk, 55–120 × 7–13 µm, en reageren zwak of helemaal niet met sulfobenzaldehyde.",
+      "stipe": "4–15 cm hoog en 1–3 cm dik (soms tot 4 cm), stevig en opvallend hoog voor het geslacht, cilindrisch tot licht knotsvormig, jong stevig en vol, bij ouderdom sponsachtig gevuld tot bijna hol. Het oppervlak is in de lengte gerimpeld, wit en vaak lichtroze of roodachtig aangelopen (vooral op de onderste helft), soms licht gelig verkleurend bij kneuzing en bij ouderdom zwak vergrijzend vanaf de voet; een ring ontbreekt.",
+      "flesh": "Stevig en broos in jonge vruchtlichamen, bij ouderdom zacht en sponsachtig, wit en direct onder de hoedhuid duidelijk roodachtig tot roze; bij doorsnijden vrijwel onveranderlijk, al kunnen oudere of doorweekte exemplaren licht vergrijzen. De geur is zwak, onopvallend of subtiel fruitig, en ontwikkelt bij het drogen een geur van gedroogde appelschijfjes. De smaak is mild, soms zwak bitter-samentrekkend of zeer licht scherp in jonge plaatjes. Met ijzer(II)sulfaat (FeSO₄) kleurt het vlees grijsroze, met fenol bruin en met guajak wisselend olijfgroen tot langzaam blauw of vrijwel negatief.",
+      "sporePrint": "Licht okerkleurig tot okerkleurig (IIIb op de schaal van Romagnesi). De basidiosporen zijn bijna bolvormig tot breed ellipsoïdaal, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amyloïd en bezet met afgeronde tot licht langwerpige wratten tot 1–1,2 µm hoog, verbonden door fijne lijntjes tot een onvolledig netwerk.",
+      "habitat": "Ectomycorrhizavormend bij naaldbomen, voornamelijk spar (Picea) en den (Pinus), minder vaak bij zilverspar (Abies), lariks (Larix) of berk (Betula) in noordelijke streken. Groeit op vochtige tot natte, zure, basen- en voedselarme bodems — doorgaans onder pH 4,5 — in bemoste naaldbossen, veenbossen en hoogvenen, vaak tussen veenmos (Sphagnum) en blauwe bosbes (Vaccinium myrtillus), en zelden in zure beukenbossen. Verschijnt van juli tot oktober (soms al vanaf juni in delen van Midden-Europa, en vooral van augustus tot oktober in Groot-Brittannië en Ierland).",
+      "uses": "Een gewaardeerde eetbare paddenstoel met een milde smaak en stevige structuur in jonge toestand, die veel wordt verzameld in Scandinavië, Finland — waar zij algemeen op markten wordt verkocht — en Midden- en Oost-Europa. Zij hoeft niet te worden voorgekookt en kan direct worden bereid, gedroogd of ingevroren, al is zorgvuldige determinatie essentieel omdat scherpe, giftige roodhoedige Russula-soorten in dezelfde bemoste naaldbossen voorkomen.",
+      "confusion": "Russula emetica deelt dezelfde natte, bemoste naaldbossen en hoogvenen en de helderrode hoed, maar is doorgaans kleiner en breekbaarder, heeft een zuiver witte steel zonder roodachtige tinten, een witte sporenprint en brandend scherp vlees. Russula decolorans groeit eveneens in vochtige sparren- en dennenbossen, maar het vlees en de steel vergrijzen tot zwart worden bij ouderdom of kneuzing, de steel mist roodachtige tinten en de sporen zijn groter. Russula badia heeft een donkerder roodbruine hoed, een harsachtige geur bij droog weer en na enige vertraging intens scherp vlees. Russula rhodopus groeit onder spar, heeft een intenser rode, glanzende hoed, een sterk rood aangelopen steel en bitter-scherp vlees. Russula velenovskyi is kleiner, groeit naast den vaker bij loofbomen en heeft bijna geïsoleerd stekelige sporen. Russula nobilis groeit voornamelijk bij beuk, blijft bij rijpheid sterker gewelfd en heeft een zuiver witte steel, een witte sporenprint en een brandend scherpe smaak.",
+      "notes": "Een wereldwijde beoordeling uit 2019 classificeert de soort als Niet bedreigd (Least Concern), al staat zij op sommige nationale rode lijsten als bedreigd vermeld, waaronder in Nederland en Hongarije. Zij is een van de grootste mild smakende rode Russula-soorten in Europa, mijdt kalkrijke grond en bereikt in de Alpen hoogten tot 2090 m. Volwassen kevers van de zwamkever Tritoma angulata zijn op de vruchtlichamen waargenomen."
+    },
+    "no": {
+      "description": "En stor, kraftig ektomykorrhizadannende skivesopp som danner fruktlegemer enkeltvis eller i grupper på fuktig, sur mark i mosekledde barskoger og myrer. Vidt utbredt i temperert og borealt Europa — vanligst i Fennoskandia og i de mellomeuropeiske fjellområdene — og strekker seg videre inn i Nord-Asia (fra Kaukasus til Kamtsjatka) og Nord-Amerika.",
+      "cap": "5–15 cm bred (av og til opptil 20 cm), tykkjøttet, halvkuleformet som ung, deretter hvelvet og til slutt bredt utbredt til flat med en grunn fordypning i midten (sjelden med en lav pukkel). Farget klart blodrød, jordbærrød, karminrød eller oransjerød, ofte mørkere i midten og med alderen bleknende til blek oransje, guloker eller hvitaktige flekker. Kanten er først svakt innbøyd og glatt, senere kort stripet med alderen. Hatthuden er blank og lett klebrig i fuktig vær, matt til svakt skinnende med en fint hamret overflate i tørt vær, og kan flås av omtrent halvveis eller litt over halvveis inn mot midten.",
+      "hymenium": "Skivene er tette som unge og blir noe fjernere med alderen, 5–12 mm høye, sprø, tynne, tilvokste til smalt tilheftede, av og til gaffeldelte nær stilken og med få til tallrike mellomskiver. Først hvite til kremfargede, senere modnende til blek oker eller smørgule, med glatte egger som ofte er rødlig anløpt nær hattekanten. Basidiene er kølleformede, 40–55 × 9–13,5 µm, oftest firesporede (sjelden én- eller tosporede). Cheilocystidene måler 40–65 × 6–10 µm og er spredte og variable i form (sylindriske, spoleformede eller sylformede, av og til med vedheng); pleurocystidene er tallrike, 55–120 × 7–13 µm, og reagerer svakt eller ikke i det hele tatt med sulfobenzaldehyd.",
+      "stipe": "4–15 cm høy og 1–3 cm tykk (av og til opptil 4 cm), kraftig og påfallende høy for slekten, sylindrisk til svakt kølleformet, fast og kompakt som ung, senere svampaktig fylt til nesten hul med alderen. Overflaten er lengderynket, hvit og ofte anløpt blekrosa eller rødlig (særlig på nedre halvdel), av og til lett gulnende ved berøring og svakt grånende fra basis med alderen; ring mangler.",
+      "flesh": "Fast og sprøtt i unge fruktlegemer, mykt og svampaktig med alderen, hvitt og tydelig rødlig til rosa rett under hatthuden; stort sett uforanderlig ved overskjæring, men eldre eller vanntrukne eksemplarer kan gråne svakt. Lukten er svak, ubestemmelig eller svakt fruktig, og ved tørking utvikles en lukt av tørkede epleskiver. Smaken er mild, av og til svakt bitter-snerpende eller ganske lett skarp i unge skiver. Med jern(II)sulfat (FeSO₄) farges kjøttet grårosa, med fenol brunt og med guajak varierende olivengrønt til langsomt blått eller nesten negativt.",
+      "sporePrint": "Blek oker til oker (IIIb på Romagnesis skala). Basidiesporene er nesten kulerunde til bredt ellipsoide, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amyloide, ornamentert med avrundede til svakt avlange vorter opptil 1–1,2 µm høye, forbundet av fine linjer til et ufullstendig nettverk.",
+      "habitat": "Ektomykorrhizadannende med bartrær, hovedsakelig gran (Picea) og furu (Pinus), sjeldnere edelgran (Abies), lerk (Larix) eller bjørk (Betula) i nordlige strøk. Vokser på fuktig til våt, sur, base- og næringsfattig jord — typisk under pH 4,5 — i mosekledde barskoger, sumpskoger og myrer, hyppig blant torvmose (Sphagnum) og blåbær (Vaccinium myrtillus), og sjelden i sur bøkeskog. Opptrer fra juli til oktober (av og til fra juni i deler av Mellom-Europa, og hovedsakelig fra august til oktober i Storbritannia og Irland).",
+      "uses": "En verdsatt matsopp med mild smak og fast konsistens som ung, mye sanket i Skandinavia, Finland — der den vanligvis selges på markeder — samt i Sentral- og Øst-Europa. Den krever ikke avkoking og kan tilberedes direkte, tørkes eller fryses, men grundig artsbestemmelse er nødvendig fordi skarpe, giftige rødhattede Russula-arter deler de samme mosekledde barskogshabitatene.",
+      "confusion": "Russula emetica deler de samme våte, mosekledde barskogs- og myrhabitatene samt den klart røde hatten, men er vanligvis mindre og spinklere, har en rent hvit stilk uten rødlige toner, hvitt sporeavtrykk og brennende skarpt kjøtt. Russula decolorans vokser også i fuktige gran- og furuskoger, men kjøttet og stilken gråner til svartner tydelig med alderen eller ved trykk, stilken mangler rødlige toner, og sporene er større. Russula badia har en mørkere rødbrun hatt, harpiksaktig lukt i tørt vær og intenst skarpt kjøtt etter en liten forsinkelse. Russula rhodopus vokser under gran, har en mer intenst rød, blank hatt, kraftig rødanløpt stilk og bittert-skarpt kjøtt. Russula velenovskyi er mindre, er oftere knyttet til løvtrær i tillegg til furu og har nesten isolerte piggete sporer. Russula nobilis vokser hovedsakelig med bøk, forblir mer hvelvet ved modenhet og har rent hvit stilk, hvitt sporeavtrykk og brennende skarp smak.",
+      "notes": "En global vurdering fra 2019 klassifiserer den som Livskraftig (Least Concern), selv om den står oppført som truet på enkelte nasjonale rødlister, blant annet i Nederland og Ungarn. Den er en av de største mildtsmakende røde Russula-artene i Europa, unngår kalkrik mark og når opp til 2090 m høyde i Alpene. Voksne individer av soppbillen Tritoma angulata er registrert på fruktlegemene."
+    },
+    "pl": {
+      "description": "Duży, masywny grzyb kapeluszowy o charakterze ektomikoryzowym, owocnikujący pojedynczo lub w grupach na wilgotnej, kwaśnej glebie w mszystych lasach iglastych i na torfowiskach. Szeroko rozpowszechniony w strefie umiarkowanej i borealnej Europy – najliczniejszy w Fennoskandii oraz na wyżynach i w górach Europy Środkowej – a także w północnej Azji (od Kaukazu po Kamczatkę) i Ameryce Północnej.",
+      "cap": "5–15 cm średnicy (sporadycznie do 20 cm), grubomięsisty, za młodu półkulisty, później wypukły, a z czasem szeroko rozpostarty do płaskiego z płytkim zagłębieniem pośrodku (rzadko z niskim garbkiem). Barwy jaskrawo krwistoczerwonej, truskawkowoczerwonej, karminowej lub pomarańczowoczerwonej, w środku często ciemniejszy, a z wiekiem płowiejący do jasnopomarańczowych, żółtoochrowych lub białawych plam. Brzeg początkowo lekko podwinięty i gładki, na starość krótko prążkowany. Skórka w stanie wilgotnym jest błyszcząca i lekko lepka, po wyschnięciu matowa do słabo lśniącej, z delikatnie młotkowaną fakturą; daje się ściągnąć mniej więcej do połowy lub nieco poza połowę promienia kapelusza.",
+      "hymenium": "Blaszki za młodu gęste, z wiekiem nieco rzadsze, szerokości 5–12 mm, kruche, cienkie, wycięte do wąsko przyrośniętych, przy trzonie niekiedy rozwidlone, z nielicznymi lub licznymi blaszeczkami. Początkowo białe do kremowych, w miarę dojrzewania jasnoochrowe lub masłowożółte, o gładkich ostrzach, które przy brzegu kapelusza często mają czerwonawe zabarwienie. Podstawki maczugowate, 40–55 × 9–13,5 µm, przeważnie czterozarodnikowe (rzadko jedno- lub dwuzarodnikowe). Cheilocystydy mierzą 40–65 × 6–10 µm, są nieliczne i zmienne w kształcie (cylindryczne, wrzecionowate lub szydłowate, czasem z wyrostkiem); pleurocystydy są liczne, 55–120 × 7–13 µm, i reagują z sulfobenzaldehydem słabo albo wcale.",
+      "stipe": "4–15 cm wysokości i 1–3 cm grubości (sporadycznie do 4 cm), tęgi i jak na ten rodzaj wyraźnie wysoki, cylindryczny do lekko maczugowatego, za młodu twardy i pełny, z wiekiem gąbczasto watowaty do niemal pustego. Powierzchnia podłużnie pomarszczona, biała i często z bladoróżowym lub czerwonawym nalotem (zwłaszcza w dolnej połowie), po uciśnięciu niekiedy lekko żółknąca, a z wiekiem słabo szarzejąca od podstawy; brak pierścienia.",
+      "flesh": "W młodych owocnikach jędrny i kruchy, z wiekiem miękki i gąbczasty, biały, a bezpośrednio pod skórką kapelusza wyraźnie czerwonawy do różowego; po przekrojeniu zasadniczo niezmienny, choć starsze lub nasiąknięte wodą okazy mogą lekko szarzeć. Zapach słaby, niewyraźny lub delikatnie owocowy, przy suszeniu przypominający suszone jabłka. Smak łagodny, w młodych blaszkach niekiedy lekko gorzkawo-cierpki lub bardzo słabo piekący. Pod wpływem siarczanu żelaza(II) (FeSO₄) miąższ zabarwia się szaroróżowo, z fenolem na brązowo, a z nalewką gwajakową zmiennie oliwkowozielono do powoli niebieskiego lub niemal bez reakcji.",
+      "sporePrint": "Jasnoochrowy do ochrowego (IIIb w skali Romagnesiego). Zarodniki niemal kuliste do szeroko elipsoidalnych, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amyloidalne, pokryte zaokrąglonymi do lekko wydłużonych brodawkami wysokości do 1–1,2 µm, połączonymi cienkimi łącznikami w niepełną siateczkę.",
+      "habitat": "Tworzy ektomikoryzę z drzewami iglastymi, przede wszystkim ze świerkiem (Picea) i sosną (Pinus), rzadziej z jodłą (Abies), modrzewiem (Larix) lub w regionach północnych z brzozą (Betula). Owocnikuje na wilgotnych do mokrych, kwaśnych, ubogich w zasady i składniki pokarmowe glebach – zazwyczaj poniżej pH 4,5 – w mszystych borach iglastych, borach bagiennych i na torfowiskach, często wśród torfowców (Sphagnum) i borówki czarnej (Vaccinium myrtillus), rzadko w kwaśnych buczynach. Pojawia się od lipca do października (w niektórych częściach Europy Środkowej sporadycznie już od czerwca).",
+      "uses": "Ceniony grzyb jadalny o łagodnym smaku i jędrnym za młodu miąższu, szeroko zbierany w Skandynawii, w Finlandii – gdzie bywa powszechnie sprzedawany na targach – oraz w Europie Środkowej i Wschodniej. Nie wymaga obgotowywania i nadaje się do bezpośredniego przyrządzania, suszenia lub mrożenia; konieczne jest jednak staranne rozpoznanie, ponieważ te same mszyste siedliska iglaste zajmują również piekące, trujące gatunki z rodzaju Russula o czerwonych kapeluszach.",
+      "confusion": "Russula emetica występuje w tych samych wilgotnych, mszystych lasach iglastych i na torfowiskach oraz ma jaskrawoczerwony kapelusz, jest jednak zwykle mniejsza i bardziej krucha, ma czysto biały trzon bez czerwonawych odcieni, biały wysyp zarodników i silnie piekący miąższ. Russula decolorans również rośnie w wilgotnych lasach świerkowych i sosnowych, lecz jej miąższ i trzon wyraźnie szarzeją do czerniejących z wiekiem lub po uszkodzeniu, trzon nie ma czerwonawych tonów, a zarodniki są większe. Russula badia ma ciemniejszy czerwonobrązowy kapelusz, w suchą pogodę żywiczny zapach i po chwili intensywnie piekący miąższ. Russula rhodopus rośnie pod świerkami, ma bardziej intensywnie czerwony, lśniący kapelusz, silnie czerwonawo zabarwiony trzon i gorzko-piekący miąższ. Russula velenovskyi jest mniejsza, częściej wiąże się z drzewami liściastymi obok sosny i ma niemal izolowane kolczaste zarodniki. Russula nobilis rośnie głównie pod bukami, w dojrzałości pozostaje bardziej wypukła, ma czysto biały trzon, biały wysyp zarodników i silnie piekący smak.",
+      "notes": "Globalna ocena z 2019 roku klasyfikuje ten gatunek jako najmniejszej troski (Least Concern), jednak na niektórych krajowych czerwonych listach – m.in. w Holandii i na Węgrzech – figuruje jako zagrożony. Jest jednym z największych łagodnych w smaku czerwonych przedstawicieli rodzaju Russula w Europie; unika podłoży wapiennych, a w Alpach sięga do wysokości 2 090 m n.p.m. Na jego owocnikach notowano osobniki dorosłe chrząszcza Tritoma angulata."
+    },
+    "pt": {
+      "description": "Cogumelo ectomicorrízico de lâminas, grande e robusto, que frutifica isoladamente ou em grupos sobre solo húmido e ácido em bosques musgosos de coníferas e turfeiras. Amplamente distribuído pela Europa temperada e boreal — sendo mais abundante na Fenoscândia e nas regiões montanhosas da Europa central —, estende-se igualmente ao norte da Ásia (do Cáucaso a Kamchatka) e à América do Norte.",
+      "cap": "De 5–15 cm de diâmetro (atingindo ocasionalmente 20 cm), de carne espessa, hemisférico quando jovem, depois convexo e por fim amplamente expandido a aplanado com uma ligeira depressão central (raramente com um mamilo baixo). De cor vermelho-sangue vivo, vermelho-morango, carmim ou vermelho-alaranjado, frequentemente mais escuro no centro e desbotando com a idade em manchas alaranjado-pálidas, amarelo-ocráceas ou esbranquiçadas. A margem é inicialmente ligeiramente encurvada e lisa, tornando-se curtamente estriada com a idade. A cutícula é brilhante e ligeiramente viscosa em tempo húmido, mate a ligeiramente lustrosa com uma textura tenuemente martelada em tempo seco, e destaca-se até cerca de metade ou um pouco mais de metade do raio.",
+      "hymenium": "As lâminas são apertadas quando jovens, tornando-se algo mais espaçadas com a idade, com 5–12 mm de altura, quebradiças, finas, adnexas a estreitamente adnatas, ocasionalmente bifurcadas junto ao estipe e intercaladas com lamélulas de escassas a numerosas. Brancas a creme de início, amadurecem para ocre-pálido ou amarelo-manteiga, com arestas lisas frequentemente tingidas de avermelhado junto à margem do chapéu. Os basídios são claviformes, de 40–55 × 9–13,5 µm, maioritariamente tetraspóricos (raramente mono- ou bispóricos). Os queilocistídios medem 40–65 × 6–10 µm e são esparsos e de forma variável (cilíndricos, fusiformes ou subulados, por vezes apendiculados); os pleurocistídios são numerosos, de 55–120 × 7–13 µm, e reagem fracamente ou não reagem com sulfobenzaldeído.",
+      "stipe": "Com 4–15 cm de altura e 1–3 cm de espessura (ocasionalmente até 4 cm), robusto e notavelmente alto para o género, cilíndrico a ligeiramente claviforme, firme e maciço quando jovem, tornando-se esponjoso-recheado a quase oco com a idade. A superfície é rugosa longitudinalmente, branca e frequentemente tingida de rosa-pálido ou avermelhado (especialmente na metade inferior), por vezes amarelecendo ligeiramente ao toque e acinzentando tenuemente a partir da base na velhice; não possui anel.",
+      "flesh": "Firme e quebradiça nos corpos frutíferos jovens, tornando-se mole e esponjosa com a idade, branca e distintamente avermelhada a rosada imediatamente sob a cutícula do chapéu; em grande parte imutável ao corte, embora exemplares velhos ou encharcados possam acinzentar ligeiramente. O odor é fraco, indistinto ou subtilmente frutado, desenvolvendo um aroma a fatias de maçã seca ao secar. O sabor é doce, ocasionalmente ligeiramente amargo-adstringente ou muito ligeiramente acre nas lâminas jovens. Com sulfato de ferro(II) (FeSO₄), a carne fica rosa-acinzentada, com fenol acastanhada e com guaiaco de modo variável de verde-azeitona a lentamente azul ou quase negativa.",
+      "sporePrint": "Ocre-pálido a ocre (IIIb na escala de Romagnesi). Os basidiósporos são subglobosos a amplamente elipsoides, de 7,5–10,5(–12) × 6,3–8,5(–10) µm, amiloides, ornamentados com verrugas arredondadas a ligeiramente alongadas até 1–1,2 µm de altura, ligadas por finas linhas conectoras num retículo incompleto.",
+      "habitat": "Ectomicorrízico com coníferas, principalmente pícea (Picea) e pinheiro (Pinus), menos frequentemente abeto (Abies), lariço (Larix) ou bétula (Betula) nas regiões setentrionais. Frutifica em solos húmidos a encharcados, ácidos e pobres em bases e nutrientes — tipicamente abaixo de pH 4,5 — em bosques musgosos de coníferas, bosques pantanosos e turfeiras, frequentemente entre esfagno (Sphagnum) e mirtilo (Vaccinium myrtillus), e raramente em bosques ácidos de faia. Surge de julho a outubro (ocasionalmente a partir de junho em partes da Europa central, e sobretudo de agosto a outubro na Grã-Bretanha e Irlanda).",
+      "uses": "Cogumelo comestível bem apreciado pelo seu sabor suave e textura firme quando jovem, amplamente colhido na Escandinávia, na Finlândia — onde é habitualmente vendido nos mercados — e na Europa central e oriental. Não requer pré-cozedura e pode ser cozinhado diretamente, seco ou congelado, embora uma identificação cuidadosa seja essencial, pois espécies acres e venenosas de Russula de chapéu vermelho partilham os mesmos habitats musgosos de coníferas.",
+      "confusion": "Russula emetica partilha os mesmos habitats húmidos de coníferas musgosas e turfeiras, bem como o chapéu vermelho vivo, mas é geralmente mais pequena e mais frágil, tem um estipe puramente branco sem tons avermelhados, esporada branca e carne intensamente acre. Russula decolorans cresce igualmente em bosques húmidos de píceas e pinheiros, mas a sua carne e o seu estipe acinzentam distintamente até enegrecer com a idade ou ao toque, o estipe carece de tons avermelhados e os esporos são maiores. Russula badia tem um chapéu castanho-avermelhado mais escuro, odor resinoso em tempo seco e carne intensamente acre após um breve atraso. Russula rhodopus cresce sob píceas, tem um chapéu de vermelho mais intenso e brilhante, estipe fortemente tingido de vermelho e carne amargo-acre. Russula velenovskyi é mais pequena, associa-se mais frequentemente a folhosas para além do pinheiro e tem esporos espinhosos quase isolados. Russula nobilis cresce sobretudo com faia, permanece mais convexa na maturidade e apresenta estipe puramente branco, esporada branca e sabor intensamente acre.",
+      "notes": "Uma avaliação global de 2019 classifica-a como Pouco preocupante (Least Concern), embora figure como ameaçada em algumas listas vermelhas nacionais, incluindo nos Países Baixos e na Hungria. É uma das maiores espécies europeias de Russula vermelhas de sabor suave, evita terrenos calcários e atinge altitudes até 2090 m nos Alpes. Adultos do escaravelho micófago Tritoma angulata foram registados nos seus corpos frutíferos."
+    },
+    "ro": {
+      "description": "Ciupercă ectomicorizică cu lamele, mare și robustă, care fructifică izolat sau în grupuri pe sol umed și acid, în păduri de conifere cu mușchi și turbării. Larg răspândită în Europa temperată și boreală — cea mai abundentă în Fenoscandia și în zonele montane ale Europei Centrale — se extinde și în nordul Asiei (din Caucaz până în Kamceatka) și în America de Nord.",
+      "cap": "Cu diametrul de 5–15 cm (atingând ocazional 20 cm), cărnos, emisferic în tinerețe, apoi convex și în cele din urmă larg întins până la aplatizat, cu o adâncitură centrală superficială (rareori cu un gheb jos). Colorat roșu-sângeriu viu, roșu-căpșună, carmin sau roșu-portocaliu, adesea mai închis în centru și decolorându-se odată cu vârsta în pete portocaliu-pal, ocru-gălbui sau albicioase. Marginea este inițial ușor răsfrântă spre interior și netedă, devenind scurt striată la maturitate. Cuticula este lucioasă și ușor vâscoasă pe vreme umedă, mată până la ușor lucioasă cu o textură fin ciocănită pe vreme uscată, și se decojește pe aproximativ jumătate sau puțin peste jumătate din rază.",
+      "hymenium": "Lamelele sunt dese în tinerețe, devenind ceva mai distanțate cu vârsta, înalte de 5–12 mm, fragile, subțiri, adnexe până la îngust adnate, ocazional bifurcate lângă picior și intercalate cu lamelule de la puține la numeroase. Inițial albe până la crem, se maturizează spre ocru-pal sau galben-unt, cu muchii netede adesea nuanțate roșiatic lângă marginea pălăriei. Bazidiile sunt claviforme, de 40–55 × 9–13,5 µm, în mare parte tetrasporice (rareori mono- sau bisporice). Cheilocistidele măsoară 40–65 × 6–10 µm și sunt rare și variabile ca formă (cilindrice, fusiforme sau subulate, uneori apendiculate); pleurocistidele sunt numeroase, de 55–120 × 7–13 µm, și reacționează slab sau deloc cu sulfobenzaldehida.",
+      "stipe": "Înalt de 4–15 cm și gros de 1–3 cm (ocazional până la 4 cm), robust și remarcabil de înalt pentru gen, cilindric până la ușor claviform, ferm și plin în tinerețe, devenind spongios-umplut până la aproape gol odată cu vârsta. Suprafața este ridată longitudinal, albă și frecvent nuanțată roz-pal sau roșiatic (mai ales spre jumătatea inferioară), pătându-se uneori ușor gălbui la atingere și cenușind slab de la bază la bătrânețe; nu prezintă inel.",
+      "flesh": "Fermă și casantă la exemplarele tinere, devenind moale și spongioasă cu vârsta, albă și evident roșiatică până la roz imediat sub cuticula pălăriei; în mare parte neschimbată la tăiere, deși exemplarele bătrâne sau îmbibate cu apă pot cenuși ușor. Mirosul este slab, indistinct sau subtil fructat, dezvoltând la uscare o aromă de felii de mere uscate. Gustul este blând, ocazional ușor amar-astringent sau foarte slab iute la lamelele tinere. Cu sulfat de fier(II) (FeSO₄) carnea devine roz-cenușie, cu fenol brună, iar cu guaiac variabil verde-măsliniu până la lent albastră sau aproape negativă.",
+      "sporePrint": "Ocru-pal până la ocru (IIIb pe scara Romagnesi). Bazidiosporii sunt subglobuloși până la larg elipsoidali, de 7,5–10,5(–12) × 6,3–8,5(–10) µm, amiloizi, ornamentați cu veruci rotunjite până la ușor alungite, înalte de până la 1–1,2 µm, unite prin linii fine de legătură într-un reticul incomplet.",
+      "habitat": "Ectomicorizică cu conifere, în principal molid (Picea) și pin (Pinus), mai rar cu brad (Abies), larice (Larix) sau mesteacăn (Betula) în regiunile nordice. Fructifică pe soluri umede până la foarte umede, acide, sărace în baze și nutrienți — de obicei sub pH 4,5 — în păduri de conifere cu mușchi, păduri mlăștinoase și turbării, frecvent printre mușchi de turbă (Sphagnum) și afin (Vaccinium myrtillus), și rareori în păduri acide de fag. Apare din iulie până în octombrie (ocazional din iunie în unele părți ale Europei Centrale, și în principal din august până în octombrie în Marea Britanie și Irlanda).",
+      "uses": "Ciupercă comestibilă apreciată pentru gustul blând și textura fermă în tinerețe, culeasă pe scară largă în Scandinavia, Finlanda — unde este vândută frecvent în piețe — precum și în Europa Centrală și de Est. Nu necesită opărire prealabilă și poate fi gătită direct, uscată sau congelată, însă identificarea atentă este esențială deoarece specii iuți și otrăvitoare de Russula cu pălărie roșie împart aceleași habitate de conifere cu mușchi.",
+      "confusion": "Russula emetica împarte aceleași habitate umede de conifere cu mușchi și turbării și pălăria roșu viu, dar este de obicei mai mică și mai fragilă, are piciorul pur alb fără nuanțe roșiatice, amprentă sporală albă și carne intens iute. Russula decolorans crește, de asemenea, în păduri umede de molid și pin, însă carnea și piciorul ei devin vizibil cenușii până la negre cu vârsta sau la atingere, piciorul este lipsit de tonuri roșiatice, iar sporii sunt mai mari. Russula badia are pălăria brun-roșiatică mai închisă, miros rășinos pe vreme uscată și carne intens iute după o scurtă întârziere. Russula rhodopus crește sub molid, are pălăria de un roșu mai intens și lucios, piciorul puternic nuanțat cu roșu și carne amar-iute. Russula velenovskyi este mai mică, se asociază mai frecvent cu foioase pe lângă pin și are spori spinoși aproape izolați. Russula nobilis crește în principal cu fagul, rămâne mai convexă la maturitate și are picior pur alb, amprentă sporală albă și gust intens iute.",
+      "notes": "O evaluare globală din 2019 o încadrează la Risc scăzut (Least Concern), deși figurează ca amenințată pe unele liste roșii naționale, inclusiv în Țările de Jos și Ungaria. Este una dintre cele mai mari specii europene de Russula roșii cu gust blând, evitând terenurile calcaroase și urcând până la altitudini de 2090 m în Alpi. Adulți ai gândacului micofag Tritoma angulata au fost observați pe corpurile sale de fructificație."
+    },
+    "ru": {
+      "description": "Крупный, крепкий эктомикоризный пластинчатый гриб, плодоносящий одиночно или группами на влажной кислой почве в мшистых хвойных лесах и на торфяных болотах. Широко распространен в умеренной и бореальной Европе — наиболее обилен в Фенноскандии и на возвышенностях Центральной Европы — и заходит в Северную Азию (от Кавказа до Камчатки) и Северную Америку.",
+      "cap": "Шляпка диаметром 5–15 см (иногда до 20 см), толстомясистая, в молодости полушаровидная, затем выпуклая и со временем широко раскрытая до плоской с неглубоким вдавлением в центре (редко с низким бугорком). Окраска ярко-кроваво-красная, клубнично-красная, карминовая или оранжево-красная, в центре часто более темная, с возрастом выцветающая до бледно-оранжевых, желтовато-охристых или беловатых пятен. Край сначала слегка подогнутый и гладкий, с возрастом коротко-рубчатый. Кожица во влажную погоду блестящая и слегка слизистая, в сухую — матовая или слабо блестящая со слегка кованой текстурой, снимается примерно до половины радиуса или чуть дальше.",
+      "hymenium": "Пластинки в молодости частые, с возрастом становятся несколько более редкими, шириной 5–12 мм, ломкие, тонкие, приросшие узко или выемчато, у ножки иногда разветвленные, с немногочисленными или многочисленными пластиночками. Сначала белые до кремовых, при созревании становятся бледно-охристыми или сливочно-желтыми, с ровным краем, который у края шляпки часто имеет красноватый оттенок. Базидии булавовидные, 40–55 × 9–13,5 мкм, преимущественно четырехспоровые (редко одно- или двуспоровые). Хейлоцистиды 40–65 × 6–10 мкм, редкие и изменчивые по форме (цилиндрические, веретеновидные или шиловидные, иногда с придатком); плевроцистиды многочисленные, 55–120 × 7–13 мкм, слабо реагируют или совсем не реагируют с сульфобензальдегидом.",
+      "stipe": "Ножка высотой 4–15 см и толщиной 1–3 см (иногда до 4 см), крепкая и заметно высокая для этого рода, цилиндрическая или слегка булавовидная, в молодости плотная и сплошная, с возрастом становится губчато-выполненной до почти полой. Поверхность продольно-морщинистая, белая, часто с бледно-розовым или красноватым налетом (особенно в нижней половине), иногда при надавливании слегка желтеет, а с возрастом слабо сереет от основания; кольцо отсутствует.",
+      "flesh": "Мякоть у молодых плодовых тел плотная и ломкая, с возрастом становится мягкой и губчатой, белая, непосредственно под кожицей шляпки отчетливо красноватая или розовая; на срезе в основном не изменяется, хотя старые или пропитанные водой экземпляры могут слегка сереть. Запах слабый, невыразительный или тонкий фруктовый, при высыхании появляется аромат сушеных яблочных долек. Вкус мягкий, у молодых пластинок иногда слегка горьковато-вяжущий или едва заметно едкий. С сульфатом железа(II) (FeSO₄) мякоть окрашивается в серовато-розовый цвет, с фенолом — в коричневый, а с гваяком реакция переменчива: от оливково-зеленой до медленно синеющей или почти отрицательной.",
+      "sporePrint": "Споровый порошок бледно-охристый до охристого (IIIb по шкале Романьези). Базидиоспоры почти шаровидные до широкоэллипсоидных, 7,5–10,5(–12) × 6,3–8,5(–10) мкм, амилоидные, орнаментированные округлыми или слегка вытянутыми бородавками высотой до 1–1,2 мкм, соединенными тонкими линиями в неполную сеточку.",
+      "habitat": "Образует эктомикоризу с хвойными деревьями, главным образом с елью (Picea) и сосной (Pinus), реже с пихтой (Abies), лиственницей (Larix) или в северных регионах с березой (Betula). Плодоносит на влажных и сырых, кислых, бедных основаниями и питательными веществами почвах — обычно при pH ниже 4,5 — во мшистых хвойных лесах, заболоченных лесах и на торфяных болотах, часто среди сфагнума (Sphagnum) и черники (Vaccinium myrtillus), редко в кислых буковых лесах. Появляется с июля по октябрь (в некоторых районах Центральной Европы иногда с июня, а в Великобритании и Ирландии преимущественно с августа по октябрь).",
+      "uses": "Ценный съедобный гриб с мягким вкусом и плотной мякотью в молодом возрасте, широко собираемый в Скандинавии, Финляндии — где его часто продают на рынках — а также в Центральной и Восточной Европе. Он не требует предварительного отваривания и может готовиться сразу, сушиться или замораживаться, однако необходимо тщательное определение, поскольку в тех же мшистых хвойных местообитаниях встречаются едкие ядовитые красношляпочные виды Russula.",
+      "confusion": "Russula emetica разделяет те же сырые мшистые хвойные и болотные местообитания и имеет ярко-красную шляпку, но обычно мельче и хрупче, отличается чисто-белой ножкой без красноватых оттенков, белым споровым порошком и жгуче-едкой мякотью. Russula decolorans также растет во влажных еловых и сосновых лесах, но ее мякоть и ножка с возрастом или при повреждении заметно сереют до почернения, ножка лишена красноватых тонов, а споры крупнее. У Russula badia более темная красновато-коричневая шляпка, смолистый запах в сухую погоду и резко едкая мякоть с задержкой вкуса. Russula rhodopus растет под елями, имеет более насыщенно-красную блестящую шляпку, сильно покрасневшую ножку и горько-едкую мякоть. Russula velenovskyi мельче, чаще связана с лиственными деревьями наряду с сосной и имеет почти изолированные шипики на спорах. Russula nobilis растет преимущественно с буком, в зрелости остается более выпуклой, имеет чисто-белую ножку, белый споровый порошок и жгуче-едкий вкус.",
+      "notes": "По глобальной оценке 2019 года вид отнесен к категории вызывающих наименьшие опасения (Least Concern), хотя в некоторых национальных красных списках, включая Нидерланды и Венгрию, он числится под угрозой исчезновения. Это один из крупнейших мягких на вкус красных видов Russula в Европе, избегающий известковых почв и поднимающийся в Альпах до высоты 2090 м. На его плодовых телах отмечены взрослые жуки-грибовики Tritoma angulata."
+    },
+    "sk": {
+      "description": "Veľká, statná ektomykorízna lupeňovitá huba, ktorá rastie jednotlivo alebo v skupinách na vlhkej, kyslej pôde v machnatých ihličnatých lesoch a na rašeliniskách. Je rozšírená v miernom a boreálnom pásme Európy – najhojnejšie vo Fennoskandii a v stredoeurópskych pohoriach – a zasahuje aj do severnej Ázie (od Kaukazu po Kamčatku) a Severnej Ameriky.",
+      "cap": "5–15 cm široký (zriedkavo až 20 cm), hrubomäsitý, za mladi polguľovitý, neskôr klenutý a napokon plocho rozprestretý s plytkou stredovou preliačinou (zriedkavo s nízkym hrboľom). Sfarbený je jasne krvavočerveno, jahodovočerveno, karmínovo alebo oranžovočerveno, v strede býva tmavší a vekom bledne do bledo-oranžových, žltookrových až belavých škvŕn. Okraj je spočiatku mierne podvinutý a hladký, v dospelosti krátko ryhovaný. Pokožka je za vlhka lesklá a mierne slizká, za sucha matná až slabo lesklá s jemne kladivkovitou štruktúrou a dá sa zlúpať zhruba do polovice až mierne za polovicu polomeru klobúka.",
+      "hymenium": "Lupene sú za mladi husté, vekom o niečo redšie, 5–12 mm vysoké, krehké, tenké, pripojené až úzko prirastené, pri hlúbiku občas vidlicovito rozkonárené a premiešané malým až väčším počtom kratších lupienkov. Spočiatku sú biele až krémové, dozrievaním bledo-okrové až maslovožlté, s hladkým ostrím, ktoré býva pri okraji klobúka často červenkasto sfarbené. Bazídiá sú kyjakovité, 40–55 × 9–13,5 µm, zväčša štvorvýtrusné (zriedkavo jedno- alebo dvojvýtrusné). Cheilocystidy merajú 40–65 × 6–10 µm, sú riedke a tvarovo premenlivé (valcovité, vretenovité alebo šidlovité, občas s príveskom); pleurocystidy sú početné, 55–120 × 7–13 µm, a so sulfobenzaldehydom reagujú slabo alebo vôbec.",
+      "stipe": "4–15 cm vysoký a 1–3 cm hrubý (zriedkavo až 4 cm), pevný a na pomery rodu nápadne vysoký, valcovitý až mierne kyjakovitý, za mladi pevný a plný, vekom hubovito vypchatý až takmer dutý. Povrch je pozdĺžne vráskavý, biely a často s bledoružovým alebo červenkastým nádychom (najmä v spodnej polovici), po otlačení sa niekedy mierne zafarbuje dožlta a vekom od bázy slabo sivie; prsteň chýba.",
+      "flesh": "V mladých plodniciach je pevná a krehká, vekom mäkne a stáva sa hubovitou, je biela a bezprostredne pod pokožkou klobúka výrazne červenkastá až ružová; na reze sa väčšinou nemení, no staršie alebo nasiaknuté plodnice môžu slabo sivieť. Vôňa je slabá, nevýrazná až jemne ovocná a pri sušení pripomína sušené jablká. Chuť je mierna, v mladých lupeňoch občas slabo horkasto-trpká alebo len veľmi nepatrne štipľavá. Sírnanom železnatým (FeSO₄) sa dužina sfarbuje sivoružovo, fenolom dohneda a guajakovou tinktúrou premenlivo olivovozeleno až pomaly domodra alebo takmer nereaguje.",
+      "sporePrint": "Bledookrový až okrový (IIIb na Romagnesiho stupnici). Bazídiospóry sú takmer guľovité až široko elipsoidné, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amyloidné, ornamentované zaoblenými až mierne pretiahnutými bradavkami vysokými do 1–1,2 µm, ktoré sú spojené jemnými spojkami do neúplnej sieťky.",
+      "habitat": "Tvorí ektomykorízu s ihličnanmi, najmä so smrekom (Picea) a borovicou (Pinus), zriedkavejšie s jedľou (Abies), smrekovcom (Larix) alebo v severných oblastiach s brezou (Betula). Rastie na vlhkých až mokrých, kyslých, na bázy a živiny chudobných pôdach – zvyčajne s pH pod 4,5 – v machnatých ihličnatých lesoch, podmáčaných lesoch a na rašeliniskách, často v porastoch rašelinníka (Sphagnum) a brusnice čučoriedkovej (Vaccinium myrtillus), zriedkavo aj v kyslých bučinách. Plodnice sa objavujú od júla do októbra (v častiach strednej Európy občas už od júna).",
+      "uses": "Cenená jedlá huba s miernou chuťou a pevnou dužinou v mladosti, hojne zbieraná v Škandinávii, vo Fínsku – kde sa bežne predáva na trhoch – ako aj v strednej a východnej Európe. Nevyžaduje predváranie a možno ju priamo tepelne upravovať, sušiť či mraziť, nevyhnutné je však dôkladné určenie, keďže rovnaké machnaté ihličnaté stanovištia obývajú aj štipľavé a jedovaté červenoklobúkové druhy rodu Russula.",
+      "confusion": "Russula emetica obýva rovnaké vlhké machnaté ihličnaté lesy a rašeliniská a má jasne červený klobúk, býva však menšia a krehkejšia, má čisto biely hlúbik bez červenkastého nádychu, biely výtrusný prach a prudko štipľavú dužinu. Russula decolorans takisto rastie vo vlhkých smrekových a borovicových lesoch, jej dužina aj hlúbik však vekom alebo po poranení výrazne sivejú až černejú, hlúbik nemá červenkasté tóny a výtrusy sú väčšie. Russula badia má tmavší červenohnedý klobúk, za sucha živicovú vôňu a po chvíli intenzívne štipľavú dužinu. Russula rhodopus rastie pod smrekmi, má sýtejšie červený lesklý klobúk, výrazne červenkasto sfarbený hlúbik a horkasto-štipľavú dužinu. Russula velenovskyi je menšia, viaže sa častejšie aj na listnáče popri boroviciach a má takmer izolovane ostnaté výtrusy. Russula nobilis rastie predovšetkým pod bukmi, v dospelosti zostáva klenutejšia, má čisto biely hlúbik, biely výtrusný prach a prudko štipľavú chuť.",
+      "notes": "Globálne hodnotenie z roku 2019 ju radí medzi málo dotknuté druhy (Least Concern), na niektorých národných červených zoznamoch vrátane Holandska a Maďarska je však vedená ako ohrozená. Patrí medzi najväčšie mierne chutnajúce červené druhy rodu Russula v Európe, vyhýba sa vápenatým pôdam a v Alpách vystupuje až do nadmorskej výšky 2 090 m. Na jej plodniciach boli zaznamenané dospelce chrobáka Tritoma angulata."
+    },
+    "sl": {
+      "description": "Velika, čokata ektomikorizna lističarka, ki raste posamično ali v skupinah na vlažnih, kislih tleh v mahovitih iglastih gozdovih in na šotnih barjih. Široko je razširjena v zmernem in borealnem pasu Evrope – najpogosteje v Fenoskandiji in srednjeevropskih višavjih – ter sega v severno Azijo (od Kavkaza do Kamčatke) in Severno Ameriko.",
+      "cap": "Premer 5–15 cm (občasno do 20 cm), debelomesnat, pri mladih gobah polkroglast, nato izbočen in sčasoma široko razprt do zravnan s plitvo osrednjo vdolbino (redko z nizko grbico). Obarvan je živo krvavo rdeče, jagodno rdeče, karminasto ali oranžno rdeče, v sredini pogosto temnejši, s starostjo pa bledi v bledo oranžne, rumenkasto okraste ali belkaste lise. Rob je sprva rahlo podvihan in gladek, v starosti kratko nažlebkan. Kožica je v mokrem vremenu bleščeča in rahlo sluzasta, v suhem mat do rahlo sijoča z nežno kladivasto strukturo in se da olupiti približno do polovice ali nekoliko čez polovico polmera.",
+      "hymenium": "Lističi so pri mladih gobah gosti, s starostjo nekoliko redkejši, široki 5–12 mm, krhki, tanki, prirasli do ozko prirasli, pri betu občasno viličasti in pomešani z nekaj do številnimi lističniki. Sprva so beli do smetanasti, z zorenjem bledo okrasti do masleno rumeni, z gladkimi ostrinkami, ki so ob robu klobuka pogosto rdečkasto nadihnjene. Bazidiji so kijasti, 40–55 × 9–13,5 µm, večinoma štiritrosni (redko eno- ali dvotrosni). Heilocistide merijo 40–65 × 6–10 µm, so redke in spremenljive oblike (valjaste, vretenaste ali šilaste, včasih z izrastkom); plevrocistide so številne, 55–120 × 7–13 µm, in se s sulfobenzaldehidom odzivajo šibko ali sploh ne.",
+      "stipe": "Visok 4–15 cm in debel 1–3 cm (občasno do 4 cm), krepak in za ta rod opazno visok, valjast do rahlo kijast, mlad čvrst in poln, s starostjo gobasto polnjen do skoraj votel. Površina je vzdolžno nagubana, bela in pogosto bledo rožnato ali rdečkasto nadihnjena (zlasti v spodnji polovici), ob pritisku včasih rahlo porumeni, v starosti pa od dnišča rahlo posivi; obročka nima.",
+      "flesh": "Pri mladih trosnjakih je čvrsto in krhko, s starostjo postane mehko in gobasto, belo ter neposredno pod kožico klobuka izrazito rdečkasto do rožnato; na prerezu se večinoma ne spreminja, čeprav lahko starejši ali razmočeni primerki rahlo posivijo. Vonj je šibek, neizrazit ali rahlo saden, pri sušenju pa spominja na suhe jabolčne krhlje. Okus je blag, v mladih lističih občasno rahlo grenko-trpek ali komaj opazno pekoč. Z železovim(II) sulfatom (FeSO₄) se meso obarva sivo rožnato, s fenolom rjavo, z gvajakom pa spremenljivo olivno zeleno do počasi modro ali skoraj brez reakcije.",
+      "sporePrint": "Bledo okrast do okrast (IIIb po Romagnesijevi lestvici). Bazidiospore so skoraj kroglaste do široko elipsoidne, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amiloidne, okrašene z zaobljenimi do rahlo podolgovatimi bradavicami, visokimi do 1–1,2 µm, ki so s tankimi povezavami združene v nepopolno mrežico.",
+      "habitat": "Tvori ektomikorizo z iglavci, predvsem s smreko (Picea) in borom (Pinus), redkeje z jelko (Abies), macesnom (Larix) ali v severnih območjih z brezo (Betula). Raste na vlažnih do mokrih, kislih, z bazami in hranili revnih tleh – običajno pod pH 4,5 – v mahovitih iglastih gozdovih, barjanskih gozdovih in na šotnih barjih, pogosto med šotnim mahom (Sphagnum) in borovnico (Vaccinium myrtillus), redko pa v kislih bukovih gozdovih. Pojavlja se od julija do oktobra (v delih srednje Evrope občasno že od junija).",
+      "uses": "Cenjena užitna goba z blagim okusom in v mladosti čvrstim mesom, ki jo množično nabirajo v Skandinaviji, na Finskem – kjer jo pogosto prodajajo na tržnicah – ter v srednji in vzhodni Evropi. Ne zahteva predhodnega prekuhavanja in jo je mogoče neposredno pripraviti, posušiti ali zamrzniti, vendar je nujna skrbna določitev, saj na istih mahovitih rastiščih pod iglavci rastejo tudi pekoče, strupene rdečeklobuke vrste rodu Russula.",
+      "confusion": "Russula emetica raste na istih vlažnih, mahovitih rastiščih pod iglavci in na šotnih barjih ter ima živo rdeč klobuk, vendar je običajno manjša in krhkejša, ima povsem bel bet brez rdečkastih odtenkov, bel trosni prah in izrazito pekoče meso. Russula decolorans prav tako raste v vlažnih smrekovih in borovih gozdovih, vendar njeno meso in bet s starostjo ali ob poškodbi izrazito posivita do počrnita, bet nima rdečkastih odtenkov, trosi pa so večji. Russula badia ima temnejši rdečerjav klobuk, v suhem vremenu smolnat vonj in po kratkem premoru močno pekoče meso. Russula rhodopus raste pod smrekami, ima intenzivneje rdeč, bleščeč klobuk, močno rdečkasto nadihnjen bet in grenko-pekoče meso. Russula velenovskyi je manjša, pogosteje se poleg bora povezuje tudi z listavci in ima skoraj izolirano bodičaste trose. Russula nobilis raste predvsem pod bukvami, v zrelosti ostane bolj izbočena, ima povsem bel bet, bel trosni prah in močno pekoč okus.",
+      "notes": "Globalna ocena iz leta 2019 jo uvršča med najmanj ogrožene vrste (Least Concern), vendar je na nekaterih nacionalnih rdečih seznamih, med drugim na Nizozemskem in Madžarskem, navedena kot ogrožena. Spada med največje blage rdeče vrste rodu Russula v Evropi, izogiba se apnenčastim tlem, v Alpah pa sega do nadmorske višine 2090 m. Na njenih trosnjakih so zabeležili odrasle osebke hrošča Tritoma angulata."
+    },
+    "sr": {
+      "description": "Крупна, здепаста ектомикоризна гљива са листићима која плодоноси појединачно или у групама на влажном, киселом земљишту у маховинастим четинарским шумама и на тресавама. Широко је распрострањена у умереној и бореалној Европи – најбројнија у Феноскандији и средњоевропским побрђима – а допире и до северне Азије (од Кавказа до Камчатке) и Северне Америке.",
+      "cap": "Пречника 5–15 cm (понекад до 20 cm), дебелог меса, у младости полулоптаст, затим испупчен и напослетку широко раширен до раван са плитким средишњим удубљењем (ретко са ниским испупчењем). Обојен је јарко крвавоцрвено, јагодастоцрвено, карминцрвено или наранџастоцрвено, у средини често тамнији, а са старошћу бледи у бледонаранџасте, жутоокер или беличасте мрље. Обод је у почетку благо подвијен и гладак, у старости кратко нарезан. Кожица је по влажном времену сјајна и благо слузава, по сувом мат до слабо сјајна са фино кованом структуром и може се ољуштити приближно до половине или нешто преко половине полупречника шешира.",
+      "hymenium": "Листићи су у младости густи, са старошћу нешто ређи, високи 5–12 mm, крти, танки, прирасли до уско прирасли, уз дршку понекад рачвасти и помешани са мало до много краћих листића. У почетку су бели до кремасти, са сазревањем бледоокер до маслачножути, са глатким оштрицама које су уз обод шешира често црвенкасто нахукане. Базидије су батинасте, 40–55 × 9–13,5 µm, углавном четвороспорне (ретко једно- или двоспорне). Хеилоцистиде мере 40–65 × 6–10 µm, ретке су и променљивог облика (ваљкасте, вретенасте или шиљасте, понекад са додатком); плеуроцистиде су бројне, 55–120 × 7–13 µm, и са сулфобензалдехидом реагују слабо или уопште не реагују.",
+      "stipe": "Висине 4–15 cm и дебљине 1–3 cm (понекад до 4 cm), чврста и за овај род упадљиво висока, ваљкаста до благо батинаста, у младости тврда и пуна, са старошћу сунђерасто испуњена до готово шупља. Површина је уздужно наборана, бела и често бледоружичасто или црвенкасто нахукана (нарочито у доњој половини), на додир понекад благо жути, а у старости од основе слабо сиви; нема прстен.",
+      "flesh": "Код младих плодних тела чврсто је и крто, са старошћу постаје меко и сунђерасто, бело и непосредно испод кожице шешира изразито црвенкасто до ружичасто; на пресеку углавном не мења боју, иако старији или водом натопљени примерци могу благо да посиве. Мирис је слаб, неизразит или благо воћни, а при сушењу развија мирис сушених кришки јабуке. Укус је благ, у младим листићима понекад благо горкасто-опор или једва приметно љут. Са гвожђе(II)-сулфатом (FeSO₄) месо постаје сиворужичасто, са фенолом смеђе, а са гвајаковом тинктуром променљиво маслинастозелено до споро плаво или готово без реакције.",
+      "sporePrint": "Бледоокер до окер (IIIb на Ромањезијевој скали). Базидиоспоре су готово лоптасте до широко елипсоидне, 7,5–10,5(–12) × 6,3–8,5(–10) µm, амилоидне, украшене заобљеним до благо издуженим брадавицама високим до 1–1,2 µm, повезаним финим линијама у непотпуну мрежицу.",
+      "habitat": "Гради ектомикоризу са четинарима, првенствено са смрчом (Picea) и бором (Pinus), ређе са јелом (Abies), аришом (Larix) или у северним областима са брезом (Betula). Плодоноси на влажним до мокрим, киселим, базама и хранљивим материјама сиромашним земљиштима – обично испод pH 4,5 – у маховинастим четинарским шумама, мочварним шумама и на тресавама, често међу тресетном маховином (Sphagnum) и боровницом (Vaccinium myrtillus), а ретко у киселим буковим шумама. Јавља се од јула до октобра (у деловима средње Европе понекад већ од јуна).",
+      "uses": "Цењена јестива гљива благог укуса и у младости чврстог меса, која се широко сакупља широм Скандинавије, у Финској – где се редовно продаје на пијацама – као и у средњој и источној Европи. Не захтева претходно прокувавање и може се непосредно припремати, сушити или замрзавати, али је пажљиво одређивање неопходно јер на истим маховинастим четинарским стаништима расту и љуте, отровне врсте рода Russula са црвеним шеширом.",
+      "confusion": "Russula emetica дели иста влажна, маховинаста четинарска станишта и тресаве и има јаркоцрвени шешир, али је обично мања и крхкија, има чисто белу дршку без црвенкастих нијанси, бео отисак спора и веома љуто месо. Russula decolorans такође расте у влажним смрчевим и боровим шумама, али јој месо и дршка са старошћу или на повреду изразито сиве до поцрне, дршка нема црвенкасте тонове, а споре су крупније. Russula badia има тамнији црвенкастосмеђи шешир, по сувом времену смоласт мирис и после краћег одлагања интензивно љуто месо. Russula rhodopus расте под смрчама, има интензивније црвен, сјајан шешир, снажно црвенкасто нахукану дршку и горко-љуто месо. Russula velenovskyi је мања, чешће се осим уз бор везује и уз лишћаре и има готово изоловано бодљикаве споре. Russula nobilis расте претежно уз букву, у зрелости остаје испупченија, има чисто белу дршку, бео отисак спора и веома љут укус.",
+      "notes": "Глобална процена из 2019. године сврстава је у најмање угрожене врсте (Least Concern), али је на појединим националним црвеним листама, укључујући Холандију и Мађарску, наведена као угрожена. Једна је од најкрупнијих благих црвених врста рода Russula у Европи, избегава кречњачка земљишта, а у Алпима достиже надморску висину до 2090 m. На њеним плодним телима забележене су одрасле јединке тврдокрилца Tritoma angulata."
+    },
+    "sv": {
+      "description": "En stor, kraftig ektomykorrhizabildande skivling som bildar fruktkroppar enstaka eller i grupper på fuktig, sur mark i mossrika barrskogar och myrar. Vitt spridd i tempererade och boreala Europa — vanligast i Fennoskandia och de centraleuropeiska bergstrakterna — och sträcker sig vidare in i norra Asien (från Kaukasus till Kamtjatka) och Nordamerika.",
+      "cap": "5–15 cm bred (ibland upp till 20 cm), tjockköttig, halvklotformad som ung, därefter välvd och slutligen brett utbredd till utplanad med en grund fördjupning i mitten (sällan med en låg puckel). Färgad klart blodröd, jordgubbsröd, karminröd eller orangeröd, ofta mörkare i mitten och med åldern bleknande i blekorange, gulockra eller vitaktiga fläckar. Kanten är till en början svagt inrullad och slät, senare kort strimmig med åldern. Hatthuden är glänsande och lätt klibbig i fuktigt väder, matt till svagt glänsande med en fint hamrad struktur i torrt väder, och kan dras av ungefär halvvägs eller något mer än halvvägs mot mitten.",
+      "hymenium": "Skivorna är täta som unga och blir något glesare med åldern, 5–12 mm höga, spröda, tunna, urnupna till smalt vidväxta, ibland gaffelgrenade nära foten och uppblandade med få till talrika mellanskivor. Först vita till gräddvita, senare mognande till blekockra eller smörgula, med släta eggar som ofta är rödtonade nära hattkanten. Basidierna är klubbformade, 40–55 × 9–13,5 µm, mestadels fyrsporiga (sällan en- eller tvåsporiga). Cheilocystiderna mäter 40–65 × 6–10 µm och är glesa och varierande i form (cylindriska, spolformade eller sylformade, ibland med bihang); pleurocystiderna är talrika, 55–120 × 7–13 µm, och reagerar svagt eller inte alls med sulfobenzaldehyd.",
+      "stipe": "4–15 cm hög och 1–3 cm tjock (ibland upp till 4 cm), kraftig och påfallande hög för släktet, cylindrisk till svagt klubbformad, fast och kompakt som ung, senare svampigt fylld till nästan ihålig med åldern. Ytan är längdrynkig, vit och ofta anlupen i blekrosa eller rödaktigt (särskilt på den nedre halvan), ibland lätt gulnande vid beröring och svagt grånande från basen med åldern; ring saknas.",
+      "flesh": "Fast och sprött hos unga fruktkroppar, mjukt och svampigt med åldern, vitt och tydligt rödaktigt till rosa omedelbart under hatthuden; i stort sett oföränderligt i snitt, även om äldre eller vattendränkta exemplar kan gråna lätt. Lukten är svag, obestämd eller subtilt fruktig, och vid torkning utvecklas en doft av torkade äppelskivor. Smaken är mild, ibland svagt bittert sammandragande eller mycket lätt skarp i unga skivor. Med järn(II)sulfat (FeSO₄) färgas köttet grårosa, med fenol brunt och med guajak varierande olivgrönt till långsamt blått eller nästan negativt.",
+      "sporePrint": "Blekockra till ockra (IIIb på Romagnesis skala). Basidiesporerna är nästan klotrunda till brett ellipsoida, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amyloida, ornamenterade med rundade till svagt avlånga vårtor upp till 1–1,2 µm höga, förbundna med fina linjer till ett ofullständigt nätverk.",
+      "habitat": "Ektomykorrhizabildande med barrträd, främst gran (Picea) och tall (Pinus), mer sällan ädelgran (Abies), lärk (Larix) eller björk (Betula) i nordliga trakter. Växer på fuktig till blöt, sur, bas- och näringsfattig mark — vanligtvis under pH 4,5 — i mossrika barrskogar, sumpskogar och myrar, ofta bland vitmossa (Sphagnum) och blåbär (Vaccinium myrtillus), och sällan i sur bokskog. Förekommer från juli till oktober (ibland redan från juni i delar av Centraleuropa, och främst augusti till oktober i Storbritannien och Irland).",
+      "uses": "En uppskattad matsvamp med mild smak och fast konsistens som ung, flitigt plockad i Skandinavien, Finland — där den ofta säljs på marknader — samt i Central- och Östeuropa. Den kräver ingen förvällning och kan tillagas direkt, torkas eller frysas, men noggrann artbestämning är avgörande eftersom skarpa, giftiga rödhattade Russula-arter delar samma mossrika barrskogsmiljöer.",
+      "confusion": "Russula emetica delar samma blöta, mossrika barrskogs- och myrmiljöer samt den klart röda hatten, men är vanligen mindre och skörare, har en rent vit fot utan rödaktiga inslag, vitt sporavtryck och brännande skarpt kött. Russula decolorans växer också i fuktiga gran- och tallskogar, men dess kött och fot grånar till svartnar tydligt med åldern eller vid beröring, foten saknar rödaktiga toner och sporerna är större. Russula badia har en mörkare rödbrun hatt, kådartad lukt i torrt väder och intensivt skarpt kött efter en stund. Russula rhodopus växer under gran, har en mer intensivt röd, glänsande hatt, kraftigt rödanlupen fot och bittert-skarpt kött. Russula velenovskyi är mindre, associeras oftare med lövträd utöver tall och har nästan isolerat taggiga sporer. Russula nobilis växer främst med bok, förblir mer välvd vid mognad och har rent vit fot, vitt sporavtryck och brännande skarp smak.",
+      "notes": "En global bedömning från 2019 klassificerar den som Livskraftig (Least Concern), även om den är upptagen som hotad på vissa nationella rödlistor, bland annat i Nederländerna och Ungern. Den är en av Europas största mildsmakande röda Russula-arter, undviker kalkrik mark och når höjder upp till 2090 m i Alperna. Fullbildade individer av svampbaggen Tritoma angulata har påträffats på dess fruktkroppar."
+    },
+    "tr": {
+      "description": "Yosunlu iğne yapraklı ormanlarda ve turba bataklıklarında nemli, asidik toprak üzerinde tek tek ya da gruplar hâlinde gelişen iri, sağlam yapılı ektomikorizal bir lamelli mantardır. Ilıman ve boreal Avrupa boyunca geniş bir yayılışa sahip olup özellikle Fennoskandiya ve Orta Avrupa yüksek kesimlerinde boldur; ayrıca Kuzey Asya'ya (Kafkasya'dan Kamçatka'ya) ve Kuzey Amerika'ya kadar uzanır.",
+      "cap": "Şapka 5–15 cm çapında (bazen 20 cm'ye ulaşır), kalın etli, gençken yarım küre biçiminde, ardından dışbükey ve zamanla ortası sığ çukurlu olarak genişçe açılmış ya da düzleşmiştir (nadiren alçak bir göbeğe sahiptir). Parlak kan kırmızısı, çilek kırmızısı, karmin veya turuncu-kırmızı renktedir; merkezi genellikle daha koyudur ve yaşlandıkça soluk turuncu, sarımsı okra ya da beyazımsı lekelere açılır. Kenarı başlangıçta hafifçe içe kıvrık ve düzdür, yaşlandıkça kısa yivli bir görünüm kazanır. Şapka derisi ıslakken parlak ve hafif yapışkan, kuruyken mat veya hafif parlak ve ince çekiçlenmiş dokuludur; yarıçapın yaklaşık yarısına veya biraz daha fazlasına kadar soyulabilir.",
+      "hymenium": "Lameller gençken sık, yaşlandıkça biraz daha aralıklı, 5–12 mm eninde, kırılgan, ince, sapa darca ya da hafifçe bağlanmış, sap yakınında bazen çatallı ve az ya da çok sayıda ara lamelle karışık hâldedir. Başlangıçta beyaz ila krem rengindedir, olgunlaştıkça soluk okra veya tereyağı sarısına döner; düz kenarları şapka kenarına yakın yerlerde sık sık kırmızımsı renk alır. Bazidiyumlar çomak biçiminde, 40–55 × 9–13,5 µm, çoğunlukla dört sporludur (nadiren bir veya iki sporlu). Keilosistidiyumlar 40–65 × 6–10 µm boyutlarında, seyrek ve değişken biçimlidir (silindirik, iğ biçimli veya biz şeklinde, bazen uzantılı); plevrosistidiyumlar bol, 55–120 × 7–13 µm boyutlarındadır ve sülfobenzaldehit ile zayıf tepki verir ya da hiç tepki vermez.",
+      "stipe": "Sap 4–15 cm uzunluğunda ve 1–3 cm kalınlığında (bazen 4 cm'ye kadar), sağlam ve cinsine göre dikkat çekici ölçüde uzundur; silindirik ila hafif çomak biçimli, gençken sert ve içi dolu, yaşlandıkça süngerimsi dolgulu veya neredeyse içi boş hâle gelir. Yüzeyi boylamasına kırışık, beyaz ve sıklıkla (özellikle alt yarısına doğru) soluk pembe ya da kırmızımsı tonludur; bazen ezildiğinde hafifçe sararır ve yaşlandıkça tabandan hafifçe grileşir; yüzük yoktur.",
+      "flesh": "Etli kısım genç meyve gövdelerinde sert ve kırılgan, yaşlandıkça yumuşak ve süngerimsidir; beyaz renktedir ve şapka derisinin hemen altında belirgin biçimde kırmızımsı ila pembe ton taşır; kesildiğinde büyük ölçüde renk değiştirmez, ancak yaşlı veya suya doymuş örnekler hafifçe grileşebilir. Kokusu zayıf, belirsiz ya da hafif meyvemsidir; kururken kurutulmuş elma dilimi kokusu geliştirir. Tadı yumuşaktır, genç lamellerde bazen hafif acımsı-buruk ya da çok hafif yakıcı olabilir. Demir(II) sülfat (FeSO₄) ile etli kısım grimsi pembeye, fenol ile kahverengiye döner; guayak ile tepkimesi zeytin yeşilinden yavaşça maviye veya neredeyse negatife kadar değişkenlik gösterir.",
+      "sporePrint": "Spor izi soluk okra ila okra rengindedir (Romagnesi ölçeğinde IIIb). Bazidiyosporlar neredeyse küresel ila geniş elipsoid, 7,5–10,5(–12) × 6,3–8,5(–10) µm, amiloid olup ince bağlantı çizgileriyle tamamlanmamış bir ağ oluşturan 1–1,2 µm yüksekliğe kadar yuvarlak veya hafif uzamış siğillerle süslüdür.",
+      "habitat": "Başta ladin (Picea) ve çam (Pinus) olmak üzere iğne yapraklı ağaçlarla, daha seyrek olarak göknar (Abies), melez (Larix) ya da kuzey bölgelerde huş (Betula) ile ektomikorizal ilişki kurar. Nemli ila ıslak, asidik, baz ve besin maddesi bakımından fakir topraklarda — tipik olarak pH 4,5'in altında — yosunlu iğne yapraklı ormanlarda, bataklık ormanlarında ve turba bataklıklarında, sıklıkla Sphagnum yosunu ve yaban mersini (Vaccinium myrtillus) arasında, nadiren de asidik kayın ormanlarında görülür. Temmuzdan ekime kadar ortaya çıkar (Orta Avrupa'nın bazı kesimlerinde bazen hazirandan itibaren, Britanya ve İrlanda'da ise ağırlıklı olarak ağustostan ekime kadar).",
+      "uses": "Yumuşak tadı ve gençken sert dokusuyla beğenilen yenilebilir bir mantardır; İskandinavya'da, pazarlarda yaygın olarak satıldığı Finlandiya'da ve Orta ile Doğu Avrupa'da geniş ölçüde toplanır. Ön haşlama gerektirmez ve doğrudan pişirilebilir, kurutulabilir veya dondurulabilir; ancak aynı yosunlu iğne yapraklı yaşam alanlarında yakıcı ve zehirli kırmızı şapkalı Russula türleri de bulunduğundan dikkatli teşhis şarttır.",
+      "confusion": "Russula emetica aynı ıslak, yosunlu iğne yapraklı ve turba bataklığı yaşam alanlarını ve parlak kırmızı şapkayı paylaşır, ancak genellikle daha küçük ve kırılgandır; kırmızımsı ton taşımayan saf beyaz bir sapa, beyaz spor izine ve yakıcı acı bir etli kısma sahiptir. Russula decolorans da nemli ladin ve çam ormanlarında yetişir, ancak etli kısmı ve sapı yaşlandıkça veya ezildiğinde belirgin biçimde grileşip kararır, sapında kırmızımsı tonlar yoktur ve sporları daha büyüktür. Russula badia daha koyu kırmızımsı kahverengi bir şapkaya, kuru havada reçineli bir kokuya ve gecikmeli olarak şiddetle yakıcı bir etli kısma sahiptir. Russula rhodopus ladin altında yetişir, daha yoğun kırmızı ve parlak bir şapkaya, belirgin biçimde kırmızımsı bir sapa ve acı-yakıcı bir etli kısma sahiptir. Russula velenovskyi daha küçüktür, çamın yanı sıra geniş yapraklı ağaçlarla daha sık ilişkilidir ve sporları neredeyse tek tek dikenlidir. Russula nobilis başlıca kayınla büyür, olgunlukta daha dışbükey kalır, saf beyaz bir sapa, beyaz spor izine ve yakıcı acı bir tada sahiptir.",
+      "notes": "2019 tarihli küresel değerlendirme türü Asgari Endişe (Least Concern) kategorisinde sınıflandırmıştır; bununla birlikte Hollanda ve Macaristan dâhil bazı ulusal kırmızı listelerde tehdit altında olarak yer almaktadır. Kireçli topraklardan kaçınan ve Alpler'de 2.090 m yüksekliğe kadar çıkabilen bu tür, Avrupa'daki en iri yumuşak tatlı kırmızı Russula türlerinden biridir. Meyve gövdelerinde Tritoma angulata mantar böceğinin erginleri kaydedilmiştir."
+    },
+    "uk": {
+      "description": "Великий, міцний ектомікоризний пластинчастий гриб, що плодоносить поодинці або групами на вологому кислому ґрунті у моховитих хвойних лісах і на торфових болотах. Широко поширений у помірній та бореальній Європі — найчисленніший у Фенноскандії та на височинах Центральної Європи — і сягає Північної Азії (від Кавказу до Камчатки) та Північної Америки.",
+      "cap": "Шапинка діаметром 5–15 см (іноді до 20 см), товстом'ясиста, замолоду напівкуляста, згодом опукла і врешті широко розпростерта до плоскої з неглибокою заглибиною в центрі (рідко з низьким горбком). Забарвлення яскраво-криваво-червоне, полунично-червоне, кармінове або оранжево-червоне, у центрі часто темніше, з віком вицвітає до блідо-оранжевих, жовтувато-охристих або білуватих плям. Край спочатку злегка підігнутий і гладенький, з віком коротко-рубчастий. Шкірка у вологу погоду блискуча й злегка клейка, у суху — матова або слабко блискуча зі злегка кованою текстурою, знімається приблизно до половини радіуса або трохи далі.",
+      "hymenium": "Пластинки замолоду густі, з віком стають дещо рідшими, 5–12 мм завширшки, ламкі, тонкі, вузько приросли або майже вільні, біля ніжки іноді розгалужені, з нечисленними або численними пластиночками. Спочатку білі до кремових, у міру дозрівання стають блідо-охристими або вершково-жовтими, з рівним краєм, який біля краю шапинки часто має червонуватий відтінок. Базидії булавоподібні, 40–55 × 9–13,5 мкм, переважно чотириспорові (рідко одно- або двоспорові). Хейлоцистиди 40–65 × 6–10 мкм, нечисленні та мінливі за формою (циліндричні, веретеноподібні або шилоподібні, іноді з придатком); плевроцистиди численні, 55–120 × 7–13 мкм, реагують із сульфобензальдегідом слабко або зовсім не реагують.",
+      "stipe": "Ніжка заввишки 4–15 см і завтовшки 1–3 см (іноді до 4 см), міцна й помітно висока для цього роду, циліндрична або злегка булавоподібна, замолоду щільна й суцільна, з віком стає губчасто-виповненою до майже порожнистої. Поверхня поздовжньо-зморшкувата, біла, часто з блідо-рожевим або червонуватим відтінком (особливо в нижній половині), іноді при пошкодженні злегка жовтіє, а з віком слабко сіріє від основи; кільця немає.",
+      "flesh": "М'якуш у молодих плодових тіл щільний і ламкий, з віком стає м'яким і губчастим, білий, безпосередньо під шкіркою шапинки виразно червонуватий або рожевий; на зрізі здебільшого не змінюється, хоча старі або перезволожені екземпляри можуть злегка сіріти. Запах слабкий, невиразний або тонкий фруктовий, під час висихання з'являється аромат сушених яблучних часточок. Смак м'який, у молодих пластинках іноді злегка гіркувато-терпкий або ледь їдкий. Від сульфату заліза(II) (FeSO₄) м'якуш стає сірувато-рожевим, від фенолу — коричневим, а з гваяком реакція мінлива: від оливково-зеленої до повільного посиніння або майже негативної.",
+      "sporePrint": "Споровий порошок блідо-охристий до охристого (IIIb за шкалою Романьєзі). Базидіоспори майже кулясті до широко-еліпсоподібних, 7,5–10,5(–12) × 6,3–8,5(–10) мкм, амілоїдні, орнаментовані округлими або злегка видовженими бородавками заввишки до 1–1,2 мкм, поєднаними тонкими лініями в неповну сіточку.",
+      "habitat": "Утворює ектомікоризу з хвойними деревами, переважно зі смерекою (Picea) та сосною (Pinus), рідше з ялицею (Abies), модриною (Larix), а в північних регіонах — із березою (Betula). Плодоносить на вологих і мокрих, кислих, бідних на основи й поживні речовини ґрунтах — зазвичай із pH нижче 4,5 — у моховитих хвойних лісах, заболочених лісах і на торфових болотах, часто серед сфагнуму (Sphagnum) та чорниці (Vaccinium myrtillus), рідко в кислих букових лісах. З'являється з липня по жовтень (подекуди в Центральній Європі іноді з червня, а у Великій Британії та Ірландії переважно з серпня по жовтень).",
+      "uses": "Цінний їстівний гриб із м'яким смаком і щільною консистенцією замолоду, який широко збирають у Скандинавії, Фінляндії — де його часто продають на ринках — а також у Центральній та Східній Європі. Він не потребує попереднього відварювання і придатний для безпосереднього приготування, сушіння або заморожування, однак необхідне ретельне визначення, оскільки в тих самих моховитих хвойних місцезростаннях трапляються їдкі отруйні червоношапинкові види Russula.",
+      "confusion": "Russula emetica трапляється в тих самих вологих моховитих хвойних і болотних місцезростаннях та має яскраво-червону шапинку, але зазвичай дрібніша й тендітніша, має чисто-білу ніжку без червонуватих відтінків, білий споровий порошок і пекучо-їдкий м'якуш. Russula decolorans також росте у вологих смерекових і соснових лісах, проте її м'якуш і ніжка з віком або при пошкодженні виразно сіріють аж до почорніння, ніжка позбавлена червонуватих тонів, а спори більші. Russula badia має темнішу червонувато-коричневу шапинку, смолистий запах у суху погоду та різко їдкий м'якуш із затримкою смаку. Russula rhodopus росте під смереками, має насиченішу червону блискучу шапинку, сильно червонувату ніжку та гірко-їдкий м'якуш. Russula velenovskyi дрібніша, частіше пов'язана з листяними деревами поряд із сосною і має майже ізольовані шипики на спорах. Russula nobilis росте переважно з буком, у зрілості залишається більш опуклою, має чисто-білу ніжку, білий споровий порошок і пекучо-їдкий смак.",
+      "notes": "За глобальною оцінкою 2019 року вид віднесено до категорії видів під найменшою загрозою (Least Concern), хоча в деяких національних червоних списках, зокрема в Нідерландах та Угорщині, він зазначений як такий, що перебуває під загрозою. Це один із найбільших м'яких на смак червоних видів Russula в Європі, який уникає вапнякових ґрунтів і підіймається в Альпах до висоти 2090 м. На його плодових тілах реєстрували дорослих жуків-грибовиків Tritoma angulata."
+    },
+    "zh": {
+      "description": "大型且粗壯的外生菌根傘菌，單生或群生於長滿苔蘚的針葉林及泥炭沼澤中潮濕、酸性的地面上。廣泛分布於溫帶及北方歐洲——以芬諾斯坎底亞與中歐高地最為豐富——並延伸至北亞（自高加索至堪察加）與北美洲。",
+      "cap": "菌蓋直徑5–15 cm（偶爾可達20 cm），肉質厚實；幼時呈半球形，隨後呈凸面，最終寬展至平展且中央略凹（極少具低矮中央凸起）。呈鮮亮的血紅色、草莓紅、洋紅或橘紅色，中央常較深，老後褪為淡橘色、黃赭色或帶白斑。菌蓋邊緣初略內捲且平滑，老後具短條紋。菌蓋表皮潮濕時具光澤且微黏，乾燥時呈霧面至微具光澤並帶有細微錘紋質感，可剝離至約半徑一半或略超過一半。",
+      "hymenium": "菌褶幼時密集，老後略疏，寬5–12 mm，脆而薄，直生至窄附生，近菌柄處偶有分叉，間雜少量至多量小菌褶。初為白色至乳白色，成熟後轉為淡赭色或奶油黃色，褶緣平滑，近菌蓋邊緣處常帶紅暈。擔子呈棍棒狀，40–55 × 9–13.5 µm，多為四孢（罕見單孢或雙孢）。褶緣囊狀體40–65 × 6–10 µm，稀疏且形狀多變（圓柱形、紡錘形或錐形，有時具附屬突起）；褶側囊狀體眾多，55–120 × 7–13 µm，與磺基苯甲醛反應微弱或無反應。",
+      "stipe": "菌柄高4–15 cm、粗1–3 cm（偶爾可達4 cm），在此屬中顯得特別高大粗壯，圓柱形至微棍棒狀；幼時堅實飽滿，老後呈海綿狀充實至近中空。表面具縱皺紋，白色，常染有淡粉紅或淺紅暈（尤以下半部明顯），碰傷時有時微泛黃，老後自基部微呈灰色；無菌環。",
+      "flesh": "菌肉在幼嫩子實體中堅實而脆，老後變得柔軟呈海綿狀；白色，菌蓋表皮正下方明顯呈紅色至粉紅色；切開後大多不變色，但老熟或吸飽水分的標本可能微泛灰。氣味微弱、不明顯或略帶果香，乾燥後會散發蘋果乾片的氣味。味道溫和，幼嫩菌褶偶帶極微弱的苦澀或輕微辛辣。菌肉遇硫酸亞鐵（FeSO₄）呈灰粉紅色，遇苯酚呈褐色，遇癒創木酊則變化較大，呈橄欖綠至緩慢變藍或近陰性。",
+      "sporePrint": "孢子印呈淡赭色至赭色（羅馬涅西色標IIIb）。擔孢子近球形至寬橢圓形，7.5–10.5(–12) × 6.3–8.5(–10) µm，類澱粉質，表面具高達1–1.2 µm的圓鈍至微長疣突，並由細連線相接成不完整網紋。",
+      "habitat": "與針葉樹形成外生菌根，主要為雲杉屬（Picea）與松屬（Pinus），在北方地區較少與冷杉屬（Abies）、落葉松屬（Larix）或樺木屬（Betula）共生。生於苔蘚針葉林、沼澤林與泥炭沼澤中潮濕至多水、酸性且貧鹼貧養的土壤（pH通常低於4.5），常見於水蘚（Sphagnum）與歐洲越橘（Vaccinium myrtillus）之間，罕見於酸性山毛櫸林。出菇期為7月至10月（中歐部分地區偶見於6月起，英國與愛爾蘭主要為8月至10月）。",
+      "uses": "頗受好評的食用菇，幼嫩時風味溫和、質地堅實，在斯堪地那維亞各地、市場上常見販售的芬蘭，以及中歐與東歐均有廣泛採集。無需汆燙即可直接烹調、乾燥或冷凍保存，但務必謹慎辨識，因為具辛辣味且有毒的紅蓋Russula屬物種亦生於相同的苔蘚針葉林環境中。",
+      "confusion": "Russula emetica與本種共享潮濕的苔蘚針葉林與泥炭沼澤生境及鮮紅菌蓋，但通常較小且更易碎，菌柄純白無紅暈，孢子印白色，菌肉極為辛辣。Russula decolorans同樣生於潮濕的雲杉與松林，但其菌肉與菌柄隨老化或碰傷會明顯轉灰至變黑，菌柄無紅色調，且孢子較大。Russula badia菌蓋呈較深的紅褐色，乾燥天氣具樹脂氣味，且菌肉咀嚼片刻後極為辛辣。Russula rhodopus生於雲杉下，菌蓋紅得更濃豔且具光澤，菌柄帶強烈紅暈，菌肉苦辣。Russula velenovskyi體型較小，較常與闊葉樹及松樹共生，孢子刺突幾乎彼此孤立。Russula nobilis主要與山毛櫸共生，成熟後仍較呈凸面，菌柄純白、孢子印白色，且味道極為辛辣。",
+      "notes": "2019年全球評估將其列為無危（Least Concern），不過在荷蘭與匈牙利等部分國家的紅皮書中名列受脅物種。本種是歐洲體型最大、味道溫和的紅色Russula物種之一，避開石灰質土壤，在阿爾卑斯山區海拔可達2,090 m。其子實體上曾記錄有大蕈蟲科甲蟲Tritoma angulata的成蟲。"
+    },
+    "zh-hans": {
+      "description": "大型且粗壮的外生菌根伞菌，单生或群生于长满苔藓的针叶林和泥炭沼泽中潮湿、酸性的地面上。广泛分布于温带和北方欧洲——以芬诺斯坎底亚与中欧高地最为丰富——并延伸至北亚（从高加索到堪察加）和北美洲。",
+      "cap": "菌盖直径5–15 cm（偶尔可达20 cm），肉质厚实；幼时呈半球形，随后呈凸面，最终宽展至平展且中央略凹（极少具低矮中央凸起）。呈鲜亮的血红色、草莓红、洋红或橘红色，中央常较深，老后褪为淡橘色、黄赭色或带白斑。菌盖边缘初略内卷且平滑，老后具短条纹。菌盖表皮潮湿时具光泽且微黏，干燥时呈雾面至微具光泽并带有细微锤纹质感，可剥离至约半径一半或略超过一半。",
+      "hymenium": "菌褶幼时密集，老后略疏，宽5–12 mm，脆而薄，直生至窄附生，近菌柄处偶有分叉，间杂少量至多量小菌褶。初为白色至乳白色，成熟后转为淡赭色或奶油黄色，褶缘平滑，近菌盖边缘处常带红晕。担子呈棍棒状，40–55 × 9–13.5 µm，多为四孢（罕见单孢或双孢）。褶缘囊状体40–65 × 6–10 µm，稀疏且形状多变（圆柱形、纺锤形或锥形，有时具附属突起）；褶侧囊状体众多，55–120 × 7–13 µm，与磺基苯甲醛反应微弱或无反应。",
+      "stipe": "菌柄高4–15 cm、粗1–3 cm（偶尔可达4 cm），在此属中显得特别高大粗壮，圆柱形至微棍棒状；幼时坚实饱满，老后呈海绵状充实至近中空。表面具纵皱纹，白色，常染有淡粉红或浅红晕（尤以下半部明显），碰伤时有时微泛黄，老后自基部微呈灰色；无菌环。",
+      "flesh": "菌肉在幼嫩子实体中坚实而脆，老后变得柔软呈海绵状；白色，菌盖表皮正下方明显呈红色至粉红色；切开后大多不变色，但老熟或吸饱水分的标本可能微泛灰。气味微弱、不明显或略带果香，干燥后会散发苹果干片的气味。味道温和，幼嫩菌褶偶带极微弱的苦涩或轻微辛辣。菌肉遇硫酸亚铁（FeSO₄）呈灰粉红色，遇苯酚呈褐色，遇愈创木酊则变化较大，呈橄榄绿至缓慢变蓝或近阴性。",
+      "sporePrint": "孢子印呈淡赭色至赭色（罗马涅西色标IIIb）。担孢子近球形至宽椭圆形，7.5–10.5(–12) × 6.3–8.5(–10) µm，类淀粉质，表面具高达1–1.2 µm的圆钝至微长疣突，并由细连线相接成不完整网纹。",
+      "habitat": "与针叶树形成外生菌根，主要为云杉属（Picea）与松属（Pinus），在北方地区较少与冷杉属（Abies）、落叶松属（Larix）或桦木属（Betula）共生。生于苔藓针叶林、沼泽林与泥炭沼泽中潮湿至多水、酸性且贫碱贫养的土壤（pH通常低于4.5），常见于泥炭藓（Sphagnum）与欧洲越橘（Vaccinium myrtillus）之间，罕见于酸性水青冈林。出菇期为7月至10月（中欧部分地区偶见于6月起，英国与爱尔兰主要为8月至10月）。",
+      "uses": "颇受好评的食用菌，幼嫩时风味温和、质地坚实，在斯堪的纳维亚各地、市场上常见售卖的芬兰，以及中欧与东欧均有广泛采集。无需焯水即可直接烹调、干燥或冷冻保存，但务必谨慎辨识，因为具辛辣味且有毒的红盖Russula属物种也生于相同的苔藓针叶林环境中。",
+      "confusion": "Russula emetica与本种共享潮湿的苔藓针叶林与泥炭沼泽生境及鲜红菌盖，但通常较小且更易碎，菌柄纯白无红晕，孢子印白色，菌肉极为辛辣。Russula decolorans同样生于潮湿的云杉与松林，但其菌肉与菌柄随老化或碰伤会明显转灰至变黑，菌柄无红色调，且孢子较大。Russula badia菌盖呈较深的红褐色，干燥天气具树脂气味，且菌肉咀嚼片刻后极为辛辣。Russula rhodopus生于云杉下，菌盖红得更浓艳且具光泽，菌柄带强烈红晕，菌肉苦辣。Russula velenovskyi体型较小，较常与阔叶树及松树共生，孢子刺突几乎彼此孤立。Russula nobilis主要与水青冈共生，成熟后仍较呈凸面，菌柄纯白、孢子印白色，且味道极为辛辣。",
+      "notes": "2019年全球评估将其列为无危（Least Concern），不过在荷兰与匈牙利等部分国家的红色名录中名列受胁物种。本种是欧洲体型最大、味道温和的红色Russula物种之一，避开石灰质土壤，在阿尔卑斯山区海拔可达2,090 m。其子实体上曾记录有大蕈虫科甲虫Tritoma angulata的成虫。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Russula integra var. paludosa",
+      "author": "(Britzelm.) Singer",
+      "year": 1923,
+      "rank": "variety",
+      "type": "homotypic"
+    },
+    {
+      "name": "Russula elatior",
+      "author": "Lindbl.",
+      "year": 1901,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Russula fragaria",
+      "author": "Kudrna",
+      "year": 1919,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Russula olgae",
+      "author": "Velen.",
+      "year": 1920,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Russula integra var. rubrotincta",
+      "author": "Peck",
+      "year": 1902,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Russula rubrotincta",
+      "author": "(Peck) Burl.",
+      "year": 1915,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false
 }
 ];
