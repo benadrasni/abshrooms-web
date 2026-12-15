@@ -362360,5 +362360,1566 @@ export const CATALOG = [
     }
   ],
   "reserved": false
-}
+},
+{
+  "id": 363,
+  "name": "Cantharellus amethysteus",
+  "author": "(Quél.) Sacc.",
+  "citation": "Syll. Fung. (Abellini) 5: 482 (1887)",
+  "family": "Hydnaceae",
+  "genus": "Cantharellus",
+  "order": "Cantharellales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Cantharellales",
+    "Hydnaceae",
+    "Cantharellus"
+  ],
+  "summary": [
+    "Cantharellales",
+    "Hydnaceae",
+    "Cantharellus"
+  ],
+  "edibility": "choice",
+  "hymenium": "ridges",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "yellow",
+    "purple"
+  ],
+  "capFrom": 3.0,
+  "capTo": 10.0,
+  "stipeHeightFrom": 3.0,
+  "stipeHeightTo": 8.0,
+  "stipeThickFrom": 1.0,
+  "stipeThickTo": 2.5,
+  "fruitingFrom": 6,
+  "fruitingTo": 11,
+  "label": {
+    "en": "amethyst chanterelle",
+    "bg": "Аметистов пачи крак",
+    "cs": "liška ametystová",
+    "da": "Ametyst-kantarel",
+    "de": "Violettschuppiger Pfifferling",
+    "fr": "girolle améthyste",
+    "hu": "ibolyás rókagomba",
+    "nl": "amethistcantharel",
+    "no": "ametystkantarell",
+    "pl": "pieprznik ametystowy",
+    "sk": "kuriatko ametystové",
+    "sv": "ametistkantarell"
+  },
+  "names": {
+    "de": [
+      "Amethystpfifferling",
+      "Amethyst-Pfifferling"
+    ]
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=154816",
+        "detail": "154816"
+      },
+      {
+        "group": "name",
+        "name": "Species Fungorum",
+        "href": "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=154816",
+        "detail": "154816"
+      },
+      {
+        "group": "name",
+        "name": "MycoBank",
+        "href": "https://www.mycobank.org/page/Name%20details%20page/154816"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5249555",
+        "detail": "5249555"
+      },
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.checklistbank.org/dataset/3LR/taxon/QMJQ"
+      },
+      {
+        "group": "name",
+        "name": "Wikidata",
+        "href": "https://www.wikidata.org/wiki/Q2527495"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Cantharellus_amethysteus"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/cantharellus-amethysteus.php"
+      },
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Cantharellus-amethysteus/"
+      },
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Cantharellus&espece=amethysteus"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Violettschuppiger_Pfifferling",
+        "detail": "German"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fr.wikipedia.org/wiki/Cantharellus_amethysteus",
+        "detail": "French"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Pieprznik_ametystowy",
+        "detail": "Polish"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Iboly%C3%A1s_r%C3%B3kagomba",
+        "detail": "Hungarian"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Amethistcantharel",
+        "detail": "Dutch"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://no.wikipedia.org/wiki/Ametystkantarell",
+        "detail": "Norwegian"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ro.wikipedia.org/wiki/Cantharellus_amethysteus",
+        "detail": "Romanian"
+      }
+    ],
+    "cs": [
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Cantharellus-amethysteus/"
+      }
+    ],
+    "de": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Violettschuppiger_Pfifferling"
+      }
+    ],
+    "fr": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fr.wikipedia.org/wiki/Cantharellus_amethysteus"
+      },
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Cantharellus&espece=amethysteus"
+      }
+    ],
+    "hu": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Iboly%C3%A1s_r%C3%B3kagomba"
+      }
+    ],
+    "nl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Amethistcantharel"
+      }
+    ],
+    "no": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://no.wikipedia.org/wiki/Ametystkantarell"
+      }
+    ],
+    "pl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Pieprznik_ametystowy"
+      }
+    ],
+    "pt": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pt.wikipedia.org/wiki/Cantharellus_amethysteus"
+      }
+    ],
+    "ro": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ro.wikipedia.org/wiki/Cantharellus_amethysteus"
+      }
+    ],
+    "sv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Ametistkantarell"
+      }
+    ]
+  },
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_amethysteus/Cantharellus_amethysteus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_amethysteus/Cantharellus_amethysteus@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated with Gemini",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_amethysteus/Cantharellus_amethysteus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_amethysteus/Cantharellus_amethysteus_1.webp",
+      "author": "Holger Krisp",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cantharellus_amethysteus_2012-09-28.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_amethysteus/Cantharellus_amethysteus_2.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cantharellus_amethysteus_BW53_(6).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_amethysteus/Cantharellus_amethysteus_3.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cantharellus_amethysteus_G2.JPG"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_amethysteus/Cantharellus_amethysteus_4.webp",
+      "author": "serni bams",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cantharellus_amethysteus_trio.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_amethysteus/Cantharellus_amethysteus_5.webp",
+      "author": "Gerhard Koller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cantharellus_amethysteus,_Tragoess.jpg"
+    }
+  ],
+  "added": "2026-12-15",
+  "text": {
+    "en": {
+      "description": "A fleshy ectomycorrhizal chanterelle fruiting singly or in small groups on mossy, humus-poor soils in broadleaved and mixed woodlands. Widespread across Europe from Scandinavia and Britain south to the Mediterranean and east into Central and Eastern Europe, though generally more localized than its golden relatives.",
+      "cap": "3–10 cm in diameter (occasionally from 2 cm or up to 15 cm), hemispherical to convex or flat-topped when young, soon becoming centrally depressed and eventually funnel-shaped with an irregular, wavy, lobed, and at first inrolled margin. The dry, matte to finely downy surface is light yellow to deep egg-yolk or ochraceous yellow, overlaid with characteristic lilac, violet, or purplish-grey appressed scales or tomentum that are densest toward the centre, occasionally covering the entire cap or fading to pale lilac-brown with age. The surface yellows slightly when bruised.",
+      "hymenium": "Thick, blunt, fold-like decurrent ridges rather than true gills, running well down the stipe, repeatedly forked and cross-veined (anastomosing), especially toward the margin and stipe apex. Pale yellow to egg-yolk or dull ochraceous yellow, usually paler than the cap and lacking violet tints, occasionally with a faint pinkish flush. Basidia elongated, multi-spored (typically four- to six-spored), with clamp connections present in the hyphae.",
+      "stipe": "3–8 cm tall (occasionally as short as 2 cm) and 1–2.5 cm thick (rarely down to 0.5 cm), solid, firm, fleshy, cylindrical or slightly flattened and twisted, tapering downward toward the base and flaring smoothly into the cap. Pale yellow to yellow, usually paler than the cap, mostly smooth without violet tints (though occasionally finely violet-scaly), bruising brighter yellow to rusty-reddish on handling or at the base.",
+      "flesh": "Firm, solid, and resilient, becoming tough and fibrous in the stipe, white to pale yellowish, slowly turning more yellow or rusty-reddish where bruised or cut. It has a pleasant, mild fruity odour reminiscent of apricots and a mild to slightly peppery or faintly bitter taste.",
+      "sporePrint": "White to pale yellow or yellow-ochre, sometimes with a slight pinkish tinge. Basidiospores ellipsoid to elongate-cylindrical, smooth, hyaline, inamyloid, 8–12 × 4.5–6.5 µm.",
+      "habitat": "Ectomycorrhizal on acidic to weakly calcareous, nutrient-poor sandy, loamy, or clay soils in broadleaved and mixed woodlands—especially with beech (Fagus), oak (Quercus), birch (Betula), hazel (Corylus), and sweet chestnut (Castanea)—and less often under conifers such as spruce (Picea), fir (Abies), or pine (Pinus), frequently along sparsely vegetated woodland paths and embankments. It fruits singly, scattered, or in small groups from June to November across most of Europe, peaking in summer and early autumn, and from October through March in mild southern regions.",
+      "uses": "A choice edible mushroom prized in the kitchen much like Cantharellus cibarius, valued for its fruity apricot aroma and firm texture in soups, sauces, risottos, and omelettes. Some cooks note that its firmer flesh is slightly less tender and marginally less intensely aromatic than Cantharellus cibarius.",
+      "confusion": "Cantharellus cibarius lacks lilac or violet scales on the cap, has a stronger apricot scent, and has unchanging flesh that does not bruise rusty-reddish. Cantharellus pallens is paler overall and likewise lacks purple scales on the cap. Hygrophoropsis aurantiaca is brighter orange with crowded, thin, forked true gills and orange-tinted flesh rather than white to pale yellow flesh. The poisonous Omphalotus olearius grows in clusters on deciduous wood rather than soil and has sharp, crowded true gills.",
+      "notes": "Historically treated by many authors as a variety of Cantharellus cibarius, it is now widely recognized as a distinct species across Europe. Less common than Cantharellus cibarius in much of its range, it appears on several national red lists, including as vulnerable in the Netherlands, while in Norway it was reassessed as least concern after previously being listed as near threatened. Reports of similar violet-scaled chanterelles from western North America remain of uncertain conspecificity with European populations."
+    },
+    "ar": {
+      "description": "فطر لحمي إكتوميكوريزي من جنس Cantharellus يثمر منفرداً أو في مجموعات صغيرة على التربة المكسوة بالطحالب والفقيرة بالدبال في الغابات عريضة الأوراق والمختلطة. واسع الانتشار في أنحاء أوروبا من إسكندنافيا وبريطانيا جنوباً إلى البحر الأبيض المتوسط وشرقاً إلى أوروبا الوسطى والشرقية، غير أنه عموماً أكثر محدودية في توزيعه من أنواعه القريبة الصفراء الذهبية.",
+      "cap": "قطرها ٣–١٠ سم (وأحياناً بدءاً من ٢ سم أو حتى ١٥ سم)، نصف كروية إلى محدبة أو مسطحة القمة في الصغر، ثم سرعان ما تنخفض في الوسط وتصبح في النهاية قمعية الشكل ذات حافة غير منتظمة ومتموجة ومفصصة وملفوفة إلى الداخل في البداية. السطح الجاف المطفأ إلى الزغبي الدقيق يتراوح لونه بين الأصفر الفاتح والأصفر الداكن بلون صفار البيض أو الأصفر المغري، وتعلوه حراشف ملتصقة أو طبقة زغبية مميزة بلون ليلكي أو بنفسجي أو رمادي أرجواني تكون أكثر كثافة نحو المركز، وقد تغطي القبعة بأكملها أحياناً أو تبهت إلى بني ليلكي شاحب مع التقدم في العمر. يصفرّ السطح قليلاً عند الكدم.",
+      "hymenium": "حواف سميكة غير حادة شبيهة بالثنيات ونازلة على الساق، وليست صفائح حقيقية، تمتد لمسافة واضحة على طول الساق، متشعبة بشكل متكرر ومترابطة بعروق عرضية (متفاغرة)، ولا سيما نحو الحافة وقمة الساق. لونها أصفر باهت إلى أصفر بلون صفار البيض أو أصفر مغري باهت، ويكون عادةً أفتح من القبعة ويخلو من المسحات البنفسجية، مع توهج وردي خفيف أحياناً. الدعامات (البازيديا) متطاولة متعددة الأبواغ (عادةً رباعية إلى سداسية الأبواغ)، مع وجود وصلات مشبكية في الخيوط الفطرية.",
+      "stipe": "طولها ٣–٨ سم (وأحياناً قصيرة حتى ٢ سم) وسمكها ١–٢٫٥ سم (ونادراً حتى ٠٫٥ سم)، مصمتة وصلبة ولحمية، أسطوانية أو مفلطحة ومفتولة قليلاً، تستدق نحو القاعدة وتتسع بسلاسة لتندمج في القبعة. لونها أصفر باهت إلى أصفر، وعادةً ما تكون أفتح من القبعة، وملساء في الغالب دون مسحات بنفسجية (وإن كانت أحياناً ذات حراشف بنفسجية دقيقة)، وتتكدم بلون أصفر أزهى إلى أحمر صدئي عند اللمس أو عند القاعدة.",
+      "flesh": "صلب ومصمت ومرن، ويصبح قاسياً وليفياً في الساق، أبيض إلى مصفر باهت، ويتحول ببطء إلى أصفر أغمق أو أحمر صدئي في مواضع الكدم أو القطع. له رائحة فاكهية لطيفة وخفيفة تذكّر بالمشمش، وطعم معتدل إلى لاذع قليلاً كالفلفل أو مر خفيف.",
+      "sporePrint": "أبيض إلى أصفر باهت أو أصفر مغري، وأحياناً بمسحة وردية طفيفة. الأبواغ الدعامية إهليلجية إلى أسطوانية متطاولة، ملساء، شفافة، غير أميلويدية، أبعادها ٨–١٢ × ٤٫٥–٦٫٥ ميكرومتر.",
+      "habitat": "فطر إكتوميكوريزي على التربة الحمضية إلى الكلسية الضعيفة والفقيرة بالمغذيات، سواء كانت رملية أو طفلية أو طينية، في الغابات عريضة الأوراق والمختلطة — ولا سيما مع الزان (Fagus) والبلوط (Quercus) والبتولا (Betula) والبندق (Corylus) والكستناء الحلوة (Castanea) — وبصورة أقل تحت الصنوبريات مثل الراتنجية (Picea) والتنوب (Abies) أو الصنوبر (Pinus)، وكثيراً ما يظهر على امتداد الممرات الحرجية والمنحدرات قليلة الغطاء النباتي. يثمر منفرداً أو متفرقاً أو في مجموعات صغيرة من يونيو إلى نوفمبر في معظم أنحاء أوروبا، وتبلغ ذروته في الصيف وأوائل الخريف، ومن أكتوبر حتى مارس في المناطق الجنوبية المعتدلة.",
+      "uses": "فطر ممتاز للأكل يحظى بتقدير كبير في المطبخ على غرار Cantharellus cibarius، ويُثنَى عليه لرائحته الفاكهية الشبيهة بالمشمش وقوامه المتماسك في الشوربات والصلصات والريزوتو والعجة. غير أن بعض الطهاة يشيرون إلى أن لحمه الأكثر صلابة أقل طراوة بقليل وأقل فوحاناً بنسبة طفيفة من Cantharellus cibarius.",
+      "confusion": "يفتقر Cantharellus cibarius إلى الحراشف الليلكية أو البنفسجية على القبعة، وله رائحة مشمش أقوى، ولحمه ثابت اللون لا يتكدم بالأحمر الصدئي. أما Cantharellus pallens فأبهت لوناً بوجه عام ويفتقر بدوره إلى الحراشف الأرجوانية على القبعة. ويتميز Hygrophoropsis aurantiaca بلون برتقالي أزهى مع صفائح حقيقية مزدحمة ورقيقة ومتفرعة ولحم مشوب بالبرتقالي بدلاً من اللحم الأبيض إلى الأصفر الباهت. أما الفطر السام Omphalotus olearius فينمو في عناقيد على خشب الأشجار عريضة الأوراق لا على التربة، وله صفائح حقيقية حادة ومزدحمة.",
+      "notes": "عُدّ تاريخياً لدى كثير من المؤلفين ضرباً من Cantharellus cibarius، غير أنه يُعترف به اليوم على نطاق واسع نوعاً مستقلاً في أنحاء أوروبا. وهو أقل شيوعاً من Cantharellus cibarius في معظم نطاق انتشاره، ويُدرج في عدة قوائم حمراء وطنية، بما في ذلك تصنيفه كنوع معرض للخطر (Vulnerable) في هولندا، بينما أُعيد تقييمه في النرويج ضمن فئة غير مهدد (Least Concern) بعد أن كان مصنفاً سابقاً ضمن فئة قريب من التهديد (Near Threatened). ولا تزال التقارير عن فطور قريبة ذات حراشف بنفسجية من جنس Cantharellus في غرب أمريكا الشمالية غير مؤكدة التطابق النوعي مع المجموعات الأوروبية."
+    },
+    "bg": {
+      "description": "Месеста ектомикоризна гъба от рода пачи крак, плододаваща единично или на малки групи върху мъхести, бедни на хумус почви в широколистни и смесени гори. Широко разпространена в Европа от Скандинавия и Британия на юг до Средиземноморието и на изток към Централна и Източна Европа, макар обикновено да се среща по-локално от златистите си сродници.",
+      "cap": "С диаметър 3–10 см (понякога от 2 см или до 15 см), в младо състояние полукълбовидна до изпъкнала или плоска на върха, скоро вдлъбната в средата и накрая фуниевидна с неправилен, вълнообразен, нарязан на дялове и отначало подвит ръб. Сухата, матова до фино мъхеста повърхност е светложълта до наситено жълтъчножълта или охреножълта, покрита с характерни люлякови, виолетови или пурпурносиви прилегнали люспици или плъстен налеп, най-гъсти към средата, понякога покриващи цялата гугла или избледняващи с възрастта до бледо люляковокафяви. При нараняване повърхността леко пожълтява.",
+      "hymenium": "Дебели, тъпи, гънковидни низходящи жилки вместо истински ламели, спускащи се далеч надолу по пънчето, многократно вилужно разклонени и напречно свързани (анастомозиращи), особено към ръба на гуглата и върха на пънчето. Бледожълти до жълтъчножълти или матово охреножълти, обикновено по-бледи от гуглата и без виолетови оттенъци, понякога със слаб розов отблясък. Базидиите са удължени, многоспорови (обикновено четири- до шестспорови), с клампи по хифите.",
+      "stipe": "Високо 3–8 см (понякога едва 2 см) и дебело 1–2,5 см (рядко до 0,5 см), плътно, твърдо, месесто, цилиндрично или леко сплескано и усукано, стесняващо се надолу към основата и преливащо плавно в гуглата. Бледожълто до жълто, обикновено по-бледо от гуглата, предимно гладко без виолетови оттенъци (макар понякога фино виолетово люспесто), при допир или в основата потъмнява до по-ярко жълто или ръждивочервеникаво.",
+      "flesh": "Твърдо, плътно и еластично, в пънчето става жилаво и влакнесто, бяло до бледожълтеникаво, бавно пожълтяващо или придобиващо ръждивочервеникав оттенък при нараняване или разрез. Има приятна, мека плодова миризма, напомняща кайсии, и мек до леко пиперлив или слабо горчив вкус.",
+      "sporePrint": "Бял до бледожълт или жълтоохрен, понякога със слаб розов оттенък. Базидиоспорите са елипсоидни до удължено цилиндрични, гладки, хиалинни, неамилоидни, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ектомикоризна върху кисели до слабо варовити, бедни на хранителни вещества песъчливи, глинесто-песъчливи или глинести почви в широколистни и смесени гори — особено с бук (Fagus), дъб (Quercus), бреза (Betula), леска (Corylus) и сладък кестен (Castanea) — и по-рядко под иглолистни видове като смърч (Picea), ела (Abies) или бор (Pinus), често покрай слабо обрасли горски пътеки и насипи. Плододава единично, разпръснато или на малки групи от юни до ноември в по-голямата част от Европа, с пик през лятото и началото на есента, и от октомври до март в меките южни райони.",
+      "uses": "Отлична ядлива гъба, ценена в кухнята подобно на Cantharellus cibarius заради плодовия си кайсиев аромат и плътната текстура в супи, сосове, ризото и омлети. Някои готвачи отбелязват, че по-твърдото ѝ месо е малко по-малко крехко и незначително по-слабо ароматно от това на Cantharellus cibarius.",
+      "confusion": "Пачият крак (Cantharellus cibarius) няма люлякови или виолетови люспици по гуглата, има по-силен кайсиев аромат и неизменящо се месо, което не се оцветява ръждивочервеникаво при нараняване. Cantharellus pallens е по-блед като цяло и също няма пурпурни люспици по гуглата. Лъжливият пачи крак (Hygrophoropsis aurantiaca) е по-ярко оранжев, с гъсти, тънки, вилужно разклонени истински ламели и оранжево оцветено месо вместо бяло до бледожълто. Отровната горчива миризливка (Omphalotus olearius) расте на туфи върху широколистна дървесина, а не на почва, и има остри, гъсти истински ламели.",
+      "notes": "В миналото е разглеждан от редица автори като разновидност на Cantharellus cibarius, но днес е широко признат за самостоятелен вид в цяла Европа. По-рядък от Cantharellus cibarius в голяма част от ареала си, той присъства в няколко национални червени списъка, включително като уязвим вид (Vulnerable) в Нидерландия, докато в Норвегия е преоценен като незастрашен вид (Least Concern), след като преди това е бил посочен като почти застрашен вид (Near Threatened). Съобщенията за подобни видове с виолетови люспици от западната част на Северна Америка остават с неясна видова идентичност спрямо европейските популации."
+    },
+    "cs": {
+      "description": "Masitá ektomykorhizní liška rostoucí jednotlivě nebo v malých skupinách na mechových, na humus chudých půdách v listnatých a smíšených lesích. Je rozšířená po celé Evropě od Skandinávie a Británie na jih po Středomoří a na východ do střední a východní Evropy, bývá však místně omezenější než její zlatavě zbarvení příbuzní.",
+      "cap": "3–10 cm v průměru (ojediněle od 2 cm nebo až 15 cm), v mládí polokulovitý až vyklenutý nebo nahoře plochý, brzy uprostřed prohloubený a nakonec nálevkovitý s nepravidelným, zvlněným, laločnatým a zpočátku podvinutým okrajem. Suchý, matný až jemně plstnatý povrch je světle žlutý až sytě žloutkově či okrově žlutý, pokrytý charakteristickými lila, fialovými nebo purpurově šedými přitisklými šupinkami či plstí, které jsou nejhustší ke středu, ojediněle pokrývají celý klobouk nebo stářím blednou do světle lila hnědé. Při otlačení povrch slabě žloutne.",
+      "hymenium": "Silné, tupé, lištovité sbíhavé lišty místo pravých lupenů, sbíhající hluboko na třeň, opakovaně vidličnatě větvené a příčně pospojované (anastomózující), zejména k okraji klobouku a k vrcholu třeně. Jsou světle žluté až žloutkově nebo matně okrově žluté, obvykle světlejší než klobouk a bez fialových odstínů, občas se slabým růžovým nádechem. Bazidie jsou protáhlé, vícevýtrusné (typicky čtyř- až šestivýtrusné), s přezkami na hyfách.",
+      "stipe": "3–8 cm vysoký (ojediněle jen 2 cm) a 1–2,5 cm tlustý (vzácně jen 0,5 cm), plný, pevný, masitý, válcovitý nebo mírně zploštělý a zkroucený, směrem k bázi zúžený a plynule přecházející v klobouk. Světle žlutý až žlutý, obvykle světlejší než klobouk, většinou hladký bez fialových odstínů (ačkoli občas jemně fialově šupinkatý), při manipulaci nebo na bázi se otlačením barví do sytěji žluté až rezavě načervenalé.",
+      "flesh": "Pevná, plná a pružná, ve třeni tuhá a vláknitá, bílá až světle nažloutlá, na řezu nebo při otlačení pomalu žloutne nebo rezavě červená. Má příjemnou, jemnou ovocnou vůni připomínající meruňky a mírnou až slabě kořenitou či nepatrně nahořklou chuť.",
+      "sporePrint": "Bílý až světle žlutý nebo žlutookrový, někdy se slabým růžovým nádechem. Bazidiospory jsou elipsoidní až protáhle válcovité, hladké, hyalinní, neamyloidní, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ektomykorhizní houba na kyselých až slabě vápnitých, na živiny chudých písčitých, hlinitých nebo jílovitých půdách v listnatých a smíšených lesích – zejména pod bukem (Fagus), dubem (Quercus), břízou (Betula), lískou (Corylus) a kaštanovníkem (Castanea) – a méně často pod jehličnany, jako jsou smrk (Picea), jedle (Abies) nebo borovice (Pinus), často podél řídce zarostlých lesních cest a příkopů. Plodí jednotlivě, roztroušeně nebo v malých skupinách od června do listopadu ve většině Evropy s vrcholem v létě a na začátku podzimu, a od října do března v mírných jižních oblastech.",
+      "uses": "Výborná jedlá houba ceněná v kuchyni podobně jako Cantharellus cibarius pro svou ovocnou meruňkovou vůni a pevnou texturu do polévek, omáček, rizot a omelet. Někteří kuchaři uvádějí, že její pevnější dužnina je o něco méně křehká a nepatrně méně výrazně aromatická než u Cantharellus cibarius.",
+      "confusion": "Liška obecná (Cantharellus cibarius) postrádá lila nebo fialové šupinky na klobouku, má silnější meruňkovou vůni a neměnnou dužninu, která otlačením nerezaví. Liška bledá (Cantharellus pallens) je celkově světlejší a rovněž nemá fialové šupinky na klobouku. Lištička pomerančová (Hygrophoropsis aurantiaca) je jasněji oranžová s hustými, tenkými, vidličnatě větvenými pravými lupeny a oranžově zbarvenou dužninou namísto bílé až světle žluté. Jedovatý hlívovník olivový (Omphalotus olearius) roste v trsech na listnatém dřevě, nikoli na půdě, a má ostré, husté pravé lupeny.",
+      "notes": "Mnohými autory byla v minulosti pojímána jako varieta druhu Cantharellus cibarius, dnes je však v celé Evropě široce uznávána jako samostatný druh. Ve velké části svého areálu je méně běžná než Cantharellus cibarius a je uvedena na několika národních červených seznamech, mimo jiné jako zranitelný druh (Vulnerable) v Nizozemsku, zatímco v Norsku byla přehodnocena jako málo dotčený druh (Least Concern) poté, co byla dříve vedena jako téměř ohrožený druh (Near Threatened). Zprávy o podobných fialově šupinatých houbách ze západní Severní Ameriky zůstávají z hlediska druhového ztotožnění s evropskými populacemi nejisté."
+    },
+    "da": {
+      "description": "En kødrig ektomykorrhizadannende kantarel, der danner frugtlegemer enkeltvis eller i små grupper på mosrig, humusfattig jord i løv- og blandingsskove. Udbredt i hele Europa fra Skandinavien og Storbritannien sydpå til Middelhavet og østpå ind i Central- og Østeuropa, dog som regel mere lokal end sine gyldne slægtninge.",
+      "cap": "Hat 3–10 cm i diameter (af og til fra 2 cm eller op til 15 cm), som ung halvkugleformet til hvælvet eller fladtoppet, snart nedtrykt i midten og til sidst tragtformet med en uregelmæssig, bølget, lappet og først indrullet rand. Den tørre, matte til fint dunede overflade er lysegul til dyb æggeblommefarvet eller okkergul, dækket af karakteristiske lilla, violette eller purpurgrå tiltrykte skæl eller filt, der sidder tættest mod midten, lejlighedsvis dækker hele hatten eller med alderen blegner til bleg lilabrun. Overfladen gulner svagt ved tryk.",
+      "hymenium": "Tykke, stumpe, foldelignende nedløbende ribber frem for egentlige lameller, der løber langt ned ad stokken, gaffeldeler sig gentagne gange og danner tværforbindelser (anastomoser), især mod randen og øverst på stokken. Bleggul til æggeblommegul eller mat okkergul, sædvanligvis blegere end hatten og uden violette toner, af og til med et svagt rosa skær. Basidier forlængede, flersporede (typisk fire- til sekssporede), med øskner på hyferne.",
+      "stipe": "Stok 3–8 cm høj (af og til kun 2 cm) og 1–2,5 cm tyk (sjældent ned til 0,5 cm), massiv, fast og kødrig, cylindrisk eller let fladtrykt og snoet, tilspidset nedad mod basis og jævnt udvidet over i hatten. Bleggul til gul, som regel lysere end hatten, overvejende glat uden violette toner (dog lejlighedsvis fint violetskællet), og anløber kraftigere gult til rustrødligt ved berøring eller ved basis.",
+      "flesh": "Kød fast, massivt og spændstigt, i stokken sejt og trevlet, hvidt til bleggulligt, og farves langsomt mere gult eller rustrødligt ved tryk eller gennemskæring. Det har en behagelig, mild frugtig lugt, der minder om abrikoser, og en mild til let peberagtig eller svagt bitter smag.",
+      "sporePrint": "Sporeaftryk hvidt til bleggult eller gulokker, undertiden med et svagt rosa skær. Basidiosporer ellipsoide til langstrakt cylindriske, glatte, hyaline, inamyloide, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ektomykorrhizadannende på sur til svagt kalkholdig, næringsfattig sand-, ler- eller lerblandet jord i løv- og blandingsskove — især med bøg (Fagus), eg (Quercus), birk (Betula), hassel (Corylus) og ægte kastanje (Castanea) — og sjældnere under nåletræer som gran (Picea), ædelgran (Abies) eller fyr (Pinus), ofte langs sparsomt bevoksede skovstier og skrænter. Frugtlegemerne fremkommer enkeltvis, spredt eller i små grupper fra juni til november i det meste af Europa med højdepunkt om sommeren og i det tidlige efterår, samt fra oktober til marts i milde sydlige egne.",
+      "uses": "En velsmagende spisesvamp, der værdsættes i køkkenet på linje med Cantharellus cibarius for sin frugtige abrikosaroma og faste konsistens i supper, saucer, risottoer og omeletter. Visse kokke bemærker, at dens fastere kød er en smule mindre mørt og marginalt mindre intenst aromatisk end Cantharellus cibarius.",
+      "confusion": "Almindelig kantarel (Cantharellus cibarius) mangler de lilla eller violette skæl på hatten, har en kraftigere abrikosduft og uforanderligt kød, der ikke anløber rustrødligt ved tryk. Cantharellus pallens er lysere i det hele taget og mangler ligeledes purpurfarvede skæl på hatten. Almindelig orangekantarel (Hygrophoropsis aurantiaca) er mere lysende orange med tætstillede, tynde, gaffeldelte egentlige lameller og orangefarvet kød frem for hvidt til bleggult kød. Den giftige Omphalotus olearius vokser i knipper på løvtræ snarere end på jorden og har skarpe, tætstillede egentlige lameller.",
+      "notes": "Historisk behandlet af mange forfattere som en varietet af Cantharellus cibarius, men anerkendes nu bredt som en selvstændig art i hele Europa. Den er mindre almindelig end Cantharellus cibarius i størstedelen af sit udbredelsesområde og står opført på flere nationale rødlister, herunder som sårbar (Vulnerable) i Nederlandene, mens den i Norge blev revurderet som livskraftig (Least Concern) efter tidligere at have været vurderet som næsten truet (Near Threatened). Rapporter om lignende violettskællede kantareller fra det vestlige Nordamerika har endnu uafklaret artsidentitet i forhold til de europæiske populationer."
+    },
+    "de": {
+      "description": "Ein fleischiger, ektomykorrhizabildender Leistling, der einzeln oder in kleinen Gruppen auf moosigen, humusarmen Böden in Laub- und Mischwäldern fruktifiziert. Er ist in Europa von Skandinavien und Großbritannien bis in den Mittelmeerraum sowie ostwärts nach Mittel- und Osteuropa weit verbreitet, tritt jedoch meist lokaler auf als seine goldgelben Verwandten.",
+      "cap": "Hut 3–10 cm im Durchmesser (gelegentlich ab 2 cm oder bis zu 15 cm), jung halbkugelig bis gewölbt oder oben abgeflacht, bald mittig vertieft und schließlich trichterförmig mit unregelmäßigem, welligem, gelapptem und anfangs eingerolltem Rand. Die trockene, matte bis fein filzige Oberfläche ist hellgelb bis tief dotter- oder ockergelb und von charakteristischen fliederfarbenen, violetten oder purpurgrauen, angedrückten Schüppchen oder einem Filz überzogen, die zur Mitte hin am dichtesten stehen, gelegentlich den ganzen Hut bedecken oder im Alter zu blassem Fliederbraun verblassen. Auf Druck gilbt die Oberfläche leicht.",
+      "hymenium": "Dicke, stumpfe, faltenartige herablaufende Leisten anstelle echter Lamellen, die weit am Stiel herablaufen, wiederholt gegabelt und besonders zum Hutrand und zur Stielspitze hin queradrig verbunden (anastomosierend) sind. Blassgelb bis dottergelb oder matt ockergelb, gewöhnlich blasser als der Hut und ohne violette Töne, gelegentlich mit schwachem Rosastich. Basidien verlängert, mehrsporig (typischerweise vier- bis sechssporig), Hyphen mit Schnallenverbindungen.",
+      "stipe": "Stiel 3–8 cm hoch (gelegentlich nur 2 cm) und 1–2,5 cm dick (selten bis 0,5 cm dünn), voll, fest und fleischig, zylindrisch oder leicht abgeflacht und gedreht, zur Basis hin verjüngt und glatt in den Hut übergehend. Blassgelb bis gelb, meist heller als der Hut, überwiegend glatt und ohne violette Töne (gelegentlich jedoch fein violettschuppig), bei Berührung oder an der Basis lebhafter gelb bis rostrot anlaufend.",
+      "flesh": "Fleisch fest, voll und elastisch, im Stiel zäh und faserig werdend, weiß bis blassgelblich, bei Druck oder im Schnitt langsam stärker gelb oder rostrot verfärbend. Der Geruch ist angenehm mild fruchtig nach Aprikosen, der Geschmack mild bis leicht pfeffrig oder schwach bitterlich.",
+      "sporePrint": "Sporenpulver weiß bis blassgelb oder gelbocker, zuweilen mit leichtem Rosaton. Basidiosporen ellipsoid bis langgestreckt zylindrisch, glatt, hyalin, inamyloid, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ektomykorrhizabildend auf sauren bis schwach kalkhaltigen, nährstoffarmen Sand-, Lehm- oder Tonböden in Laub- und Mischwäldern – besonders bei Buche (Fagus), Eiche (Quercus), Birke (Betula), Hasel (Corylus) und Edelkastanie (Castanea) –, seltener unter Nadelbäumen wie Fichte (Picea), Tanne (Abies) oder Kiefer (Pinus), häufig entlang schütter bewachsener Waldwege und Böschungen. Fruktifiziert einzeln, verstreut oder in kleinen Gruppen von Juni bis November im größten Teil Europas mit Schwerpunkt im Sommer und Frühherbst sowie von Oktober bis März in milden südlichen Regionen.",
+      "uses": "Ein hervorragender Speisepilz, der in der Küche ähnlich wie Cantharellus cibarius geschätzt wird und wegen seines fruchtigen Aprikosenaromas sowie seiner festen Textur in Suppen, Soßen, Risottos und Omeletts Verwendung findet. Manche Köche merken an, dass sein festeres Fleisch etwas weniger zart und geringfügig weniger intensiv aromatisch ist als das von Cantharellus cibarius.",
+      "confusion": "Dem Echten Pfifferling (Cantharellus cibarius) fehlen die fliederfarbenen oder violetten Schüppchen auf dem Hut, er duftet stärker nach Aprikosen und besitzt unveränderliches, bei Druck nicht rostrot anlaufendes Fleisch. Cantharellus pallens ist insgesamt blasser und hat ebenfalls keine purpurfarbenen Hutschüppchen. Der Falsche Pfifferling (Hygrophoropsis aurantiaca) ist kräftiger orange gefärbt und besitzt gedrängte, dünne, gegabelte echte Lamellen sowie orange getöntes statt weißes bis blassgelbes Fleisch. Der giftige Dunkle Ölbaumtrichterling (Omphalotus olearius) wächst büschelig auf Laubholz statt auf dem Erdboden und trägt scharfe, gedrängte echte Lamellen.",
+      "notes": "In der Vergangenheit von vielen Autoren als Varietät von Cantharellus cibarius aufgefasst, wird er heute europaweit allgemein als eigenständige Art anerkannt. In weiten Teilen seines Verbreitungsgebiets ist er seltener als Cantharellus cibarius und steht auf mehreren nationalen Roten Listen, darunter als gefährdet (Vulnerable) in den Niederlanden, während er in Norwegen als nicht gefährdet (Least Concern) neu eingestuft wurde, nachdem er zuvor als potenziell gefährdet (Near Threatened) geführt worden war. Berichte über ähnliche violettschuppige Leistlinge aus dem westlichen Nordamerika sind hinsichtlich ihrer Artgleichheit mit den europäischen Populationen noch unsicher."
+    },
+    "es": {
+      "description": "Seta ectomicorrícica carnosa con pliegues, que fructifica aislada o en pequeños grupos sobre suelos musgosos y pobres en humus en bosques caducifolios y mixtos. Está ampliamente distribuida por Europa, desde Escandinavia y Gran Bretaña hasta el Mediterráneo por el sur y hacia el este en Europa Central y Oriental, aunque en general resulta más localizada que sus parientes doradas.",
+      "cap": "De 3–10 cm de diámetro (ocasionalmente desde 2 cm o hasta 15 cm), de hemisférico a convexo o aplanado por arriba en la juventud, deprimiéndose pronto en el centro hasta volverse infundibuliforme con el margen irregular, ondulado, lobulado y al principio enrollado hacia dentro. La superficie, seca y de mate a finamente aterciopelada, varía de amarillo claro a amarillo yema de huevo intenso o amarillo ocráceo, cubierta de características escamas adpresas o tomento de color lila, violeta o gris violáceo, más densos hacia el centro, que en ocasiones cubren todo el sombrero o palidecen a pardo lila pálido con la edad. La superficie amarillea ligeramente al roce.",
+      "hymenium": "Pliegues decurrentes gruesos y romos en lugar de láminas verdaderas, que descienden claramente por el pie, repetidamente bifurcados y venados transversalmente (anastomosados), especialmente hacia el margen y el ápice del pie. De color amarillo pálido a amarillo yema de huevo o amarillo ocráceo apagado, por lo general más pálidos que el sombrero y sin tintes violetas, ocasionalmente con un leve matiz rosado. Basidios alargados y polispóricos (típicamente de cuatro a seis esporas), con presencia de fíbulas en las hifas.",
+      "stipe": "De 3–8 cm de altura (ocasionalmente tan corto como 2 cm) y 1–2,5 cm de grosor (raramente hasta 0,5 cm), macizo, firme, carnoso, cilíndrico o ligeramente aplanado y retorcido, atenuado hacia la base y ensanchándose suavemente hacia el sombrero. De amarillo pálido a amarillo, habitualmente más pálido que el sombrero, casi siempre liso y sin tintes violetas (aunque a veces finamente escamoso de violeta), manchándose de amarillo más vivo o pardo rojizo herrumbroso al manipularlo o en la base.",
+      "flesh": "Firme, maciza y elástica, volviéndose tenaz y fibrosa en el pie, de blanca a amarillenta pálida, tornándose lentamente más amarilla o pardo rojiza herrumbrosa al corte o al roce. Presenta un agradable olor afrutado suave que recuerda al albaricoque y un sabor suave a ligeramente picante o débilmente amargo.",
+      "sporePrint": "De blanca a amarillo pálido o amarillo ocre, a veces con un ligero matiz rosado. Basidiosporas de elipsoidales a cilíndricas alargadas, lisas, hialinas, inamiloides, de 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ectomicorrícica sobre suelos ácidos a débilmente calcáreos, pobres en nutrientes, arenosos, francos o arcillosos en bosques caducifolios y mixtos —especialmente con haya (Fagus), roble (Quercus), abedul (Betula), avellano (Corylus) y castaño (Castanea)— y con menor frecuencia bajo coníferas como pícea (Picea), abeto (Abies) o pino (Pinus), a menudo a lo largo de senderos forestales con poca vegetación y taludes. Fructifica aislada, dispersa o en pequeños grupos de junio a noviembre en la mayor parte de Europa, con un máximo en verano y principios de otoño, y de octubre a marzo en las regiones meridionales templadas.",
+      "uses": "Excelente comestible muy apreciado en la cocina de forma similar a Cantharellus cibarius, valorado por su aroma afrutado a albaricoque y su textura firme en sopas, salsas, arroces y tortillas. Algunos cocineros señalan que su carne más firme resulta ligeramente menos tierna y algo menos intensamente aromática que la de Cantharellus cibarius.",
+      "confusion": "Cantharellus cibarius carece de escamas lilas o violetas en el sombrero, posee un olor a albaricoque más intenso y tiene una carne inmutable que no vira a pardo rojizo herrumbroso al roce. Cantharellus pallens es más pálido en conjunto y tampoco presenta escamas púrpuras en el sombrero. Hygrophoropsis aurantiaca es de un naranja más vivo, con láminas verdaderas apretadas, finas y bifurcadas, y carne teñida de naranja en lugar de blanca a amarillo pálido. La tóxica Omphalotus olearius crece en grupos fasciculados sobre madera de frondosas en lugar de sobre el suelo y presenta láminas verdaderas apretadas y de arista afilada.",
+      "notes": "Tratada históricamente por numerosos autores como una variedad de Cantharellus cibarius, en la actualidad es ampliamente reconocida como una especie distinta en toda Europa. Menos común que Cantharellus cibarius en gran parte de su área de distribución, figura en varias listas rojas nacionales, incluida la categoría de vulnerable (Vulnerable) en los Países Bajos, mientras que en Noruega fue reevaluada como preocupación menor (Least Concern) tras haber estado catalogada previamente como casi amenazada (Near Threatened). Las citas de ejemplares similares de Cantharellus con escamas violáceas en el oeste de Norteamérica siguen siendo de conespecificidad incierta respecto a las poblaciones europeas."
+    },
+    "et": {
+      "description": "Lihakas ektomükoriisat moodustav kukeseen, mis viljub üksikult või väikeste rühmadena sammaldunud, huumusevaestel muldadel leht- ja segametsades. Laialt levinud üle Euroopa Skandinaaviast ja Suurbritanniast lõunas Vahemereni ning idas Kesk- ja Ida-Euroopani, kuid on üldiselt lokaalsem kui tema kuldkollased sugulased.",
+      "cap": "Kübar läbimõõduga 3–10 cm (vahel alates 2 cm või kuni 15 cm), noorelt poolkerajas kuni kumer või lameda tipuga, peagi keskelt nõgus ja lõpuks lehterjas ebakorrapärase, lainja, hõlmise ja algul sisse rullunud servaga. Kuiv, matt kuni peenebemeeline pind on helekollasest sügava munakollase või ookerkollaseni, kaetud iseloomulike lillade, violetsete või purpurhallide liibuvate soomuste või vildiga, mis on kõige tihedamad keskosas, kattes mõnikord kogu kübara või pleekides vanusega kahvatuks lillakaspruuniks. Muljumisel muutub pind kergelt kollasemaks.",
+      "hymenium": "Paksud, tömbid, kurdja kujuga jalale laskuvad ribid, mitte tõelised eoslehed; need kulgevad pikalt mööda jalga alla, harunevad korduvalt kaheks ning on eriti serva ja jala tipu suunas põikisoontega ühendatud (anastomoseeruvad). Kahvatukollasest munakollase või tuhmi ookerkollaseni, tavaliselt kübarast heledamad ja ilma violetse toonita, vahel õrna roosaka jumega. Basiidid piklikud, paljueoselised (tavaliselt nelja- kuni kuue-eoselised), hüüfidel esinevad pandlad.",
+      "stipe": "Jalg 3–8 cm pikk (vahel vaid 2 cm) ja 1–2,5 cm jäme (harva kuni 0,5 cm), täis, tugev, lihakas, silinderjas või kergelt lamenenud ja keerdunud, aluse suunas ahenev ning sujuvalt kübarasse laienev. Kahvatukollasest kollaseni, harilikult kübarast heledam, enamasti sile ilma violetse toonita (kuigi vahel peenelt violetjassoomuseline), muutudes puudutamisel või alusel eredamaks kollaseks kuni roostepunakaks.",
+      "flesh": "Seeneliha tugev, tihe ja vetruv, muutub jalas sitkeks ja kiuliseks, valgest kahvatukollakani, muutudes muljumisel või lõikel aeglaselt kollakamaks või roostepunakaks. Lõhn on meeldiv, mahe ja puuviljane, meenutades aprikoose, maitse mahe kuni kergelt piprane või nõrgalt mõrkjas.",
+      "sporePrint": "Eostolm valgest kahvatukollase või kollakasookrini, mõnikord õrna roosaka varjundiga. Basidioeosed ellipsoidsed kuni piklik-silinderjad, siledad, värvitud, mitteamüloidsed, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ektomükoriisat moodustav happelistel kuni nõrgalt lubjarikastel, toitainetevaestel liiv-, liivsavi- või savimuldadel leht- ja segametsades — eriti pöögi (Fagus), tamme (Quercus), kase (Betula), sarapuu (Corylus) ja hariliku kastanipuu (Castanea) all — ning harvem okaspuude, näiteks kuuse (Picea), nulu (Abies) või männi (Pinus) all, sageli hõreda taimestikuga metsateede äärtes ja nõlvadel. Viljub üksikult, hajusalt või väikeste rühmadena juunist novembrini suuremas osas Euroopast, tipnedes suvel ja varasügisel, ning oktoobrist märtsini maheda kliimaga lõunapiirkondades.",
+      "uses": "Väga hea söögiseen, mida hinnatakse köögis samamoodi nagu Cantharellus cibarius’t tema puuviljase aprikoosiaroomi ja tugeva tekstuuri tõttu suppides, kastmetes, risotodes ja omlettides. Mõned kokad märgivad, et tema tugevam seeneliha on veidi vähem õrn ja pisut vähem intensiivse aroomiga kui Cantharellus cibarius’el.",
+      "confusion": "Harilikul kukeseenel (Cantharellus cibarius) puuduvad kübaral lillad või violetsed soomused, tal on tugevam aprikoosilõhn ja muutumatu seeneliha, mis ei värvu muljumisel roostepunakaks. Cantharellus pallens on üldiselt kahvatum ja tal puuduvad samuti purpursed kübarasoomused. Kuld-kukeseenik (Hygrophoropsis aurantiaca) on eredamalt oranž, tihedate, õhukeste, harunevate tõeliste eoslehtede ning valge või kahvatukollase asemel oranžika seenelihaga. Mürgine oliiv-laternseen (Omphalotus olearius) kasvab kimpudena lehtpuupuidul, mitte maapinnal, ning tal on teravad, tihedad tõelised eoslehed.",
+      "notes": "Ajalooliselt paljude autorite poolt käsitletud Cantharellus cibarius’e teisendina, kuid nüüd on ta kogu Euroopas laialdaselt tunnustatud iseseisva liigina. Suuremas osas oma levilast on ta haruldasem kui Cantharellus cibarius ning kuulub mitmesse riiklikku punasesse nimestikku, sealhulgas ohualti liigina (Vulnerable) Madalmaades, samas kui Norras hinnati ta ümber soodsas seisundis liigiks (Least Concern), olles varem määratletud ohulähedasena (Near Threatened). Teated sarnastest violetjassoomuselistest kukeseentest Põhja-Ameerika lääneosast on Euroopa populatsioonidega samaliigilisuse osas endiselt ebaselged."
+    },
+    "fa": {
+      "description": "قارچی گوشتی و اکتومیکوریزی از سردهٔ Cantharellus که به‌صورت منفرد یا در دسته‌های کوچک روی خاک‌های خزه‌دار و کم‌هوموس در جنگل‌های پهن‌برگ و آمیخته می‌روید. در سراسر اروپا از اسکاندیناوی و بریتانیا به‌سوی جنوب تا مدیترانه و به‌سوی شرق در اروپای مرکزی و شرقی پراکنش گسترده دارد، هرچند عموماً نسبت به خویشاوندان طلایی‌رنگ خود محلی‌تر است.",
+      "cap": "قطر کلاهک ۳–۱۰ سانتی‌متر (گاهی از ۲ سانتی‌متر یا تا ۱۵ سانتی‌متر)، در جوانی نیم‌کره‌ای تا محدب یا تخت‌قله است که به‌زودی در مرکز فرورفته و سرانجام قیفی‌شکل می‌شود و لبه‌ای نامنظم، موج‌دار، لوب‌دار و در آغاز به‌درون‌پیچیده دارد. سطح خشک و مات تا ظریف‌کرکی آن زرد روشن تا زرد پررنگ زردهٔ تخم‌مرغی یا زرد اخرایی است و با فلس‌های خوابیده یا نمدموی شاخص به رنگ یاسی، بنفش یا خاکستری ارغوانی پوشیده شده که به‌سوی مرکز متراکم‌ترند، گاهی سراسر کلاهک را می‌پوشانند یا با افزایش سن به قهوه‌ای یاسی کم‌رنگ محو می‌شوند. سطح کلاهک در اثر کوفتگی اندکی زرد می‌شود.",
+      "hymenium": "برآمدگی‌های ضخیم، کند، چین‌مانند و فرورونده روی ساقه به‌جای تیغه‌های واقعی، که تا بخش قابل‌توجهی از ساقه امتداد می‌یابند و به‌ویژه به‌سوی لبه و رأس ساقه به‌طور مکرر دوشاخه و دارای رگ‌بندی متقاطع (بازپیوندی) هستند. زرد کم‌رنگ تا زرد زردهٔ تخم‌مرغی یا زرد اخرایی کدر، معمولاً کم‌رنگ‌تر از کلاهک و فاقد ته‌رنگ بنفش، و گاهی با هاله‌ای صورتی کمرنگ‌اند. بازیدی‌ها کشیده و چندهاگی (معمولاً چهار تا شش‌هاگی) هستند و در ریسه‌ها اتصالات قلاب‌دار وجود دارد.",
+      "stipe": "ارتفاع ساقه ۳–۸ سانتی‌متر (گاهی به‌کوتاهی ۲ سانتی‌متر) و ضخامت آن ۱–۲٫۵ سانتی‌متر (به‌ندرت تا ۰٫۵ سانتی‌متر)، توپر، سفت، گوشتی، استوانه‌ای یا اندکی پهن و پیچ‌خورده است که به‌سوی پایه باریک شده و به‌نرمی به کلاهک می‌پیوندد. زرد کم‌رنگ تا زرد، معمولاً کم‌رنگ‌تر از کلاهک، عمدتاً صاف و بدون ته‌رنگ بنفش (هرچند گاهی دارای فلس‌های ظریف بنفش است) و در اثر دست‌مالی یا در پایه به زرد روشن‌تر تا قرمز زنگاری کوفته می‌شود.",
+      "flesh": "سفت، توپر و ارتجاعی است و در ساقه سرسخت و رشته‌ای می‌شود؛ سفید تا زرد کم‌رنگ است و در محل کوفتگی یا برش به‌آرامی زردتر یا قرمز زنگاری می‌گردد. بویی مطبوع، ملایم و میوه‌ای شبیه زردآلو و مزه‌ای ملایم تا اندکی فلفلی یا کمی تلخ دارد.",
+      "sporePrint": "سفید تا زرد کم‌رنگ یا زرد اخرایی، گاهی با ته‌رنگ صورتی خفیف. بازیدیوسپورها بیضوی تا استوانه‌ای کشیده، صاف، شفاف، غیرآمیلوئید و به ابعاد ۸–۱۲ × ۴٫۵–۶٫۵ میکرومتر هستند.",
+      "habitat": "اکتومیکوریزی روی خاک‌های اسیدی تا اندکی آهکی و کم‌مادهٔ غذایی با بافت شنی، لومی یا رسی در جنگل‌های پهن‌برگ و آمیخته — به‌ویژه همراه با راش (Fagus)، بلوط (Quercus)، توس (Betula)، فندق (Corylus) و شاه‌بلوط (Castanea) — و کمتر زیر سوزنی‌برگانی مانند نوئل (Picea)، نراد (Abies) یا کاج (Pinus)، و اغلب در امتداد مسیرهای جنگلی کم‌پوشش و شیب‌های خاکی می‌روید. به‌صورت منفرد، پراکنده یا در دسته‌های کوچک از ژوئن تا نوامبر در بیشتر نقاط اروپا، با اوج رویش در تابستان و اوایل پاییز، و در مناطق معتدل جنوبی از اکتبر تا مارس می‌روید.",
+      "uses": "قارچی عالی برای خوردن است که همانند Cantharellus cibarius در آشپزی بسیار ارزشمند است و به‌سبب عطر میوه‌ای زردآلو و بافت سفتش در سوپ‌ها، سس‌ها، ریزوتو و املت محبوبیت دارد. برخی آشپزها یادآور می‌شوند که گوشت سفت‌تر آن اندکی کمتر ترد و عطرش به‌طور جزئی کمتر از Cantharellus cibarius شدید است.",
+      "confusion": "Cantharellus cibarius فاقد فلس‌های یاسی یا بنفش روی کلاهک است، عطر زردآلوی قوی‌تری دارد و گوشت آن تغییر رنگ نمی‌دهد و به قرمز زنگاری کوفته نمی‌شود. Cantharellus pallens در کل کم‌رنگ‌تر است و روی کلاهک فلس‌های ارغوانی ندارد. Hygrophoropsis aurantiaca نارنجی روشن‌تر است، تیغه‌های واقعی متراکم، نازک و دوشاخه دارد و گوشت آن به‌جای سفید تا زرد کم‌رنگ، نارنجی‌رنگ است. گونهٔ سمی Omphalotus olearius به‌جای خاک، به‌صورت خوشه‌ای روی چوب درختان پهن‌برگ می‌روید و تیغه‌های واقعی تیز و متراکم دارد.",
+      "notes": "در گذشته بسیاری از مؤلفان آن را جفت‌گونه‌ای از Cantharellus cibarius به‌شمار می‌آوردند، اما امروزه در سراسر اروپا به‌طور گسترده به‌عنوان گونه‌ای مستقل شناخته می‌شود. در بخش بزرگی از گسترهٔ خود کمتر از Cantharellus cibarius رایج است و در چند فهرست سرخ ملی، از جمله به‌عنوان آسیب‌پذیر (Vulnerable) در هلند، ثبت شده است؛ در حالی که در نروژ پس از آنکه پیش‌تر در ردهٔ نزدیک به تهدید (Near Threatened) قرار داشت، به کمترین نگرانی (Least Concern) بازنگری شد. گزارش‌های قارچ‌های مشابه فلس‌بنفش از سردهٔ Cantharellus در غرب آمریکای شمالی همچنان از نظر هم‌گونگی با جمعیت‌های اروپایی نامطمئن‌اند."
+    },
+    "fi": {
+      "description": "Maltoisa ektomykorritsainen vahvero, joka muodostaa itiöemiä yksittäin tai pieninä ryhminä sammalpeitteisillä, vähähumuksisilla mailla lehti- ja sekametsissä. Laajalle levinnyt Euroopassa Skandinaviasta ja Britanniasta etelään Välimerelle sekä itään Keski- ja Itä-Eurooppaan, joskin yleensä paikallisempi kuin kullankeltaiset sukulaisensa.",
+      "cap": "Lakki halkaisijaltaan 3–10 cm (toisinaan alkaen 2 cm tai enintään 15 cm), nuorena puolipallomainen, kupera tai laakealakinen, pian keskustasta kuopalle painuva ja lopulta suppilomainen; reuna epäsäännöllinen, aaltoileva, liuskainen ja aluksi sisäänkiertynyt. Kuiva, matta tai hienonukkainen pinta on vaaleankeltaisesta syvän munankeltaiseen tai okrankeltaiseen, ja sitä peittävät tunnusomaiset liilan-, violetin- tai purppuranharmaat painautuneet suomut tai nukka, jotka ovat tiheimmillään keskustassa ja voivat toisinaan peittää koko lakin tai haalistua iän myötä vaalean liilanruskeiksi. Pinta kellastuu hieman kosketuksesta.",
+      "hymenium": "Paksut, tylpät, poimuiset johteiset poimut eivätkä varsinaiset heltat; ne ulottuvat pitkälle jalkaan, haarautuvat toistuvasti ja ovat poikkisuonisia (anastomoivia), erityisesti lakin reunaan ja jalan yläosaan päin. Vaaleankeltaisesta munankeltaiseen tai himmeän okrankeltaiseen, tavallisesti lakkia vaaleammat ja vailla violetteja sävyjä, toisinaan heikon punertavan vivahteen kera. Basidit pitkulaisia, moni-itiöisiä (tyypillisesti neli–kuusi-itiöisiä), rihmoissa sinkilöitä.",
+      "stipe": "Jalka 3–8 cm korkea (toisinaan vain 2 cm) ja 1–2,5 cm paksu (harvoin niinkin ohut kuin 0,5 cm), täyteinen, kiinteä, maltoisa, lieriömäinen tai hieman litistynyt ja kiertynyt, tyveä kohti kapeneva ja tasaisesti lakkiin levenevä. Vaaleankeltaisesta keltaiseen, yleensä lakkia vaaleampi, enimmäkseen sileä ja vailla violetteja sävyjä (tosin joskus hienosti violettisuomuinen), kosketettaessa tai tyveltä kirkkaamman keltaiseksi tai ruosteenpunertavaksi muuttuva.",
+      "flesh": "Malto kiinteää, täyteistä ja kimmoisaa, jalassa sitkeäksi ja säikeiseksi muuttuvaa, valkoisesta vaaleankellertävään, ruhjeista tai leikkauspinnoilta hitaasti keltaisemmaksi tai ruosteenpunertavaksi muuttuvaa. Tuoksu miellyttävän mieto, aprikooseja muistuttavan hedelmäinen, maku mieto tai lievästi pippurinen tai heikosti kitkerä.",
+      "sporePrint": "Itiöpöly valkoisesta vaaleankeltaiseen tai keltaokraan, joskus lievän vaaleanpunaisen vivahteen kera. Basidiosporit soikeita tai pitkänomaisen lieriömäisiä, sileitä, värittömiä, ei-amyloideja, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ektomykorritsainen happamilla tai heikosti kalkkipitoisilla, niukkaravinteisilla hiekka-, hiesu- tai savimailla lehti- ja sekametsissä — erityisesti pyökin (Fagus), tammen (Quercus), koivun (Betula), pähkinäpensaan (Corylus) ja jalokastanjan (Castanea) seurassa — ja harvemmin havupuiden kuten kuusen (Picea), pihdan (Abies) tai männyn (Pinus) alla, usein niukkakasvuisten metsäpolkujen ja penkereiden varsilla. Itiöemiä kasvaa yksittäin, hajallaan tai pieninä ryhminä kesäkuusta marraskuuhun suurimmassa osassa Eurooppaa huipun osuessa kesään ja alkusyksyyn, sekä lokakuusta maaliskuuhun leudoilla eteläisillä alueilla.",
+      "uses": "Erinomainen ruokasieni, jota arvostetaan keittiössä paljolti Cantharellus cibarius -lajin tavoin sen hedelmäisen aprikoosinaromin ja kiinteän rakenteen ansiosta keitoissa, kastikkeissa, risotoissa ja munakkaissa. Osa kokeista huomauttaa, että sen kiinteämpi malto on hieman vähemmän mureaa ja hiukan miedommin aromaattista kuin Cantharellus cibarius -lajilla.",
+      "confusion": "Keltavahverolta (Cantharellus cibarius) puuttuvat liilat tai violetit suomut lakista, sillä on voimakkaampi aprikoosin tuoksu ja muuttumaton malto, joka ei tummu ruosteenpunertavaksi. Cantharellus pallens on kauttaaltaan vaaleampi ja niin ikään vailla purppuraisia suomuja lakissa. Valevahvero (Hygrophoropsis aurantiaca) on kirkkaamman oranssi, ja sillä on tiheät, ohuet, haarautuvat varsinaiset heltat sekä oranssisävyinen malto valkoisen tai vaaleankeltaisen mallon sijaan. Myrkyllinen öljypuusieni (Omphalotus olearius) kasvaa tuppaina lehtipuulla eikä maassa, ja sillä on terävät, tiheät varsinaiset heltat.",
+      "notes": "Historiallisesti monet tutkijat pitivät sitä Cantharellus cibarius -lajin muunnoksena, mutta nykyään se tunnustetaan laajalti itsenäiseksi lajiksi kautta Euroopan. Suuressa osassa levinneisyysaluettaan se on Cantharellus cibarius -lajia harvinaisempi ja esiintyy useilla kansallisilla punaisilla listoilla, muun muassa vaarantuneena (Vulnerable) Alankomaissa, kun taas Norjassa se arvioitiin uudelleen elinvoimaiseksi (Least Concern) oltuaan aiemmin luokiteltu silmälläpidettäväksi (Near Threatened). Läntisestä Pohjois-Amerikasta ilmoitettujen samankaltaisten violettisuomuisten vahveroiden lajillinen yhtenevyys eurooppalaisten populaatioiden kanssa on yhä epäselvä."
+    },
+    "fr": {
+      "description": "Champignon à plis charnu et ectomycorhizien, fructifiant isolément ou en petits groupes sur des sols moussus et pauvres en humus dans les forêts de feuillus et les forêts mixtes. Il est largement répandu à travers l'Europe, de la Scandinavie et de la Grande-Bretagne jusqu'à la Méditerranée au sud et vers l'est en Europe centrale et orientale, bien qu'il soit généralement plus localisé que ses proches parents dorés.",
+      "cap": "3–10 cm de diamètre (occasionnellement à partir de 2 cm ou jusqu'à 15 cm), hémisphérique à convexe ou aplani au sommet dans la jeunesse, se creusant rapidement au centre pour devenir infundibuliforme avec une marge irrégulière, ondulée, lobée et d'abord enroulée. La surface sèche, mate à finement duveteuse, va du jaune clair au jaune d'œuf intense ou jaune ocracé, recouverte de squames appliquées ou d'un tomentum caractéristiques lilas, violets ou gris violacé, plus denses vers le centre, couvrant parfois tout le chapeau ou pâlissant en brun lilas pâle avec l'âge. La surface jaunit légèrement au froissement.",
+      "hymenium": "Plis décurrents épais, obtus et semblables à des côtes plutôt que de vraies lames, descendant nettement sur le pied, plusieurs fois fourchus et veinés transversalement (anastomosés), surtout vers la marge et le sommet du pied. Jaune pâle à jaune d'œuf ou jaune ocracé terne, généralement plus pâles que le chapeau et dépourvus de teintes violettes, parfois avec un léger reflet rosâtre. Basides allongées, polysporiques (typiquement tétrasporiques à hexasporiques), avec présence de boucles sur les hyphes.",
+      "stipe": "3–8 cm de haut (occasionnellement dès 2 cm) et 1–2,5 cm d'épaisseur (rarement jusqu'à 0,5 cm), plein, ferme, charnu, cylindrique ou légèrement aplati et tordu, s'amincissant vers la base et s'évasant régulièrement dans le chapeau. Jaune pâle à jaune, ordinairement plus pâle que le chapeau, le plus souvent lisse et sans reflets violets (bien que parfois finement squamuleux de violet), jaunissant plus vivement ou roussissant vers le brun rouillé à la manipulation ou à la base.",
+      "flesh": "Ferme, pleine et élastique, devenant coriace et fibreuse dans le pied, blanche à jaunâtre pâle, virant lentement davantage au jaune ou au rouge rouillé aux blessures ou à la coupe. Elle dégage une agréable odeur fruitée douce rappelant l'abricot et présente une saveur douce à légèrement poivrée ou faiblement amère.",
+      "sporePrint": "Blanche à jaune pâle ou jaune ocre, parfois avec une légère nuance rosâtre. Basidiospores ellipsoïdes à cylindriques allongées, lisses, hyalines, non amyloïdes, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ectomycorhizien sur des sols acides à faiblement calcaires, pauvres en éléments nutritifs, sableux, limoneux ou argileux, dans les forêts de feuillus et les forêts mixtes — notamment sous le hêtre (Fagus), le chêne (Quercus), le bouleau (Betula), le noisetier (Corylus) et le châtaignier (Castanea) — et moins souvent sous conifères tels que l'épicéa (Picea), le sapin (Abies) ou le pin (Pinus), fréquemment le long des sentiers forestiers peu végétalisés et des talus. Il fructifie isolément, de façon dispersée ou en petits groupes de juin à novembre dans la majeure partie de l'Europe, avec un pic en été et au début de l'automne, et d'octobre à mars dans les régions méridionales douces.",
+      "uses": "Excellent comestible prisé en cuisine au même titre que Cantharellus cibarius, apprécié pour son arôme fruité d'abricot et sa texture ferme dans les soupes, sauces, risottos et omelettes. Certains cuisiniers notent que sa chair plus ferme est légèrement moins tendre et un peu moins intensément aromatique que celle de Cantharellus cibarius.",
+      "confusion": "Cantharellus cibarius est dépourvu de squames lilas ou violettes sur le chapeau, possède une odeur d'abricot plus marquée et une chair immuable qui ne brunit pas de rouille au froissement. Cantharellus pallens est globalement plus pâle et manque également de squames pourpres sur le chapeau. Hygrophoropsis aurantiaca est d'un orange plus vif, avec de vraies lames serrées, minces et fourchues, et une chair teintée d'orange plutôt que blanche à jaune pâle. Le toxique Omphalotus olearius pousse en touffes sur le bois de feuillus plutôt qu'au sol et possède de vraies lames serrées et tranchantes.",
+      "notes": "Historiquement traité par de nombreux auteurs comme une variété de Cantharellus cibarius, il est aujourd'hui largement reconnu comme une espèce distincte à travers l'Europe. Moins commun que Cantharellus cibarius dans une grande partie de son aire de répartition, il figure sur plusieurs listes rouges nationales, notamment comme vulnérable (Vulnerable) aux Pays-Bas, tandis qu'en Norvège il a été réévalué en préoccupation mineure (Least Concern) après avoir été classé comme quasi menacé (Near Threatened). Les signalements de champignons similaires à squames violacées du genre Cantharellus dans l'ouest de l'Amérique du Nord restent d'une conspécificité incertaine avec les populations européennes."
+    },
+    "he": {
+      "description": "פטרייה בשרנית ואקטומיקוריזית מהסוג Cantharellus המניבה גופי פרי בודדים או בקבוצות קטנות על קרקעות מכוסות טחב ועניות ברקבובית ביערות רחבי עלים ומעורבים. נפוצה ברחבי אירופה מסקנדינביה ובריטניה דרומה עד הים התיכון ומזרחה אל מרכז אירופה ומזרחה, אם כי בדרך כלל תפוצתה מקומית יותר משל קרובותיה הזהובות.",
+      "cap": "בקוטר 3–10 ס\"מ (לעיתים החל מ-2 ס\"מ או עד 15 ס\"מ), חצי כדורי עד קמור או שטוח-קודקוד בצעירותו, עד מהרה נעשה שקוע במרכז ולבסוף דמוי משפך עם שוליים בלתי סדירים, גליים, מאונים וגלולים פנימה בתחילה. פני השטח היבשים, העמומים עד בעלי פלומה עדינה, הם צהובים בהירים עד צהובים עמוקים כחלמון ביצה או צהובים-אוכריים, ומעוטרים בקשקשים צמודים או בכיסוי לבדי אופייני בגוון לילך, סגול או אפור-ארגמני הצפופים ביותר כלפי המרכז, ולעיתים מכסים את הכובע כולו או דוהים לחום-לילך חיוור עם הגיל. פני השטח מצהיבים קלות בחבלה.",
+      "hymenium": "רכסים עבים, קהים, דמויי קפלים וגולשים, ולא דפים אמיתיים, היורדים היטב במורד הרגל, מסתעפים באופן חוזר ונשנה ומרושתים בעורקים רוחביים (אנסטומוזה), במיוחד כלפי השוליים וקצה הרגל העליון. צבעם צהוב חיוור עד צהוב חלמון ביצה או צהוב-אוכרי עמום, לרוב בהיר מן הכובע וחסר גוונים סגולים, ולעיתים עם סומק ורדרד קלוש. הבסידיות מוארכות, מרובות נבגים (בדרך כלל בעלות ארבעה עד שישה נבגים), עם חיבורי מהדק בקורים.",
+      "stipe": "בגובה 3–8 ס\"מ (לעיתים קצרה עד 2 ס\"מ) ובעובי 1–2.5 ס\"מ (לעיתים נדירות עד 0.5 ס\"מ), מוצקה, יציבה, בשרנית, גלילית או פחוסה ומפותלת קלות, מצטמצמת כלפי מטה אל הבסיס ומתרחבת בהדרגה לתוך הכובע. צהובה חיוורת עד צהובה, לרוב בהירה מן הכובע, חלקה ברובה ללא גוונים סגולים (אם כי לעיתים בעלת קשקשים סגולים עדינים), ומשנה את צבעה לצהוב עז יותר עד אדמדם-חלודה במגע או בבסיס.",
+      "flesh": "יציב, מוצק וגמיש, ונעשה קשה וסיבי ברגל, לבן עד צהבהב חיוור, והופך באיטיות לצהוב יותר או אדמדם-חלודה במקום חבלה או חיתוך. יש לו ריח פירותי נעים ועדין המזכיר משמשים וטעם עדין עד מפולפל קלות או מריר קלושות.",
+      "sporePrint": "לבן עד צהוב חיוור או צהוב-אוכרי, לעיתים עם גוון ורדרד קל. הבסידיוספורים אליפסואידיים עד גליליים מוארכים, חלקים, שקופים, בלתי עמילואידיים, בגודל 8–12 × 4.5–6.5 מיקרומטר.",
+      "habitat": "אקטומיקוריזית על קרקעות חומציות עד גירניות קלות, עניות בנוטריינטים, חוליות, חרסיתיות-חוליות או חרסיתיות ביערות רחבי עלים ומעורבים — במיוחד עם אשור (Fagus), אלון (Quercus), שדר (Betula), לוז (Corylus) וערמון (Castanea) — ובשכיחות נמוכה יותר תחת מחטניים כגון אשוחית (Picea), אשוח (Abies) או אורן (Pinus), לעיתים קרובות לאורך שבילי יער דלילי צמחייה וסוללות. מניבה גופי פרי בודדים, פזורים או בקבוצות קטנות מיוני עד נובמבר ברוב אירופה, בשיאה בקיץ ובתחילת הסתיו, ומאוקטובר עד מרץ באזורים דרומיים מתונים.",
+      "uses": "פטרייה מובחרת למאכל ומוערכת במטבח בדומה ל-Cantharellus cibarius, בזכות ארומת המשמש הפירותית והמרקם המוצק שלה במרקים, ברטבים, בריזוטו ובחביתות. יש בשלנים המציינים כי בשרה המוצק יותר רך מעט פחות וארומטי בעוצמה מעט פחותה משל Cantharellus cibarius.",
+      "confusion": "ל-Cantharellus cibarius חסרים קשקשים בצבע לילך או סגול על הכובע, יש לה ניחוח משמש חזק יותר, ובשרה אינו משתנה ואינו מחליד בחבלה. Cantharellus pallens חיוורת יותר בכללותה וחסרה אף היא קשקשים ארגמניים על הכובע. Hygrophoropsis aurantiaca כתומה בהירה יותר ובעלת דפים אמיתיים צפופים, דקים ומסועפים, ובשרה בעל גוון כתום ולא לבן עד צהוב חיוור. המין הרעיל Omphalotus olearius גדל באשכולות על עץ של רחבי עלים ולא על קרקע, ויש לו דפים אמיתיים חדים וצפופים.",
+      "notes": "בעבר נחשבה בעיני חוקרים רבים כזן של Cantharellus cibarius, וכיום היא מוכרת בהרחבה כמין נפרד ברחבי אירופה. היא שכיחה פחות מ-Cantharellus cibarius ברוב תחום תפוצתה, ומופיעה בכמה רשימות אדומות לאומיות, כולל בסיווג פגיע (Vulnerable) בהולנד, ואילו בנורווגיה הוערכה מחדש במצב ללא חשש (Least Concern) לאחר שבעבר הוגדרה כקרוב לסיכון (Near Threatened). דיווחים על מינים דומים בעלי קשקשים סגולים מהסוג Cantharellus ממערב צפון אמריקה נותרו בלתי ודאיים מבחינת שייכותם לאותו מין כמו האוכלוסיות האירופיות."
+    },
+    "hi": {
+      "description": "Cantharellus वंश का एक मांसल, बाह्य कवकमूल-सहजीवी कवक जो चौड़ी पत्ती वाले और मिश्रित वनों की काई-युक्त, कम ह्यूमस वाली मिट्टी पर अकेले या छोटे समूहों में फलन करता है। यह पूरे यूरोप में स्कैंडिनेविया और ब्रिटेन से लेकर दक्षिण में भूमध्यसागर और पूर्व में मध्य तथा पूर्वी यूरोप तक व्यापक रूप से फैला है, हालांकि सामान्यतः अपने सुनहरे संबंधियों की तुलना में अधिक सीमित स्थानों पर पाया जाता है।",
+      "cap": "व्यास 3–10 cm (कभी-कभी 2 cm से शुरू या 15 cm तक), युवा अवस्था में अर्धगोलाकार से उत्तल या चपटे शीर्ष वाली, जो शीघ्र ही बीच में धँस जाती है और अंततः अनियमित, लहरदार, पालिदार तथा शुरू में अंदर की ओर मुड़े किनारे के साथ कीप के आकार की हो जाती है। सूखी, फीकी से बारीक रोएंदार सतह हल्के पीले से गहरे अंडे की ज़र्दी जैसे या गेरुए पीले रंग की होती है, जिस पर विशिष्ट लाइलाक, बैंगनी या बैंगनी-धूसर रंग के चिपके हुए शल्क या रोएँ होते हैं जो केंद्र की ओर सबसे घने रहते हैं, कभी-कभी पूरी टोपी को ढक लेते हैं या उम्र के साथ हल्के लाइलाक-भूरे रंग में फीके पड़ जाते हैं। चोट लगने पर सतह हल्की पीली पड़ जाती है।",
+      "hymenium": "वास्तविक गिल्स के बजाय मोटे, कुंद, तह-जैसे अधोगामी उभार होते हैं, जो डंठल पर काफी नीचे तक जाते हैं, विशेष रूप से किनारे और डंठल के शीर्ष की ओर बार-बार द्विशाखित तथा आड़ी शिराओं से जुड़े (अनास्टोमोज़िंग) होते हैं। रंग हल्के पीले से अंडे की ज़र्दी जैसा या फीका गेरुआ पीला होता है, जो आमतौर पर टोपी से हल्का होता है और बैंगनी आभा से रहित रहता है, हालांकि कभी-कभी हल्की गुलाबी झलक दिखाई देती है। बेसिडियम लंबे, बहु-बीजाणु वाले (सामान्यतः चार- से छह-बीजाणु वाले) होते हैं, और कवकतंतुओं में क्लैंप संयोजन मौजूद होते हैं।",
+      "stipe": "3–8 cm लंबा (कभी-कभी 2 cm जितना छोटा) और 1–2.5 cm मोटा (शायद ही कभी 0.5 cm तक पतला), ठोस, दृढ़, मांसल, बेलनाकार या थोड़ा चपटा व मुड़ा हुआ, आधार की ओर नीचे की तरफ पतला होता हुआ और ऊपर सहजता से टोपी में फैलता हुआ। हल्के पीले से पीले रंग का, आमतौर पर टोपी से हल्का, अधिकांशतः चिकना और बैंगनी आभा से रहित (हालांकि कभी-कभी बारीक बैंगनी-शल्की), तथा छूने पर या आधार पर अधिक चमकीले पीले से जंग-लाल रंग का हो जाता है।",
+      "flesh": "दृढ़, ठोस और लचीला, जो डंठल में सख्त और रेशेदार हो जाता है; सफेद से हल्का पीलापन-लिए होता है और चोट लगने या काटने पर धीरे-धीरे अधिक पीला या जंग-लाल पड़ जाता है। इसमें खुबानी की याद दिलाने वाली सुखद, हल्की फल-जैसी गंध और सौम्य से हल्का तीखा या मामूली कड़वा स्वाद होता है।",
+      "sporePrint": "सफेद से हल्का पीला या पीला-गेरुआ, कभी-कभी हल्की गुलाबी आभा के साथ। बेसिडियोबीजाणु दीर्घवृत्ताभ से लंबे-बेलनाकार, चिकने, पारदर्शी, अनएमाइलॉइड, 8–12 × 4.5–6.5 µm होते हैं।",
+      "habitat": "चौड़ी पत्ती वाले और मिश्रित वनों की अम्लीय से हल्की चूनायुक्त, पोषक तत्व-न्यून रेतीली, दोमट या चिकनी मिट्टी पर बाह्य कवकमूल-सहजीवी—विशेष रूप से बीच (Fagus), ओक (Quercus), बर्च (Betula), हेज़ल (Corylus) और मीठे चेस्टनट (Castanea) के साथ—और कम ही स्प्रूस (Picea), फर (Abies) या चीड़ (Pinus) जैसे शंकुधारी वृक्षों के नीचे, प्रायः विरल वनस्पति वाले वन रास्तों और तटबंधों के किनारे उगता है। यह अधिकांश यूरोप में जून से नवंबर तक अकेले, बिखरे हुए या छोटे समूहों में फलता है, गर्मियों और शुरुआती शरद ऋतु में चरम पर होता है, तथा सौम्य दक्षिणी क्षेत्रों में अक्टूबर से मार्च तक मिलता है।",
+      "uses": "यह एक उत्कृष्ट खाद्य मशरूम है जिसे रसोई में Cantharellus cibarius की ही तरह काफी सराहा जाता है, और सूप, सॉस, रिसोट्टो तथा आमलेट में इसकी फल-जैसी खुबानी सुगंध और ठोस बनावट के लिए पसंद किया जाता है। कुछ रसोइयों का मानना है कि इसका अधिक ठोस गूदा Cantharellus cibarius की तुलना में थोड़ा कम कोमल और आंशिक रूप से कम तीव्र सुगंध वाला होता है।",
+      "confusion": "Cantharellus cibarius की टोपी पर लाइलाक या बैंगनी शल्क नहीं होते, इसमें खुबानी की गंध अधिक तेज होती है, और इसका गूदा अपरिवर्ती रहता है तथा चोट लगने पर जंग-लाल नहीं पड़ता। Cantharellus pallens कुल मिलाकर अधिक हल्के रंग की होती है और इसकी टोपी पर भी बैंगनी शल्क नहीं होते। Hygrophoropsis aurantiaca अधिक चमकीले नारंगी रंग की होती है, जिसमें घनी, पतली, द्विशाखित वास्तविक गिल्स होती हैं और गूदा सफेद से हल्के पीले के बजाय नारंगी आभा वाला होता है। विषाक्त Omphalotus olearius मिट्टी के बजाय पर्णपाती लकड़ी पर गुच्छों में उगती है और इसमें तेज किनारों वाली घनी वास्तविक गिल्स होती हैं।",
+      "notes": "ऐतिहासिक रूप से कई लेखकों द्वारा इसे Cantharellus cibarius की एक किस्म माना गया था, लेकिन अब पूरे यूरोप में इसे व्यापक रूप से एक अलग प्रजाति के रूप में मान्यता प्राप्त है। अपने अधिकांश वितरण क्षेत्र में यह Cantharellus cibarius की तुलना में कम सामान्य है और कई राष्ट्रीय लाल सूचियों में शामिल है, जिनमें नीदरलैंड में सुभेद्य (Vulnerable) के रूप में सूचीबद्ध होना भी शामिल है, जबकि नॉर्वे में पहले संकटासन्न (Near Threatened) के रूप में सूचीबद्ध रहने के बाद इसका पुनर्मूल्यांकन कर इसे कम चिंताजनक (Least Concern) श्रेणी में रखा गया। पश्चिमी उत्तरी अमेरिका से समान बैंगनी-शल्की Cantharellus कवकों के विवरण यूरोपीय आबादियों के साथ एक ही प्रजाति होने के संबंध में अभी भी अनिश्चित हैं।"
+    },
+    "hr": {
+      "description": "Mesnata ektomikorizna gljiva iz roda lisičica koja plodi pojedinačno ili u malim skupinama na mahovinastim, humusom siromašnim tlima u bjelogoričnim i mješovitim šumama. Rasprostranjena je diljem Europe od Skandinavije i Britanije na jug do Sredozemlja te na istok u srednju i istočnu Europu, premda je općenito lokaliziranija od svojih zlatnožutih srodnica.",
+      "cap": "Promjera 3–10 cm (povremeno od 2 cm ili do 15 cm), u mladosti polukuglast do konveksan ili ravna tjemena, ubrzo u sredini udubljen i na kraju ljevkast s nepravilnim, valovitim, režnjastim i isprva podvrnutim rubom. Suha, zagasita do fino pahuljasta površina je svijetložuta do zagasito žumanjčanožuta ili okeržuta, prekrivena karakterističnim lila, ljubičastim ili purpurnosivim priljubljenim ljuskicama ili pustenom prevlakom koje su najgušće prema sredini, povremeno prekrivaju cijeli klobuk ili s godinama blijede u blijedo lila-smeđu boju. Površina pri pritisku blago požuti.",
+      "hymenium": "Debele, tupe, naborane silazne žilice umjesto pravih listića, koje se spuštaju duboko niz stručak, višekratno viličasto razgranate i poprečno povezane (anastomozirajuće), osobito prema rubu klobuka i vrhu stručka. Blijedožute do žumanjčanožute ili mutno okeržute, obično bljeđe od klobuka i bez ljubičastih tonova, povremeno sa slabim ružičastim daškom. Bazidiji su izduženi, višesporni (obično četvero- do šesterosporni), s kopčama na hifama.",
+      "stipe": "Visok 3–8 cm (povremeno samo 2 cm) i debeo 1–2,5 cm (rijetko do 0,5 cm), pun, čvrst, mesnat, valjkast ili blago spljošten i uvijen, sužen prema dnu i glatko se širi u klobuk. Blijedožut do žut, obično bljeđi od klobuka, uglavnom gladak bez ljubičastih tonova (iako povremeno fino ljubičasto ljuskast), pri dodiru ili pri dnu poprima svjetlije žutu do hrđastocrvenkastu boju.",
+      "flesh": "Čvrsto, puno i elastično, u stručku postaje žilavo i vlaknasto, bijelo do blijedožućkasto, na prerezu ili pri nagnječenju polako postaje žuće ili hrđastocrvenkasto. Ima ugodan, blag voćni miris koji podsjeća na marelice te blag do blago papren ili slabo gorak okus.",
+      "sporePrint": "Bijel do blijedožut ili žutooker, ponekad s blagim ružičastim daškom. Bazidiospore su elipsoidne do izduženo valjkaste, glatke, hijaline, neamiloidne, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ektomikorizna na kiselim do slabo vapnenačkim, hranjivima siromašnim pjeskovitim, ilovastim ili glinenim tlima u bjelogoričnim i mješovitim šumama — osobito uz bukvu (Fagus), hrast (Quercus), brezu (Betula), lijesku (Corylus) i pitomi kesten (Castanea) — a rjeđe pod crnogoricom kao što su smreka (Picea), jela (Abies) ili bor (Pinus), često uz slabo obrasle šumske staze i nasipe. Plodi pojedinačno, raštrkano ili u malim skupinama od lipnja do studenoga diljem većeg dijela Europe, s vrhuncem ljeti i u ranu jesen, te od listopada do ožujka u blagim južnim područjima.",
+      "uses": "Izvrsna jestiva gljiva cijenjena u kuhinji slično kao Cantharellus cibarius, zbog voćne arome marelice i čvrste teksture u juhama, umacima, rižotima i omletima. Neki kuhari napominju da je njezino čvršće meso nešto manje nježno i neznatno manje intenzivno aromatično nego kod vrste Cantharellus cibarius.",
+      "confusion": "Lisičarka (Cantharellus cibarius) nema lila ni ljubičaste ljuskice na klobuku, ima jači miris po marelicama i nepromjenjivo meso koje na dodir ne poprima hrđastocrvenkastu boju. Cantharellus pallens je općenito bljeđa i također nema ljubičaste ljuskice na klobuku. Lažna lisičica (Hygrophoropsis aurantiaca) je jarkije narančasta s gustim, tankim, viličasto razgranatim pravim listićima i narančasto obojenim mesom umjesto bijelog do blijedožutog. Otrovna zavodnica (Omphalotus olearius) raste u grmovima na bjelogoričnom drvu, a ne na tlu, i ima oštre, guste prave listiće.",
+      "notes": "Povijesno su je mnogi autori smatrali odlikom vrste Cantharellus cibarius, no danas je diljem Europe široko priznata kao zasebna vrsta. Rjeđa je od vrste Cantharellus cibarius u većem dijelu svojeg areala te se nalazi na nekoliko nacionalnih crvenih popisa, uključujući status osjetljive vrste (Vulnerable) u Nizozemskoj, dok je u Norveškoj ponovno procijenjena kao najmanje zabrinjavajuća vrsta (Least Concern) nakon što je prethodno bila navedena kao gotovo ugrožena vrsta (Near Threatened). Nalazi sličnih vrsta s ljubičastim ljuskicama iz zapadne Sjeverne Amerike i dalje su nesigurne srodnosti s europskim populacijama."
+    },
+    "hu": {
+      "description": "Húsos, ektomikorrhizás rókagomba, amely egyesével vagy kis csoportokban terem mohás, humuszban szegény talajon lomb- és vegyes erdőkben. Európa-szerte elterjedt Skandináviától és Nagy-Britanniától délre a Földközi-tenger vidékéig, keletre pedig Közép- és Kelet-Európáig, bár általában elszigeteltebb előfordulású, mint aranysárga rokonai.",
+      "cap": "Kalapja 3–10 cm átmérőjű (alkalmanként 2 cm-től akár 15 cm-ig), fiatalon félgömbölyűtől domborúig vagy lapos tetejűig terjedő, hamarosan középen bemélyedő, végül tölcséres, szabálytalan, hullámos, karéjos és kezdetben begöngyölt széllel. Száraz, matt vagy finoman molyhos felszíne világossárgától mély tojássárgáig vagy okkersárgáig változik, rajta jellegzetes, középen legsűrűbben elhelyezkedő orgonalila, ibolyás vagy bíborszürke, rásimuló pikkelyekkel vagy nemezes bevonattal, amely időnként az egész kalapot beborítja, vagy idősebben halvány lilásbarnává fakul. Felszíne nyomásra enyhén sárgul.",
+      "hymenium": "Vastag, tompa élű, ráncszerű, lefutó érdes ráncok, nem valódi lemezek; hosszan lefutnak a tönkre, ismételten villásan elágaznak és különösen a kalap széle, valamint a tönk csúcsa felé harántkötésekkel (anasztomózisokkal) összekötöttek. Halványsárgától tojássárgáig vagy fakó okkersárgáig terjedő színűek, általában halványabbak a kalapnál és ibolyás árnyalat nélküliek, esetenként enyhe rózsaszínes fénnyel. A bazídiumok megnyúltak, többspórásak (jellemzően négy–hat spórásak), a hifákon csatok találhatók.",
+      "stipe": "Tönkje 3–8 cm magas (olykor mindössze 2 cm) és 1–2,5 cm vastag (ritkán 0,5 cm-ig vékonyodó), tömör, kemény, húsos, hengeres vagy enyhén lapított és csavart, a töve felé keskenyedő, felfelé pedig fokozatosan a kalapba tölcséresedő. Halványsárgától sárgáig színezett, többnyire halványabb a kalapnál, többnyire sima és ibolyás árnyalat nélküli (habár néha finoman ibolyás pikkelyes), megfogva vagy a tövénél élénkebb sárgára vagy rozsdavörösesre színeződik.",
+      "flesh": "Húsa kemény, tömör és rugalmas, a tönkben szívóssá és rostossá váló, fehértől halványsárgásig terjedő, nyomásra vagy vágásra lassan erősebben sárgára vagy rozsdavörösesre színeződik. Kellemes, enyhe, kajszibarackra emlékeztető gyümölcsös szaga van, íze enyhe, enyhén borsos vagy gyengén kesernyés.",
+      "sporePrint": "Spórapora fehértől halványsárgáig vagy sárgaokkerig változik, olykor enyhe rózsás árnyalattal. A bazídiospórák ellipszoidtól megnyúlt hengeresig terjedő alakúak, simák, hialinok, inamiloidok, 8–12 × 4,5–6,5 µm méretűek.",
+      "habitat": "Ektomikorrhizás faj savanyú vagy gyengén meszes, tápanyagban szegény homok-, vályog- vagy agyagtalajon lomb- és vegyes erdőkben — különösen bükk (Fagus), tölgy (Quercus), nyír (Betula), mogyoró (Corylus) és szelídgesztenye (Castanea) alatt —, ritkábban fenyőfélék, például lucfenyő (Picea), jegenyefenyő (Abies) vagy erdeifenyő (Pinus) alatt, gyakran gyér növényzetű erdei utak és rézsűk mentén. Egyesével, szórtan vagy kis csoportokban terem júniustól novemberig Európa legnagyobb részén, nyáron és kora ősszel tetőzve, míg az enyhe déli vidékeken októbertől márciusig.",
+      "uses": "Kiváló csemegegomba, amelyet a konyhában a Cantharellus cibarius-hoz hasonlóan nagyra becsülnek gyümölcsös kajszibarack-aromája és feszes állaga miatt levesekben, mártásokban, rizottókban és omlettekben. Egyes szakácsok megjegyzik, hogy keményebb húsa valamivel kevésbé zsenge és árnyalatnyival kevésbé intenzív aromájú, mint a Cantharellus cibarius húsa.",
+      "confusion": "A sárga rókagombáról (Cantharellus cibarius) hiányoznak a kalap orgonalila vagy ibolyás pikkelyei, erősebb a kajszibarackszaga, és húsa változatlan marad, nyomásra nem színeződik rozsdavörösesre. A Cantharellus pallens összességében halványabb, és kalapjáról szintén hiányoznak a bíboros pikkelyek. A narancsvörös álrókagomba (Hygrophoropsis aurantiaca) élénkebb narancsszínű, sűrű, vékony, villásan elágazó valódi lemezekkel és fehér vagy halványsárga helyett narancsos árnyalatú hússal rendelkezik. A mérgező világító tölcsérgomba (Omphalotus olearius) talaj helyett lombos fák faanyagán csoportosan nő, és éles, sűrű valódi lemezei vannak.",
+      "notes": "Történelmileg számos szerző a Cantharellus cibarius változataként kezelte, ma azonban Európa-szerte széles körben önálló fajként ismerik el. Elterjedési területének nagy részén ritkább a Cantharellus cibarius-nál, és több nemzeti vörös listán szerepel, többek között sebezhető (Vulnerable) besorolással Hollandiában, míg Norvégiában nem fenyegetett (Least Concern) kategóriába sorolták át, miután korábban mérsékelten fenyegetett (Near Threatened) volt. Észak-Amerika nyugati részéről jelentett hasonló, ibolyás pikkelyű rókagombák faji azonossága az európai populációkkal továbbra is bizonytalan."
+    },
+    "id": {
+      "description": "Jamur ektomikoriza berdaging dengan pematang yang berbuah tunggal atau dalam kelompok kecil pada tanah berlumut dan miskin humus di hutan berdaun lebar serta hutan campuran. Tersebar luas di seluruh Eropa mulai dari Skandinavia dan Inggris ke selatan hingga Mediterania dan ke timur sampai Eropa Tengah dan Timur, meskipun umumnya lebih terlokalisasi dibandingkan kerabatnya yang berwarna keemasan.",
+      "cap": "Berdiameter 3–10 cm (kadang mulai dari 2 cm atau hingga 15 cm), berbentuk setengah bola hingga cembung atau rata di bagian atas saat muda, segera melekuk di bagian tengah dan akhirnya berbentuk corong dengan tepi yang tidak beraturan, bergelombang, berlekuk-lekuk, dan awalnya menggulung ke dalam. Permukaan yang kering, buram hingga berbulu halus berwarna kuning muda sampai kuning telur pekat atau kuning oker, dilapisi sisik menempel atau bulu halus khas berwarna ungu muda, ungu, atau abu-abu keunguan yang paling rapat ke arah tengah, kadang menutupi seluruh tudung atau memudar menjadi cokelat keunguan pucat seiring bertambahnya usia. Permukaannya sedikit menguning ketika memar.",
+      "hymenium": "Pematang tebal, tumpul, menyerupai lipatan yang menurun di sepanjang tangkai alih-alih lamela sejati, bercabang berulang kali dan berurat melintang (beranastomosis), terutama ke arah tepi dan puncak tangkai. Berwarna kuning pucat hingga kuning telur atau kuning oker kusam, biasanya lebih pucat daripada tudung dan tanpa rona ungu, kadang dengan sedikit semburat merah muda. Basidium memanjang, berspora banyak (umumnya empat hingga enam spora), dengan sambungan kait terdapat pada hifa.",
+      "stipe": "Tinggi 3–8 cm (kadang sependek 2 cm) dan tebal 1–2,5 cm (jarang hingga 0,5 cm), padat, kokoh, berdaging, silindris atau agak pipih dan terpilin, meruncing ke bawah menuju pangkal dan melebar mulus menyatu dengan tudung. Berwarna kuning pucat hingga kuning, biasanya lebih pucat daripada tudung, umumnya halus tanpa rona ungu (meskipun kadang bersisik ungu halus), memar menjadi kuning lebih cerah hingga kemerahan karat saat disentuh atau di bagian pangkal.",
+      "flesh": "Kokoh, padat, dan kenyal, menjadi liat dan berserat di tangkai, putih hingga kekuningan pucat, perlahan berubah lebih kuning atau kemerahan karat di bagian yang memar atau terpotong. Memiliki aroma buah yang lembut dan menyenangkan menyerupai aprikot serta rasa yang ringan hingga sedikit pedas atau agak pahit.",
+      "sporePrint": "Putih hingga kuning pucat atau kuning oker, kadang dengan sedikit rona merah muda. Basidiospora berbentuk elipsoid hingga silindris memanjang, halus, hialin, tidak amiloid, berukuran 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ektomikoriza pada tanah asam hingga sedikit berkapur yang miskin hara, berpasir, berlempung, atau berliat di hutan berdaun lebar dan hutan campuran—terutama bersama beech (Fagus), ek (Quercus), birch (Betula), hazel (Corylus), dan kastanye (Castanea)—serta lebih jarang di bawah konifera seperti spruce (Picea), fir (Abies), atau pinus (Pinus), sering di sepanjang jalur hutan yang jarang ditumbuhi vegetasi dan tanggul. Berbuah tunggal, tersebar, atau dalam kelompok kecil dari Juni hingga November di sebagian besar Eropa, memuncak pada musim panas dan awal musim gugur, serta dari Oktober hingga Maret di wilayah selatan yang beriklim sejuk.",
+      "uses": "Jamur pilihan utama yang sangat digemari di dapur layaknya Cantharellus cibarius, dihargai karena aroma buah aprikot dan teksturnya yang kokoh dalam sup, saus, risotto, dan telur dadar. Sebagian juru masak mencatat bahwa dagingnya yang lebih kokoh terasa sedikit kurang empuk dan sedikit kurang kuat aromanya dibandingkan Cantharellus cibarius.",
+      "confusion": "Cantharellus cibarius tidak memiliki sisik ungu muda atau ungu pada tudung, beraroma aprikot lebih kuat, dan memiliki daging yang tidak berubah warna menjadi kemerahan karat saat memar. Cantharellus pallens secara keseluruhan lebih pucat dan juga tidak memiliki sisik ungu pada tudung. Hygrophoropsis aurantiaca berwarna jingga lebih cerah dengan lamela sejati yang rapat, tipis, dan bercabang serta daging bernuansa jingga alih-alih putih hingga kuning pucat. Omphalotus olearius yang beracun tumbuh berkelompok pada kayu pohon berdaun lebar alih-alih di tanah serta memiliki lamela sejati yang rapat dan bertepi tajam.",
+      "notes": "Secara historis diperlakukan oleh banyak penulis sebagai varietas dari Cantharellus cibarius, kini spesies ini diakui secara luas sebagai spesies tersendiri di seluruh Eropa. Kurang umum dibandingkan Cantharellus cibarius di sebagian besar wilayah sebarannya, jamur ini tercantum dalam beberapa daftar merah nasional, termasuk berstatus rentan (Vulnerable) di Belanda, sedangkan di Norwegia statusnya dinilai ulang menjadi risiko rendah (Least Concern) setelah sebelumnya terdaftar sebagai hampir terancam (Near Threatened). Laporan mengenai jamur Cantharellus bersisik ungu serupa dari Amerika Utara bagian barat masih belum pasti apakah merupakan spesies yang sama dengan populasi Eropa."
+    },
+    "it": {
+      "description": "Fungo a pieghe ectomicorrizico carnoso che fruttifica isolato o in piccoli gruppi su suoli muschiosi e poveri di humus nei boschi di latifoglie e misti. È ampiamente diffuso in tutta Europa, dalla Scandinavia e dalla Gran Bretagna verso sud fino al Mediterraneo e verso est nell'Europa centrale e orientale, sebbene risulti generalmente più localizzato rispetto ai suoi congeneri dorati.",
+      "cap": "3–10 cm di diametro (occasionalmente da 2 cm fino a 15 cm), da emisferico a convesso o appianato alla sommità da giovane, presto depresso al centro e infine imbutiforme con margine irregolare, ondulato, lobato e dapprima involuto. La superficie asciutta, da opaca a finemente vellutata, varia dal giallo chiaro al giallo tuorlo d'uovo intenso o giallo ocraceo, ricoperta da caratteristiche squame appressate o tomento di colore lilla, violetto o grigio-violaceo, più fitte verso il centro, che talvolta ricoprono l'intero cappello o sbiadiscono in bruno-lilla pallido con l'età. La superficie ingiallisce leggermente allo sfregamento.",
+      "hymenium": "Pieghe decorrenti spesse, ottuse e simili a costolature anziché lamelle vere, che scendono ampiamente lungo il gambo, ripetutamente forcate e interconnesse da venature trasversali (anastomizzate), soprattutto verso il margine e l'apice del gambo. Da giallo pallido a giallo tuorlo d'uovo o giallo ocraceo spento, di norma più chiare del cappello e prive di toni violetti, talvolta con una lieve sfumatura rosata. Basidi allungati, polisporici (tipicamente da quattro a sei spore), con giunti a fibbia presenti nelle ife.",
+      "stipe": "3–8 cm di altezza (occasionalmente corto fino a 2 cm) e 1–2,5 cm di spessore (raramente fino a 0,5 cm), pieno, sodo, carnoso, cilindrico o leggermente compresso e ritorto, attenuato verso la base e svasato con continuità nel cappello. Da giallo pallido a giallo, generalmente più chiaro del cappello, per lo più liscio e privo di toni violetti (anche se occasionalmente finemente squamuloso di violetto), che vira al giallo più vivo o al rosso-ruggine alla manipolazione o alla base.",
+      "flesh": "Soda, compatta ed elastica, che diventa tenace e fibrosa nel gambo, da bianca a giallognola pallida, virando lentamente verso un giallo più intenso o al rosso-ruggine nei punti contusi o al taglio. Ha un gradevole odore fruttato delicato che ricorda l'albicocca e un sapore mite fino a leggermente pepato o debolmente amarognolo.",
+      "sporePrint": "Da bianca a giallo pallido o giallo ocra, talvolta con una lieve sfumatura rosata. Basidiospore da ellissoidali a cilindrico-allungate, lisce, ialine, non amiloidi, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ectomicorrizico su suoli da acidi a debolmente calcarei, poveri di nutrienti, sabbiosi, limosi o argillosi in boschi di latifoglie e misti — soprattutto con faggio (Fagus), quercia (Quercus), betulla (Betula), nocciolo (Corylus) e castagno (Castanea) — e meno spesso sotto conifere quali abete rosso (Picea), abete bianco (Abies) o pino (Pinus), frequentemente lungo sentieri boschivi poco inerbiti e scarpate. Fruttifica isolato, sparso o in piccoli gruppi da giugno a novembre nella maggior parte d'Europa, con un picco in estate e all'inizio dell'autunno, e da ottobre a marzo nelle regioni meridionali miti.",
+      "uses": "Ottimo commestibile apprezzato in cucina al pari di Cantharellus cibarius, ricercato per il suo aroma fruttato di albicocca e la consistenza soda in zuppe, salse, risotti e frittate. Alcuni cuochi osservano che la sua carne più soda risulta leggermente meno tenera e marginalmente meno intensamente aromatica rispetto a Cantharellus cibarius.",
+      "confusion": "Cantharellus cibarius è privo di squame lilla o violette sul cappello, ha un profumo di albicocca più marcato e una carne immutabile che non vira al rosso-ruggine allo sfregamento. Cantharellus pallens è complessivamente più pallido e parimenti privo di squame purpuree sul cappello. Hygrophoropsis aurantiaca è di un arancione più acceso, con lamelle vere fitte, sottili e forcate e carne sfumata d'arancione anziché da bianca a giallo pallido. Il velenoso Omphalotus olearius cresce in cespi su legno di latifoglie anziché sul suolo e possiede lamelle vere fitte e taglienti.",
+      "notes": "Storicamente considerato da molti autori una varietà di Cantharellus cibarius, è oggi ampiamente riconosciuto come specie distinta in tutta Europa. Meno comune di Cantharellus cibarius in gran parte del suo areale, figura in diverse liste rosse nazionali, tra cui come vulnerabile (Vulnerable) nei Paesi Bassi, mentre in Norvegia è stato rivalutato a rischio minimo (Least Concern) dopo essere stato precedentemente classificato come quasi minacciato (Near Threatened). Le segnalazioni di forme simili con squame violacee del genere Cantharellus nell'America settentrionale occidentale rimangono di incerta conspecificità rispetto alle popolazioni europee."
+    },
+    "ja": {
+      "description": "広葉樹林および混交林のコケが生えた腐植の乏しい土壌に、単生または小群生する肉厚で外生菌根性のCantharellus属キノコです。スカンジナビアやイギリスから南は地中海、東は中央・東ヨーロッパに至るヨーロッパ全域に広く分布しますが、一般的には黄金色の近縁種よりも局所的に見られます。",
+      "cap": "直径は3–10 cm（まれに2 cmから最大15 cm）で、幼菌時は半球形からまんじゅう形または平らな頂部をもち、やがて中央がくぼみ、最終的には不規則で波打ち、裂片状となり、初め内側に巻いた縁をもつ漏斗形になります。乾いてつやのない表面から微細な綿毛を帯びた表面は、淡黄色から濃い卵黄色または黄土色を呈し、特徴的なライラック色、紫色、または帯紫灰色の圧着した鱗片や綿毛に覆われます。これらは中央部に向かって最も密生し、ときに傘全体を覆うか、老成すると淡いライラック褐色に褪色します。表面は傷つくとわずかに黄変します。",
+      "hymenium": "下面には真正のひだではなく、厚く鈍頭のひだ状の垂生する脈・隆起を備え、柄のかなり下方まで長く伸び、特に傘の縁と柄の頂部に向かって繰り返し分岐して互いに横脈で連絡（吻合）します。淡黄色から卵黄色またはくすんだ黄土色で、通常は傘より淡色で紫色味を欠き、ときにわずかな桃色を帯びます。担子器は細長く多胞子性（典型的には4〜6胞子性）で、菌糸にはクランプ結合が存在します。",
+      "stipe": "高さ3–8 cm（まれに2 cmほどと短いこともあります）、太さ1–2.5 cm（まれに0.5 cmまで細くなります）で、中実、堅く肉質、円柱形またはわずかに扁平でねじれ、基部に向かって細くなりながら、上方では滑らかに傘へと広がります。淡黄色から黄色で、通常は傘より淡色、おおむね平滑で紫色味を欠きますが（ときに微細な紫色の鱗片を帯びます）、触れるか基部においてより鮮やかな黄色からさび赤色に変わります。",
+      "flesh": "堅く中実で弾力があり、柄では強靭で繊維質になります。白色から淡黄色で、傷ついたり切断されたりするとゆっくりとより濃い黄色またはさび赤色に変わります。アンズを思わせる心地よい穏やかな果実様の香りがあり、味は穏やかでわずかに辛みがあるかかすかに苦味を帯びます。",
+      "sporePrint": "白色から淡黄色または黄土色で、ときにわずかに桃色を帯びます。担子胞子は楕円形から長円柱形で平滑、無色透明、非アミロイド性、8–12 × 4.5–6.5 µmです。",
+      "habitat": "広葉樹林および混交林の酸性から弱石灰質で養分に乏しい砂質土、ローム質土、または粘土質土壌に外生菌根性として発生し、特にブナ属（Fagus）、コナラ属（Quercus）、カバノキ属（Betula）、ハシバミ属（Corylus）、クリ属（Castanea）と共生します。また、トウヒ属（Picea）、モミ属（Abies）、マツ属（Pinus）などの針葉樹の下にもより少ないながら見られ、植生の乏しい林道沿いや土手にしばしば発生します。ヨーロッパの大部分では6月から11月にかけて単生、散生、または小群生で子実体を形成し、夏から初秋に最盛期を迎えますが、温暖な南部地域では10月から3月にかけて見られます。",
+      "uses": "アンズタケ（Cantharellus cibarius）と同様に料理で高く評価される優秀な食用キノコであり、果実様のアンズの香りとしっかりとした食感によりスープ、ソース、リゾット、オムレツなどに重宝されます。ただし、より堅い肉質はCantharellus cibariusよりわずかに歯切れが硬く、芳香の強さもごくわずかに控えめであると評する料理人もいます。",
+      "confusion": "アンズタケ（Cantharellus cibarius）は傘にライラック色や紫色の鱗片を欠き、アンズの香りがより強く、肉は傷ついてもさび赤色に変色しません。Cantharellus pallensは全体的に淡色で、同様に傘の紫色の鱗片を欠きます。ヒロハアンズタケ（Hygrophoropsis aurantiaca）はより鮮やかな橙色で、密生して薄く分岐する真正のひだと、白色から淡黄色ではなく橙色を帯びた肉をもちます。有毒のOmphalotus oleariusは土壌ではなく広葉樹の木材上に群生し、縁の鋭い密生した真正のひだをもちます。",
+      "notes": "歴史的には多くの著者によってCantharellus cibariusの変種として扱われてきましたが、現在ではヨーロッパ全域で独立した種として広く認められています。分布域の大部分でCantharellus cibariusよりまれであり、オランダで危急種（Vulnerable）とされるなど複数の国のレッドリストに掲載されている一方、ノルウェーでは以前準絶滅危惧（Near Threatened）とされた後に低懸念（Least Concern）へと再評価されました。北アメリカ西部から報告されている類似の紫色鱗片をもつCantharellus属菌については、ヨーロッパの個体群と同種であるかどうか依然として不明確です。"
+    },
+    "ko": {
+      "description": "활엽수림과 혼효림의 이끼가 낀 부식질이 적은 토양에서 홀로 또는 작은 무리를 이루어 발생하는 살이 두꺼운 외생균근성 Cantharellus속 버섯입니다. 스칸디나비아와 영국에서 남쪽으로 지중해, 동쪽으로 중부 및 동부 유럽에 이르는 유럽 전역에 널리 분포하지만, 일반적으로 황금빛 근연종들보다 분포가 더 국지적입니다.",
+      "cap": "지름은 3–10 cm(때때로 2 cm부터 최대 15 cm까지)이며, 어릴 때는 반구형에서 볼록형 또는 편평한 윗면을 보이다가 곧 중앙이 오목해지고 결국 가장자리가 불규칙하고 물결 모양이며 갈라지고 처음에는 안으로 말린 깔때기 모양이 됩니다. 건조하고 광택이 없거나 미세한 솜털이 있는 표면은 연한 노란색에서 진한 달걀노른자색 또는 황토색을 띠며, 라일락색, 보라색 또는 자회색의 눌어붙은 비늘이나 솜털이 특징적으로 덮여 있습니다. 이 비늘은 중앙 쪽으로 갈수록 가장 빽빽하며 때때로 갓 전체를 덮거나 노숙하면서 연한 라일락갈색으로 바랩니다. 표면은 상처를 입으면 약간 노랗게 변합니다.",
+      "hymenium": "진정 주름살이 아니라 두껍고 뭉툭한 주름 모양의 내린 주름형 능선을 지니며, 대 아래쪽까지 길게 내려오고 특히 가장자리와 대 꼭대기 쪽으로 갈수록 반복적으로 갈라지며 가로맥으로 서로 연결(문합)됩니다. 연한 노란색에서 달걀노른자색 또는 탁한 황토색을 띠며 대개 갓보다 연하고 보랏빛을 띠지 않으며 때때로 희미한 분홍빛이 감돕니다. 담자기는 길쭉하고 다포자성(일반적으로 4–6포자성)이며 균사에는 꺾쇠연결이 존재합니다.",
+      "stipe": "높이 3–8 cm(때때로 2 cm 정도로 짧기도 함), 굵기 1–2.5 cm(드물게 0.5 cm까지 가늘어짐)이며 속이 차 있고 단단하고 살이 많으며, 원통형이거나 약간 납작하고 뒤틀려 있으며 밑동을 향해 가늘어지다가 위쪽에서는 매끄럽게 갓으로 넓어집니다. 연한 노란색에서 노란색이며 대개 갓보다 연하고 대부분 보랏빛이 없이 매끄럽지만(때때로 미세한 보라색 비늘이 있음), 만지거나 밑동 부분에서 더 선명한 노란색에서 녹슨 붉은색으로 변색됩니다.",
+      "flesh": "단단하고 속이 차 있으며 탄력이 있고, 대에서는 질기고 섬유질이 됩니다. 흰색에서 연한 노란빛을 띠며 상처를 입거나 잘린 부위에서 천천히 더 노랗거나 녹슨 붉은색으로 변합니다. 살구를 떠올리게 하는 기분 좋고 은은한 과일 향이 나며 맛은 순하거나 약간 후추처럼 맵거나 희미하게 씁쓸합니다.",
+      "sporePrint": "흰색에서 연한 노란색 또는 황토색이며 때때로 약한 분홍빛을 띱니다. 담자포자는 타원형에서 긴 원통형이며 매끄럽고 투명하며 비아밀로이드성으로 크기는 8–12 × 4.5–6.5 µm입니다.",
+      "habitat": "활엽수림과 혼효림의 산성에서 약석회질이며 양분이 적은 모래질, 양토질 또는 점토질 토양에서 외생균근성으로 자라며, 특히 너도밤나무속(Fagus), 참나무속(Quercus), 자작나무속(Betula), 개암나무속(Corylus), 밤나무속(Castanea)과 공생하고, 가문비나무속(Picea), 전나무속(Abies), 소나무속(Pinus) 같은 침엽수 아래에서는 덜 흔하게 자라며 식생이 드문 숲길 가장자리와 둔덕을 따라 자주 나타납니다. 유럽 대부분 지역에서는 6월부터 11월까지 홀로, 흩어져 또는 작은 무리를 지어 발생하며 여름과 초가을에 절정을 이루고, 온화한 남부 지역에서는 10월부터 3월까지 발생합니다.",
+      "uses": "꾀꼬리버섯(Cantharellus cibarius)과 마찬가지로 주방에서 귀하게 여겨지는 최고의 식용 버섯으로, 과일 같은 살구 향과 단단한 식감 덕분에 수프, 소스, 리소토, 오믈렛에 높이 평가됩니다. 다만 일부 요리사들은 더 단단한 살이 꾀꼬리버섯(Cantharellus cibarius)보다 연한 정도가 약간 덜하고 향의 강도도 미세하게 덜 진하다고 평합니다.",
+      "confusion": "꾀꼬리버섯(Cantharellus cibarius)은 갓에 라일락색이나 보라색 비늘이 없고 살구 향이 더 강하며, 살이 상처를 입어도 녹슨 붉은색으로 변하지 않고 색이 변하지 않습니다. Cantharellus pallens는 전반적으로 더 연하며 마찬가지로 갓에 보라색 비늘이 없습니다. 우단버섯아재비(Hygrophoropsis aurantiaca)는 더 선명한 주황색이며 빽빽하고 얇게 갈라지는 진정 주름살과 흰색에서 연한 노란색이 아닌 주황빛 살을 가집니다. 독버섯인 Omphalotus olearius는 토양이 아니라 활엽수 목재 위에서 다발로 자라며 날이 날카롭고 빽빽한 진정 주름살을 가집니다.",
+      "notes": "역사적으로 많은 학자들에 의해 Cantharellus cibarius의 변종으로 취급되었으나, 현재는 유럽 전역에서 별개의 독립된 종으로 널리 인정받고 있습니다. 분포지 대부분에서 Cantharellus cibarius보다 드물며 네덜란드에서 취약 (Vulnerable) 등급으로 지정된 것을 비롯해 여러 국가의 적색목록에 올라 있고, 노르웨이에서는 이전에 준위협 (Near Threatened)으로 등재되었다가 최소관심 (Least Concern)으로 재평가되었습니다. 북아메리카 서부에서 보고된 유사한 보라색 비늘을 가진 Cantharellus속 버섯들이 유럽 개체군과 같은 종인지에 대해서는 여전히 불확실합니다."
+    },
+    "lt": {
+      "description": "Mėsinga ektomikorizinė voveraitė, kuri išaugina vaisiakūnius pavieniui arba nedidelėmis grupėmis samanotuose, humuso skurdžiuose dirvožemiuose lapuočių ir mišriuose miškuose. Plačiai paplitusi Europoje nuo Skandinavijos ir Britanijos į pietus iki Viduržemio jūros regiono ir į rytus į Vidurio bei Rytų Europą, tačiau paprastai pasitaiko lokaliau nei jos auksinės giminaitės.",
+      "cap": "Kepurėlė 3–10 cm skersmens (kartais nuo 2 cm arba iki 15 cm), jauna pusrutuliška iki išgaubtos ar plokščiu viršumi, netrukus įdubusiu viduriu ir galiausiai piltuviška, netaisyklingai banguotu, skiautėtu ir iš pradžių užsilenkusiu kraštu. Sausas, matinis ar smulkiai pūkuotas paviršius yra šviesiai geltonas iki sodriai kiaušinio trynio ar ochros geltonumo, padengtas būdingais alyviniais, violetiniais arba purpuriškai pilkais prigludusiais žvyneliais ar veltiniu, kurie tankiausi link centro, kartais dengia visą kepurėlę arba senstant išblunka iki blyškiai alyviškai rudos spalvos. Paspaustas paviršius šiek tiek pagelsta.",
+      "hymenium": "Storos, bukos, į raukšles panašios nuaugtinės klostės, o ne tikrieji lakšteliai, toli nusidriekiančios kotu žemyn, daug kartų dvišakai šakotos ir su skersinėmis gyslomis (anastomozėmis), ypač link krašto ir koto viršūnės. Blyškiai geltonos iki kiaušinio trynio ar blankiai ochros geltonumo, paprastai šviesesnės už kepurėlę ir be violetinio atspalvio, kartais su silpnu rausvu atspindžiu. Bazidijos pailgos, daugiasporės (paprastai ketursporės–šešiasporės), hifuose yra sąsagėlių.",
+      "stipe": "Kotas 3–8 cm aukščio (kartais vos 2 cm) ir 1–2,5 cm storio (retai iki 0,5 cm), pilnaviduris, tvirtas, mėsingas, cilindriškas arba šiek tiek suplotas ir susuktas, siaurėjantis į pagrindą ir sklandžiai platėjantis į kepurėlę. Blyškiai geltonas iki geltono, dažniausiai šviesesnis už kepurėlę, daugiausia lygus be violetinio atspalvio (nors kartais smulkiai violetiškai žvynuotas), nuo prisilietimo arba prie pagrindo pagelsta ryškiau ar paruduoja rūdžių raudonumu.",
+      "flesh": "Trama tvirta, pilnavidurė ir stangri, kote tampanti tąsi ir plaušinga, balta iki blyškiai gelsvos, paspaudus ar perpjovus lėtai gelstanti arba įgaunanti rūdžių raudonumo atspalvį. Kvapas malonus, švelniai vaisinis, primenantis abrikosus, skonis švelnus iki lengvai pipirinio arba silpnai kartokas.",
+      "sporePrint": "Sporų atspaudas baltas iki blyškiai geltono ar geltonos ochros spalvos, kartais su lengvu rausvu atspalviu. Bazidiosporos elipsiškos iki pailgai cilindriškų, lygios, bespalvės, inamiloidinės, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ektomikorizinis grybas rūgščiuose ar silpnai kalkinguose, maisto medžiagų skurdžiuose smėlio, priemolio ar molio dirvožemiuose lapuočių ir mišriuose miškuose — ypač po bukais (Fagus), ąžuolais (Quercus), beržais (Betula), lazdynais (Corylus) ir valgomaisiais kaštainiais (Castanea) — rečiau po spygliuočiais, tokiais kaip eglės (Picea), kėniai (Abies) ar pušys (Pinus), dažnai palei skurdžia augalija apaugusius miško takus ir šlaitus. Vaisiakūniai auga pavieniui, pasklidai arba nedidelėmis grupėmis nuo birželio iki lapkričio didžiojoje Europos dalyje, gausiausiai vasarą ir ankstyvą rudenį, o švelnaus klimato pietiniuose regionuose — nuo spalio iki kovo.",
+      "uses": "Vertingas valgomas grybas, virtuvėje vertinamas panašiai kaip Cantharellus cibarius dėl vaisinio abrikosų aromato ir tvirtos tekstūros sriubose, padažuose, rizotuose ir omletuose. Kai kurie virėjai pažymi, kad jo tvirtesnė trama yra šiek tiek mažiau švelni ir nežymiai mažiau aromatinga nei Cantharellus cibarius.",
+      "confusion": "Valgomajai voveraitei (Cantharellus cibarius) trūksta alyvinių ar violetinių žvynelių ant kepurėlės, ji stipriau kvepia abrikosais, o jos trama nekinta ir paspausta neparausta rūdžių atspalviu. Cantharellus pallens apskritai yra šviesesnė ir taip pat neturi purpurinių kepurėlės žvynelių. Voveraitinė guotelė (Hygrophoropsis aurantiaca) yra ryškiau oranžinė, su tankiais, plonais, šakotais tikraisiais lakšteliais ir oranžiško atspalvio, o ne balta ar blyškiai geltona trama. Nuodingoji oranžinė alyvbudė (Omphalotus olearius) auga kuokštais ant lapuočių medienos, o ne ant žemės, ir turi aštrius, tankius tikruosius lakštelius.",
+      "notes": "Istoriškai daugelio autorių laikyta Cantharellus cibarius varietetu, tačiau dabar visoje Europoje plačiai pripažįstama kaip savarankiška rūšis. Didžiojoje arealo dalyje ji retesnė už Cantharellus cibarius ir įtraukta į kelis nacionalinius raudonuosius sąrašus, įskaitant pažeidžiamos rūšies (Vulnerable) statusą Nyderlanduose, o Norvegijoje po ankstesnio beveik nykstančios (Near Threatened) vertinimo buvo perkelta į nekeliančios susirūpinimo (Least Concern) kategoriją. Pranešimai apie panašias violetiškai žvynuotas voveraites iš vakarinės Šiaurės Amerikos dėl rūšinės tapatybės su Europos populiacijomis tebėra neaiškūs."
+    },
+    "lv": {
+      "description": "Gaļīga ektomikorizas sēne ar krokotām joslām, kas aug pa vienai vai nelielās grupās sūnainās, trūdvielām nabadzīgās augsnēs lapkoku un jauktos mežos. Plaši izplatīta visā Eiropā no Skandināvijas un Lielbritānijas uz dienvidiem līdz Vidusjūrai un uz austrumiem līdz Centrāleiropai un Austrumeiropai, lai gan parasti sastopama vairāk lokāli nekā tās zeltainās radinieces.",
+      "cap": "3–10 cm diametrā (reizēm no 2 cm vai līdz 15 cm), jaunībā puslodveida līdz izliekta vai plakanu virsu, drīz vidū ieliekta un galu galā piltuvveida ar neregulāru, viļņainu, daivainu un sākumā uz leju ieritinātu malu. Sausā, matētā līdz smalki pūkainā virsma ir gaiši dzeltena līdz piesātināti olu dzeltenuma vai okera dzeltena, pārklāta ar raksturīgām pieguļošām ceriņkrāsas, violetām vai purpurpelēkām zvīņām vai tūbainu klājumu, kas visblīvākais ir vidū, reizēm noklājot visu cepurīti vai ar vecumu izbalējot līdz gaiši ceriņbrūnam tonim. Pieskaroties vai saspiežot virsma viegli dzeltē.",
+      "hymenium": "Biezas, neasas, krokām līdzīgas nolaidenas krokotas joslas, nevis īstas lapiņas, kas stiepjas tālu lejup pa kātiņu, atkārtoti zarotas un ar šķērsdzīslām savienotas (anastomozētas), īpaši pie malas un kātiņa augšdaļā. Gaiši dzeltenas līdz olu dzeltenuma vai blāvi okera dzeltenas, parasti gaišākas par cepurīti un bez violetiem toņiem, reizēm ar vieglu sārtu nokrāsu. Bazīdijas pagarinātas, daudzsperu (parasti ar četrām līdz sešām sporām), hifās ir skavas.",
+      "stipe": "3–8 cm garš (reizēm tikai 2 cm) un 1–2,5 cm resns (reti līdz 0,5 cm), pilns, stingrs, gaļīgs, cilindrisks vai nedaudz saplacināts un savīts, uz leju pret pamatni sašaurināts un vienmērīgi pārejošs cepurītē. Gaiši dzeltens līdz dzeltens, parasti gaišāks par cepurīti, pārsvarā gluds bez violetiem toņiem (lai gan reizēm smalki violeti zvīņains), aizskarot vai pie pamatnes kļūstot spilgtāk dzeltens līdz rūsas sarkanbrūns.",
+      "flesh": "Stingrs, blīvs un elastīgs, kātiņā kļūstot sīksts un šķiedrains, balts līdz gaiši dzeltenīgs, saspiežot vai pārgriežot lēnām kļūst dzeltenāks vai rūsas sarkanbrūns. Tam ir patīkama, maiga augļu smarža, kas atgādina aprikozes, un maiga līdz viegli piparaina vai vāji rūgtena garša.",
+      "sporePrint": "Balts līdz gaiši dzeltens vai dzeltenokera, reizēm ar vieglu sārtu nokrāsu. Bazīdijsporas elipsoidālas līdz gareni cilindriskas, gludas, bezkrāsainas, neamiloīdas, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ektomikorizas veidotājs skābās līdz vāji kaļķainās, barības vielām nabadzīgās smilšainās, smilšmāla vai mālainās augsnēs lapkoku un jauktos mežos — īpaši ar dižskābardi (Fagus), ozolu (Quercus), bērzu (Betula), lazdu (Corylus) un ēdamo kastaņu (Castanea) — un retāk zem skujkokiem, piemēram, egles (Picea), baltegles (Abies) vai priedes (Pinus), bieži gar skraji aizaugušām meža takām un ceļmalu uzbērumiem. Augļķermeņus veido pa vienam, izklaidus vai nelielās grupās no jūnija līdz novembrim lielākajā daļā Eiropas, maksimumu sasniedzot vasarā un agrā rudenī, bet maigajos dienvidu reģionos — no oktobra līdz martam.",
+      "uses": "Teicama ēdamā sēne, kas virtuvē tiek augstu vērtēta līdzīgi kā Cantharellus cibarius sava augļainā aprikožu aromāta un stingrās konsistences dēļ zupās, mērcēs, risoto un omletēs. Daži pavāri norāda, ka tās stingrākais mīkstums ir nedaudz mazāk maigs un pavisam nedaudz vājāk aromātisks nekā Cantharellus cibarius.",
+      "confusion": "Cantharellus cibarius nav ceriņkrāsas vai violetu zvīņu uz cepurītes, tai ir spēcīgāks aprikožu aromāts un nemainīgs mīkstums, kas saspiežot nekļūst rūsas sarkanbrūns. Cantharellus pallens kopumā ir gaišāka, un tai tāpat trūkst purpurkrāsas zvīņu uz cepurītes. Hygrophoropsis aurantiaca ir spilgtāk oranža ar blīvām, plānām, zarotām īstām lapiņām un oranžīgi iekrāsotu, nevis baltu līdz gaiši dzeltenu mīkstumu. Indīgā Omphalotus olearius aug ciešos puduros uz lapkoku koksnes, nevis uz augsnes, un tai ir asas, blīvas īstas lapiņas.",
+      "notes": "Vēsturiski daudzu autoru uzskatīta par Cantharellus cibarius varietāti, mūsdienās tā visā Eiropā tiek plaši atzīta par patstāvīgu sugu. Lielākajā daļā izplatības areāla tā ir retāka nekā Cantharellus cibarius un ir iekļauta vairākos nacionālajos sarkanajos sarakstos, tostarp kā jutīga (Vulnerable) Nīderlandē, savukārt Norvēģijā tā tika pārvērtēta kā mazāk bažas izraisoša (Least Concern) pēc tam, kad iepriekš bija ierindota kategorijā gandrīz apdraudēta (Near Threatened). Ziņojumi par līdzīgām violeti zvīņainām Cantharellus sēnēm Ziemeļamerikas rietumos joprojām ir ar neskaidru sugas identitāti attiecībā pret Eiropas populācijām."
+    },
+    "nl": {
+      "description": "Een vlezige ectomycorrhizavormende cantharel die alleen of in kleine groepen vruchtlichamen vormt op bemoste, humusarme bodems in loof- en gemengde bossen. Wijdverspreid in Europa van Scandinavië en Groot-Brittannië tot aan het Middellandse Zeegebied en oostwaarts tot in Midden- en Oost-Europa, maar doorgaans lokaler dan zijn goudgele verwanten.",
+      "cap": "Hoed 3–10 cm breed (soms vanaf 2 cm of tot 15 cm), jong halfbolvormig tot gewelfd of vlak, al snel in het midden ingezonken en uiteindelijk trechtervormig met een onregelmatige, gegolfde, gelobde en aanvankelijk ingerolde rand. Het droge, matte tot fijnviltige oppervlak is lichtgeel tot diep eidooier- of okergeel, bedekt met kenmerkende lila, violette of purpergrijze aanliggende schubjes of vilt die naar het midden het dichtst staan, soms de hele hoed bedekken of met de leeftijd verbleken tot vaal lilabruin. Bij kneuzing vergeelt het oppervlak licht.",
+      "hymenium": "Dikke, stompe, plooivormige aflopende ribbels in plaats van echte plaatjes, die ver op de steel aflopen, herhaaldelijk gevorkt zijn en vooral naar de hoedrand en de steeltop dwarsverbindingen (anastomosen) vertonen. Bleekgeel tot eidooiergeel of dof okergeel, meestal bleker dan de hoed en zonder violette tinten, soms met een vage roze zweem. Basidiën langgerekt, meersporig (doorgaans vier- tot zessporig), met gespen op de hyfen.",
+      "stipe": "Steel 3–8 cm lang (soms maar 2 cm) en 1–2,5 cm dik (zelden tot 0,5 cm dun), gevuld, stevig, vlezig, cilindrisch of licht afgeplat en gedraaid, naar de voet versmallend en geleidelijk in de hoed overgaand. Bleekgeel tot geel, gewoonlijk bleker dan de hoed, meestal glad zonder violette tinten (alhoewel soms fijn violet geschubd), bij aanraking of aan de voet feller geel tot roestrood verkleurend.",
+      "flesh": "Vlees stevig, vast en veerkrachtig, in de steel taai en vezelig wordend, wit tot bleekgeelachtig, bij kneuzing of doorsnijden langzaam geler of roestrood verkleurend. De geur is aangenaam en mild fruitig, herinnerend aan abrikozen, en de smaak is mild tot licht peperig of zwak bitter.",
+      "sporePrint": "Sporenprint wit tot bleekgeel of geeloker, soms met een lichte roze tint. Basidiosporen ellipsoïd tot langwerpig cilindrisch, glad, hyalien, inamyloïde, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ectomycorrhizavormend op zure tot zwak kalkhoudende, voedselarme zand-, leem- of kleigronden in loof- en gemengde bossen — vooral bij beuk (Fagus), eik (Quercus), berk (Betula), hazelaar (Corylus) en tamme kastanje (Castanea) — en minder vaak onder naaldbomen zoals spar (Picea), zilverspar (Abies) of den (Pinus), vaak langs schaars begroeide bospaden en taluds. Vruchtlichamen verschijnen alleen, verspreid of in kleine groepen van juni tot november in het grootste deel van Europa, met een piek in de zomer en vroege herfst, en van oktober tot maart in milde zuidelijke streken.",
+      "uses": "Een uitstekend eetbare paddenstoel die in de keuken net zo hoog wordt aangeslagen als Cantharellus cibarius en wordt gewaardeerd om zijn fruitige abrikozenaroma en stevige textuur in soepen, sauzen, risotto's en omeletten. Sommige koks merken op dat het stevigere vlees iets minder mals en marginaal minder intens aromatisch is dan dat van Cantharellus cibarius.",
+      "confusion": "De hanenkam (Cantharellus cibarius) mist de lila of violette schubjes op de hoed, ruikt sterker naar abrikozen en heeft onveranderlijk vlees dat niet roestrood verkleurt bij kneuzing. Cantharellus pallens is in het geheel bleker en mist eveneens paarse schubjes op de hoed. De valse hanenkam (Hygrophoropsis aurantiaca) is helderder oranje met dicht opeenstaande, dunne, gevorkte echte plaatjes en oranjegetint in plaats van wit tot bleekgeel vlees. De giftige zuidelijke lantaarnzwam (Omphalotus olearius) groeit in bundels op loofhout in plaats van op de grond en heeft scherpe, dicht opeenstaande echte plaatjes.",
+      "notes": "Historisch door veel auteurs als een variëteit van Cantharellus cibarius beschouwd, maar tegenwoordig in heel Europa algemeen erkend als een zelfstandige soort. In een groot deel van zijn verspreidingsgebied zeldzamer dan Cantharellus cibarius; de soort staat op meerdere nationale rode lijsten, onder meer als kwetsbaar (Vulnerable) in Nederland, terwijl hij in Noorwegen opnieuw is ingedeeld als niet bedreigd (Least Concern) nadat hij eerder als bijna bedreigd (Near Threatened) gold. Meldingen van vergelijkbare violetgeschubde cantharellen uit westelijk Noord-Amerika zijn nog onzeker wat betreft hun soortidentiteit met de Europese populaties."
+    },
+    "no": {
+      "description": "En kjøttfull ektomykorrhizadannende kantarell som danner fruktlegemer enkeltvis eller i små grupper på mosegrodd, humusfattig jord i løv- og blandingsskog. Vidt utbredt i Europa fra Skandinavia og Storbritannia sørover til Middelhavet og østover inn i Sentral- og Øst-Europa, men som regel mer lokalt forekommende enn sine gyllengule slektninger.",
+      "cap": "Hatt 3–10 cm i diameter (av og til fra 2 cm eller opptil 15 cm), som ung halvkuleformet til hvelvet eller flat på toppen, snart nedsunket i midten og etter hvert traktformet med en uregelmessig, bølget, lappet og først innrullet kant. Den tørre, matte til fint dunete overflaten er lys gul til dyp eggeplomme- eller okergul, dekket av karakteristiske lilla, fiolette eller purpurgrå tiltrykte skjell eller filt som er tettest mot midten, og som av og til dekker hele hatten eller blekner til blekt lilabrunt med alderen. Overflaten gulner svakt ved trykk.",
+      "hymenium": "Tykke, butte, foldelignende nedløpende ribber snarere enn ekte skiver, som løper langt nedover stilken, er gjentatt gaffelgrenet og tverråret (anastomoserende), særlig mot hattekanten og øverst på stilken. Blekgul til eggeplommegul eller matt okergul, vanligvis blekere enn hatten og uten fiolette toner, av og til med et svakt rosa skjær. Basidier forlengede, flersporede (typisk fire- til sekssporede), med bøyler på hyfene.",
+      "stipe": "Stilk 3–8 cm høy (av og til så kort som 2 cm) og 1–2,5 cm tykk (sjelden ned til 0,5 cm), massiv, fast og kjøttfull, sylindrisk eller svakt flattrykt og vridd, avsmalnende nedover mot basis og jevnt utvidet opp i hatten. Blekgul til gul, vanligvis lysere enn hatten, stort sett glatt uten fiolette toner (selv om den av og til er fint fiolettskjellet), og anløper kraftigere gul til rustrødlig ved håndtering eller ved basis.",
+      "flesh": "Kjøtt fast, massivt og spenstig, blir seigt og trevlet i stilken, hvitt til blekgult, og farges langsomt mer gult eller rustrødlig ved trykk eller snitt. Det har en behagelig, mild fruktig lukt som minner om aprikoser, og en mild til svakt pepperaktig eller svakt bitter smak.",
+      "sporePrint": "Sporeavtrykk hvitt til blekgult eller guloker, iblant med et svakt rosa skjær. Basidiosporer ellipsoide til langstrakt sylindriske, glatte, hyaline, inamyloide, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ektomykorrhizadannende på sur til svakt kalkrik, næringsfattig sand-, leir- eller leirholdig jord i løv- og blandingsskog — særlig med bøk (Fagus), eik (Quercus), bjørk (Betula), hassel (Corylus) og edelkastanje (Castanea) — og sjeldnere under bartrær som gran (Picea), edelgran (Abies) eller furu (Pinus), ofte langs sparsomt bevokste skogsstier og skråninger. Den danner fruktlegemer enkeltvis, spredt eller i små grupper fra juni til november i det meste av Europa, med topp om sommeren og tidlig høst, og fra oktober til mars i milde sørlige strøk.",
+      "uses": "En god matsopp som verdsettes på kjøkkenet på linje med Cantharellus cibarius for sin fruktige aprikosaroma og faste konsistens i supper, sauser, risottoer og omeletter. Enkelte kokker bemerker at det fastere kjøttet er litt mindre mørt og marginalt mindre intenst aromatisk enn hos Cantharellus cibarius.",
+      "confusion": "Kantarell (Cantharellus cibarius) mangler lilla eller fiolette skjell på hatten, har en sterkere aprikoslukt og har uforanderlig kjøtt som ikke anløper rustrødlig. Cantharellus pallens er lysere i det hele tatt og mangler likeledes purpurfargede skjell på hatten. Falsk kantarell (Hygrophoropsis aurantiaca) er klarere oransje med tette, tynne, gaffelgrenete ekte skiver og oransjetonet kjøtt i stedet for hvitt til blekgult kjøtt. Den giftige Omphalotus olearius vokser i knipper på løvtrevirke snarere enn på jord og har skarpe, tette ekte skiver.",
+      "notes": "Historisk behandlet av mange forfattere som en varietet av Cantharellus cibarius, men er nå bredt anerkjent som en egen art i hele Europa. Den er mindre vanlig enn Cantharellus cibarius i store deler av utbredelsesområdet og står på flere nasjonale rødlister, blant annet som sårbar (Vulnerable) i Nederland, mens den i Norge ble revurdert til livskraftig (Least Concern) etter tidligere å ha vært oppført som nær truet (Near Threatened). Rapporter om lignende fiolettskjellede kantareller fra vestlige Nord-Amerika har fortsatt uavklart artstilhørighet i forhold til europeiske populasjoner."
+    },
+    "pl": {
+      "description": "Mięsisty, ektomikoryzowy grzyb z rodzaju pieprznik, owocnikujący pojedynczo lub w małych grupach na mszystych, ubogich w próchnicę glebach w lasach liściastych i mieszanych. Szeroko rozpowszechniony w Europie od Skandynawii i Wielkiej Brytanii na południe po basen Morza Śródziemnego oraz na wschód do Europy Środkowej i Wschodniej, choć zazwyczaj występuje bardziej lokalnie niż jego złociści krewniacy.",
+      "cap": "3–10 cm średnicy (sporadycznie od 2 cm lub do 15 cm), za młodu półkulisty do wypukłego lub płaski na szczycie, wkrótce zagłębiony pośrodku i ostatecznie lejkowaty o nieregularnym, falistym, płatowatym i początkowo podwiniętym brzegu. Sucha, matowa do delikatnie omszonej powierzchnia jest jasnożółta do głęboko żółtkowej lub ochrowożółtej, pokryta charakterystycznymi liliowymi, fioletowymi lub purpurowoszarymi, przylegającymi łuseczkami bądź kutnerem, najgęstszymi w pobliżu środka, czasem pokrywającymi cały kapelusz lub płowiejącymi z wiekiem do bladego liliowobrązowego odcienia. Powierzchnia lekko żółknie po uciśnięciu.",
+      "hymenium": "Grube, tępe, fałdowate i zbiegające listewki zamiast prawdziwych blaszek, schodzące wyraźnie w dół trzonu, wielokrotnie widlasto rozgałęzione i połączone poprzecznymi żyłkami (anastomozami), szczególnie ku brzegowi kapelusza i szczytowi trzonu. Jasnożółte do żółtkowych lub matowo ochrowożółtych, zwykle bledsze od kapelusza i pozbawione fioletowych odcieni, niekiedy ze słabym różowawym nalotem. Podstawki wydłużone, wielozarodnikowe (zwykle cztero- do sześciozarodnikowych), ze sprzążkami na strzępkach.",
+      "stipe": "3–8 cm wysokości (sporadycznie zaledwie 2 cm) i 1–2,5 cm grubości (rzadko do 0,5 cm), pełny, twardy, mięsisty, cylindryczny lub lekko spłaszczony i skręcony, zwężający się ku podstawie i płynnie rozszerzający w kapelusz. Jasnożółty do żółtego, zazwyczaj bledszy niż kapelusz, przeważnie gładki i bez fioletowych odcieni (choć sporadycznie drobno fioletowo łuseczkowaty), przebarwiający się po dotknięciu lub u podstawy na żywszy żółty do rdzawoczerwonawego.",
+      "flesh": "Twardy, ścisły i sprężysty, w trzonie staje się łykowaty i włóknisty, biały do jasnożółtawego, powoli żółknący lub rdzawoczerwieniejący w miejscach uciśnięcia albo przekrojenia. Ma przyjemny, łagodny owocowy zapach przypominający morele oraz łagodny do lekko pieprznego lub słabo gorzkawego smak.",
+      "sporePrint": "Biały do jasnożółtego lub żółtoochrowego, czasem ze słabym różowawym odcieniem. Bazydiospory elipsoidalne do wydłużenie cylindrycznych, gładkie, szkliste, nieamyloidalne, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Grzyb ektomikoryzowy na kwaśnych do słabo wapiennych, ubogich w składniki pokarmowe glebach piaszczystych, gliniastych lub ilastych w lasach liściastych i mieszanych – zwłaszcza pod bukiem (Fagus), dębem (Quercus), brzozą (Betula), leszczyną (Corylus) i kasztanem jadalnym (Castanea) – a rzadziej pod drzewami iglastymi, takimi jak świerk (Picea), jodła (Abies) czy sosna (Pinus), często wzdłuż słabo porośniętych leśnych ścieżek i skarp. Owocnikuje pojedynczo, w rozproszeniu lub w małych grupach od czerwca do listopada w większości Europy, ze szczytem latem i wczesną jesienią, oraz od października do marca w łagodnych regionach południowych.",
+      "uses": "Wyborny grzyb jadalny ceniony w kuchni podobnie jak Cantharellus cibarius za owocowy, morelowy aromat i jędrną strukturę w zupach, sosach, risotto i omletach. Niektórzy kucharze zauważają, że jego twardszy miąższ jest nieco mniej delikatny i nieznacznie mniej intensywnie aromatyczny niż u Cantharellus cibarius.",
+      "confusion": "Pieprznik jadalny (Cantharellus cibarius) nie ma liliowych ani fioletowych łuseczek na kapeluszu, odznacza się silniejszym morelowym zapachem i niezmiennym miąższem, który nie przebarwia się rdzawoczerwonawo. Cantharellus pallens jest ogólnie jaśniejszy i również nie ma purpurowych łuseczek na kapeluszu. Lisówka pomarańczowa (Hygrophoropsis aurantiaca) jest jaskrawiej pomarańczowa, ma gęste, cienkie, widlasto rozgałęzione prawdziwe blaszki oraz pomarańczowo zabarwiony miąższ zamiast białego do jasnożółtego. Trujący kielichowiec pomarańczowy (Omphalotus olearius) rośnie w kępach na drewnie drzew liściastych, a nie na ziemi, i ma ostre, gęste prawdziwe blaszki.",
+      "notes": "Historycznie przez wielu autorów traktowany jako odmiana Cantharellus cibarius, obecnie jest szeroko uznawany w całej Europie za odrębny gatunek. Mniej pospolity niż Cantharellus cibarius na większej części swojego zasięgu i rzadki w Polsce, figuruje na kilku krajowych czerwonych listach, między innymi jako gatunek narażony (Vulnerable) w Holandii, natomiast w Norwegii zmieniono jego ocenę na gatunek najmniejszej troski (Least Concern) po wcześniejszym ujęciu jako bliski zagrożenia (Near Threatened). Doniesienia o podobnych fioletowołuskowatych grzybach z zachodniej Ameryki Północnej pozostają pod względem przynależności do tego samego gatunku co populacje europejskie niepewne."
+    },
+    "pt": {
+      "description": "Cogumelo de pregas carnudo e ectomicorrízico que frutifica isoladamente ou em pequenos grupos em solos musgosos e pobres em húmus de bosques caducifólios e mistos. Tem distribuição ampla pela Europa, desde a Escandinávia e a Grã-Bretanha até ao Mediterrâneo a sul e para leste até à Europa Central e Oriental, embora seja geralmente mais localizado do que os seus congéneres dourados.",
+      "cap": "3–10 cm de diâmetro (ocasionalmente desde 2 cm ou até 15 cm), hemisférico a convexo ou aplanado no topo quando jovem, tornando-se rapidamente deprimido no centro e por fim infundibuliforme, com margem irregular, ondulada, lobada e inicialmente enrolada. A superfície seca, mate a finamente aveludada, varia entre amarelo-claro e amarelo-gema-de-ovo intenso ou amarelo-ocráceo, revestida por escamas aplicadas ou tomento característicos de cor lilás, violeta ou cinzento-violácea, mais densos para o centro, cobrindo por vezes todo o chapéu ou desvanecendo para castanho-lilás pálido com a idade. A superfície amarelece ligeiramente quando pisada.",
+      "hymenium": "Pregas decorrentes espessas, rombas e semelhantes a dobras em vez de lâminas verdadeiras, prolongando-se bastante pelo estipe, repetidamente bifurcadas e ligadas por veias transversais (anastomosadas), sobretudo junto à margem e ao ápice do estipe. De amarelo-pálido a amarelo-gema-de-ovo ou amarelo-ocráceo baço, habitualmente mais pálidas do que o chapéu e sem tons violetas, por vezes com um ligeiro reflexo rosado. Basídios alongados, polispóricos (tipicamente com quatro a seis esporos), com ansas presentes nas hifas.",
+      "stipe": "3–8 cm de altura (ocasionalmente tão curto como 2 cm) e 1–2,5 cm de espessura (raramente até 0,5 cm), maciço, firme, carnudo, cilíndrico ou ligeiramente achatado e torcido, atenuando-se para a base e alargando-se suavemente até ao chapéu. De amarelo-pálido a amarelo, normalmente mais pálido do que o chapéu, quase sempre liso e sem tons violetas (embora ocasionalmente finamente escamoso de violeta), tornando-se amarelo mais vivo ou avermelhado-ferrugíneo ao toque ou na base.",
+      "flesh": "Firme, maciça e elástica, tornando-se rija e fibrosa no estipe, branca a amarelada-pálida, virando lentamente para amarelo mais intenso ou avermelhado-ferrugíneo onde é pisada ou cortada. Tem um odor frutado agradável e suave que lembra alperce e um sabor suave a ligeiramente apimentado ou tenuemente amargo.",
+      "sporePrint": "Branca a amarelo-pálido ou amarelo-ocre, por vezes com um ligeiro tom rosado. Basidiósporos elipsoides a cilíndrico-alongados, lisos, hialinos, não amiloides, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ectomicorrízico em solos ácidos a fracamente calcários, pobres em nutrientes, arenosos, francos ou argilosos em bosques caducifólios e mistos — sobretudo com faia (Fagus), carvalho (Quercus), bétula (Betula), aveleira (Corylus) e castanheiro (Castanea) — e com menor frequência sob coníferas como pícea (Picea), abeto (Abies) ou pinheiro (Pinus), frequentemente ao longo de trilhos florestais com pouca vegetação e taludes. Frutifica isoladamente, disperso ou em pequenos grupos de junho a novembro na maior parte da Europa, com pico no verão e início do outono, e de outubro a março em regiões meridionais amenas.",
+      "uses": "Excelente comestível muito apreciado na cozinha de modo semelhante a Cantharellus cibarius, valorizado pelo seu aroma frutado a alperce e pela sua textura firme em sopas, molhos, risotos e omeletas. Alguns cozinheiros notam que a sua carne mais firme é ligeiramente menos tenra e marginalmente menos aromática do que a de Cantharellus cibarius.",
+      "confusion": "Cantharellus cibarius não apresenta escamas lilases ou violetas no chapéu, tem um aroma a alperce mais pronunciado e possui carne imutável que não adquire tons avermelhado-ferrugíneos ao toque. Cantharellus pallens é globalmente mais pálido e carece igualmente de escamas purpúreas no chapéu. Hygrophoropsis aurantiaca apresenta um tom laranja mais vivo, com lâminas verdadeiras apertadas, finas e bifurcadas e carne tingida de laranja em vez de branca a amarelo-pálido. O venenoso Omphalotus olearius cresce em tufos sobre madeira de folhosas em vez de no solo e possui lâminas verdadeiras apertadas e de gume afiado.",
+      "notes": "Tratado historicamente por muitos autores como uma variedade de Cantharellus cibarius, é hoje amplamente reconhecido como uma espécie distinta em toda a Europa. Menos comum do que Cantharellus cibarius em grande parte da sua área de distribuição, consta de várias listas vermelhas nacionais, incluindo como vulnerável (Vulnerable) nos Países Baixos, enquanto na Noruega foi reavaliado como pouco preocupante (Least Concern) depois de ter estado anteriormente classificado como quase ameaçado (Near Threatened). Registos de espécies semelhantes com escamas violáceas do género Cantharellus no oeste da América do Norte permanecem de conspecificidade incerta face às populações europeias."
+    },
+    "ro": {
+      "description": "Ciupercă cărnoasă cu pliuri, ectomicorizică, ce fructifică solitar sau în grupuri mici pe soluri cu mușchi, sărace în humus, din păduri de foioase și mixte. Este larg răspândită în Europa, din Scandinavia și Marea Britanie spre sud până la Mediterana și spre est în Europa Centrală și de Est, deși în general mai localizată decât speciile înrudite aurii.",
+      "cap": "3–10 cm în diametru (ocazional de la 2 cm sau până la 15 cm), emisferică până la convexă sau cu vârful aplatizat la tinerețe, devenind curând adâncită central și în cele din urmă în formă de pâlnie, cu marginea neregulată, ondulată, lobată și la început răsfrântă spre interior. Suprafața uscată, mată până la fin catifelată, este galben-deschis până la galben-gălbenuș intens sau galben-ocraceu, acoperită cu solzi alipiți sau un toment caracteristic de culoare liliachie, violetă sau gri-violacee, mai deși spre centru, acoperind uneori întreaga pălărie sau decolorându-se spre brun-liliachiu pal odată cu vârsta. Suprafața se îngălbenește ușor la apăsare.",
+      "hymenium": "Pliuri decurente groase, obtuze, asemănătoare unor cute, nu lamele adevărate, coborând bine pe picior, bifurcate repetat și unite prin nervuri transversale (anastomozate), mai ales spre margine și spre vârful piciorului. Galben-pal până la galben-gălbenuș sau galben-ocraceu mat, de obicei mai deschise decât pălăria și lipsite de nuanțe violete, uneori cu o slabă tentă rozalie. Bazidii alungite, polisporice (de regulă cu patru până la șase spori), cu catarame prezente la hife.",
+      "stipe": "3–8 cm înălțime (ocazional scurt de până la 2 cm) și 1–2,5 cm grosime (rar până la 0,5 cm), plin, ferm, cărnos, cilindric sau ușor turtit și răsucit, subțiindu-se spre bază și lărgindu-se treptat în pălărie. Galben-pal până la galben, de obicei mai deschis decât pălăria, în mare parte neted și fără nuanțe violete (deși ocazional fin solzos-violet), colorându-se în galben mai aprins sau roșcat-ruginii la manipulare ori la bază.",
+      "flesh": "Fermă, compactă și elastică, devenind tare și fibroasă în picior, albă până la gălbuie-palidă, virând lent spre un galben mai intens sau roșcat-ruginii la apăsare ori la tăiere. Are un miros plăcut, blând, fructat, care amintește de caise, și un gust blând până la ușor piperat sau vag amărui.",
+      "sporePrint": "Albă până la galben-pal sau galben-ocru, uneori cu o ușoară tentă rozalie. Bazidiospori elipsoidali până la cilindrici alungiți, netezi, hialini, inamiloizi, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ectomicorizică pe soluri acide până la slab calcaroase, sărace în nutrienți, nisipoase, lutoase sau argiloase în păduri de foioase și mixte — mai ales sub fag (Fagus), stejar (Quercus), mesteacăn (Betula), alun (Corylus) și castan comestibil (Castanea) — și mai rar sub conifere precum molid (Picea), brad (Abies) sau pin (Pinus), adesea de-a lungul potecilor de pădure cu vegetație rară și al taluzurilor. Fructifică solitar, dispersat sau în grupuri mici din iunie până în noiembrie în cea mai mare parte a Europei, cu un maximum vara și la începutul toamnei, și din octombrie până în martie în regiunile sudice blânde.",
+      "uses": "Comestibil excelent, apreciat în bucătărie la fel ca Cantharellus cibarius, prețuit pentru aroma sa fructată de caise și textura fermă în supe, sosuri, risotto și omlete. Unii bucătari observă că carnea sa mai fermă este ușor mai puțin fragedă și marginal mai puțin intens aromată decât cea a speciei Cantharellus cibarius.",
+      "confusion": "Cantharellus cibarius nu prezintă solzi liliachii sau violeți pe pălărie, are un miros de caise mai pronunțat și o carne neschimbătoare care nu se pătează roșcat-ruginii la apăsare. Cantharellus pallens este mai palid în ansamblu și este de asemenea lipsit de solzi purpurii pe pălărie. Hygrophoropsis aurantiaca este de un portocaliu mai aprins, cu lamele adevărate dese, subțiri și bifurcate și carne nuanțată portocaliu, în loc de albă până la galben-pal. Otrăvitoarea Omphalotus olearius crește în mănunchiuri pe lemn de foioase, nu pe sol, și are lamele adevărate dese și cu muchia ascuțită.",
+      "notes": "Tratată istoric de mulți autori ca o varietate a speciei Cantharellus cibarius, este astăzi larg recunoscută ca specie distinctă în întreaga Europă. Mai puțin comună decât Cantharellus cibarius în mare parte din arealul său, figurează pe mai multe liste roșii naționale, inclusiv ca vulnerabilă (Vulnerable) în Țările de Jos, în timp ce în Norvegia a fost reevaluată la îngrijorare minimă (Least Concern) după ce anterior fusese încadrată ca aproape amenințată (Near Threatened). Semnalările unor forme asemănătoare de Cantharellus cu solzi violacei din vestul Americii de Nord rămân de conspecificitate incertă față de populațiile europene."
+    },
+    "ru": {
+      "description": "Мясистая эктомикоризная лисичка, плодоносящая одиночно или небольшими группами на мшистых, бедных гумусом почвах в лиственных и смешанных лесах. Широко распространена по всей Европе от Скандинавии и Британии на юг до Средиземноморья и на восток в Центральную и Восточную Европу, хотя обычно встречается более локально, чем ее золотистые родственники.",
+      "cap": "Диаметром 3–10 см (изредка от 2 см или до 15 см), у молодых грибов полушаровидная до выпуклой или плосковершинной, вскоре вдавленная в центре и в конечном счете воронковидная с неровным, волнистым, лопастным и поначалу подвернутым краем. Сухая, матовая до тонкоопушенной поверхность светло-желтая до густо яично-желтой или охристо-желтой, покрыта характерными лиловыми, фиолетовыми или пурпурно-серыми прижатыми чешуйками или войлочком, наиболее густыми к центру, иногда покрывающими всю шляпку или выцветающими с возрастом до бледно-лилово-коричневатого оттенка. При надавливании поверхность слегка желтеет.",
+      "hymenium": "Толстые, тупые, складчатые низбегающие жилки вместо настоящих пластинок, далеко спускающиеся по ножке, многократно вильчато разветвленные и соединенные поперечными перемычками (анастомозами), особенно ближе к краю шляпки и вершине ножки. Бледно-желтые до яично-желтых или тускло-охристо-желтых, обычно бледнее шляпки и без фиолетовых оттенков, изредка со слабым розоватым налетом. Базидии удлиненные, многоспоровые (обычно четырех- — шестиспоровые), с пряжками на гифах.",
+      "stipe": "Высотой 3–8 см (изредка всего 2 см) и толщиной 1–2,5 см (редко до 0,5 см), сплошная, плотная, мясистая, цилиндрическая или слегка сплюснутая и перекрученная, сужающаяся книзу к основанию и плавно переходящая в шляпку. Бледно-желтая до желтой, обычно бледнее шляпки, преимущественно гладкая без фиолетовых оттенков (хотя изредка мелко фиолетово-чешуйчатая), при прикосновении или у основания становится ярче-желтой до ржаво-красноватой.",
+      "flesh": "Плотная, сплошная и упругая, в ножке становится жесткой и волокнистой, белая до бледно-желтоватой, при надавливании или на срезе медленно становится более желтой или ржаво-красноватой. Обладает приятным мягким фруктовым запахом, напоминающим абрикосы, и мягким до слегка перечного или слабо горьковатого вкусом.",
+      "sporePrint": "От белого до бледно-желтого или желто-охристого, иногда со слабым розоватым оттенком. Базидиоспоры эллипсоидные до удлиненно-цилиндрических, гладкие, гиалиновые, неамилоидные, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Эктомикоризный гриб на кислых до слабокарбонатных, бедных питательными веществами песчаных, суглинистых или глинистых почвах в лиственных и смешанных лесах — особенно с буком (Fagus), дубом (Quercus), березой (Betula), лещиной (Corylus) и каштаном (Castanea) — и реже под хвойными породами, такими как ель (Picea), пихта (Abies) или сосна (Pinus), нередко вдоль слабо заросших лесных троп и откосов. Плодоносит одиночно, рассеянно или небольшими группами с июня по ноябрь на большей части Европы с пиком летом и ранней осенью, а в мягких южных регионах — с октября по март.",
+      "uses": "Деликатесный съедобный гриб, ценимый в кулинарии подобно Cantharellus cibarius за фруктовый абрикосовый аромат и плотную текстуру в супах, соусах, ризотто и омлетах. Некоторые кулинары отмечают, что его более плотная мякоть чуть менее нежная и немного менее интенсивно ароматная, чем у Cantharellus cibarius.",
+      "confusion": "У лисички обыкновенной (Cantharellus cibarius) отсутствуют лиловые или фиолетовые чешуйки на шляпке, более сильный абрикосовый аромат и неизменяющаяся мякоть, не буреющая и не приобретающая ржаво-красноватый оттенок при повреждении. Cantharellus pallens в целом бледнее и также не имеет пурпурных чешуек на шляпке. Ложная лисичка (Hygrophoropsis aurantiaca) ярче-оранжевая, с частыми, тонкими, вильчато разветвленными настоящими пластинками и оранжеватой мякотью вместо белой или бледно-желтой. Ядовитый омфалот маслиновый (Omphalotus olearius) растет пучками на древесине лиственных пород, а не на почве, и имеет острые, частые настоящие пластинки.",
+      "notes": "Исторически многими авторами рассматривался как разновидность Cantharellus cibarius, но в настоящее время по всей Европе широко признается самостоятельным видом. Встречается реже, чем Cantharellus cibarius, на большей части своего ареала и включен в ряд национальных красных списков, в том числе как уязвимый вид (Vulnerable) в Нидерландах, тогда как в Норвегии был переоценен как вид, вызывающий наименьшие опасения (Least Concern), после прежнего статуса близкого к уязвимому положению (Near Threatened). Сообщения о сходных видах с фиолетовыми чешуйками из западной части Северной Америки пока не позволяют с уверенностью говорить об их тождественности европейским популяциям."
+    },
+    "sk": {
+      "description": "Mäsité ektomykorízne kuriatko, ktoré plodí jednotlivo alebo v malých skupinách na machnatých pôdach chudobných na humus v listnatých a zmiešaných lesoch. Je rozšírené po celej Európe od Škandinávie a Británie na juh po Stredomorie a na východ do strednej a východnej Európy, hoci býva lokálnejšie než jeho žltí príbuzní.",
+      "cap": "3–10 cm v priemere (zriedkavo od 2 cm až do 15 cm), za mladi polguľovitý až klenutý alebo plochejší na temene, čoskoro v strede prehĺbený a napokon lievikovitý s nepravidelným, zvlneným, laločnatým a spočiatku podvinutým okrajom. Suchý, matný až jemne plstnatý povrch je svetložltý až sýto žĺtkovožltý či okrovožltý, pokrytý typickými lilavými, fialovými alebo purpurovosivými pritisnutými šupinkami alebo plsťou, ktoré sú najhustejšie v strede, zriedkavejšie pokrývajú celý klobúk a vekom vybledajú do bledo lilavohnedastej. Po otlačení povrch mierne žltne.",
+      "hymenium": "Hrubé, tupé, vidlicovito rozkonárené a priečne pospájané (anastomozujúce) lišty namiesto pravých lupeňov, hlboko zbiehajúce na hlúbik, najmä smerom k okraju klobúka a k vrcholu hlúbika. Sú bledožlté až žĺtkovožlté alebo matne okrovožlté, zvyčajne bledšie než klobúk a bez fialových tónov, občas so slabým ružovkastým nádychom. Bazídiá sú predĺžené, viacvýtrusné (typicky štvor- až šesťvýtrusné), s prackami na hýfach.",
+      "stipe": "3–8 cm vysoký (občas len 2 cm) a 1–2,5 cm hrubý (zriedkavo až 0,5 cm), plný, pevný, mäsitý, valcovitý alebo mierne sploštený a skrútený, smerom k báze sa zužujúci a plynulo prechádzajúci do klobúka. Bledožltý až žltý, zvyčajne bledší než klobúk, zväčša hladký bez fialových tónov (hoci občas jemne fialovito šupinatý), po otlačení alebo na báze sa sfarbuje do sýtejšie žltej až hrdzavočervenkastej.",
+      "flesh": "Pevná, kompaktná a pružná, v hlúbiku tuhšia a vláknitá, biela až bledožltkastá, na reze alebo po otlačení pomaly žltnúca až hrdzavočervenejúca. Má príjemnú, jemnú ovocnú vôňu pripomínajúcu marhule a miernu až slabo korenistú či nevýrazne horkastú chuť.",
+      "sporePrint": "Biely až bledožltý alebo žltookrový, niekedy so slabým ružovkastým nádychom. Bazídiospóry sú elipsoidné až podlhovasto valcovité, hladké, hyalínne, neamyloidné, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ektomykorízna huba na kyslých až slabo vápnitých, na živiny chudobných piesočnatých, hlinitých alebo ílovitých pôdach v listnatých a zmiešaných lesoch – najmä pod bukom (Fagus), dubom (Quercus), brezou (Betula), lieskou (Corylus) a gaštanom jedlým (Castanea) –, zriedkavejšie pod ihličnanmi ako smrek (Picea), jedľa (Abies) či borovica (Pinus), často popri riedko zarastených lesných chodníkoch a svahoch. Plodí jednotlivo, roztrúsene alebo v malých skupinách od júna do novembra vo väčšine Európy s vrcholom v lete a začiatkom jesene, a od októbra do marca v miernych južných oblastiach.",
+      "uses": "Výborná jedlá huba cenená v kuchyni podobne ako Cantharellus cibarius pre svoju ovocnú marhuľovú vôňu a pevnú konzistenciu do polievok, omáčok, rizôt a omeliet. Niektorí kuchári poznamenávajú, že jej pevnejšia dužina je o niečo menej krehká a nepatrne menej intenzívne aromatická než pri Cantharellus cibarius.",
+      "confusion": "Kuriatko jedlé (Cantharellus cibarius) nemá na klobúku lilavé ani fialové šupinky, má výraznejšiu marhuľovú vôňu a nemennú dužinu, ktorá po otlačení nehrdzavie. Kuriatko bledé (Cantharellus pallens) je celkovo bledšie a takisto nemá na klobúku fialové šupinky. Líška oranžová (Hygrophoropsis aurantiaca) je živšie oranžová s hustými, tenkými, vidlicovito rozkonárenými pravými lupeňmi a oranžovo sfarbenou dužinou namiesto bielej až bledožltej. Jedovatý kališník hnedooranžový (Omphalotus olearius) rastie v trsoch na dreve listnáčov, nie na zemi, a má ostré, husté pravé lupene.",
+      "notes": "V minulosti ho mnohí autori hodnotili ako varietu druhu Cantharellus cibarius, dnes sa však v celej Európe všeobecne uznáva ako samostatný druh. Vo veľkej časti svojho areálu je menej hojný než Cantharellus cibarius a figuruje vo viacerých národných červených zoznamoch, vrátane zaradenia medzi zraniteľné druhy (Vulnerable) v Holandsku, kým v Nórsku bol prehodnotený ako málo dotknutý druh (Least Concern) po tom, čo bol predtým vedený ako takmer ohrozený druh (Near Threatened). Údaje o podobných fialovo šupinatých druhoch zo západnej časti Severnej Ameriky majú vo vzťahu k európskym populáciám zatiaľ nejasnú druhovo-taxonomickú príslušnosť."
+    },
+    "sl": {
+      "description": "Mesnata ektomikorizna lisička, ki obrodi posamično ali v majhnih skupinah na mahovitih, s humusom revnih tleh v listnatih in mešanih gozdovih. Razširjena je po vsej Evropi od Skandinavije in Britanije na jug do Sredozemlja ter na vzhod v srednjo in vzhodno Evropo, čeprav je običajno bolj krajevno omejena kot njene zlato rumene sorodnice.",
+      "cap": "Premera 3–10 cm (občasno od 2 cm ali do 15 cm), v mladosti polkroglast do izbočen ali zgoraj raven, kmalu v sredini udrt in sčasoma lijakast z nepravilnim, valovitim, krpastim in sprva spodvihanim robom. Suha, nesvetleča do drobno polstena površina je svetlo rumena do globoko jajčno ali okrasto rumena, prekrita z značilnimi lila, vijoličastimi ali škrlatnosivimi prileglimi luskicami oziroma polstjo, ki so najgostejše proti sredini, občasno pa prekrijejo ves klobuk ali s starostjo obledijo v bledo lila-rjavo barvo. Površina ob pritisku rahlo porumeni.",
+      "hymenium": "Debele, tope, gubaste potekajoče letvice namesto pravih lističev, ki potekajo daleč navzdol po betu, večkrat viličasto razvejane in prečno povezane (anastomozirajoče), zlasti proti robu klobuka in vrhu beta. So bledo rumene do jajčno ali motno okrasto rumene, običajno svetlejše od klobuka in brez vijoličastih odtenkov, občasno z rahlim rožnatim pridihom. Bazidiji so podolgovati, večtrosni (običajno štiri- do šesttrosni), z zaponkami na hifah.",
+      "stipe": "Visok 3–8 cm (občasno le 2 cm) in debel 1–2,5 cm (redko do 0,5 cm), poln, čvrst, mesnat, valjast ali rahlo sploščen in zavit, proti dnišču zožen in se gladko razširi v klobuk. Bledo rumen do rumen, običajno svetlejši od klobuka, večinoma gladek brez vijoličastih odtenkov (čeprav občasno drobno vijoličasto luskast), ob dotiku ali v dnišču postane svetlejše rumen do rjasto rdečkast.",
+      "flesh": "Čvrsto, polno in prožno, v betu postane žilavo in vlaknato, belo do bledo rumenkasto, na prerezu ali ob pritisku počasi porumeni ali dobi rjasto rdečkast odtenek. Ima prijeten, blag saden vonj, ki spominja na marelice, ter blag do rahlo poprast ali šibko grenak okus.",
+      "sporePrint": "Bel do bledo rumen ali rumenooker, včasih z rahlim rožnatim pridihom. Bazidiospore so elipsoidne do podolgovato valjaste, gladke, hialine, neamiloidne, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ektomikorizna vrsta na kislih do šibko apnenčastih, s hranili revnih peščenih, ilovnatih ali glinenih tleh v listnatih in mešanih gozdovih — zlasti pod bukvijo (Fagus), hrastom (Quercus), brezo (Betula), lesko (Corylus) in pravim kostanjem (Castanea) — ter redkeje pod iglavci, kot so smreka (Picea), jelka (Abies) ali bor (Pinus), pogosto ob redko poraščenih gozdnih poteh in brežinah. Obrodi posamično, raztreseno ali v majhnih skupinah od junija do novembra v večjem delu Evrope, z vrhuncem poleti in v zgodnji jeseni, ter od oktobra do marca v milih južnih območjih.",
+      "uses": "Odlična užitna goba, v kulinariki cenjena podobno kot Cantharellus cibarius zaradi sadne arome marelic in čvrste teksture v juhah, omakah, rižotah in omletah. Nekateri kuharji opažajo, da je njeno čvrstejše meso nekoliko manj nežno in za odtenek manj izrazito aromatično kot pri vrsti Cantharellus cibarius.",
+      "confusion": "Navadna lisička (Cantharellus cibarius) nima lila ali vijoličastih luskic na klobuku, ima izrazitejši vonj po marelicah in nespremenljivo meso, ki ob pritisku ne postane rjasto rdečkasto. Cantharellus pallens je na splošno bledejša in prav tako nima škrlatnih luskic na klobuku. Divji lisičkovec (Hygrophoropsis aurantiaca) je živeje oranžen z gostimi, tankimi, viličasto razvejanimi pravimi lističi ter oranžno obarvanim mesom namesto belega do bledo rumenega. Strupeni oljkov livkar (Omphalotus olearius) raste v šopih na lesu listavcev, ne na tleh, in ima ostre, goste prave lističe.",
+      "notes": "V preteklosti so jo številni avtorji obravnavali kot različico vrste Cantharellus cibarius, danes pa je po vsej Evropi splošno priznana kot samostojna vrsta. V večjem delu svojega območja razširjenosti je redkejša od vrste Cantharellus cibarius in je uvrščena na več nacionalnih rdečih seznamov, med drugim kot ranljiva vrsta (Vulnerable) na Nizozemskem, medtem ko je bila na Norveškem ponovno ocenjena kot najmanj ogrožena vrsta (Least Concern), potem ko je bila prej uvrščena kot skoraj ogrožena vrsta (Near Threatened). Poročila o podobnih vrstah z vijoličastimi luskicami iz zahodne Severne Amerike ostajajo glede istovrstnosti z evropskimi populacijami negotova."
+    },
+    "sr": {
+      "description": "Месната ектомикоризна гљива из рода лисичарки која плодоноси појединачно или у малим групама на маховинастим, хумусом сиромашним земљиштима у листопадним и мешовитим шумама. Распрострањена је широм Европе од Скандинавије и Британије на југ до Средоземља и на исток у средњу и источну Европу, мада је углавном локализованија од својих златножутих сродница.",
+      "cap": "Пречника 3–10 cm (повремено од 2 cm или до 15 cm), у младости полулоптаст до испупчен или равног темена, убрзо у средини удубљен и на крају левкаст са неправилним, таласастим, режњевитим и у почетку подвијеним рубом. Сува, мат до фино маљава површина је светложута до изразито жуманце-жута или окержута, прекривена карактеристичним лила, љубичастим или пурпурносивим приљубљеним љуспицама или паперјастим слојем који је најгушћи према средини, повремено прекрива цео шешир или с годинама бледи у бледо лила-смеђу боју. Површина при притиску благо пожути.",
+      "hymenium": "Дебеле, тупе, наборане силазне жилице уместо правих листића, које се спуштају дубоко низ дршку, вишекратно виљушкасто разгранате и попречно повезане (анастомозирајуће), нарочито према рубу шешира и врху дршке. Бледожуте до жуманце-жуте или мутно окержуте, обично блеђе од шешира и без љубичастих нијанси, повремено са слабим ружичастим преливом. Базидији су издужени, вишеспорни (типично четворо- до шестоспорни), са копчама на хифама.",
+      "stipe": "Висине 3–8 cm (повремено свега 2 cm) и дебљине 1–2,5 cm (ретко до 0,5 cm), пуна, чврста, месната, цилиндрична или благо спљоштена и уврнута, сужава се наниже према основи и глатко прелази у шешир. Бледожута до жута, обично блеђа од шешира, углавном глатка без љубичастих нијанси (иако повремено фино љубичасто љуспаста), при додиру или при основи постаје светлије жута до рђастоцрвенкаста.",
+      "flesh": "Чврсто, пуно и еластично, у дршци постаје жилаво и влакнасто, бело до бледожућкасто, при гњечењу или на пресеку полако постаје жуће или рђастоцрвенкасто. Има пријатан, благ воћни мирис који подсећа на кајсије и благ до благо бибераст или слабо горак укус.",
+      "sporePrint": "Бео до бледожут или жутоокер, понекад са благим ружичастим тоном. Базидиоспоре су елипсоидне до издужено цилиндричне, глатке, хијалине, неамилоидне, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ектомикоризна на киселим до слабо кречњачким, хранљивим материјама сиромашним песковитим, иловастим или глиновитим земљиштима у листопадним и мешовитим шумама — нарочито уз букву (Fagus), храст (Quercus), брезу (Betula), леску (Corylus) и питоми кестен (Castanea) — а ређе под четинарима као што су смрча (Picea), јела (Abies) или бор (Pinus), често дуж слабо обраслих шумских стаза и насипа. Плодоноси појединачно, расуто или у малим групама од јуна до новембра широм већег дела Европе, са врхунцем лети и у рану јесен, а од октобра до марта у благим јужним областима.",
+      "uses": "Одлична јестива гљива цењена у кухињи слично као Cantharellus cibarius, због воћне ароме кајсије и чврсте текстуре у супама, сосевима, рижотима и омлетима. Поједини кувари напомињу да је њено чвршће месо нешто мање нежно и за нијансу мање интензивно ароматично него код врсте Cantharellus cibarius.",
+      "confusion": "Лисичарка (Cantharellus cibarius) нема лила ни љубичасте љуспице на шеширу, има јачи мирис кајсије и непроменљиво месо које на додир не поприма рђастоцрвенкасту боју. Cantharellus pallens је у целини блеђа и такође нема пурпурне љуспице на шеширу. Лажна лисичарка (Hygrophoropsis aurantiaca) је јаркије наранџаста са густим, танким, виљушкасто разгранатим правим листићима и наранџасто обојеним месом уместо белог до бледожутог. Отровна заводница (Omphalotus olearius) расте у жбуновима на листопадном дрвету, а не на земљишту, и има оштре, густе праве листиће.",
+      "notes": "Историјски су је бројни аутори сматрали варијететом врсте Cantharellus cibarius, али је данас широм Европе широко призната као засебна врста. Ређа је од врсте Cantharellus cibarius у већем делу свог ареала и налази се на више националних црвених листа, укључујући статус рањиве врсте (Vulnerable) у Холандији, док је у Норвешкој поново процењена као врста под најмањом бригом (Least Concern) након што је претходно била наведена као скоро угрожена врста (Near Threatened). Наводи о сличним врстама са љубичастим љуспицама из западне Северне Америке остају несигурне припадности истој врсти као европске популације."
+    },
+    "sv": {
+      "description": "En köttig ektomykorrhizabildande kantarell som fruktificerar ensam eller i små grupper på mossiga, humusfattiga marker i löv- och blandskogar. Utbredd över Europa från Skandinavien och Storbritannien söderut till Medelhavet och österut in i Central- och Östeuropa, men vanligen mer lokalt förekommande än sina guldgula släktingar.",
+      "cap": "Hatt 3–10 cm i diameter (ibland från 2 cm eller upp till 15 cm), som ung halvklotformig till välvd eller plant rundad, snart centralt nedsänkt och slutligen trattformad med en oregelbunden, vågig, flikig och till en början inrullad kant. Den torra, matta till fint luddiga ytan är ljusgul till djupt äggule- eller ockragul, täckt av karakteristiska lila, violetta eller purpurgrå tilltryckta fjäll eller ludd som sitter tätast mot mitten, ibland täcker hela hatten eller bleknar till ljust lilabrun med åldern. Ytan gulnar lätt vid beröring.",
+      "hymenium": "Tjocka, trubbiga, vecklika nedlöpande åsar snarare än äkta skivor, som löper långt ned på foten, är upprepade gånger gaffelgrenade och tvärådriga (anastomoserande), särskilt mot hattkanten och fotspetsen. Blek- till äggulegul eller matt ockragul, vanligen blekare än hatten och utan violetta toner, ibland med en svag rosa anstrykning. Basidier förlängda, flersporiga (vanligen fyra- till sexsporiga), med söljor på hyferna.",
+      "stipe": "Fot 3–8 cm hög (ibland så kort som 2 cm) och 1–2,5 cm tjock (sällan ned till 0,5 cm), tät, fast och köttig, cylindrisk eller något tillplattad och vriden, avsmalnande nedåt mot basen och jämnt vidgad upp i hatten. Blek- till gul, vanligen blekare än hatten, mestadels slät utan violetta toner (även om den ibland är fint violettfjällig), och gulnar starkare till roströdaktigt vid hantering eller vid basen.",
+      "flesh": "Kött fast, tätt och spänstigt, i foten segt och trådigt, vitt till blekgult, långsamt gulnande eller roströdaktigt vid tryck eller snitt. Det har en behaglig, mild fruktig doft som påminner om aprikoser och en mild till lätt pepprig eller svagt bitter smak.",
+      "sporePrint": "Sporavtryck vitt till blekgult eller gulockra, ibland med en svag rosa ton. Basidiosporer ellipsoida till långsträckt cylindriska, släta, hyalina, inamyloida, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ektomykorrhizabildande på sura till svagt kalkhaltiga, näringsfattiga sand-, ler- eller lerblandade jordar i löv- och blandskogar — särskilt med bok (Fagus), ek (Quercus), björk (Betula), hassel (Corylus) och äkta kastanj (Castanea) — samt mer sällan under barrträd som gran (Picea), ädelgran (Abies) eller tall (Pinus), ofta längs sparsamt bevuxna skogsstigar och slänter. Den fruktificerar ensam, spridd eller i små grupper från juni till november i större delen av Europa, med topp under sommaren och tidig höst, samt från oktober till mars i milda sydliga regioner.",
+      "uses": "En läcker matsvamp som uppskattas i köket på liknande sätt som Cantharellus cibarius, värderad för sin fruktiga aprikosarom och fasta konsistens i soppor, såser, risotto och omeletter. Vissa kockar noterar att dess fastare kött är något mindre mört och marginellt mindre intensivt aromatiskt än hos Cantharellus cibarius.",
+      "confusion": "Kantarell (Cantharellus cibarius) saknar lila eller violetta fjäll på hatten, har en starkare aprikosdoft och har oföränderligt kött som inte missfärgas roströdaktigt. Cantharellus pallens är ljusare överlag och saknar likaså purpurfärgade fjäll på hatten. Narrkantarell (Hygrophoropsis aurantiaca) är klarare orange med tätt sittande, tunna, gaffelgrenade äkta skivor och orangefärgat kött i stället för vitt till blekgult kött. Den giftiga Omphalotus olearius växer i knippen på lövträd snarare än på marken och har vassa, tätt sittande äkta skivor.",
+      "notes": "Historiskt behandlad av många auktorer som en varietet av Cantharellus cibarius, men numera brett erkänd som en egen art i Europa. Den är mindre vanlig än Cantharellus cibarius i stora delar av sitt utbredningsområde och finns upptagen på flera nationella rödlistor, bland annat som sårbar (Vulnerable) i Nederländerna, medan den i Norge omvärderades till livskraftig (Least Concern) efter att tidigare ha varit klassad som nära hotad (Near Threatened). Rapporter om liknande violettfjälliga kantareller från västra Nordamerika har fortfarande oklar artstatus i förhållande till europeiska populationer."
+    },
+    "tr": {
+      "description": "Geniş yapraklı ve karışık ormanlardaki yosunlu, humusça fakir topraklarda tek başına veya küçük gruplar halinde meyve veren etli, kıvrımlı bir ektomikorizal mantardır. İskandinavya ve Britanya'dan güneyde Akdeniz'e ve doğuda Orta ile Doğu Avrupa'ya kadar Avrupa genelinde yaygın olmakla birlikte, genellikle altın sarısı akrabalarına göre daha yerel dağılım gösterir.",
+      "cap": "3–10 cm çapında (bazen 2 cm'den başlayıp 15 cm'ye kadar), gençken yarım küre biçiminden dışbükeye veya üstü yassılaşmışa doğru gelişir; kısa sürede ortası çökük ve nihayetinde düzensiz, dalgalı, loblu ve başlangıçta içe kıvrık bir kenarla huni biçimini alır. Kuru, mat ila ince tüylü yüzeyi açık sarıdan koyu yumurta sarısına veya okra sarısına kadar değişir; üzerinde özellikle merkeze doğru yoğunlaşan, bazen tüm şapkayı kaplayan ya da yaşlandıkça soluk leylak-kahverengiye dönen belirgin leylak, mor veya morumsu gri yatık pullar ya da keçe benzeri örtü bulunur. Yüzey zedelendiğinde hafifçe sararır.",
+      "hymenium": "Gerçek lameller yerine sap boyunca belirgin biçimde aşağı inen (dekürent), kalın, küt ve katlantı benzeri kıvrımlar taşır; bunlar özellikle kenara ve sap tepesine doğru tekrar tekrar çatallanır ve enine damarlarla birbirine bağlanır (anastomozlu). Soluk sarıdan yumurta sarısına veya donuk okra sarısına kadar değişir; genellikle şapkadan daha soluktur, mor tonlar taşımaz ve bazen hafif pembemsi bir yansıma gösterebilir. Bazidiyumlar uzamış ve çok sporludur (tipik olarak dört ila altı sporlu); hiflerde kanca bağlantıları bulunur.",
+      "stipe": "3–8 cm boyunda (bazen 2 cm kadar kısa) ve 1–2,5 cm kalınlığında (nadiren 0,5 cm'ye kadar ince), içi dolu, sert, etli, silindirik veya hafifçe yassılaşıp burulmuş olup tabana doğru incelir ve şapkaya doğru düzgün biçimde genişler. Soluk sarıdan sarıya kadar değişir, genellikle şapkadan daha soluktur, çoğunlukla pürüzsüz ve mor tonlardan yoksundur (bazen ince mor pullu olabilse de); elle tutulduğunda veya tabanında daha parlak sarıya ya da pas kızılına döner.",
+      "flesh": "Sert, dolgun ve esnektir; sapta sertleşip lifli bir hal alır, beyazdan soluk sarımsıya kadar değişir ve zedelendiğinde veya kesildiğinde yavaşça daha sarı ya da pas kızılına döner. Kayısıyı andıran hoş, hafif meyvemsi bir kokuya ve yumuşaktan hafif biberimsiye ya da belli belirsiz acımsıya uzanan bir tada sahiptir.",
+      "sporePrint": "Beyazdan soluk sarıya veya sarı-okraya kadar değişir, bazen hafif pembemsi bir ton taşır. Bazidiyosporlar elipsoidden uzamış silindiriğe kadar, pürüzsüz, hiyalin, amiloid olmayan yapıda ve 8–12 × 4,5–6,5 µm boyutundadır.",
+      "habitat": "Geniş yapraklı ve karışık ormanlardaki asidik ila zayıf kireçli, besince fakir kumlu, tınlı veya killi topraklarda — özellikle kayın (Fagus), meşe (Quercus), huş (Betula), fındık (Corylus) ve kestane (Castanea) ile — ve daha seyrek olarak ladin (Picea), göknar (Abies) veya çam (Pinus) gibi iğne yapraklı ağaçların altında, sıklıkla bitki örtüsü seyrek orman patikaları ve şevler boyunca ektomikorizal olarak yetişir. Avrupa'nın büyük bölümünde hazirandan kasıma kadar tek başına, dağınık veya küçük gruplar halinde meyve verir; yaz aylarında ve sonbahar başında zirveye ulaşır, ılıman güney bölgelerde ise ekimden marta kadar görülür.",
+      "uses": "Mutfakta Cantharellus cibarius gibi çok beğenilen seçkin yemeklik bir mantardır; çorbalarda, soslarda, risottolarda ve omletlerde meyvemsi kayısı aroması ve sıkı dokusu nedeniyle değer görür. Bazı aşçılar daha sıkı olan etli kısmının Cantharellus cibarius'a kıyasla biraz daha az yumuşak ve az farkla daha hafif aromalı olduğunu belirtir.",
+      "confusion": "Cantharellus cibarius şapkasında leylak veya mor pullar taşımaz, daha güçlü bir kayısı kokusuna sahiptir ve zedelendiğinde pas kızılına dönmeyen değişmez bir etli kısma sahiptir. Cantharellus pallens genel olarak daha soluktur ve şapkasında yine mor pullar bulunmaz. Hygrophoropsis aurantiaca daha parlak turuncu renktedir; sık, ince, çatallanan gerçek lamellere ve beyaz ila soluk sarı yerine turuncu tonlu bir etli kısma sahiptir. Zehirli Omphalotus olearius ise toprak yerine yaprak döken ağaç odunları üzerinde kümeler halinde yetişir ve keskin kenarlı, sık gerçek lamellere sahiptir.",
+      "notes": "Tarihsel olarak pek çok yazar tarafından Cantharellus cibarius'un bir varyetesi olarak ele alınmış olsa da günümüzde Avrupa genelinde ayrı bir tür olarak yaygın biçimde kabul edilmektedir. Yayılış alanının büyük bölümünde Cantharellus cibarius'tan daha az yaygındır ve Hollanda'da hassas (Vulnerable) kategorisi dahil olmak üzere çeşitli ulusal kırmızı listelerde yer alır; Norveç'te ise daha önce tehdide yakın (Near Threatened) olarak listelenmişken yeniden değerlendirilerek asgari endişe (Least Concern) kategorisine alınmıştır. Kuzey Amerika'nın batısından bildirilen benzer mor pullu Cantharellus örneklerinin Avrupa popülasyonlarıyla aynı tür olup olmadığı hâlâ belirsizliğini korumaktadır."
+    },
+    "uk": {
+      "description": "М'ясиста ектомікоризна лисичка, що плодоносить поодиноко або невеликими групами на моховитих, бідних на гумус ґрунтах у листяних і мішаних лісах. Широко поширена по всій Європі від Скандинавії та Британії на південь до Середземномор'я й на схід до Центральної та Східної Європи, хоча зазвичай трапляється більш локально, ніж її золотисті родичі.",
+      "cap": "Діаметром 3–10 см (зрідка від 2 см або до 15 см), у молодих плодових тіл напівкуляста до опуклої або плоскої на верхівці, невдовзі втиснута в центрі й зрештою лійкоподібна з нерівним, хвилястим, лопатевим і спочатку загорнутим досередини краєм. Суха, матова до тонкоповстистої поверхня світло-жовта до насичено яєчно-жовтої чи вохристо-жовтої, вкрита характерними бузковими, фіолетовими або пурпурово-сірими притиснутими лусочками чи повстю, найгустішими ближче до центру, що інколи вкривають усю шапинку або з віком вицвітають до блідо-бузково-коричнюватих. При натисканні поверхня злегка жовтіє.",
+      "hymenium": "Товсті, тупі, складчасті збіжні жилки замість справжніх пластинок, що спускаються далеко вниз по ніжці, багаторазово вилчасто розгалужені й з'єднані поперечними перетинками (анастомозами), особливо ближче до краю шапинки та верхівки ніжки. Блідо-жовті до яєчно-жовтих або тьмяно-вохристо-жовтих, зазвичай блідіші за шапинку й без фіолетових відтінків, зрідка зі слабким рожевуватим відливом. Базидії видовжені, багатоспорові (зазвичай чотири- — шестиспорові), із пряжками на гіфах.",
+      "stipe": "Заввишки 3–8 см (зрідка лише 2 см) і завтовшки 1–2,5 см (рідко до 0,5 см), суцільна, щільна, м'ясиста, циліндрична або злегка сплющена й скручена, звужена до основи та плавно розширена в шапинку. Блідо-жовта до жовтої, зазвичай блідіша за шапинку, переважно гладенька без фіолетових відтінків (хоча інколи дрібно фіолетово-луската), при дотику або біля основи стає яскравіше жовтою до іржасто-червонуватої.",
+      "flesh": "Щільна, суцільна й пружна, у ніжці стає жорсткою та волокнистою, біла до блідо-жовтуватої, повільно жовтіє або набуває іржасто-червонуватого відтінку в місцях натискання чи розрізу. Має приємний м'який фруктовий запах, що нагадує абрикоси, та м'який до злегка перцевого або ледь гіркуватого смак.",
+      "sporePrint": "Білий до блідо-жовтого або жовто-вохристого, інколи зі слабким рожевуватим відтінком. Базидіоспори еліпсоїдні до видовжено-циліндричних, гладенькі, гіалінові, неамілоїдні, 8–12 × 4,5–6,5 µm.",
+      "habitat": "Ектомікоризний гриб на кислих до слабовапнякових, бідних на поживні речовини піщаних, суглинкових або глинистих ґрунтах у листяних і мішаних лісах — особливо з буком (Fagus), дубом (Quercus), березою (Betula), ліщиною (Corylus) та каштаном (Castanea) — і рідше під хвойними породами, такими як ялина (Picea), ялиця (Abies) або сосна (Pinus), часто вздовж слабко зарослих лісових стежок і узбіч. Плодоносить поодиноко, розсіяно або невеликими групами з червня по листопад на більшій частині Європи з піком улітку та на початку осені, а в м'яких південних регіонах — із жовтня по березень.",
+      "uses": "Чудовий їстівний гриб, який у кулінарії цінують подібно до Cantharellus cibarius за фруктовий абрикосовий аромат і щільну текстуру в супах, соусах, ризото та омлетах. Деякі кухарі зауважують, що його щільніший м'якуш дещо менш ніжний і трохи менш інтенсивно ароматний, ніж у Cantharellus cibarius.",
+      "confusion": "Лисичка справжня (Cantharellus cibarius) не має бузкових або фіолетових лусочок на шапинці, вирізняється сильнішим абрикосовим запахом і незмінним м'якушем, що не набуває іржасто-червонуватого відтінку при пошкодженні. Cantharellus pallens загалом блідіший і так само не має пурпурових лусочок на шапинці. Лисичка несправжня (Hygrophoropsis aurantiaca) яскравіше помаранчева, із густими, тонкими, вилчасто розгалуженими справжніми пластинками та помаранчевим м'якушем замість білого до блідо-жовтого. Отруйний омфалот оранжево-червоний (Omphalotus olearius) росте пучками на деревині листяних порід, а не на ґрунті, й має гострі, густі справжні пластинки.",
+      "notes": "Історично багато авторів розглядали його як різновид Cantharellus cibarius, однак нині по всій Європі він широко визнається окремим видом. Менш поширений, ніж Cantharellus cibarius, на більшій частині свого ареалу, він фігурує в кількох національних червоних списках, зокрема як вразливий вид (Vulnerable) у Нідерландах, тоді як у Норвегії його статус переглянули на вид у найменшій загрозі (Least Concern) після попереднього внесення як близького до загрозливого стану (Near Threatened). Повідомлення про подібні види з фіолетовими лусочками із заходу Північної Америки залишаються невизначеними щодо належності до того самого виду, що й європейські популяції."
+    },
+    "zh": {
+      "description": "一種肉質的外生菌根Cantharellus屬真菌，單生或成小群生長於闊葉林與混交林中覆蓋苔蘚、腐殖質貧乏的土壤上。廣泛分布於歐洲各地，從斯堪地那維亞與不列顛向南延伸至地中海地區，並向東進入中歐與東歐，但整體分布通常較其金黃色近緣種更為局限。",
+      "cap": "直徑3–10 cm（偶爾小至2 cm或大至15 cm），幼時呈半球形至凸形或頂部扁平，很快中央下凹，最終呈漏斗形，邊緣不規則、呈波狀、具裂片且起初向內捲。表面乾燥、無光澤至具細絨毛，呈淺黃色至深蛋黃色或赭黃色，上方覆有具特徵性的淡紫色、紫羅蘭色或紫灰色貼伏鱗片或絨毛，向中央最為密集，有時覆蓋整個菌蓋，或隨老化褪為淡紫褐色。表面碰傷時略為變黃。",
+      "hymenium": "具厚實、鈍圓、褶皺狀的延生脈狀褶，而非真正的菌褶，沿菌柄向下延伸甚遠，並呈反覆分叉及橫脈相連（網結），尤以靠近邊緣及菌柄頂端處為甚。呈淡黃色至蛋黃色或暗赭黃色，通常比菌蓋色淺且不帶紫色調，偶爾泛出微弱的粉紅色暈。擔子細長，具多孢（通常為四至六孢），菌絲具鎖狀聯合。",
+      "stipe": "高3–8 cm（偶爾短至2 cm），粗1–2.5 cm（極少細至0.5 cm），實心、堅實、肉質，呈圓柱形或略扁平且扭曲，向基部漸細並向上平順地展開與菌蓋相連。呈淡黃色至黃色，通常比菌蓋色淺，多數平滑而無紫色調（但偶爾具細微的紫色鱗片），揉搓碰傷處或基部會轉為更鮮明的黃色至鏽紅色。",
+      "flesh": "堅實、致密而具韌性，在菌柄處變得強韌且呈纖維質；白色至淡黃白色，在碰傷或切開處緩慢轉為更黃或鏽紅色。具怡人、溫和而類似杏桃的果香氣味，味道溫和至略帶胡椒辛辣味或微苦。",
+      "sporePrint": "白色至淡黃色或黃赭色，有時略帶微弱粉紅色調。擔孢子橢圓形至長圓柱形，平滑、無色透明、無澱粉質反應，8–12 × 4.5–6.5 µm。",
+      "habitat": "外生菌根真菌，生長於闊葉林及混交林中酸性至弱鈣質、養分貧乏的砂質土、壤土或黏土上——尤其與山毛櫸屬（Fagus）、櫟屬（Quercus）、樺木屬（Betula）、榛屬（Corylus）及栗屬（Castanea）共生——較少見於雲杉屬（Picea）、冷杉屬（Abies）或松屬（Pinus）等針葉樹下，常出現在植被稀疏的林道與土堤沿線。在歐洲大部分地區於6月至11月單生、散生或成小群出菇，以夏季與初秋為盛期，在溫暖的南部地區則於10月至翌年3月發生。",
+      "uses": "極佳食用蕈，在烹飪中與雞油菌（Cantharellus cibarius）同樣備受推崇，因其果香般的杏桃氣味與緊實口感而常用於湯品、醬汁、燉飯及歐姆蛋。部分廚師指出，其較緊實的菌肉略遜於雞油菌（Cantharellus cibarius）之鮮嫩，香氣濃郁度亦稍低。",
+      "confusion": "雞油菌（Cantharellus cibarius）的菌蓋缺乏淡紫色或紫羅蘭色鱗片，杏桃香氣更濃，且菌肉顏色不變，碰傷不會轉為鏽紅色。Cantharellus pallens整體色澤更淡，菌蓋同樣缺乏紫色鱗片。假雞油菌（Hygrophoropsis aurantiaca）呈更鮮亮的橙色，具有密集、薄而分叉的真正的菌褶，且菌肉帶橙色調而非白色至淡黃色。有毒的Omphalotus olearius成簇生長於闊葉樹木質上而非土壤中，且具有銳利而密集的真正的菌褶。",
+      "notes": "歷史上許多學者曾將其視為Cantharellus cibarius的一個變種，如今在歐洲各地已廣泛被承認為獨立物種。在其大部分分布區內較Cantharellus cibarius少見，並被列入多國的紅色名錄，包括在荷蘭列為易危（Vulnerable）；而在挪威先前列為近危（Near Threatened）後，已重新評估為無危（Least Concern）。北美洲西部曾報導外觀相似且具紫色鱗片的Cantharellus屬真菌，其是否與歐洲族群為同一物種仍有待確定。"
+    },
+    "zh-hans": {
+      "description": "一种肉质的外生菌根Cantharellus属真菌，单生或成小群生长于阔叶林与混交林中覆盖苔藓、腐殖质贫乏的土壤上。广泛分布于欧洲各地，从斯堪的纳维亚与不列颠向南延伸至地中海地区，并向东进入中欧与东欧，但整体分布通常较其金黄色近缘种更为局限。",
+      "cap": "直径3–10 cm（偶尔小至2 cm或大至15 cm），幼时呈半球形至凸形或顶部扁平，很快中央下凹，最终呈漏斗形，边缘不规则、呈波状、具裂片且起初向内卷。表面干燥、无光泽至具细绒毛，呈浅黄色至深蛋黄色或赭黄色，上方覆有具特征性的淡紫色、紫罗兰色或紫灰色贴伏鳞片或绒毛，向中央最为密集，有时覆盖整个菌盖，或随老化褪为淡紫褐色。表面碰伤时略微变黄。",
+      "hymenium": "具厚实、钝圆、褶皱状的延生脉状褶，而非真正的菌褶，沿菌柄向下延伸甚远，并呈反复分叉及横脉相连（网结），尤以靠近边缘及菌柄顶端处为甚。呈淡黄色至蛋黄色或暗赭黄色，通常比菌盖色浅且不带紫色调，偶尔泛出微弱的粉红色晕。担子细长，具多孢（通常为四至六孢），菌丝具锁状联合。",
+      "stipe": "高3–8 cm（偶尔短至2 cm），粗1–2.5 cm（极少细至0.5 cm），实心、坚实、肉质，呈圆柱形或略扁平且扭曲，向基部渐细并向上平顺地展开与菌盖相连。呈淡黄色至黄色，通常比菌盖色浅，多数平滑而无紫色调（但偶尔具细微的紫色鳞片），揉搓碰伤处或基部会转为更鲜明的黄色至锈红色。",
+      "flesh": "坚实、致密而具韧性，在菌柄处变得强韧且呈纤维质；白色至淡黄白色，在碰伤或切开处缓慢转为更黄或锈红色。具宜人、温和而类似杏的果香气味，味道温和至略带胡椒辛辣味或微苦。",
+      "sporePrint": "白色至淡黄色或黄赭色，有时略带微弱粉红色调。担孢子椭圆形至长圆柱形，平滑、无色透明、无淀粉质反应，8–12 × 4.5–6.5 µm。",
+      "habitat": "外生菌根真菌，生长于阔叶林及混交林中酸性至弱钙质、养分贫乏的砂质土、壤土或黏土上——尤其与山毛榉属（Fagus）、栎属（Quercus）、桦木属（Betula）、榛属（Corylus）及栗属（Castanea）共生——较少见于云杉属（Picea）、冷杉属（Abies）或松属（Pinus）等针叶树下，常出现在植被稀疏的林道与土堤沿线。在欧洲大部分地区于6月至11月单生、散生或成小群出菇，以夏季与初秋为盛期，在温暖的南部地区则于10月至翌年3月发生。",
+      "uses": "极佳食用菌，在烹饪中与鸡油菌（Cantharellus cibarius）同样备受推崇，因其果香般的杏气味与紧实口感而常用于汤品、酱汁、烩饭及煎蛋卷。部分厨师指出，其较紧实的菌肉略逊于鸡油菌（Cantharellus cibarius）之鲜嫩，香气浓郁度亦稍低。",
+      "confusion": "鸡油菌（Cantharellus cibarius）的菌盖缺乏淡紫色或紫罗兰色鳞片，杏香气更浓，且菌肉颜色不变，碰伤不会转为锈红色。Cantharellus pallens整体色泽更淡，菌盖同样缺乏紫色鳞片。假鸡油菌（Hygrophoropsis aurantiaca）呈更鲜亮的橙色，具有密集、薄而分叉的真正的菌褶，且菌肉带橙色调而非白色至淡黄色。有毒的Omphalotus olearius成簇生长于阔叶树木质上而非土壤中，且具有锐利而密集的真正的菌褶。",
+      "notes": "历史上许多学者曾将其视为Cantharellus cibarius的一个变种，如今在欧洲各地已广泛被承认为独立物种。在其大部分分布区内较Cantharellus cibarius少见，并被列入多国的红色名录，包括在荷兰列为易危（Vulnerable）；而在挪威先前列为近危（Near Threatened）后，已重新评估为无危（Least Concern）。北美洲西部曾报道外观相似且具紫色鳞片的Cantharellus属真菌，其是否与欧洲种群为同一物种仍有待确定。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Cantharellus cibarius var. amethysteus",
+      "author": "Quél.",
+      "year": 1883,
+      "rank": "variety",
+      "type": "homotypic"
+    },
+    {
+      "name": "Craterellus amethysteus",
+      "author": "(Quél.) Quél.",
+      "year": 1888,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Merulius amethysteus",
+      "author": "(Quél.) Kuntze",
+      "year": 1891,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Cantharellus amethysteus var. substypticus",
+      "author": "Bon",
+      "year": 1969,
+      "rank": "variety",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false
+},
+  {
+    "id": 364,
+    "name": "Cantharellus friesii",
+    "author": "Quél.",
+    "citation": "Mém. Soc. Émul. Montbéliard, Sér. 2 5: 215 [191 repr.] (1872)",
+    "family": "Hydnaceae",
+    "genus": "Cantharellus",
+    "order": "Cantharellales",
+    "path": [
+      "Fungi",
+      "Dikarya",
+      "Basidiomycota",
+      "Agaricomycotina",
+      "Agaricomycetes",
+      "Cantharellales",
+      "Hydnaceae",
+      "Cantharellus"
+    ],
+    "summary": [
+      "Cantharellales",
+      "Hydnaceae",
+      "Cantharellus"
+    ],
+    "edibility": "edible",
+    "hymenium": "ridges",
+    "where": [
+      "ground"
+    ],
+    "color": [
+      "yellow",
+      "red"
+    ],
+    "capFrom": 1.0,
+    "capTo": 5.0,
+    "stipeHeightFrom": 1.0,
+    "stipeHeightTo": 4.0,
+    "stipeThickFrom": 0.2,
+    "stipeThickTo": 0.8,
+    "fruitingFrom": 6,
+    "fruitingTo": 10,
+    "label": {
+      "en": "orange chanterelle",
+      "ar": "كويزي فريسي",
+      "bg": "Фризиев пачи крак",
+      "cs": "liška Friesova",
+      "da": "abrikos-kantarel",
+      "de": "Samtiger Pfifferling",
+      "fr": "girolle abricot",
+      "hu": "narancsvörös rókagomba",
+      "it": "cantarello di Fries",
+      "no": "oransjekantarell",
+      "pl": "pieprznik pomarańczowy",
+      "ro": "ciuciuleți portocalii",
+      "ru": "лисичка бархатистая",
+      "sk": "kuriatko oranžové",
+      "sl": "žametna lisička",
+      "sv": "orange kantarell",
+      "uk": "лисичка Фріса"
+    },
+    "names": {
+      "en": [
+        "velvet chanterelle"
+      ],
+      "de": [
+        "Samt-Pfifferling",
+        "Fries'scher Pfifferling",
+        "Aprikosen-Pfifferling"
+      ],
+      "fr": [
+        "girolle de Fries",
+        "chanterelle de Fries"
+      ],
+      "hu": [
+        "bársonyos rókagomba"
+      ],
+      "pl": [
+        "pieprznik Friesa"
+      ],
+      "ru": [
+        "лисичка Фриза"
+      ],
+      "uk": [
+        "лисичка бархатиста",
+        "лисичка Фріза",
+        "кантарел Фріса"
+      ]
+    },
+    "sources": {
+      "en": [
+        {
+          "group": "name",
+          "name": "Index Fungorum",
+          "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=204760",
+          "detail": "204760"
+        },
+        {
+          "group": "name",
+          "name": "Species Fungorum",
+          "href": "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=204760",
+          "detail": "204760"
+        },
+        {
+          "group": "name",
+          "name": "MycoBank",
+          "href": "https://www.mycobank.org/page/Name%20details%20page/204760"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/8010163",
+          "detail": "8010163"
+        },
+        {
+          "group": "name",
+          "name": "Catalogue of Life",
+          "href": "https://www.checklistbank.org/dataset/3LR/taxon/QMMQ"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Cantharellus_friesii"
+        },
+        {
+          "group": "name",
+          "name": "Wikidata",
+          "href": "https://www.wikidata.org/wiki/Q596896"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://en.wikipedia.org/wiki/Cantharellus_friesii"
+        },
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Cantharellus-friesii/"
+        },
+        {
+          "group": "text",
+          "name": "MycoDB",
+          "href": "https://www.mycodb.fr/fiche.php?genre=Cantharellus&espece=friesii"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://de.wikipedia.org/wiki/Samtiger_Pfifferling",
+          "detail": "German"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fr.wikipedia.org/wiki/Cantharellus_friesii",
+          "detail": "French"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/Pieprznik_pomara%C5%84czowy",
+          "detail": "Polish"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://cs.wikipedia.org/wiki/Li%C5%A1ka_Friesova",
+          "detail": "Czech"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://hu.wikipedia.org/wiki/Narancsv%C3%B6r%C3%B6s_r%C3%B3kagomba",
+          "detail": "Hungarian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://it.wikipedia.org/wiki/Cantharellus_friesii",
+          "detail": "Italian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D1%81%D0%B8%D1%87%D0%BA%D0%B0_%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B0%D1%8F",
+          "detail": "Russian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://bg.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B7%D0%B8%D0%B5%D0%B2_%D0%BF%D0%B0%D1%87%D0%B8_%D0%BA%D1%80%D0%B0%D0%BA",
+          "detail": "Bulgarian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ro.wikipedia.org/wiki/Cantharellus_friesii",
+          "detail": "Romanian"
+        }
+      ],
+      "ar": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%8A%D8%B2%D9%8A_%D9%81%D8%B1%D9%8A%D8%B3%D9%8A"
+        }
+      ],
+      "bg": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://bg.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B7%D0%B8%D0%B5%D0%B2_%D0%BF%D0%B0%D1%87%D0%B8_%D0%BA%D1%80%D0%B0%D0%BA"
+        }
+      ],
+      "cs": [
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Cantharellus-friesii/"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://cs.wikipedia.org/wiki/Li%C5%A1ka_Friesova"
+        }
+      ],
+      "da": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/8010163",
+          "detail": "8010163"
+        }
+      ],
+      "de": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://de.wikipedia.org/wiki/Samtiger_Pfifferling"
+        }
+      ],
+      "fr": [
+        {
+          "group": "text",
+          "name": "MycoDB",
+          "href": "https://www.mycodb.fr/fiche.php?genre=Cantharellus&espece=friesii"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fr.wikipedia.org/wiki/Cantharellus_friesii"
+        }
+      ],
+      "hu": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://hu.wikipedia.org/wiki/Narancsv%C3%B6r%C3%B6s_r%C3%B3kagomba"
+        }
+      ],
+      "it": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://it.wikipedia.org/wiki/Cantharellus_friesii"
+        }
+      ],
+      "no": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/8010163",
+          "detail": "8010163"
+        }
+      ],
+      "pl": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/Pieprznik_pomara%C5%84czowy"
+        }
+      ],
+      "pt": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pt.wikipedia.org/wiki/Cantharellus_friesii"
+        }
+      ],
+      "ro": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ro.wikipedia.org/wiki/Cantharellus_friesii"
+        }
+      ],
+      "ru": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D1%81%D0%B8%D1%87%D0%BA%D0%B0_%D0%B1%D0%B0%D1%80%D1%85%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B0%D1%8F"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Cantharellus_friesii"
+        }
+      ],
+      "sl": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/8010163",
+          "detail": "8010163"
+        }
+      ],
+      "sv": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sv.wikipedia.org/wiki/Orange_kantarell"
+        }
+      ],
+      "uk": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/8010163",
+          "detail": "8010163"
+        }
+      ]
+    },
+    "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_friesii/Cantharellus_friesii@1600.webp",
+    "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_friesii/Cantharellus_friesii@400.webp",
+    "plateCredit": {
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated with Gemini",
+      "source": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_friesii/Cantharellus_friesii@1600.webp"
+    },
+    "photos": [
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_friesii/Cantharellus_friesii_1.webp",
+        "author": "Toter Alter Mann",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cantharellus_friesii_Bergstra%C3%9Fe.jpg"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_friesii/Cantharellus_friesii_2.webp",
+        "author": "Vavrin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cantharellus_friesii_I_Posazavi_CZ.jpg"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_friesii/Cantharellus_friesii_3.webp",
+        "author": "bjoerns",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cantharellus_friesii_bunch.jpg"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_friesii/Cantharellus_friesii_4.webp",
+        "author": "Inger-Lise Fonneland",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cantharellus_friesii_19322d3a-6ba3-42ec-9ea1-c8cc7ace5709.jpg"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Cantharellus_friesii/Cantharellus_friesii_5.webp",
+        "author": "Inger-Lise Fonneland",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cantharellus_friesii_Ef59c1af-230d-480f-9b50-5902a301040b.jpg"
+      }
+    ],
+    "added": "2026-12-15",
+    "text": {
+      "en": {
+        "description": "A small, delicate ectomycorrhizal chanterelle fruiting singly, in scattered groups, or in small clusters on acidic, nutrient-poor woodland soils. Native to Europe and northern Asia, it is widespread across temperate broadleaved and mixed forest regions yet remains rare and localized throughout much of its range.",
+        "cap": "1–5 cm in diameter (occasionally down to 0.5 cm), convex at first with an inrolled margin, soon flattening, becoming centrally depressed, and eventually funnel-shaped with a thin, wavy, lobed, and ruffled or scalloped margin. The dry, matte surface is finely velvety when young and becomes smooth with age, coloured vivid yellow-orange, apricot-orange, or salmon-orange to reddish-orange, often darker toward the centre and paler at the edge, fading to orange-brown or pale orange-beige in age.",
+        "hymenium": "Thick, blunt, rather widely spaced, fold-like decurrent ridges rather than true gills, running well down the stipe, irregularly forked and cross-veined (anastomosing). Coloured pale salmon-pink, pale orange-yellow, or yellowish, noticeably paler than the cap and fading to cream-yellow or greyish-yellow with age.",
+        "stipe": "1–4 cm tall (occasionally up to 5 cm) and 0.2–0.8 cm thick (rarely up to 1 cm), short, cylindrical or slightly curved, tapering downward toward the base and flaring smoothly upward into the cap, solid when young and becoming hollow with age. Concolorous orange-yellow to paler yellow-orange, smooth to finely felted, often slightly paler at the base, and turning deeper yellow-orange where handled.",
+        "flesh": "Thin, tender, and slightly elastic to fibrous, whitish to pale yellowish in the stipe and pale orange in the cap. It has a mild to distinctly fruity aroma reminiscent of apricots or mirabelle plums, and a mild to slightly tart, tangy, or faintly peppery taste.",
+        "sporePrint": "Pale yellow to yellow-ochre (sometimes described as white to pale cream). Basidiospores ellipsoid, smooth, 8–12 × 4–6 µm.",
+        "habitat": "Ectomycorrhizal on acidic, lime- and nitrogen-poor sandy, loamy, or clay soils—often on bare or sparsely moss-covered woodland banks and paths with little herbaceous ground cover—in older broadleaved and mixed forests, primarily with beech (Fagus) and oak (Quercus), less often with hornbeam (Carpinus), birch (Betula), hazel (Corylus), lime (Tilia), or sweet chestnut (Castanea), and occasionally with conifers such as fir (Abies) and spruce (Picea). It fruits singly, in groups, or in small tufts from June to October.",
+        "uses": "Edible and regarded as a good, flavourful mushroom, though its small size and general rarity across Europe mean it is seldom collected and is usually left unharvested.",
+        "confusion": "Cantharellus cibarius is significantly larger and sturdier, uniformly egg-yolk yellow without salmon-orange or reddish-orange tones, and has thicker flesh. Cantharellus amethysteus is larger and bears lilac to violet scales on the cap. Cantharellus romagnesianus has a paler ochraceous-yellow to whitish cap and typically a reddish stipe base. Craterellus ianthinoxanthus has pinkish-violet ridges and grows in clusters on calcareous soils. Hygrophoropsis aurantiaca has crowded, thin, blade-like forked true gills rather than thick blunt ridges, softer flesh, and grows abundantly in coniferous woodlands. The poisonous Omphalotus olearius is much larger, grows in dense clusters on deciduous wood, and has sharp, crowded true gills.",
+        "notes": "A 2024 global assessment rates it Least Concern, reflecting its broad overall range despite its scarcity in many regions. It appears on numerous European national red lists, including as endangered in Poland and Bulgaria, vulnerable in the Czech Republic, and of uncertain threat status in Germany."
+      },
+      "ar": {
+        "description": "فطر صغير ورقيق ذو جذور فطرية خارجية، يثمر منفرداً أو في مجموعات متفرقة أو عناقيد صغيرة على الترب الحرجية الحمضية الفقيرة بالمغذيات. موطنه الأصلي أوروبا وشمال آسيا، وهو واسع الانتشار في مناطق الغابات عريضة الأوراق والمختلطة المعتدلة، إلا أنه يظل نادراً ومحصوراً في مواقع متفرقة ضمن معظم نطاق انتشاره.",
+        "cap": "القبعة بقطر ١–٥ سم (وأحياناً صغيرة تصل إلى ٠٫٥ سم)، محدبة في البداية ذات حافة ملتفة نحو الداخل، ثم سرعان ما تتسطح وتنخفض في الوسط لتصبح في النهاية قمعية الشكل ذات حافة رقيقة ومتموجة ومفصصة ومجعدة أو مقصوصة بشكل متعرج. سطحها جاف وغير لامع، مخملي ناعم في الصغر ويصبح أملس مع التقدم في العمر، لونه أصفر برتقالي زاهٍ أو برتقالي مشمشي أو برتقالي سلموني إلى برتقالي محمر، وغالباً ما يكون أدكن نحو المركز وأفتح عند الحافة، ويبهت إلى بني برتقالي أو بيج برتقالي باهت مع الشيخوخة.",
+        "hymenium": "حواف سميكة غير حادة، متباعدة نسبياً وشبيهة بالطيات، نازلة بوضوح على الساق وليست صفائح حقيقية، متفرعة بشكل غير منتظم ومتصلة بعروق عرضية متشابكة. لونها وردي سلموني باهت أو أصفر برتقالي باهت أو مصفر، أفتح بوضوح من القبعة، وتبهت إلى أصفر كريمي أو أصفر رمادي مع التقدم في العمر.",
+        "stipe": "الساق بطول ١–٤ سم (وأحياناً حتى ٥ سم) وبسماكة ٠٫٢–٠٫٨ سم (ونادراً حتى ١ سم)، قصيرة، أسطوانية أو منحنية قليلاً، تستدق نحو القاعدة وتتوسع بسلاسة نحو الأعلى لتندمج في القبعة، مصمتة في الصغر وتصبح مجوفة مع العمر. لونها متجانس أصفر برتقالي إلى برتقالي مصفر أفتح، ملساء إلى لبادية ناعمة، وغالباً ما تكون أفتح قليلاً عند القاعدة، وتتحول إلى أصفر برتقالي أدكن عند اللمس.",
+        "flesh": "اللحم رقيق وطري، مرن قليلاً إلى ليفي، مبيض إلى مصفر باهت في الساق وبرتقالي باهت في القبعة. له رائحة خفيفة إلى فاكهية واضحة تذكّر بالمشمش أو برقوق الميرابيل، وطعم خفيف إلى لاذع أو حامض قليلاً أو فلفلي خفيف.",
+        "sporePrint": "طبعة الأبواغ صفراء باهتة إلى صفراء مغرية (وتوصف أحياناً بأنها بيضاء إلى كريمية باهتة). الأبواغ الدعامية إهليلجية وملساء، بأبعاد ٨–١٢ × ٤–٦ ميكرومتر.",
+        "habitat": "فطر ذو جذور فطرية خارجية ينمو على الترب الرملية أو الطميية أو الطينية الحمضية الفقيرة بالكلس والنيتروجين، وغالباً على الضفاف والممرات الحرجية المكشوفة أو قليلة الطحالب ذات الغطاء العشبي الشحيح، في الغابات القديمة عريضة الأوراق والمختلطة، أساساً مع الزان (Fagus) والبلوط (Quercus)، وبدرجة أقل مع الشرد (Carpinus) والبتولا (Betula) والبندق (Corylus) والزيزفون (Tilia) والكستناء الحلوة (Castanea)، وأحياناً مع الصنوبريات مثل الشوح (Abies) والتنوب (Picea). يثمر منفرداً أو في مجموعات أو في خصل صغيرة من يونيو إلى أكتوبر.",
+        "uses": "صالح للأكل ويُعد فطراً جيداً ولذيذ النكهة، غير أن صغر حجمه وندرته العامة في أنحاء أوروبا يجعلان جمعه نادراً، وعادةً ما يُترك دون قطف.",
+        "confusion": "يتميز Cantharellus cibarius بحجمه الأكبر بكثير وبنيته الأمتن، ولونه الأصفر الموحد بلون صفار البيض دون درجات برتقالية سلمونية أو محمرة، ولحمه الأسمك. أما Cantharellus amethysteus فأكبر حجماً ويحمل حراشف ليلكية إلى بنفسجية على القبعة. ويمتلك Cantharellus romagnesianus قبعة أفتح ذات لون أصفر مغري إلى مبيض وقاعدة ساق محمرة عادةً. ويتميز Craterellus ianthinoxanthus بحواف وردية بنفسجية وينمو في عناقيد على الترب الكلسية. أما Hygrophoropsis aurantiaca فله صفائح حقيقية متقاربة ورقيقة وشبيهة بالشفرات ومتفرعة بدلاً من الحواف السميكة غير الحادة، ولحمه أطرى، وينمو بوفرة في الغابات الصنوبرية. في حين أن الفطر السام Omphalotus olearius أكبر بكثير، وينمو في عناقيد كثيفة على أخشاب الأشجار النفضية، وله صفائح حقيقية حادة ومتقاربة.",
+        "notes": "صنّفه تقييم عالمي عام ٢٠٢٤ ضمن فئة أقل إثارة للقلق (Least Concern)، مما يعكس نطاق انتشاره العام الواسع رغم ندرته في العديد من المناطق. وهو مدرج في العديد من القوائم الحمراء الوطنية الأوروبية، بما في ذلك بوصفه مهدداً بالانقراض في بولندا وبلغاريا، ومعرضاً للخطر في جمهورية التشيك، وذا حالة تهديد غير مؤكدة في ألمانيا."
+      },
+      "bg": {
+        "description": "Малка, нежна ектомикоризна гъба, която плододава единично, на разпръснати групи или на малки туфи върху кисели, бедни на хранителни вещества горски почви. Естествено разпространена в Европа и Северна Азия, тя се среща широко в умерените широколистни и смесени горски райони, но остава рядка и локална в по-голямата част от ареала си.",
+        "cap": "1–5 cm в диаметър (понякога до 0,5 cm), отначало изпъкнала с подвит ръб, скоро плоска, вдлъбната в центъра и накрая фуниевидна с тънък, вълновиден, нарязан на дялове и накъдрен или назъбен ръб. Сухата, матова повърхност е фино кадифена в младост и става гладка с възрастта; оцветена е ярко жълто-оранжево, кайсиевооранжево или сьомговооранжево до червеникавооранжево, често по-тъмна към центъра и по-бледа по ръба, като при стареене избледнява до оранжево-кафяво или бледо оранжево-бежово.",
+        "hymenium": "Дебели, тъпи, сравнително редки, гънковидни низбягващи жилки вместо истински ламели, спускащи се далеч по пънчето, неправилно вилужно разклонени и свързани с напречни жилки (анастомозиращи). Оцветени са бледо сьомговорозово, бледо оранжево-жълто или жълтеникаво, забележимо по-бледи от гуглата, и с възрастта избледняват до кремавожълто или сиво-жълто.",
+        "stipe": "Високо 1–4 cm (понякога до 5 cm) и дебело 0,2–0,8 cm (рядко до 1 cm), късо, цилиндрично или леко извито, стесняващо се надолу към основата и преминаващо плавно нагоре в гуглата, плътно при младите плодни тела и кухо при старите. Едноцветно оранжево-жълто до по-бледо жълто-оранжево, гладко до фино кадифено, често малко по-бледо в основата и потъмняващо до по-наситено жълто-оранжево при допир.",
+        "flesh": "Тънко, нежно и леко еластично до влакнесто, белезникаво до бледожълтеникаво в пънчето и бледооранжево в гуглата. Има слаба до отчетливо плодова миризма, напомняща кайсии или мирабели, и мек до леко киселичък, пикантен или слабо лютив вкус.",
+        "sporePrint": "Бледожълт до жълтоохрен (понякога описван като бял до бледокремав). Базидиоспорите са елипсоидни, гладки, 8–12 × 4–6 µm.",
+        "habitat": "Ектомикоризна гъба върху кисели, бедни на варовик и азот песъчливи, глинесто-песъчливи или глинести почви — често по голи или слабо обрасли с мъх горски откоси и пътеки с оскъдна тревна покривка — в по-стари широколистни и смесени гори, предимно под бук (Fagus) и дъб (Quercus), по-рядко под габър (Carpinus), бреза (Betula), леска (Corylus), липа (Tilia) или обикновен кестен (Castanea), а понякога и под иглолистни като ела (Abies) и смърч (Picea). Плододава единично, на групи или на малки туфи от юни до октомври.",
+        "uses": "Ядлива и ценена като добра, вкусна гъба, но малките ѝ размери и общата ѝ рядкост в Европа означават, че рядко се събира и обикновено се оставя необрана.",
+        "confusion": "Обикновеният пачи крак (Cantharellus cibarius) е значително по-едър и по-здрав, равномерно яйчножълт без сьомговооранжеви или червеникавооранжеви оттенъци и има по-дебело месо. Аметистовият пачи крак (Cantharellus amethysteus) е по-едър и носи люлякови до виолетови люспици по гуглата. Cantharellus romagnesianus има по-бледа охреножълта до белезникава гугла и обикновено червеникава основа на пънчето. Craterellus ianthinoxanthus има розово-виолетови жилки и расте на туфи върху варовити почви. Лъжливият пачи крак (Hygrophoropsis aurantiaca) има гъсти, тънки, вилужно разклонени истински ламели вместо дебели тъпи жилки, по-меко месо и расте изобилно в иглолистни гори. Отровната горчива миризливка (Omphalotus olearius) е много по-едра, расте на гъсти туфи върху широколистна дървесина и има остри, гъсти истински ламели.",
+        "notes": "Глобална оценка от 2024 г. я класифицира като незастрашен вид (Least Concern), което отразява широкия ѝ общ ареал въпреки рядкостта ѝ в много региони. Включена е в редица европейски национални червени списъци, включително като застрашен вид в Полша и България, уязвим в Чехия и с неясен статус на застрашеност в Германия."
+      },
+      "cs": {
+        "description": "Malá, křehká ektomykorhizní houba, která plodí jednotlivě, v roztroušených skupinách nebo v malých trsech na kyselých, na živiny chudých lesních půdách. Původní je v Evropě a severní Asii; v mírném pásmu listnatých a smíšených lesů je široce rozšířená, avšak ve velké části svého areálu zůstává vzácná a lokální.",
+        "cap": "Průměr 1–5 cm (ojediněle až od 0,5 cm), zpočátku vyklenutý s podvinutým okrajem, brzy plochý, ve středu vmáčklý a nakonec nálevkovitý s tenkým, zvlněným, laločnatým a zprohýbaným nebo vroubkovaným okrajem. Suchý, matný povrch je v mládí jemně sametový a stářím olysává; zbarvený je živě žlutooranžově, meruňkově oranžově nebo lososově oranžově až červenooranžově, ve středu často tmavěji a při okraji světleji, stářím bledne do oranžovohněda nebo světle oranžovobéžova.",
+        "hymenium": "Silné, tupé, poměrně řídké, sbíhavé lišty namísto pravých lupenů, vybíhající daleko na třeň, nepravidelně vidličnatě větvené a příčně pospojované (anastomózující). Mají světle lososově růžovou, světle oranžovožlutou nebo nažloutlou barvu, jsou zřetelně světlejší než klobouk a stářím blednou do krémově žluta nebo šedožluta.",
+        "stipe": "Vysoký 1–4 cm (ojediněle až 5 cm) a tlustý 0,2–0,8 cm (vzácně až 1 cm), krátký, válcovitý nebo mírně prohnutý, směrem k bázi zúžený a nahoru plynule přecházející v klobouk, v mládí plný a stářím dutý. Zbarvený je stejně oranžovožlutě až světleji žlutooranžově, hladký až jemně plstnatý, na bázi často o něco světlejší a v místech otlaku tmavne do sytější žlutooranžové.",
+        "flesh": "Tenká, jemná a mírně pružná až vláknitá, v třeni bělavá až světle nažloutlá a v klobouku světle oranžová. Má slabou až výrazně ovocnou vůni připomínající meruňky nebo mirabelky a mírnou až slabě nakyslou, pikantní nebo lehce štiplavou chuť.",
+        "sporePrint": "Světle žlutý až žlutookrový (někdy uváděný jako bílý až světle krémový). Bazidiospory jsou elipsoidní, hladké, 8–12 × 4–6 µm.",
+        "habitat": "Ektomykorhizní houba na kyselých, na vápník a dusík chudých písčitých, hlinitých nebo jílovitých půdách — často na holých nebo řídce mechem porostlých lesních svazích a stezkách s chudým bylinným patrem — ve starších listnatých a smíšených lesích, především pod bukem (Fagus) a dubem (Quercus), méně často pod habrem (Carpinus), břízou (Betula), lískou (Corylus), lípou (Tilia) nebo kaštanovníkem setým (Castanea) a ojediněle i pod jehličnany, jako je jedle (Abies) a smrk (Picea). Plodí jednotlivě, ve skupinách nebo v malých trsech od června do října.",
+        "uses": "Jedlá a považovaná za dobrou, chutnou houbu, avšak pro svou malou velikost a celkovou vzácnost v Evropě se sbírá jen zřídka a obvykle se ponechává nesklizená.",
+        "confusion": "Liška obecná (Cantharellus cibarius) je výrazně větší a statnější, rovnoměrně žloutkově žlutá bez lososově oranžových či červenooranžových tónů a má silnější dužninu. Liška ametystová (Cantharellus amethysteus) je větší a na klobouku má lila až fialové šupinky. Liška Romagnesiho (Cantharellus romagnesianus) má světlejší okrově žlutý až bělavý klobouk a obvykle načervenalou bázi třeně. Stroček fialový (Craterellus ianthinoxanthus) má růžovofialové lišty a roste v trsech na vápnitých půdách. Lištička pomerančová (Hygrophoropsis aurantiaca) má husté, tenké, vidličnatě větvené pravé lupeny namísto silných tupých lišt, měkčí dužninu a hojně roste v jehličnatých lesích. Jedovatá hlíva olivová (Omphalotus olearius) je mnohem větší, roste v hustých trsech na dřevě listnáčů a má ostré, husté pravé lupeny.",
+        "notes": "Globální hodnocení z roku 2024 ji řadí do kategorie málo dotčený (Least Concern), což odráží její široký celkový areál navzdory vzácnosti v mnoha oblastech. Figuruje v řadě evropských národních červených seznamů, mimo jiné jako ohrožený druh v Polsku a Bulharsku, zranitelný druh v České republice a druh s nejasným stupněm ohrožení v Německu."
+      },
+      "da": {
+        "description": "En lille, spinkel ektomykorrhizadannende kantarel, der danner frugtlegemer enkeltvis, i spredte grupper eller i små knipper på sur, næringsfattig skovbund. Den er hjemmehørende i Europa og Nordasien og udbredt i tempererede løv- og blandingsskovområder, men forbliver sjælden og lokal i det meste af sit udbredelsesområde.",
+        "cap": "1–5 cm i diameter (af og til ned til 0,5 cm), først hvælvet med indrullet rand, snart affladet, nedtrykt i midten og til sidst tragtformet med en tynd, bølget, lappet og kruset eller rundtakket rand. Den tørre, matte overflade er fint fløjlsagtig som ung og bliver glat med alderen, farvet livligt gulorange, abrikosorange eller lakseorange til rødorange, ofte mørkere mod midten og lysere langs randen, og falmer med alderen til orangebrun eller bleg orangebeige.",
+        "hymenium": "Tykke, stumpe, ret fjerntstillede, foldelignende nedløbende ribber i stedet for egentlige lameller, der løber langt ned ad stokken, uregelmæssigt gaffeldelte og forbundet med tværårer (anastomoserende). Farvet blegt lakserosa, blegt orangegul eller gullig, tydeligt lysere end hatten, og falmer med alderen til cremegul eller grågul.",
+        "stipe": "1–4 cm høj (af og til op til 5 cm) og 0,2–0,8 cm tyk (sjældent op til 1 cm), kort, cylindrisk eller let krummet, indsnævret nedad mod basis og jævnt udvidet opad i hatten, massiv som ung og bliver hul med alderen. Samme orangegule til lysere gulorange farve som hatten, glat til fint filtet, ofte lidt lysere ved basis, og bliver dybere gulorange ved berøring.",
+        "flesh": "Tyndt, mørt og let elastisk til fibret, hvidligt til blegt gulligt i stokken og blegt orange i hatten. Det har en mild til tydeligt frugtig duft, der minder om abrikoser eller mirabeller, og en mild til let syrlig, pikant eller svagt pebret smag.",
+        "sporePrint": "Bleggult til gulokker (undertiden beskrevet som hvidt til blegt cremefarvet). Basidiesporer ellipsoide, glatte, 8–12 × 4–6 µm.",
+        "habitat": "Ektomykorrhizadannende på sur, kalk- og kvælstoffattig sand-, muld- eller lerjord — ofte på nøgne eller sparsomt mosklædte skovskrænter og stier med sparsom urtevegetation — i ældre løv- og blandingsskove, primært med bøg (Fagus) og eg (Quercus), sjældnere med avnbøg (Carpinus), birk (Betula), hassel (Corylus), lind (Tilia) eller ægte kastanje (Castanea), og af og til med nåletræer som ædelgran (Abies) og gran (Picea). Den danner frugtlegemer enkeltvis, i grupper eller i små knipper fra juni til oktober.",
+        "uses": "Spiselig og anset for en god, velsmagende svamp, men dens ringe størrelse og generelle sjældenhed i Europa gør, at den sjældent samles og som regel lades urørt.",
+        "confusion": "Cantharellus cibarius er betydeligt større og kraftigere, ensartet æggeblommegul uden lakseorange eller rødorange nuancer og har tykkere kød. Cantharellus amethysteus er større og har lilla til violette skæl på hatten. Cantharellus romagnesianus har en lysere okkergul til hvidlig hat og typisk en rødlig stokbasis. Craterellus ianthinoxanthus har rosaviolette ribber og vokser i knipper på kalkrig jord. Hygrophoropsis aurantiaca har tætte, tynde, knivskarpe gaffeldelte egentlige lameller i stedet for tykke, stumpe ribber, blødere kød og vokser talrigt i nåleskove. Den giftige Omphalotus olearius er meget større, vokser i tætte knipper på løvtræ og har skarpe, tætte egentlige lameller.",
+        "notes": "En global vurdering fra 2024 kategoriserer den som Ikke truet (Least Concern), hvilket afspejler dens brede samlede udbredelse på trods af sjældenhed i mange regioner. Den optræder på talrige europæiske nationale rødlister, herunder som truet i Polen og Bulgarien, sårbar i Tjekkiet og med usikker trusselsstatus i Tyskland."
+      },
+      "de": {
+        "description": "Ein kleiner, zarter ektomykorrhizabildender Pilz, der einzeln, in lockeren Gruppen oder in kleinen Büscheln auf sauren, nährstoffarmen Waldböden fruktifiziert. Er ist in Europa und Nordasien heimisch und in den gemäßigten Laub- und Mischwaldregionen weit verbreitet, bleibt jedoch in weiten Teilen seines Verbreitungsgebiets selten und nur lokal anzutreffen.",
+        "cap": "1–5 cm im Durchmesser (gelegentlich bis herab zu 0,5 cm), zunächst gewölbt mit eingerolltem Rand, bald verflachend, in der Mitte vertieft und schließlich trichterförmig mit dünnem, welligem, gelapptem und gekräuseltem oder gekerbtem Rand. Die trockene, matte Oberfläche ist jung fein samtig und verkahlt im Alter; sie ist lebhaft gelborange, aprikosenorange oder lachsorange bis rotorange gefärbt, zur Mitte hin oft dunkler und am Rand blasser, und verblasst im Alter zu orangebraun oder blass orangebeige.",
+        "hymenium": "Dicke, stumpfe, recht weit stehende, faltenartige, weit am Stiel herablaufende Leisten statt echter Lamellen, unregelmäßig gegabelt und durch Queradern verbunden (anastomosierend). Sie sind blass lachsrosa, blass orangegelb oder gelblich gefärbt, deutlich blasser als der Hut, und verblassen im Alter zu cremegelb oder graugelb.",
+        "stipe": "1–4 cm hoch (gelegentlich bis 5 cm) und 0,2–0,8 cm dick (selten bis 1 cm), kurz, zylindrisch oder leicht gekrümmt, zur Basis hin verjüngt und nach oben fließend in den Hut übergehend, jung voll und im Alter hohl. Gleichfarbig orangegelb bis blasser gelborange, glatt bis fein filzig, an der Basis oft etwas blasser und bei Berührung kräftiger gelborange verfärbend.",
+        "flesh": "Dünn, zart und leicht elastisch bis faserig, im Stiel weißlich bis blass gelblich und im Hut blass orange. Es besitzt einen milden bis deutlich fruchtigen, an Aprikosen oder Mirabellen erinnernden Geruch und einen milden bis leicht säuerlichen, würzigen oder schwach pfeffrigen Geschmack.",
+        "sporePrint": "Blassgelb bis gelbocker (mitunter als weiß bis blasscreme beschrieben). Basidiosporen ellipsoid, glatt, 8–12 × 4–6 µm.",
+        "habitat": "Ektomykorrhizabildend auf sauren, kalk- und stickstoffarmen Sand-, Lehm- oder Tonböden — oft an nackten oder spärlich bemoosten Waldböschungen und Wegrändern mit geringer Krautschicht — in älteren Laub- und Mischwäldern, vorwiegend bei Buche (Fagus) und Eiche (Quercus), seltener bei Hainbuche (Carpinus), Birke (Betula), Hasel (Corylus), Linde (Tilia) oder Edelkastanie (Castanea) sowie gelegentlich bei Nadelbäumen wie Tanne (Abies) und Fichte (Picea). Die Fruchtkörper erscheinen einzeln, in Gruppen oder in kleinen Büscheln von Juni bis Oktober.",
+        "uses": "Essbar und als guter, aromatischer Speisepilz geschätzt, doch wird er wegen seiner geringen Größe und seiner allgemeinen Seltenheit in Europa kaum gesammelt und meist geschont.",
+        "confusion": "Der Echte Pfifferling (Cantharellus cibarius) ist deutlich größer und kräftiger, einheitlich eigelb ohne lachsorange oder rotorange Töne und besitzt dickeres Fleisch. Der Amethystschuppige Pfifferling (Cantharellus amethysteus) ist größer und trägt lila bis violette Schüppchen auf dem Hut. Cantharellus romagnesianus hat einen blasseren ockergelben bis weißlichen Hut und meist eine rötliche Stielbasis. Die Violettgelbe Kraterelle (Craterellus ianthinoxanthus) besitzt rosaviolette Leisten und wächst büschelig auf Kalkböden. Der Falsche Pfifferling (Hygrophoropsis aurantiaca) hat gedrängte, dünne, schneidenartige, gegabelte echte Lamellen statt dicker, stumpfer Leisten, weicheres Fleisch und wächst zahlreich in Nadelwäldern. Der giftige Dunkle Ölbaumtrichterling (Omphalotus olearius) ist weitaus größer, wächst in dichten Büscheln an Laubholz und besitzt scharfe, gedrängt stehende echte Lamellen.",
+        "notes": "Eine globale Bewertung aus dem Jahr 2024 stuft ihn als nicht gefährdet (Least Concern) ein, was trotz seiner Seltenheit in vielen Regionen auf sein großes Gesamtverbreitungsgebiet zurückzuführen ist. Er steht auf zahlreichen europäischen nationalen Roten Listen, unter anderem als stark gefährdet in Polen und Bulgarien, als gefährdet in Tschechien sowie mit Gefährdung unbekannten Ausmaßes in Deutschland."
+      },
+      "es": {
+        "description": "Pequeño y delicado hongo ectomicorrícico del género Cantharellus que fructifica de forma aislada, en grupos dispersos o en pequeños ramilletes sobre suelos forestales ácidos y pobres en nutrientes. Nativo de Europa y el norte de Asia, está ampliamente distribuido por las regiones templadas de bosques caducifolios y mixtos, aunque sigue siendo raro y localizado en gran parte de su área de distribución.",
+        "cap": "De 1–5 cm de diámetro (en ocasiones hasta 0,5 cm), inicialmente convexo con el margen enrollado, pronto aplanado, deprimido en el centro y finalmente infundibuliforme, con un margen fino, ondulado, lobulado y rizado o festoneado. La superficie seca y mate es finamente aterciopelada en la juventud y se vuelve lisa con la edad; presenta un vivo color amarillo anaranjado, naranja albaricoque o naranja salmón a naranja rojizo, a menudo más oscuro hacia el centro y más pálido en el borde, decolorándose a pardo anaranjado o beige anaranjado pálido al envejecer.",
+        "hymenium": "Pliegues gruesos, obtusos, bastante espaciados y decurrentes en lugar de láminas verdaderas, que descienden ampliamente por el pie, bifurcados de forma irregular e interconectados por venas transversales (anastomosados). De color rosa salmón pálido, amarillo anaranjado pálido o amarillento, claramente más pálido que el sombrero, y que palidece a amarillo crema o amarillo grisáceo con la edad.",
+        "stipe": "De 1–4 cm de altura (en ocasiones hasta 5 cm) y 0,2–0,8 cm de grosor (raramente hasta 1 cm), corto, cilíndrico o ligeramente curvado, atenuado hacia la base y ensanchándose suavemente hacia arriba hasta fundirse con el sombrero; macizo en la juventud y hueco con la edad. Del mismo color amarillo anaranjado o naranja amarillento más pálido, de liso a finamente afieltrado, a menudo algo más claro en la base, y que adquiere un tono amarillo anaranjado más intenso al manipularlo.",
+        "flesh": "Delgada, tierna y ligeramente elástica a fibrosa, blanquecina a amarillento pálida en el pie y naranja pálido en el sombrero. Desprende un aroma de suave a marcadamente afrutado que recuerda a los albaricoques o a las ciruelas mirabel, y tiene un sabor de suave a ligeramente ácido, vivo o tenuemente picante.",
+        "sporePrint": "Amarillo pálido a amarillo ocre (a veces descrita como blanca a crema pálido). Basidiosporas elipsoides, lisas, de 8–12 × 4–6 µm.",
+        "habitat": "Ectomicorrícico en suelos arenosos, limosos o arcillosos ácidos, pobres en cal y nitrógeno —a menudo en taludes y senderos forestales desnudos o escasamente cubiertos de musgo y con poca cobertura herbácea— en bosques caducifolios y mixtos maduros, principalmente bajo haya (Fagus) y roble (Quercus), con menor frecuencia bajo carpe (Carpinus), abedul (Betula), avellano (Corylus), tilo (Tilia) o castaño (Castanea), y ocasionalmente bajo coníferas como abeto (Abies) y pícea (Picea). Fructifica de manera aislada, en grupos o en pequeños ramilletes de junio a octubre.",
+        "uses": "Comestible y considerada una seta buena y sabrosa, aunque su pequeño tamaño y su rareza general en Europa hacen que rara vez se recolecte y suele dejarse sin cosechar.",
+        "confusion": "Cantharellus cibarius es notablemente más grande y robusto, de color amarillo yema de huevo uniforme sin tonos naranja salmón ni naranja rojizo, y tiene una carne más gruesa. Cantharellus amethysteus es más grande y presenta escamas lilas a violáceas en el sombrero. Cantharellus romagnesianus tiene un sombrero amarillo ocráceo más pálido a blanquecino y, por lo general, la base del pie rojiza. Craterellus ianthinoxanthus tiene pliegues rosa violáceos y crece en grupos apretados sobre suelos calcáreos. Hygrophoropsis aurantiaca posee láminas verdaderas apretadas, delgadas, en forma de cuchilla y bifurcadas en lugar de pliegues gruesos y obtusos, tiene la carne más blanda y crece en abundancia en bosques de coníferas. La tóxica Omphalotus olearius es mucho más grande, crece en densos ramilletes sobre madera de frondosas y presenta láminas verdaderas afiladas y apretadas.",
+        "notes": "Una evaluación global de 2024 la clasifica como de preocupación menor (Least Concern), lo que refleja su amplia distribución general pese a su escasez en muchas regiones. Figura en numerosas listas rojas nacionales europeas, entre ellas como en peligro en Polonia y Bulgaria, vulnerable en la República Checa y con un grado de amenaza incierto en Alemania."
+      },
+      "et": {
+        "description": "Väike ja õrn ektomükoriisat moodustav kukeseeneline, mis viljub üksikult, hajusate rühmadena või väikeste kimpudena happelistel toitainevaestel metsamuldadel. Euroopas ja Põhja-Aasias looduslikult levinud liik esineb laialdaselt parasvöötme leht- ja segametsapiirkondades, kuid jääb suuremas osas oma levilast haruldaseks ja paigutiseks.",
+        "cap": "Läbimõõt 1–5 cm (vahel vaid 0,5 cm), algul kumer ja sisserullunud servaga, peagi lamenev, keskelt nõgus ja lõpuks lehterjas õhukese, lainelise, hõlmise ning kroogitud või täkilise servaga. Kuiv matt pind on noorelt peenelt sametine ja muutub vananedes siledaks; värvuselt erk kollakasoranž, aprikoosioranž või lõheoranž kuni punakasoranž, keskelt sageli tumedam ja servast heledam, pleekides vananedes oranžikaspruuniks või kahvatu oranžikasbeežiks.",
+        "hymenium": "Paksud, tömbid, üsna hõredad volditaolised jalale laskuvad ribid päris eoslehtede asemel, mis ulatuvad kaugele jalale ning on ebakorrapäraselt harunenud ja ristsoontega ühendatud (anastomoseeruvad). Värvuselt kahvatu lõheroosa, kahvatu oranžikaskollane või kollakas, kübarast selgelt heledam ja pleekib vananedes kreemikaskollaseks või hallikaskollaseks.",
+        "stipe": "1–4 cm pikk (vahel kuni 5 cm) ja 0,2–0,8 cm jäme (harva kuni 1 cm), lühike, silinderjas või kergelt kõver, aluse suunas ahenev ja ülespoole sujuvalt kübaraks laienev, noorelt täis ja vananedes õõnsaks muutuv. Kübaraga sarnast oranžikaskollast kuni heledamat kollakasoranži värvi, sile kuni peenviltjas, alusel sageli veidi heledam ja puudutamisel sügavamalt kollakasoranžiks värvuv.",
+        "flesh": "Õhuke, õrn ja kergelt elastne kuni kiuline, jalas valkjas kuni kahvatukollakas ja kübaras kahvatuoranž. Lõhn on mahe kuni selgelt puuviljane, meenutades aprikoose või mirabellploome, ning maitse mahe kuni kergelt hapukas, vürtsikas-hapukas või nõrgalt piprane.",
+        "sporePrint": "Kahvatukollane kuni kollakasooker (mõnikord kirjeldatud ka valge kuni kahvatukreemjana). Basiidiospoorid ellipsoidid, siledad, 8–12 × 4–6 µm.",
+        "habitat": "Moodustab ektomükoriisat happelistel lubja- ja lämmastikuvaestel liiv-, liivsavi- või savimuldadel — sageli paljastel või hõreda samblakattega ja vähese rohurindega metsanõlvadel ja metsaradadel — vanemates leht- ja segametsades, eelkõige pöögi (Fagus) ja tamme (Quercus) all, harvem valgepöögi (Carpinus), kase (Betula), sarapuu (Corylus), pärna (Tilia) või hariliku kastanipuu (Castanea) all ning vahel ka okaspuude, näiteks nulu (Abies) ja kuuse (Picea) läheduses. Viljub üksikult, rühmadena või väikeste kimpudena juunist oktoobrini.",
+        "uses": "Söödav ning hinnatud hea ja maitseka seenena, kuid väikese suuruse ja üldise harulduse tõttu Euroopas korjatakse seda harva ning jäetakse enamasti metsa kasvama.",
+        "confusion": "Cantharellus cibarius on tunduvalt suurem ja tugevam, ühtlaselt munakollane ilma lõheoranžide või punakasoranžide toonideta ning paksema seenelihaga. Cantharellus amethysteus on suurem ja selle kübaral on lillakad kuni violetsed soomused. Cantharellus romagnesianus on kahvatuma ookerkollase kuni valkja kübara ja tavaliselt punaka jalaalusega. Craterellus ianthinoxanthus on roosakasvioletsete ribidega ja kasvab kimpudena lubjarikastel muldadel. Hygrophoropsis aurantiaca kannab tihedaid õhukesi terakujulisi harunevaid päris eoslehti paksude tömpide ribide asemel, selle seeneliha on pehmem ning see kasvab rohkesti okasmetsades. Mürgine Omphalotus olearius on palju suurem, kasvab tihedate kimpudena lehtpuupuidul ja sellel on teravad tihedad päris eoslehed.",
+        "notes": "2024. aasta ülemaailmne hinnang liigitab selle soodsas seisundis (Least Concern) liigiks, mis peegeldab laia üldist levilat hoolimata haruldusest paljudes piirkondades. See on kantud arvukatesse Euroopa riiklikesse punastesse nimestikesse, sealhulgas ohustatuna Poolas ja Bulgaarias, ohualtina Tšehhis ning ebaselge ohustatusega liigina Saksamaal."
+      },
+      "fa": {
+        "description": "قارچی کوچک و ظریف و اکتومیکوریز است که به‌صورت تکی، در گروه‌های پراکنده یا در دسته‌های کوچک روی خاک‌های جنگلی اسیدی و فقیر از مواد غذایی می‌روید. بومی اروپا و شمال آسیا است و در مناطق جنگل‌های پهن‌برگ و مختلط معتدل گستردگی وسیعی دارد، اما در بخش بزرگی از گسترهٔ پراکنش خود کمیاب و محدود باقی می‌ماند.",
+        "cap": "کلاهک به قطر ۱–۵ سانتی‌متر (گاه تا ۰٫۵ سانتی‌متر)، در ابتدا محدب با لبهٔ برگشته به داخل است و به‌زودی مسطح می‌شود، در مرکز فرورفتگی می‌یابد و در نهایت قیفی‌شکل با لبه‌ای نازک، موج‌دار، لوب‌دار و چین‌خورده یا کنگره‌دار می‌گردد. سطح خشک و مات آن در جوانی مخملیِ ظریف است و با افزایش سن صاف می‌شود؛ رنگ آن زرد-نارنجی درخشان، نارنجی زردآلویی یا نارنجی سالمونی تا نارنجی متمایل به قرمز است، اغلب در مرکز تیره‌تر و در لبه روشن‌تر بوده و در پیری به قهوه‌ای-نارنجی یا بژ-نارنجی کم‌رنگ می‌گراید.",
+        "hymenium": "برآمدگی‌های ضخیم، کند، نسبتاً کم‌تراکم و چین‌مانند که به‌خوبی روی ساقه امتداد می‌یابند و تیغه‌های حقیقی نیستند؛ این برآمدگی‌ها به‌طور نامنظم دوشاخه شده و با رگه‌های عرضی به هم متصل می‌شوند. رنگ آن‌ها صورتی سالمونی کم‌رنگ، زرد-نارنجی کم‌رنگ یا مایل به زرد است که به‌وضوح از کلاهک روشن‌تر بوده و با افزایش سن به زرد کرمی یا زرد خاکستری کم‌رنگ می‌شود.",
+        "stipe": "ساقه به ارتفاع ۱–۴ سانتی‌متر (گاه تا ۵ سانتی‌متر) و ضخامت ۰٫۲–۰٫۸ سانتی‌متر (به‌ندرت تا ۱ سانتی‌متر)، کوتاه، استوانه‌ای یا اندکی خمیده است که به سمت قاعده باریک شده و به سمت بالا به‌نرمی به کلاهک می‌پیوندد؛ در جوانی توپر است و با افزایش سن توخالی می‌شود. هم‌رنگ کلاهک و زرد-نارنجی تا نارنجی-زرد روشن‌تر، صاف تا اندکی نمدی، اغلب در قاعده کمی روشن‌تر بوده و در محل لمس به زرد-نارنجی تیره‌تر تغییر رنگ می‌دهد.",
+        "flesh": "گوشت نازک، لطیف و اندکی کشسان تا رشته‌ای، در ساقه سفید مایل به زرد کم‌رنگ و در کلاهک نارنجی کم‌رنگ است. بویی ملایم تا کاملاً میوه‌ای شبیه به زردآلو یا آلو میرابل دارد و طعم آن ملایم تا اندکی ترش، گس یا کمی فلفلی است.",
+        "sporePrint": "نقش هاگ زرد کم‌رنگ تا زرد اخرایی است (گاه سفید تا کرم کم‌رنگ توصیف می‌شود). بازیدیوهاگ‌ها بیضوی، صاف و به ابعاد ۸–۱۲ × ۴–۶ میکرومتر هستند.",
+        "habitat": "قارچ اکتومیکوریز روی خاک‌های شنی، لومی یا رسیِ اسیدی و فقیر از آهک و نیتروژن — اغلب روی شیب‌ها و مسیرهای جنگلی عریان یا با پوشش خزه‌ای تنک و گیاهان علفی اندک — در جنگل‌های کهن‌سال پهن‌برگ و مختلط می‌روید؛ عمدتاً با راش (Fagus) و بلوط (Quercus)، کمتر با ممرز (Carpinus)، توس (Betula)، فندق (Corylus)، نمدار (Tilia) یا شاه‌بلوط (Castanea)، و گاه با سوزنی‌برگان مانند نراد (Abies) و نوئل (Picea) همزیست است. از ژوئن تا اکتبر به‌صورت تکی، گروهی یا در دسته‌های کوچک می‌روید.",
+        "uses": "خوراکی است و قارچی خوش‌طعم و باکیفیت به‌شمار می‌رود، اما اندازهٔ کوچک و کمیابی عمومی آن در سراسر اروپا باعث شده به‌ندرت جمع‌آوری شود و معمولاً برداشت نمی‌شود.",
+        "confusion": "گونهٔ Cantharellus cibarius بسیار بزرگ‌تر و تنومندتر است، رنگ زرد یکنواخت شبیه زردهٔ تخم‌مرغ بدون ته‌رنگ نارنجی سالمونی یا قرمز-نارنجی دارد و گوشت آن ضخیم‌تر است. Cantharellus amethysteus بزرگ‌تر است و روی کلاهک خود فلس‌های یاسی تا بنفش دارد. Cantharellus romagnesianus کلاهکی روشن‌تر به رنگ زرد اخرایی تا سفید مایل به کرم و معمولاً قاعدهٔ ساقه‌ای مایل به قرمز دارد. Craterellus ianthinoxanthus دارای برآمدگی‌های صورتی-بنفش است و به‌صورت دسته‌ای روی خاک‌های آهکی می‌روید. Hygrophoropsis aurantiaca به‌جای برآمدگی‌های ضخیم و کند، دارای تیغه‌های حقیقی متراکم، نازک، تیغه‌مانند و دوشاخه است، گوشت نرم‌تری دارد و به‌وفور در جنگل‌های سوزنی‌برگ می‌روید. گونهٔ سمی Omphalotus olearius بسیار بزرگ‌تر است، در دسته‌های متراکم روی چوب درختان برگ‌ریز می‌روید و تیغه‌های حقیقی تیز و متراکم دارد.",
+        "notes": "در ارزیابی جهانی سال ۲۰۲۴ در ردهٔ کمترین نگرانی (Least Concern) قرار گرفته است که با وجود کمیابی در بسیاری از مناطق، بیانگر گستردگی وسیع پراکنش کلی آن است. این گونه در بسیاری از فهرست‌های سرخ ملی اروپا، از جمله در وضعیت در معرض خطر در لهستان و بلغارستان، آسیب‌پذیر در جمهوری چک، و با وضعیت تهدید نامشخص در آلمان ثبت شده است."
+      },
+      "fi": {
+        "description": "Pieni, hento ektomykorritsainen vahvero, joka kasvaa yksittäin, harvoina ryhminä tai pieninä tuppaina happamalla, vähäravinteisella metsämaalla. Se on kotoisin Euroopasta ja Pohjois-Aasiasta ja esiintyy laajalti lauhkean vyöhykkeen lehti- ja sekametsissä, mutta on silti harvinainen ja paikoittainen suurimmassa osassa levinneisyysaluettaan.",
+        "cap": "Halkaisijaltaan 1–5 cm (toisinaan vain 0,5 cm), aluksi kupera ja sisäänkiertynytreunainen, pian laakeneva, keskeltä kuopalle painuva ja lopulta suppilomainen, ohut-, aaltoileva-, liuskainen- sekä poimu- tai nyhälaitainen. Kuiva, himmeä pinta on nuorena hienon samettinen ja muuttuu iän myötä sileäksi; väriltään se on kirkkaan kellanoranssi, aprikoosinoranssi tai lohenoranssi aina punertavanoranssiin saakka, usein keskeltä tummempi ja reunalta vaaleampi, ja haalistuu vanhemmiten oranssinruskeaksi tai vaalean oranssinbeigeksi.",
+        "hymenium": "Paksut, tylpät, melko harvat, johteiset poimut varsinaisten helttojen sijaan; ne laskeutuvat pitkälle jalkaan, haarautuvat epäsäännöllisesti ja ovat poikkisuonien yhdistämiä (anastomoivia). Väriltään ne ovat vaalean lohenpunaisia, vaalean oranssinkeltaisia tai kellertäviä, selvästi lakkia vaaleampia, ja haalistuvat iän myötä kermankeltaisiksi tai harmaankeltaisiksi.",
+        "stipe": "1–4 cm pitkä (toisinaan jopa 5 cm) ja 0,2–0,8 cm paksu (harvoin jopa 1 cm), lyhyt, liereä tai hieman käyrä, tyveen päin kapeneva ja ylöspäin tasaisesti lakiksi levenevä, nuorena täyteinen ja vanhemmiten ontto. Väriltään lakin kaltainen, oranssinkeltainen tai vaaleamman kellanoranssi, sileä tai hienon huopamainen, tyvestä usein hieman vaaleampi, ja tummuu kosketettaessa syvemmän kellanoranssiksi.",
+        "flesh": "Ohut, hauras ja hieman kimmoisa tai säikeinen, jalassa valkeahko tai vaaleankellertävä ja lakissa vaaleanoranssi. Tuoksu on mieto tai selvästi hedelmäinen, aprikooseja tai mirabelleja muistuttava, ja maku on mieto tai hieman hapan, kirpeä tai lievästi pippurinen.",
+        "sporePrint": "Vaaleankeltainen tai keltaokra (joskus kuvattu valkoiseksi tai vaalean kermankeltaiseksi). Kantaitiöt ovat ellipsoidit, sileät, 8–12 × 4–6 µm.",
+        "habitat": "Ektomykorritsainen laji happamilla, kalkki- ja typpiköyhillä hiekka-, hiesu- tai savimailla — usein paljailla tai harvaan sammaleisilla metsärinteillä ja poluilla, joilla on niukasti ruohovartista aluskasvillisuutta — vanhemmissa lehti- ja sekametsissä, ensisijaisesti pyökin (Fagus) ja tammen (Quercus), harvemmin valkopyökin (Carpinus), koivun (Betula), pähkinäpensaan (Corylus), lehmuksen (Tilia) tai jalokastanjan (Castanea) sekä toisinaan havupuiden, kuten pihdan (Abies) ja kuusen (Picea), seurassa. Se kasvaa yksittäin, ryhminä tai pieninä tuppaina kesäkuusta lokakuuhun.",
+        "uses": "Syötävä ja pidetty hyvänä, maukkaana sienenä, mutta pienen kokonsa ja Euroopassa yleisen harvinaisuutensa vuoksi sitä kerätään vain harvoin ja se jätetään yleensä poimimatta.",
+        "confusion": "Cantharellus cibarius on huomattavasti suurempi ja tukevampi, tasaisen munankeltainen vailla lohenoransseja tai punertavanoransseja sävyjä, ja sillä on paksumpi malto. Cantharellus amethysteus on suurempi ja sen lakissa on liiloja tai violetteja suomuja. Cantharellus romagnesianus on lakiltaan vaaleamman okrankeltainen tai valkeahko ja sillä on tyypillisesti punertava jalan tyvi. Craterellus ianthinoxanthus -lajilla on punertavanvioletit poimut ja se kasvaa tuppaina kalkkipitoisilla mailla. Hygrophoropsis aurantiaca -lajilla on tiheät, ohuet, terävät haarautuvat varsinaiset heltat paksujen tylppien poimujen sijaan, pehmeämpi malto ja se kasvaa runsaana havumetsissä. Myrkyllinen Omphalotus olearius on paljon suurempi, kasvaa tiheinä tuppaina lehtipuuaineksella ja sillä on terävät, tiheät varsinaiset heltat.",
+        "notes": "Vuoden 2024 maailmanlaajuisessa arvioinnissa se on luokiteltu elinvoimaiseksi (Least Concern), mikä heijastaa sen laajaa kokonaislevinneisyyttä monien alueiden harvinaisuudesta huolimatta. Se on mainittu lukuisilla Euroopan kansallisilla punaisilla listoilla, muun muassa erittäin uhanalaisena Puolassa ja Bulgariassa, vaarantuneena Tšekissä sekä uhanalaisuudeltaan epävarmana Saksassa."
+      },
+      "fr": {
+        "description": "Petite chanterelle ectomycorhizienne délicate, fructifiant isolément, en groupes dispersés ou en petites touffes sur des sols forestiers acides et pauvres en nutriments. Originaire d'Europe et d'Asie septentrionale, elle est largement répandue dans les régions tempérées de forêts feuillues et mixtes, mais reste rare et localisée sur une grande partie de son aire de répartition.",
+        "cap": "1–5 cm de diamètre (parfois jusqu'à 0,5 cm), d'abord convexe à marge enroulée, vite étalé, déprimé au centre puis en entonnoir, avec une marge mince, ondulée, lobée et crépue ou festonnée. La surface sèche et mate est finement veloutée dans la jeunesse puis glabre avec l'âge, colorée de jaune-orangé vif, d'orange abricot ou d'orange saumon à rouge-orangé, souvent plus foncée vers le centre et plus pâle au bord, pâlissant vers le brun-orangé ou le beige-orangé pâle en vieillissant.",
+        "hymenium": "Plis épais, obtus, assez espacés et longuement décurrents sur le pied plutôt que de vraies lames, irrégulièrement fourchus et reliés par des veines transversales (anastomosés). De couleur rose saumon pâle, jaune-orangé pâle ou jaunâtre, ils sont nettement plus pâles que le chapeau et pâlissent vers le jaune crème ou le jaune grisâtre avec l'âge.",
+        "stipe": "1–4 cm de haut (parfois jusqu'à 5 cm) sur 0,2–0,8 cm d'épaisseur (rarement jusqu'à 1 cm), court, cylindrique ou légèrement courbé, atténué vers la base et s'évasant progressivement dans le chapeau, plein dans la jeunesse puis creux avec l'âge. Concolore, jaune-orangé à jaune-orangé plus pâle, lisse à finement feutré, souvent un peu plus pâle à la base et virant au jaune-orangé plus soutenu à la manipulation.",
+        "flesh": "Mince, tendre et légèrement élastique à fibreuse, blanchâtre à jaunâtre pâle dans le pied et orange pâle dans le chapeau. Elle dégage une odeur faible à nettement fruitée rappelant l'abricot ou la mirabelle, et présente une saveur douce à légèrement acidulée, piquante ou faiblement poivrée.",
+        "sporePrint": "Jaune pâle à jaune ocre (parfois décrite comme blanche à crème pâle). Basidiospores ellipsoïdes, lisses, 8–12 × 4–6 µm.",
+        "habitat": "Ectomycorhizienne sur des sols sablonneux, limoneux ou argileux acides, pauvres en calcaire et en azote — souvent sur des talus et des sentiers forestiers nus ou faiblement moussus, à strate herbacée réduite — dans les vieilles forêts feuillues et mixtes, principalement sous le hêtre (Fagus) et le chêne (Quercus), moins souvent sous le charme (Carpinus), le bouleau (Betula), le noisetier (Corylus), le tilleul (Tilia) ou le châtaignier (Castanea), et occasionnellement sous des conifères tels que le sapin (Abies) et l'épicéa (Picea). Elle fructifie isolément, en groupes ou en petites touffes de juin à octobre.",
+        "uses": "Comestible et considérée comme un bon champignon savoureux, bien que sa petite taille et sa rareté générale en Europe fassent qu'elle est rarement cueillie et généralement laissée sur place.",
+        "confusion": "La girolle commune (Cantharellus cibarius) est nettement plus grande et plus robuste, uniformément jaune d'œuf sans nuances orange saumon ni rouge-orangé, avec une chair plus épaisse. La girolle améthyste (Cantharellus amethysteus) est plus grande et porte des squamules lilas à violacées sur le chapeau. Cantharellus romagnesianus possède un chapeau jaune ocracé plus pâle à blanchâtre et généralement une base du pied rougeâtre. La chanterelle jaune et violette (Craterellus ianthinoxanthus) présente des plis rose violacé et pousse en touffes sur sols calcaires. La fausse girolle (Hygrophoropsis aurantiaca) a de vraies lames serrées, minces, tranchantes et fourchues au lieu de plis épais et obtus, une chair plus molle et pousse en abondance dans les forêts de conifères. Le clitocybe de l'olivier (Omphalotus olearius), toxique, est beaucoup plus grand, pousse en touffes denses sur le bois de feuillus et possède de vraies lames serrées et tranchantes.",
+        "notes": "Une évaluation mondiale de 2024 la classe en préoccupation mineure (Least Concern), en raison de sa vaste aire de répartition globale malgré sa rareté dans de nombreuses régions. Elle figure sur de nombreuses listes rouges nationales européennes, notamment comme espèce en danger en Pologne et en Bulgarie, vulnérable en République tchèque et de statut de menace incertain en Allemagne."
+      },
+      "he": {
+        "description": "פטרייה אקטומיקוריזית קטנה ועדינה המניבה גופי פרי ביחידות, בקבוצות פזורות או בצברים קטנים על קרקעות יער חומציות ועניות בחומרי הזנה. מוצאה באירופה ובצפון אסיה; היא נפוצה באזורי יערות רחבי עלים ומעורבים ממוזגים, אך נותרת נדירה ומקומית בחלק ניכר מתחום תפוצתה.",
+        "cap": "קוטר הכובע 1–5 ס\"מ (לעיתים אף 0.5 ס\"מ); תחילה קמור עם שוליים גלולים פנימה, במהרה מתיישר, שוקע במרכזו ולבסוף נעשה דמוי משפך עם שוליים דקים, גליים, אונתיים ומסולסלים או משוננים קלות. פני השטח יבשים ועמומים, קטיפתיים עדינים בצעירותו ונעשים חלקים עם הגיל; צבעם צהוב-כתום עז, כתום-משמשי או כתום-סלמון עד כתום-אדמדם, לרוב כהה יותר במרכז ובהיר יותר בשוליים, ודוהה לכתום-חום או לבז'-כתום חיוור בזקנה.",
+        "hymenium": "רכסים עבים, קהים, מרווחים למדי ודמויי קפלים הגולשים היטב לאורך הרגל, ולא דפים אמיתיים; הם מסתעפים באופן לא סדיר ומחוברים ביניהם בעורקי רוחב. צבעם ורוד-סלמון חיוור, כתום-צהוב חיוור או צהבהב, בהיר באופן ניכר מהכובע, ודוהה לצהוב-שמנת או צהוב-אפרפר עם הגיל.",
+        "stipe": "גובה הרגל 1–4 ס\"מ (לעיתים עד 5 ס\"מ) ועוביה 0.2–0.8 ס\"מ (לעיתים נדירות עד 1 ס\"מ); קצרה, גלילית או כפופה קלות, הולכת וצרה כלפי הבסיס ומתרחבת בהדרגה כלפי מעלה אל הכובע; מלאה בצעירותה ונעשית חלולה עם הגיל. צבעה תואם לכובע, כתום-צהוב עד צהוב-כתום בהיר יותר, חלקה עד לבדית עדינה, לרוב בהירה מעט יותר בבסיס, והופכת צהובה-כתומה עמוקה יותר במקום שנוגעים בה.",
+        "flesh": "הבשר דק, רך וגמיש קלות עד סיבי, לבנבן עד צהבהב חיוור ברגל וכתום חיוור בכובע. ניחוחו עדין עד פירותי מובהק המזכיר משמשים או שזיפי מיראבל, וטעמו עדין עד חמצמץ קלות, פיקנטי עדין או מעט פלפלי.",
+        "sporePrint": "הדפס הנבגים צהוב חיוור עד צהוב-אוכרה (לעיתים מתואר כלבן עד שמנת חיוור). נבגי הבסידיה אליפסואידיים, חלקים, בגודל 8–12 × 4–6 µm.",
+        "habitat": "אקטומיקוריזית על קרקעות חוליות, חמריות או חרסיתיות חומציות ועניות בסידן ובחנקן — לרוב על גדות ושבילי יער חשופים או מכוסים טחב דליל עם כיסוי עשבוני מועט — ביערות ותיקים רחבי עלים ומעורבים, בעיקר עם אשור (Fagus) ואלון (Quercus), פחות מכך עם קרפינוס (Carpinus), שדר (Betula), לוז (Corylus), תרזה (Tilia) או ערמון מתוק (Castanea), ולעיתים עם מחטניים כגון אשוח (Abies) ואשוחית (Picea). גדלה ביחידות, בקבוצות או בצברים קטנים מיוני עד אוקטובר.",
+        "uses": "אכילה ונחשבת לפטרייה טובה וטעימה, אולם ממדיה הקטנים ונדירותה הכללית ברחבי אירופה גורמים לכך שכמעט אינה נלקטת ולרוב נותרת במקומה.",
+        "confusion": "Cantharellus cibarius גדולה וחסונה בהרבה, צבעה צהוב-חלמון אחיד ללא גווני כתום-סלמון או כתום-אדמדם, ובשרה עבה יותר. Cantharellus amethysteus גדולה יותר ונושאת קשקשים לילכיים עד סגולים על הכובע. ל-Cantharellus romagnesianus כובע בהיר יותר בצבע צהוב-אוכרה עד לבנבן ובסיס רגל אדמדם לרוב. ל-Craterellus ianthinoxanthus רכסים ורודים-סגולים והיא גדלה בצברים על קרקעות גיריות. ל-Hygrophoropsis aurantiaca דפים אמיתיים צפופים, דקים, דמויי להב ומסתעפים במקום רכסים עבים וקהים, בשרה רך יותר והיא גדלה בשפע ביערות מחטניים. הפטרייה הרעילה Omphalotus olearius גדולה הרבה יותר, גדלה בצברים צפופים על עץ של נשירים ויש לה דפים אמיתיים חדים וצפופים.",
+        "notes": "בהערכה עולמית משנת 2024 סווגה בדרגת ללא חשש (Least Concern), המשקפת את תחום תפוצתה הרחב הכולל חרף נדירותה באזורים רבים. היא מופיעה ברשימות אדומות לאומיות רבות באירופה, ובהן בסכנת הכחדה בפולין ובבולגריה, פגיעה בצ'כיה, ובמצב איום בלתי ודאי בגרמניה."
+      },
+      "hi": {
+        "description": "एक छोटा, कोमल बाह्य-कवकमूलीय (एक्टोमाइकोराइजल) मशरूम, जो अम्लीय और पोषक तत्वों से कम वन मृदा पर अकेले, बिखरे हुए समूहों में या छोटे गुच्छों में उगता है। यूरोप और उत्तरी एशिया का मूल निवासी यह कवक समशीतोष्ण चौड़ी पत्ती वाले और मिश्रित वन क्षेत्रों में व्यापक रूप से फैला है, फिर भी अपने अधिकांश वितरण क्षेत्र में दुर्लभ और सीमित स्थानों पर ही पाया जाता है।",
+        "cap": "टोपी 1–5 सेमी व्यास की होती है (कभी-कभी 0.5 सेमी तक छोटी), प्रारंभ में अंदर की ओर मुड़े किनारे के साथ उत्तल, शीघ्र ही चपटी होकर केंद्र में धंसी हुई और अंततः पतले, लहरदार, पालियुक्त तथा झालरदार या कंगूरेदार किनारे के साथ कीप के आकार की हो जाती है। इसकी सूखी, चमकहीन सतह युवावस्था में महीन मखमली होती है और उम्र बढ़ने पर चिकनी हो जाती है; रंग चमकीला पीला-नारंगी, खुबानी-नारंगी या सैल्मन-नारंगी से लालिमा लिए नारंगी होता है, जो प्रायः केंद्र की ओर गहरा और किनारे पर हल्का रहता है, तथा परिपक्व होने पर नारंगी-भूरे या हल्के नारंगी-बेज रंग में फीका पड़ जाता है।",
+        "hymenium": "असली गिल्स के बजाय मोटे, कुंद, अपेक्षाकृत दूर-दूर स्थित, तह जैसे अधोगामी उभार होते हैं जो डंठल पर काफी नीचे तक फैले रहते हैं, अनियमित रूप से द्विशाखित होते हैं और आड़ी शिराओं से आपस में जुड़े रहते हैं। इनका रंग हल्का सैल्मन-गुलाबी, हल्का नारंगी-पीला या पीलापन लिए होता है, जो टोपी की तुलना में स्पष्ट रूप से हल्का होता है और उम्र बढ़ने के साथ क्रीम-पीला या धूसर-पीला पड़ जाता है।",
+        "stipe": "डंठल 1–4 सेमी ऊँचा (कभी-कभी 5 सेमी तक) और 0.2–0.8 सेमी मोटा (दुर्लभ रूप से 1 सेमी तक), छोटा, बेलनाकार या थोड़ा मुड़ा हुआ होता है, जो आधार की ओर पतला होता जाता है और ऊपर की ओर सहजता से टोपी में फैल जाता है; युवावस्था में ठोस और उम्र के साथ खोखला हो जाता है। रंग टोपी जैसा ही नारंगी-पीला से हल्का पीला-नारंगी, सतह चिकनी से महीन रोएंदार, आधार पर प्रायः थोड़ी हल्की और छूने पर गहरे पीले-नारंगी रंग में बदल जाती है।",
+        "flesh": "गूदा पतला, कोमल और थोड़ा लचीला से रेशेदार होता है, जो डंठल में सफेदी लिए से हल्का पीलापन लिए और टोपी में हल्का नारंगी होता है। इसमें खुबानी या मिराबेल आलूबुखारे जैसी हल्की से स्पष्ट फलयुक्त सुगंध होती है, तथा स्वाद हल्का से थोड़ा खट्टा, तीखा या हल्का मिर्च जैसा होता है।",
+        "sporePrint": "बीजाणु छाप हल्की पीली से पीली-गेरुआ (कभी-कभी सफेद से हल्की क्रीम वर्णित) होती है। बेसिडियोबीजाणु दीर्घवृत्ताकार, चिकने और 8–12 × 4–6 µm आकार के होते हैं।",
+        "habitat": "यह अम्लीय, चूना- और नाइट्रोजन-विहीन रेतीली, दोमट या चिकनी मिट्टी पर—प्रायः कम शाकीय आवरण वाले नग्न या विरल काई से ढके वन तटों और पगडंडियों पर—पुराने चौड़ी पत्ती वाले और मिश्रित वनों में बाह्य-कवकमूलीय रूप से उगता है; मुख्यतः बीच (Fagus) और बांज (Quercus) के साथ, कम अवसरों पर हॉर्नबीम (Carpinus), भोजपत्र (Betula), हेज़ल (Corylus), लिंडन (Tilia) या मीठे चेस्टनट (Castanea) के साथ, तथा कभी-कभी फर (Abies) और स्प्रूस (Picea) जैसे शंकुधारी वृक्षों के साथ। यह जून से अक्टूबर तक अकेले, समूहों में या छोटे गुच्छों में फलित होता है।",
+        "uses": "खाद्य है और एक अच्छा, स्वादिष्ट मशरूम माना जाता है, यद्यपि इसके छोटे आकार और पूरे यूरोप में सामान्य दुर्लभता के कारण इसे शायद ही कभी एकत्र किया जाता है और आमतौर पर बिना तोड़े ही छोड़ दिया जाता है।",
+        "confusion": "Cantharellus cibarius काफी बड़ा और अधिक मजबूत होता है, सैल्मन-नारंगी या लालिमा लिए नारंगी आभा के बिना एकसमान अंडे की जर्दी जैसा पीला होता है, और इसका गूदा अधिक मोटा होता है। Cantharellus amethysteus बड़ा होता है और इसकी टोपी पर बकाइन से बैंगनी रंग के शल्क होते हैं। Cantharellus romagnesianus की टोपी हल्की गेरुआ-पीली से सफेदी लिए होती है और डंठल का आधार सामान्यतः लालिमा लिए होता है। Craterellus ianthinoxanthus में गुलाबी-बैंगनी उभार होते हैं और यह चूनायुक्त मिट्टी पर गुच्छों में उगता है। Hygrophoropsis aurantiaca में मोटे कुंद उभारों के बजाय घने, पतले, ब्लेड जैसे द्विशाखित असली गिल्स होते हैं, गूदा अधिक मुलायम होता है और यह शंकुधारी वनों में प्रचुर मात्रा में उगता है। विषाक्त Omphalotus olearius बहुत बड़ा होता है, पर्णपाती वृक्षों की लकड़ी पर घने गुच्छों में उगता है और इसमें नुकीले, घने असली गिल्स होते हैं।",
+        "notes": "2024 के एक वैश्विक आकलन में इसे संकटमुक्त (Least Concern) श्रेणी में रखा गया है, जो कई क्षेत्रों में इसकी दुर्लभता के बावजूद इसके व्यापक समग्र वितरण क्षेत्र को दर्शाता है। यह कई यूरोपीय राष्ट्रीय लाल सूचियों में शामिल है, जिनमें पोलैंड और बुल्गारिया में संकटग्रस्त, चेक गणराज्य में सुभेद्य, तथा जर्मनी में अनिश्चित संकट स्थिति के रूप में दर्ज होना शामिल है।"
+      },
+      "hr": {
+        "description": "Mala, nježna ektomikorizna lisičarka koja plodonosi pojedinačno, u raspršenim skupinama ili u manjim busenima na kiselim, hranjivima siromašnim šumskim tlima. Prirodno je rasprostranjena u Europi i sjevernoj Aziji u umjerenim listopadnim i mješovitim šumama, ali je na većem dijelu svog areala rijetka i pojavljuje se lokalno.",
+        "cap": "Promjera 1–5 cm (povremeno i samo 0,5 cm), isprva izbočen s podvinutim rubom, ubrzo se izravnava, u sredini udubljuje te naposljetku postaje ljevkast s tankim, valovitim, krpastim i nakovrčanim ili nazubljenim rubom. Suha, mat površina u mladosti je fino baršunasta, a sa starošću postaje glatka; živo je žutonarančaste, marelično narančaste ili lososovonarančaste do crvenkastonarančaste boje, često tamnija prema sredini i svjetlija pri rubu, a u starosti blijedi u narančastosmeđu ili blijedonarančastobež.",
+        "hymenium": "Debele, tupe, prilično rijetko raspoređene, naboraste silazne žilice umjesto pravih listića, koje se spuštaju duboko niz stručak, nepravilno račvaste i poprečno povezane (anastomozirane). Blijedolososovoružičaste, blijedonarančastožute ili žućkaste boje, primjetno svjetlije od klobuka, a sa starošću blijede u kremastožutu ili sivkastožutu.",
+        "stipe": "Visine 1–4 cm (povremeno do 5 cm) i debljine 0,2–0,8 cm (rijetko do 1 cm), kratak, valjkast ili blago zakrivljen, sužava se prema dnu i glatko širi prema gore u klobuk, u mladosti pun, a sa starošću postaje šupalj. Istobojan s klobukom, narančastožut do svjetlije žutonarančast, gladak do fino pustenast, pri dnu često nešto svjetliji, a na dodir poprima dublju žutonarančastu nijansu.",
+        "flesh": "Tanko, nježno i blago elastično do vlaknasto, bjelkasto do blijedožućkasto u stručku te blijedonarančasto u klobuku. Ima blag do izraženo voćni miris koji podsjeća na marelice ili mirabele te blag do blago kiselkast, pikantan ili slabo papren okus.",
+        "sporePrint": "Blijedožut do žutookrast (ponekad se opisuje kao bijel do blijedokrem). Bazidiospore su elipsoidne, glatke, 8–12 × 4–6 µm.",
+        "habitat": "Ektomikorizna vrsta na kiselim, vapnencem i dušikom siromašnim pjeskovitim, ilovastim ili glinastim tlima — često na golim ili oskudno mahovinom obraslim šumskim padinama i stazama sa slabim zeljastim pokrovom — u starijim listopadnim i mješovitim šumama, ponajprije s bukvom (Fagus) i hrastom (Quercus), rjeđe s grabom (Carpinus), brezom (Betula), lijeskom (Corylus), lipom (Tilia) ili pitomim kestenom (Castanea), a povremeno i s crnogoricom poput jele (Abies) i smreke (Picea). Plodonosi pojedinačno, u skupinama ili manjim busenima od lipnja do listopada.",
+        "uses": "Jestiva i cijenjena kao dobra, ukusna gljiva, no zbog malih dimenzija i opće rijetkosti diljem Europe rijetko se bere i obično ostaje neubrana.",
+        "confusion": "Cantharellus cibarius znatno je veći i čvršći, jednolično žumanjkastožut bez lososovonarančastih ili crvenkastonarančastih tonova te ima deblje meso. Cantharellus amethysteus veći je i ima lila do ljubičaste ljuske na klobuku. Cantharellus romagnesianus ima svjetliji okerastožut do bjelkast klobuk i obično crvenkastu osnovu stručka. Craterellus ianthinoxanthus ima ružičastoljubičaste žilice i raste u busenima na vapnenačkim tlima. Hygrophoropsis aurantiaca ima guste, tanke, oštre račvaste prave listiće umjesto debelih tupih žilica, mekše meso i obilno raste u crnogoričnim šumama. Otrovni Omphalotus olearius mnogo je veći, raste u gustim busenima na drvu listača i ima oštre, guste prave listiće.",
+        "notes": "Globalna procjena iz 2024. godine svrstava je u kategoriju najmanje zabrinjavajuće vrste (Least Concern), što odražava njezinu široku ukupnu rasprostranjenost unatoč rijetkosti u mnogim regijama. Nalazi se na brojnim europskim nacionalnim crvenim popisima, uključujući kategoriju ugrožene vrste u Poljskoj i Bugarskoj, osjetljive u Češkoj te vrste s neizvjesnim statusom ugroženosti u Njemačkoj."
+      },
+      "hu": {
+        "description": "Kis termetű, törékeny ektomikorrhizás gomba, amely egyesével, szórt csoportokban vagy kisebb csomókban terem savanyú, tápanyagszegény erdei talajokon. Európában és Észak-Ázsiában őshonos; a mérsékelt övi lombos és elegyes erdőkben széles körben elterjedt, elterjedési területének nagy részén azonban ritka és helyi előfordulású.",
+        "cap": "Átmérője 1–5 cm (esetenként akár 0,5 cm), kezdetben domború, begöngyölt szélű, hamar ellaposodó, közepén bemélyedő, végül tölcséres, vékony, hullámos, karéjos és fodros vagy csipkézett széllel. Száraz, matt felszíne fiatalon finoman bársonyos, idővel lecsupaszodik; színe élénk sárgásnarancs, kajszinarancs vagy lazacnarancs, illetve vörösesnarancs, a közepe felé gyakran sötétebb, a szélén halványabb, idősödve narancsbarnára vagy halvány narancsbézsre fakul.",
+        "hymenium": "Valódi lemezek helyett vastag, tompa élű, meglehetősen ritkán álló, a tönkre mélyen lefutó, szabálytalanul villásan elágazó és harántirányban erezett (anasztomizáló) ráncok. Színük halvány lazacrózsaszín, halvány narancssárga vagy sárgás, feltűnően világosabb a kalapnál, idővel krémsárgára vagy szürkéssárgára fakul.",
+        "stipe": "1–4 cm magas (esetenként legfeljebb 5 cm) és 0,2–0,8 cm vastag (ritkán legfeljebb 1 cm), rövid, hengeres vagy enyhén görbült, az alja felé vékonyodó, felfelé pedig fokozatosan a kalapba szélesedő, fiatalon tömör, idővel üreges. A kalappal megegyező narancssárga vagy halványabb sárgásnarancs színű, sima vagy finoman nemezes, tövénél gyakran kissé világosabb, érintésre mélyebb sárgásnarancsra színeződik.",
+        "flesh": "Vékony, puha és enyhén rugalmas vagy rostos, a tönkben fehéres vagy halványsárgás, a kalapban halvány narancsszínű. Illata enyhe vagy kifejezetten gyümölcsös, sárgabarackra vagy mirabellára emlékeztető, íze enyhe vagy enyhén savanykás, fűszeres, illetve gyengén borsos.",
+        "sporePrint": "Halványsárga vagy sárgásokker (esetenként fehér vagy halványkrém színűként leírt). A bazídiospórák ellipszoid alakúak, simák, 8–12 × 4–6 µm méretűek.",
+        "habitat": "Savanyú, mész- és nitrogénszegény homokos, vályogos vagy agyagos talajokon — gyakran csupasz vagy gyéren mohás, szegényes gyepszintű erdei rézsűkön és ösvényeken — élő ektomikorrhizás faj, idősebb lombos és elegyes erdőkben, elsősorban bükk (Fagus) és tölgy (Quercus), ritkábban gyertyán (Carpinus), nyír (Betula), mogyoró (Corylus), hárs (Tilia) vagy szelídgesztenye (Castanea), esetenként pedig fenyőfélék, például jegenyefenyő (Abies) és lucfenyő (Picea) alatt. Júniustól októberig egyesével, csoportokban vagy kis csomókban terem.",
+        "uses": "Ehető, jó és ízletes gombaként számon tartott faj, ám kis mérete és európai ritkasága miatt ritkán gyűjtik, többnyire érintetlenül hagyják.",
+        "confusion": "A sárga rókagomba (Cantharellus cibarius) jóval nagyobb és zömökebb, egyenletesen tojássárgája színű lazac- vagy vörösesnarancs árnyalatok nélkül, húsa pedig vastagabb. A pikkelyes rókagomba (Cantharellus amethysteus) nagyobb, kalapján pedig orgonalila vagy ibolyás pikkelykék találhatók. A Cantharellus romagnesianus kalapja halványabb okkersárga vagy fehéres, tönkjének töve pedig rendszerint vöröses. A lila rókagomba (Craterellus ianthinoxanthus) ráncai rózsásibolyásak, és meszes talajokon csoportosan nő. A narancsszínű tölcsérgomba (Hygrophoropsis aurantiaca) vastag, tompa ráncok helyett sűrűn álló, vékony, pengeszerű, villásan elágazó valódi lemezekkel és puhább hússal rendelkezik, és fenyvesekben gyakori. A mérgező világító tölcsérgomba (Omphalotus olearius) sokkal nagyobb, lombos fák fáján sűrű csoportokban nő, és éles, sűrűn álló valódi lemezei vannak.",
+        "notes": "Egy 2024-es globális értékelés nem fenyegetett (Least Concern) kategóriába sorolja, ami a sok térségben tapasztalható ritkasága ellenére nagy kiterjedésű teljes elterjedési területét tükrözi. Számos európai nemzeti vörös listán szerepel, többek között veszélyeztetettként Lengyelországban és Bulgáriában, sebezhetőként Csehországban, valamint bizonytalan veszélyeztetettségűként Németországban."
+      },
+      "id": {
+        "description": "Jamur ektomikoriza kecil dan halus dari marga Cantharellus yang tumbuh soliter, dalam kelompok terpencar, atau dalam rumpun kecil di tanah hutan yang asam dan miskin hara. Berasal dari Eropa dan Asia bagian utara, jenis ini tersebar luas di kawasan hutan berdaun lebar dan hutan campuran beriklim sedang, tetapi tetap langka dan terbatas di sebagian besar wilayah persebarannya.",
+        "cap": "Berdiameter 1–5 cm (kadang-kadang hingga sekecil 0,5 cm), mula-mula cembung dengan tepi menggulung ke dalam, segera mendatar, mencekung di bagian tengah, dan akhirnya berbentuk corong dengan tepi tipis, bergelombang, berlekuk, serta berkerut atau beringgit. Permukaannya yang kering dan kusam terasa seperti beludru halus saat muda dan menjadi licin seiring bertambahnya usia; berwarna kuning-jingga cerah, jingga aprikot, atau jingga salmon hingga jingga kemerahan, sering kali lebih gelap di bagian tengah dan lebih pucat di tepi, lalu memudar menjadi cokelat-jingga atau krem-jingga pucat saat menua.",
+        "hymenium": "Pematang menebal, tumpul, berjarak cukup renggang, menyerupai lipatan yang menurun jauh ke sepanjang tangkai alih-alih lamela sejati, bercabang tidak beraturan, dan saling dihubungkan oleh urat melintang (beranastomosis). Berwarna merah muda salmon pucat, kuning-jingga pucat, atau kekuningan, tampak jelas lebih pucat daripada tudung, dan memudar menjadi kuning krem atau kuning keabu-abuan seiring usia.",
+        "stipe": "Tinggi 1–4 cm (kadang-kadang hingga 5 cm) dan tebal 0,2–0,8 cm (jarang hingga 1 cm), pendek, silindris atau sedikit melengkung, meruncing ke arah pangkal dan melebar halus ke atas menyatu dengan tudung; padat saat muda dan menjadi berongga saat tua. Berwarna kuning-jingga senada hingga jingga kekuningan lebih pucat, licin hingga berbulu halus seperti kempa, sering kali sedikit lebih pucat di pangkal, dan berubah menjadi kuning-jingga lebih tua bila disentuh.",
+        "flesh": "Tipis, lembut, dan sedikit elastis hingga berserat, keputihan hingga kekuningan pucat di tangkai dan jingga pucat di tudung. Aromanya ringan hingga jelas berbau buah menyerupai aprikot atau prem mirabelle, dengan rasa ringan hingga sedikit masam, segar, atau samar-samar pedas seperti merica.",
+        "sporePrint": "Kuning pucat hingga kuning oker (kadang-kadang digambarkan putih hingga krem pucat). Basidiospora berbentuk elipsoid, licin, berukuran 8–12 × 4–6 µm.",
+        "habitat": "Bersifat ektomikoriza pada tanah berpasir, berlempung, atau liat yang asam serta miskin kapur dan nitrogen — sering kali pada tebing dan jalur hutan yang gundul atau berlumut jarang dengan sedikit tutupan herba — di hutan berdaun lebar dan hutan campuran yang lebih tua, terutama bersama beech (Fagus) dan ek (Quercus), lebih jarang bersama hornbeam (Carpinus), betula (Betula), hazel (Corylus), linden (Tilia), atau kastanye manis (Castanea), serta kadang-kadang bersama tumbuhan runjung seperti fir (Abies) dan spruce (Picea). Tumbuh soliter, berkelompok, atau dalam rumpun kecil dari Juni hingga Oktober.",
+        "uses": "Dapat dimakan dan dianggap sebagai jamur yang baik serta bercita rasa lezat, meskipun ukurannya yang kecil dan kelangkaannya secara umum di Eropa membuat jamur ini jarang dipetik dan biasanya dibiarkan tidak dipanen.",
+        "confusion": "Cantharellus cibarius jauh lebih besar dan kokoh, berwarna kuning telur merata tanpa rona jingga salmon atau jingga kemerahan, serta memiliki daging yang lebih tebal. Cantharellus amethysteus lebih besar dan memiliki sisik berwarna ungu muda hingga ungu pada tudungnya. Cantharellus romagnesianus memiliki tudung kuning oker lebih pucat hingga keputihan dan biasanya pangkal tangkai kemerahan. Craterellus ianthinoxanthus memiliki pematang merah muda keunguan dan tumbuh berumpun di tanah berkapur. Hygrophoropsis aurantiaca memiliki lamela sejati yang rapat, tipis, menyerupai bilah, dan bercabang alih-alih pematang tebal yang tumpul, dagingnya lebih lunak, serta tumbuh melimpah di hutan konifer. Omphalotus olearius yang beracun jauh lebih besar, tumbuh dalam rumpun padat pada kayu pohon berdaun lebar, dan memiliki lamela sejati yang tajam serta rapat.",
+        "notes": "Penilaian global tahun 2024 menempatkannya dalam kategori Risiko Rendah (Least Concern), mencerminkan luasnya wilayah sebaran secara keseluruhan meskipun langka di banyak kawasan. Jenis ini tercantum dalam berbagai daftar merah nasional di Eropa, termasuk sebagai terancam genting di Polandia dan Bulgaria, rentan di Republik Ceko, serta berstatus ancaman tidak pasti di Jerman."
+      },
+      "it": {
+        "description": "Piccolo e delicato fungo ectomicorrizico che fruttifica isolato, in gruppi sparsi o in piccoli cespi su suoli boschivi acidi e poveri di nutrienti. Originario dell'Europa e dell'Asia settentrionale, è ampiamente distribuito nelle regioni temperate a boschi di latifoglie e misti, ma rimane raro e localizzato in gran parte del suo areale.",
+        "cap": "1–5 cm di diametro (occasionalmente fino a 0,5 cm), dapprima convesso con margine involuto, presto appianato, depresso al centro e infine imbutiforme con margine sottile, ondulato, lobato e increspato o smerlato. La superficie asciutta e opaca è finemente vellutata da giovane e diventa liscia con l'età; è di colore giallo-arancio vivo, arancio albicocca o arancio salmone fino a rosso-arancio, spesso più scura verso il centro e più pallida al margine, scolorendo verso il bruno-arancio o il beige-arancio pallido in vecchiaia.",
+        "hymenium": "Pieghe spesse, ottuse, piuttosto spaziate e lungamente decorrenti sul gambo anziché vere lamelle, irregolarmente forcate e collegate da vene trasversali (anastomizzate). Di colore rosa salmone pallido, giallo-arancio pallido o giallastro, sono nettamente più chiare del cappello e scoloriscono verso il giallo crema o il giallo-grigiastro con l'età.",
+        "stipe": "Alto 1–4 cm (occasionalmente fino a 5 cm) e spesso 0,2–0,8 cm (raramente fino a 1 cm), corto, cilindrico o leggermente ricurvo, attenuato verso la base e svasato gradualmente verso il cappello, pieno da giovane e cavo con l'età. Concolore, da giallo-arancio a giallo-arancio più pallido, da liscio a finemente feltrato, spesso leggermente più chiaro alla base e virante a un giallo-arancio più intenso alla manipolazione.",
+        "flesh": "Sottile, tenera e leggermente elastica o fibrosa, biancastra fino a giallastra pallida nel gambo e arancio pallido nel cappello. Ha un odore da lieve a nettamente fruttato che ricorda le albicocche o le mirabelle, e un sapore da dolce a leggermente acidulo, vivace o debolmente pepato.",
+        "sporePrint": "Giallo pallido fino a giallo ocra (talvolta descritta come bianca o crema pallido). Basidiospore ellissoidi, lisce, 8–12 × 4–6 µm.",
+        "habitat": "Ectomicorrizico su suoli acidi sabbiosi, limosi o argillosi poveri di calcare e azoto — spesso su scarpate e sentieri boschivi nudi o scarsamente muschiosi con poco sottobosco erbaceo — in boschi maturi di latifoglie e misti, principalmente sotto faggio (Fagus) e quercia (Quercus), meno frequentemente sotto carpino (Carpinus), betulla (Betula), nocciolo (Corylus), tiglio (Tilia) o castagno (Castanea), e occasionalmente sotto conifere quali abete bianco (Abies) e abete rosso (Picea). Fruttifica isolato, in gruppi o in piccoli cespi da giugno a ottobre.",
+        "uses": "Commestibile e considerato un fungo buono e saporito, anche se le piccole dimensioni e la generale rarità in Europa fanno sì che venga raccolto di rado e solitamente lasciato sul posto.",
+        "confusion": "Il gallinaccio comune (Cantharellus cibarius) è nettamente più grande e robusto, uniformemente giallo tuorlo d'uovo senza sfumature arancio salmone o rosso-arancio, e ha carne più spessa. Cantharellus amethysteus è più grande e presenta squamette lilla o violacee sul cappello. Cantharellus romagnesianus ha cappello giallo ocra più pallido fino a biancastro e tipicamente base del gambo rossastra. Craterellus ianthinoxanthus presenta pieghe rosa-violacee e cresce cespitoso su suoli calcarei. Il falso gallinaccio (Hygrophoropsis aurantiaca) possiede vere lamelle fitte, sottili, taglienti e forcate anziché pieghe spesse e ottuse, carne più molle e cresce abbondante nei boschi di conifere. Il velenoso fungo dell'olivo (Omphalotus olearius) è molto più grande, cresce in fitti cespi su legno di latifoglie e ha vere lamelle affilate e fitte.",
+        "notes": "Una valutazione globale del 2024 lo classifica a rischio minimo (Least Concern), riflettendo il suo ampio areale complessivo nonostante la scarsità in molte regioni. Figura in numerose liste rosse nazionali europee, tra cui come specie in pericolo in Polonia e Bulgaria, vulnerabile nella Repubblica Ceca e con stato di minaccia incerto in Germania."
+      },
+      "ja": {
+        "description": "酸性の貧栄養な森林土壌に単生、散生、または小さな群れを作って発生する、小型で繊細な外生菌根性のキノコです。ヨーロッパおよび北アジア原産で、温帯の広葉樹林や混交林地域に広く分布しますが、分布域の大部分では希少で局所的にしか見られません。",
+        "cap": "傘の直径は1–5 cm（まれに0.5 cmまで小さいものもあります）です。初めは縁が内側に巻いたまんじゅう形で、やがて平らになって中央がくぼみ、最終的には薄く波打って切れ込みやひだ状のうねりのある縁をもつ漏斗形になります。表面は乾燥してつやがなく、幼菌のころは細かいビロード状で、成熟すると平滑になります。色は鮮やかな黄橙色、アンズ色、サーモンオレンジから赤橙色で、中央部が濃く縁が淡いことが多く、老成すると橙褐色や淡い橙ベージュ色に褪せます。",
+        "hymenium": "真のひだではなく、厚く鈍頭でやや疎らなしわ状の脈・隆起が柄に長く垂生し、不規則に分岐して横脈で連絡します。色は淡いサーモンピンク、淡い橙黄色、または帯黄色で、傘より明らかに淡く、成熟するとクリーム黄色や灰黄色に褪せます。",
+        "stipe": "柄は高さ1–4 cm（まれに5 cmまで）、太さ0.2–0.8 cm（ごくまれに1 cmまで）と短く、円柱形またはやや湾曲し、基部に向かって細くなり、上部は滑らかに傘へと広がります。幼時は中実ですが、成熟すると中空になります。傘と同色の橙黄色から淡い黄橙色で、平滑から細かいフェルト状、基部はやや淡いことが多く、触れると濃い黄橙色に変わります。",
+        "flesh": "肉は薄く柔らかで、やや弾力があり繊維質を帯び、柄では類白色から淡黄色、傘では淡橙色です。アンズやミラベルスモモを思わせる穏やかから明瞭な果実様の香りがあり、味は穏やかからわずかに酸味、爽やかな刺激、またはかすかな辛味があります。",
+        "sporePrint": "胞子紋は淡黄色から黄土色です（白色から淡クリーム色と記載されることもあります）。担子胞子は楕円形で平滑、大きさは8–12 × 4–6 µmです。",
+        "habitat": "石灰分や窒素に乏しい酸性の砂質・ローム質・粘土質土壌に発生する外生菌根菌で、草本の少ない裸地やコケがまばらに生えた林内の土手や小道沿いに多く見られます。老齢の広葉樹林や混交林で、主にブナ属（Fagus）やコナラ属（Quercus）、次いでクマシデ属（Carpinus）、カバノキ属（Betula）、ハシバミ属（Corylus）、シナノキ属（Tilia）、クリ属（Castanea）、まれにモミ属（Abies）やトウヒ属（Picea）などの針葉樹と共生します。6月から10月にかけて、単生、群生、または小さな束状になって発生します。",
+        "uses": "食用になり、風味のよい良質なキノコとみなされていますが、小型であることとヨーロッパ全域での希少性から、採取されることはほとんどなく、通常はそのまま残されます。",
+        "confusion": "Cantharellus cibariusははるかに大型で頑丈であり、サーモンオレンジや赤橙色を帯びない均一な卵黄色で、肉もより厚いです。Cantharellus amethysteusはより大型で、傘にライラック色から紫色の鱗片があります。Cantharellus romagnesianusはより淡い黄土色から類白色の傘をもち、通常は柄の基部が赤みを帯びます。Craterellus ianthinoxanthusは桃紫色の脈・隆起をもち、石灰質土壌に群生します。Hygrophoropsis aurantiacaは厚く鈍頭の脈・隆起ではなく、密で薄い刃状に分岐する真のひだをもち、肉がより柔らかく、針葉樹林に豊富に発生します。有毒なOmphalotus oleariusははるかに大型で、広葉樹の材に密な株状になって発生し、鋭く密な真のひだをもちます。",
+        "notes": "2024年の世界評価では低懸念 (Least Concern) とされており、多くの地域で希少であるものの全体としての分布域が広いことを反映しています。ヨーロッパの多くの国別レッドリストに掲載されており、ポーランドおよびブルガリアでは絶滅危惧、チェコでは危急、ドイツでは絶滅のおそれの程度が不確実な種として扱われています。"
+      },
+      "ko": {
+        "description": "산성의 척박한 산림 토양에서 홀로, 흩어져, 또는 작은 무리를 이루어 자라는 작고 섬세한 외생균근성 버섯입니다. 유럽과 북아시아가 원산지이며 온대 활엽수림과 혼효림 지역에 널리 분포하지만, 분포 범위의 대부분에서는 드물고 국지적으로만 나타납니다.",
+        "cap": "갓의 지름은 1–5 cm(때로 0.5 cm까지 작음)입니다. 처음에는 가장자리가 안으로 말린 볼록한 모양이다가 곧 편평해지고 가운데가 오목해지며, 결국 얇고 물결 모양이며 갈라지고 주름지거나 톱니처럼 둥글게 파인 가장자리를 가진 깔때기 모양이 됩니다. 건조하고 광택이 없는 표면은 어릴 때 미세한 벨벳 모양이며 성숙하면 매끄러워집니다. 색은 선명한 황주황색, 살구빛 주황색, 또는 연어빛 주황색에서 붉은 주황색을 띠며 흔히 가운데가 더 어둡고 가장자리가 더 연하며, 노숙하면 주황갈색이나 연한 주황베이지색으로 퇴색합니다.",
+        "hymenium": "진정한 주름살이 아니라 두껍고 둔하며 비교적 성글게 배열된 접힌 형태의 주름형 능선이 대 아래로 길게 내리붙으며, 불규칙하게 갈라지고 가로맥으로 연결됩니다. 색은 연한 연어분홍색, 연한 주황황색, 또는 연황색으로 갓보다 뚜렷하게 연하며, 성숙하면 크림황색이나 회황색으로 퇴색합니다.",
+        "stipe": "대는 높이 1–4 cm(때로 5 cm까지), 굵기 0.2–0.8 cm(드물게 1 cm까지)로 짧으며 원통형이거나 약간 굽어 있고, 밑부분으로 갈수록 가늘어지며 위쪽으로는 매끄럽게 갓으로 넓어집니다. 어릴 때는 속이 차 있으나 성숙하면 속이 비어집니다. 갓과 같은 주황황색에서 더 연한 황주황색을 띠고 매끄럽거나 미세한 펠트 모양이며, 밑부분은 흔히 약간 더 연하고 만지면 더 짙은 황주황색으로 변합니다.",
+        "flesh": "살은 얇고 연하며 약간 탄력이 있거나 섬유질이고, 대에서는 희끄무레하거나 연황색, 갓에서는 연주황색을 띱니다. 살구나 미라벨 자두를 연상시키는 은은하거나 뚜렷한 과일 향이 나며, 맛은 순하거나 약간 새콤하고 톡 쏘거나 희미하게 매콤합니다.",
+        "sporePrint": "포자문은 연황색에서 황토색입니다(때로 백색에서 연한 크림색으로 기재되기도 합니다). 담자포자는 타원형이고 매끄러우며 크기는 8–12 × 4–6 µm입니다.",
+        "habitat": "석회와 질소가 부족한 산성의 사질, 양질, 또는 점질 토양에서 자라는 외생균근성 버섯으로, 초본 식생이 적은 맨땅이나 이끼가 드문드문 덮인 숲속 둑과 오솔길에서 흔히 발견됩니다. 오래된 활엽수림과 혼효림에서 주로 너도밤나무(Fagus) 및 참나무(Quercus)와 공생하며, 덜 흔하게는 서어나무(Carpinus), 자작나무(Betula), 개암나무(Corylus), 피나무(Tilia), 밤나무(Castanea)와, 때로는 전나무(Abies)와 가문비나무(Picea) 같은 침엽수와도 공생합니다. 6월부터 10월까지 홀로, 무리 지어, 또는 작은 다발로 자랍니다.",
+        "uses": "식용 버섯으로 맛이 좋은 편으로 평가되지만, 크기가 작고 유럽 전역에서 전반적으로 희귀하기 때문에 거의 채취되지 않으며 보통 그대로 남겨 둡니다.",
+        "confusion": "Cantharellus cibarius는 훨씬 크고 단단하며, 연어빛 주황색이나 붉은 주황색 기운이 없는 균일한 달걀노른자색을 띠고 살이 더 두껍습니다. Cantharellus amethysteus는 더 크며 갓에 라일락색에서 보라색의 인편이 있습니다. Cantharellus romagnesianus는 더 연한 황토색에서 희끄무레한 갓을 가지며 대 밑부분이 대개 붉은빛을 띱니다. Craterellus ianthinoxanthus는 분홍보라색의 주름형 능선을 가지며 석회질 토양에서 무리 지어 자랍니다. Hygrophoropsis aurantiaca는 두껍고 둔한 주름형 능선 대신 빽빽하고 얇으며 칼날처럼 갈라지는 진정한 주름살을 가지고 살이 더 부드러우며 침엽수림에서 풍부하게 자랍니다. 독버섯인 Omphalotus olearius는 훨씬 크고 활엽수 나무 위에 빽빽한 무리를 이루어 자라며 날카롭고 빽빽한 진정한 주름살을 가집니다.",
+        "notes": "2024년 세계 평가에서 관심대상 (Least Concern)으로 분류되었으며, 이는 많은 지역에서의 희귀성에도 불구하고 전반적인 분포 범위가 넓음을 반영합니다. 유럽 여러 나라의 국가 적색목록에 등재되어 있으며, 폴란드와 불가리아에서는 위기, 체코에서는 취약, 독일에서는 위협 상태 불확실로 지정되어 있습니다."
+      },
+      "lt": {
+        "description": "Nedidelis, trapus ektomikorizinis grybas, augantis pavieniui, padrikais būreliais arba nedideliais kuokštais rūgščiuose, maisto medžiagų stokojančiuose miško dirvožemiuose. Natūraliai paplitęs Europoje ir Šiaurės Azijoje, aptinkamas plačioje vidutinio klimato lapuočių ir mišriųjų miškų juostoje, tačiau didžiojoje arealo dalyje išlieka retas ir lokalus.",
+        "cap": "1–5 cm skersmens (kartais tik 0,5 cm), iš pradžių iškila su užsirietusiu kraštu, netrukus išsilyginanti, per vidurį įdubusi, galiausiai piltuviška, plonu, banguotu, skiautėtu ir raukšlėtu ar karpytu kraštu. Sausas, matinis paviršius jaunystėje švelniai aksominis, senstant tampa lygus; spalva ryškiai gelsvai oranžinė, abrikosinė oranžinė arba lašišinė oranžinė iki rausvai oranžinės, centre dažnai tamsesnė, o kraštuose šviesesnė, senstant blunka iki oranžiškai rudos ar blyškiai oranžinės smėlinės.",
+        "hymenium": "Storos, bukos, gana retos, į klostes panašios nuaugtinės klostės vietoj tikrų lakštelių, toli nusileidžiančios kotu žemyn, netaisyklingai šakotos ir sujungtos skersinėmis gyslelėmis (anastomozuojančios). Blyškiai lašišiškai rausvos, blyškiai oranžiškai geltonos arba gelsvos, pastebimai šviesesnės už kepurėlę, senstant išblunkančios iki kreminės geltonos ar pilkšvai geltonos spalvos.",
+        "stipe": "1–4 cm aukščio (kartais iki 5 cm) ir 0,2–0,8 cm storio (retai iki 1 cm), trumpas, cilindriškas arba šiek tiek išlinkęs, siaurėjantis link pagrindo ir tolygiai platėjantis į viršų link kepurėlės, jaunas pilnaviduris, senstant tampa tuščiaviduris. Panašios oranžiškai geltonos iki blyškesnės gelsvai oranžinės spalvos, lygus arba švelniai veltiniškas, prie pagrindo dažnai kiek šviesesnis, o palietus patamsėja iki sodresnio gelsvai oranžinio atspalvio.",
+        "flesh": "Plona, švelni ir šiek tiek tampri iki plaušingos, kote balsva iki blyškiai gelsvos, o kepurėlėje blyškiai oranžinė. Kvepia švelniai arba ryškiai vaisiškai, primena abrikosus ar mirabelines slyvas, o skonis švelnus arba šiek tiek rūgštokas, gaiviai rūgštus ar silpnai pipiriškas.",
+        "sporePrint": "Blyškiai geltonas iki geltonai ochrinio (kartais apibūdinamas kaip baltas iki blyškiai kreminio). Bazidiosporos elipsiškos, lygios, 8–12 × 4–6 µm.",
+        "habitat": "Ektomikorizinis grybas, augantis rūgščiuose, kalkių ir azoto stokojančiuose smėlio, priemolio ar molio dirvožemiuose — dažnai ant plikų ar retai samanotų miško šlaitų ir takų, kur menka žolinė danga — senuose lapuočių ir mišriuosiuose miškuose, daugiausia po bukais (Fagus) ir ąžuolais (Quercus), rečiau po skroblais (Carpinus), beržais (Betula), lazdynais (Corylus), liepomis (Tilia) ar valgomaisiais kaštainiais (Castanea), o kartais ir po spygliuočiais, tokiais kaip kėniai (Abies) ir eglės (Picea). Vaisiakūnius augina pavieniui, grupelėmis ar nedideliais kuokštais nuo birželio iki spalio.",
+        "uses": "Valgomas ir vertinamas kaip geras, gardus grybas, tačiau dėl nedidelio dydžio ir bendro retumo Europoje renkamas retai ir dažniausiai paliekamas augti.",
+        "confusion": "Cantharellus cibarius yra gerokai didesnis ir stambesnis, tolygiai kiaušinio trynio geltonumo be lašišinių oranžinių ar rausvai oranžinių atspalvių, turi storesnę tramą. Cantharellus amethysteus yra didesnis, jo kepurėlė apaugusi alyviniais iki violetinių žvyneliais. Cantharellus romagnesianus pasižymi blyškesne ochriškai geltona iki balsvos kepurėle ir paprastai rausvu koto pagrindu. Craterellus ianthinoxanthus turi rausvai violetines klostes ir auga kuokštais kalkinguose dirvožemiuose. Hygrophoropsis aurantiaca turi tankius, plonus, peiliškus šakotus tikrus lakštelius vietoj storų bukų klosčių, minkštesnę tramą ir gausiai auga spygliuočių miškuose. Nuodingas Omphalotus olearius yra daug didesnis, auga tankiais kuokštais ant lapuočių medienos ir turi aštrius, tankius tikrus lakštelius.",
+        "notes": "2024 m. pasauliniame vertinime rūšis priskirta prie nekeliančių susirūpinimo (Least Concern), nes jos bendras arealas platus, nepaisant retumo daugelyje regionų. Ji įtraukta į daugelio Europos šalių raudonuosius sąrašus, tarp jų kaip nykstanti Lenkijoje ir Bulgarijoje, pažeidžiama Čekijoje ir neaiškios grėsmės būklės Vokietijoje."
+      },
+      "lv": {
+        "description": "Neliela, trausla ektomikorizas veidotāja sēne, kas aug pa vienai, izkliedētās grupās vai nelielos ceros skābās, barības vielām nabadzīgās meža augsnēs. Dabiski sastopama Eiropā un Ziemeļāzijā, plaši izplatīta mērenās joslas lapu koku un jauktajos mežos, tomēr lielākajā daļā izplatības areāla paliek reta un lokāla.",
+        "cap": "1–5 cm diametrā (dažkārt tikai 0,5 cm), sākotnēji izliekta ar ieritinātu malu, drīz vien saplacinās, centrā kļūst ieliekta un visbeidzot piltuvveida ar plānu, viļņainu, daivainu un kruzuļotu vai robainu malu. Sausā, matētā virsma jaunībā ir smalki samtaina un ar vecumu kļūst gluda; krāsa spilgti dzeltenoranža, aprikožu oranža vai lašoranža līdz sarkanoranžai, centrā bieži tumšāka un pie malas gaišāka, vecumā izbalējot līdz oranžbrūnai vai bāli oranžbēšai.",
+        "hymenium": "Biezas, strupas, diezgan retas, krokveidīgas nolaidenas krokotas joslas īstu lapiņu vietā, kas sniedzas tālu pa kātiņu uz leju, neregulāri zarotas un savienotas ar šķērsdzīslām (anastomozējošas). Krāsa bāli lašrozā, bāli oranždzeltena vai dzeltenīga, manāmi gaišāka par cepurīti, un ar vecumu izbalē līdz krēmdzeltenai vai pelēkdzeltenai.",
+        "stipe": "1–4 cm augsts (dažkārt līdz 5 cm) un 0,2–0,8 cm resns (reti līdz 1 cm), īss, cilindrisks vai nedaudz izliekts, virzienā uz pamatni sašaurinās un uz augšu plūstoši pāriet cepurītē, jaunībā blīvs, bet ar vecumu kļūst dobs. Cepurītes krāsā oranždzeltens līdz gaišāk dzeltenoranžs, gluds līdz smalki tūbains, pie pamatnes bieži nedaudz gaišāks, un pieskaroties iekrāsojas dziļāk dzeltenoranžs.",
+        "flesh": "Plāns, maigs un viegli elastīgs līdz šķiedrainam, kātiņā bālgans līdz bāli dzeltenīgam, bet cepurītē bāli oranžs. Smarža maiga līdz izteikti augļaina, atgādina aprikozes vai mirabeles plūmes, bet garša maiga līdz viegli skābena, dzīvīgi skābena vai vāji piparaina.",
+        "sporePrint": "Bāli dzeltens līdz dzeltenokrainam (dažkārt aprakstīts kā balts līdz bāli krēmkrāsas). Bazīdijsporas elipsoīdas, gludas, 8–12 × 4–6 µm.",
+        "habitat": "Ektomikorizas veidotājs skābās, kaļķiem un slāpeklim nabadzīgās smilts, smilšmāla vai māla augsnēs — bieži uz kailām vai skraji apsūnojušām meža nogāzēm un takām ar nelielu zālaugu segumu — vecākos lapu koku un jauktajos mežos, galvenokārt zem dižskābaržiem (Fagus) un ozoliem (Quercus), retāk zem skābaržiem (Carpinus), bērziem (Betula), lazdām (Corylus), liepām (Tilia) vai ēdamajām kastaņām (Castanea), un dažkārt arī zem skujkokiem, piemēram, balteglēm (Abies) un eglēm (Picea). Aug pa vienai, grupās vai nelielos ceros no jūnija līdz oktobrim.",
+        "uses": "Ēdama un uzskatīta par labu, garšīgu sēni, tomēr nelielā izmēra un vispārējā retuma dēļ Eiropā to vāc reti un parasti atstāj mežā.",
+        "confusion": "Cantharellus cibarius ir ievērojami lielāka un drukna, vienmērīgi olu dzeltenuma krāsā bez lašoranžiem vai sarkanoranžiem toņiem, ar biezāku mīkstumu. Cantharellus amethysteus ir lielāka un tai uz cepurītes ir ceriņkrāsas līdz violetas zvīņas. Cantharellus romagnesianus ir bālāka okradzeltena līdz bālgana cepurīte un parasti sarkanīga kātiņa pamatne. Craterellus ianthinoxanthus ir sārti violetas krokotas joslas un tā aug ceros kaļķainās augsnēs. Hygrophoropsis aurantiaca ir ciešas, plānas, asmeņveida zarotas īstas lapiņas biezu strupu kroku vietā, mīkstāks mīkstums, un tā bagātīgi aug skujkoku mežos. Indīgā Omphalotus olearius ir daudz lielāka, aug blīvos ceros uz lapu koku koksnes un tai ir asas, ciešas īstas lapiņas.",
+        "notes": "2024. gada globālajā novērtējumā suga klasificēta kā zema riska (Least Concern), kas atspoguļo tās plašo kopējo izplatības areālu par spīti retumam daudzos reģionos. Tā ir iekļauta daudzu Eiropas valstu sarkanajos sarakstos, tostarp kā apdraudēta Polijā un Bulgārijā, jutīga Čehijā un ar nenoteiktu apdraudētības statusu Vācijā."
+      },
+      "nl": {
+        "description": "Een kleine, tere ectomycorrhizavormende cantharel die alleenstaand, in verspreide groepjes of in kleine bundeltjes groeit op zure, voedselarme bosbodems. De soort is inheems in Europa en Noord-Azië en komt wijdverspreid voor in gematigde loof- en gemengde bosgebieden, maar blijft in een groot deel van haar verspreidingsgebied zeldzaam en lokaal.",
+        "cap": "1–5 cm in diameter (soms slechts 0,5 cm), aanvankelijk gewelfd met een ingerolde rand, al snel vlakker wordend, in het midden ingedeukt en uiteindelijk trechtervormig met een dunne, gegolfde, gelobde en gekroesde of geschulpte rand. Het droge, matte oppervlak is jong fijn fluwelig en wordt op latere leeftijd glad; de kleur is levendig geeloranje, abrikoosoranje of zalmoranje tot roodoranje, vaak donkerder naar het midden toe en bleker aan de rand, en verbleekt bij ouderdom tot oranjebruin of bleek oranjebeige.",
+        "hymenium": "Dikke, stompe, vrij wijd uiteenstaande, plooiachtige aflopende ribbels in plaats van echte plaatjes, ver op de steel aflopend, onregelmatig gevorkt en door dwarsaderen met elkaar verbonden (anastomoserend). Bleek zalmroze, bleek oranjegeel of gelig gekleurd, duidelijk bleker dan de hoed en met de leeftijd verblekend tot roomgeel of grijsgeel.",
+        "stipe": "1–4 cm lang (soms tot 5 cm) en 0,2–0,8 cm dik (zelden tot 1 cm), kort, cilindrisch of licht gebogen, naar de basis toe versmald en naar boven toe geleidelijk in de hoed overgaand, jong vol en bij ouderdom hol wordend. Gelijkgekleurd oranjegeel tot bleker geeloranje, glad tot fijn viltig, aan de basis vaak iets lichter en bij aanraking dieper geeloranje verkleurend.",
+        "flesh": "Dun, teer en licht elastisch tot vezelig, witachtig tot bleek gelig in de steel en bleek oranje in de hoed. Het heeft een milde tot duidelijk fruitige geur die doet denken aan abrikozen of mirabellen, en een milde tot licht zurige, friszure of zwak peperige smaak.",
+        "sporePrint": "Bleekgeel tot geeloker (soms beschreven als wit tot bleek roomkleurig). Basidiosporen ellipsoïde, glad, 8–12 × 4–6 µm.",
+        "habitat": "Ectomycorrhizavormend op zure, kalk- en stikstofarme zand-, leem- of kleibodems — vaak op kale of schaars met mos begroeide boswallen en bospaden met weinig kruidachtige ondergroei — in oudere loof- en gemengde bossen, vooral bij beuk (Fagus) en eik (Quercus), minder vaak bij haagbeuk (Carpinus), berk (Betula), hazelaar (Corylus), linde (Tilia) of tamme kastanje (Castanea), en soms bij naaldbomen zoals zilverspar (Abies) en fijnspar (Picea). Vormt vruchtlichamen alleenstaand, in groepjes of in kleine bundeltjes van juni tot oktober.",
+        "uses": "Eetbaar en beschouwd als een goede, smakelijke paddenstoel, al wordt hij door zijn geringe grootte en algemene zeldzaamheid in Europa zelden verzameld en meestal met rust gelaten.",
+        "confusion": "Cantharellus cibarius is aanzienlijk groter en steviger, egaal eigeel zonder zalmoranje of roodoranje tinten, en heeft dikker vlees. Cantharellus amethysteus is groter en draagt lila tot violette schubjes op de hoed. Cantharellus romagnesianus heeft een blekere okergele tot witachtige hoed en doorgaans een roodachtige steelbasis. Craterellus ianthinoxanthus heeft rozig-violette ribbels en groeit gebundeld op kalkrijke bodems. Hygrophoropsis aurantiaca heeft dicht opeenstaande, dunne, mesvormige gevorkte echte plaatjes in plaats van dikke stompe ribbels, zachter vlees en groeit talrijk in naaldbossen. De giftige Omphalotus olearius is veel groter, groeit in dichte bundels op loofhout en heeft scherpe, dicht opeenstaande echte plaatjes.",
+        "notes": "Een wereldwijde beoordeling uit 2024 plaatst de soort in de categorie niet bedreigd (Least Concern), wat haar ruime totale verspreidingsgebied weerspiegelt ondanks haar schaarste in veel regio's. Ze staat op talrijke Europese nationale rode lijsten, onder meer als bedreigd in Polen en Bulgarije, kwetsbaar in Tsjechië en met een onzekere bedreigingsstatus in Duitsland."
+      },
+      "no": {
+        "description": "En liten, spinkel ektomykorrhizadannende kantarell som danner fruktlegemer enkeltvis, i spredte grupper eller i små knipper på sur, næringsfattig skogbunn. Den hører hjemme i Europa og Nord-Asia og er utbredt i tempererte løv- og blandingsskogområder, men er sjelden og lokal i store deler av utbredelsesområdet.",
+        "cap": "1–5 cm i diameter (av og til ned mot 0,5 cm), først hvelvet med innrullet kant, snart utbredt, nedsunket i midten og etter hvert traktformet med en tynn, bølget, fliket og kruset eller rundtagget kant. Den tørre, matte overflaten er fint fløyelsaktig som ung og blir glatt med alderen, farget kraftig guloransje, aprikosoransje eller lakseoransje til rødoransje, ofte mørkere mot midten og lysere langs kanten, og falmer til oransjebrun eller blekt oransjebeige med alderen.",
+        "hymenium": "Tykke, butte, nokså glissent stilte, foldelignende nedløpende ribber i stedet for egentlige skiver, som løper langt nedover stilken, uregelmessig gaffeldelte og forbundet med tverrårer (anastomoserende). Farget blekt lakserosa, blekt oransjegul eller gulaktig, tydelig lysere enn hatten, og falmer til kremgul eller grågul med alderen.",
+        "stipe": "1–4 cm høy (av og til opptil 5 cm) og 0,2–0,8 cm tykk (sjelden opptil 1 cm), kort, sylindrisk eller svakt krummet, avsmalnende nedover mot basis og jevnt utvidet oppover i hatten, kompakt som ung og blir hul med alderen. Samme oransjegule til lysere guloransje farge som hatten, glatt til fint filtet, ofte litt lysere ved basis, og får en dypere guloransje farge ved berøring.",
+        "flesh": "Tynt, mørt og svakt elastisk til trevlet, hvitaktig til blekt gulaktig i stilken og blekt oransje i hatten. Det har en mild til tydelig fruktig duft som minner om aprikoser eller mirabeller, og en mild til svakt syrlig, pikant eller svakt pepret smak.",
+        "sporePrint": "Blekgult til guloker (noen ganger beskrevet som hvitt til blekt kremfarget). Basidiesporer ellipsoide, glatte, 8–12 × 4–6 µm.",
+        "habitat": "Ektomykorrhizadannende på sur, kalk- og nitrogenfattig sand-, leir- eller moldjord — ofte på nakne eller sparsomt mosekledde skogskråninger og stier med lite urtevegetasjon — i eldre løv- og blandingsskoger, hovedsakelig med bøk (Fagus) og eik (Quercus), sjeldnere med agnbøk (Carpinus), bjørk (Betula), hassel (Corylus), lind (Tilia) eller edelkastanje (Castanea), og av og til med bartrær som edelgran (Abies) og gran (Picea). Den danner fruktlegemer enkeltvis, i grupper eller små knipper fra juni til oktober.",
+        "uses": "Spiselig og regnet som en god, smakfull sopp, men på grunn av den beskjedne størrelsen og generelle sjeldenheten i Europa blir den sjelden sanket og som regel latt urørt.",
+        "confusion": "Cantharellus cibarius er betydelig større og kraftigere, jevnt eggeplommegul uten lakseoransje eller rødoransje toner, og har tykkere kjøtt. Cantharellus amethysteus er større og har lilla til fiolette skjell på hatten. Cantharellus romagnesianus har en lysere okergul til hvitaktig hatt og vanligvis en rødlig stilkbasis. Craterellus ianthinoxanthus har rosafiolette ribber og vokser i knipper på kalkrik jord. Hygrophoropsis aurantiaca har tette, tynne, skarpe gaffeldelte egentlige skiver i stedet for tykke, butte ribber, mykere kjøtt og vokser rikelig i barskog. Den giftige Omphalotus olearius er mye større, vokser i tette knipper på løvtreved og har skarpe, tette egentlige skiver.",
+        "notes": "En global vurdering fra 2024 klassifiserer den som Livskraftig (Least Concern), noe som gjenspeiler den vide samlede utbredelsen til tross for sjeldenhet i mange regioner. Den står oppført på en rekke europeiske nasjonale rødlister, blant annet som sterkt truet i Polen og Bulgaria, sårbar i Tsjekkia og med usikker trusselstatus i Tyskland."
+      },
+      "pl": {
+        "description": "Niewielki, delikatny grzyb ektomikoryzowy, owocnikujący pojedynczo, w rozproszonych grupach lub w małych kępkach na kwaśnych, ubogich w składniki pokarmowe glebach leśnych. Rodzimy dla Europy i północnej Azji, występuje szeroko w strefie umiarkowanych lasów liściastych i mieszanych, jednak na większości swojego zasięgu pozostaje rzadki i lokalny.",
+        "cap": "Średnica 1–5 cm (sporadycznie już od 0,5 cm), początkowo wypukły z podwiniętym brzegiem, wkrótce płaski, w środku wklęsły, a z czasem lejkowaty, z cienkim, pofalowanym, płatowatym i pokarbowanym lub ząbkowanym brzegiem. Sucha, matowa powierzchnia jest za młodu delikatnie aksamitna, z wiekiem łysiejąca; barwy żywo żółtopomarańczowej, morelowopomarańczowej lub łososiowopomarańczowej do czerwonopomarańczowej, często ciemniejsza ku środkowi i jaśniejsza na brzegu, z wiekiem blaknąca do pomarańczowobrązowej lub blado pomarańczowobeżowej.",
+        "hymenium": "Grube, tępe, dość rzadko rozmieszczone, zbiegające daleko na trzon listewki zamiast prawdziwych blaszek, nieregularnie widełkowato rozgałęzione i połączone poprzecznymi żyłkami (anastomozujące). Barwy blado łososioworóżowej, blado pomarańczowożółtej lub żółtawej, wyraźnie jaśniejsze od kapelusza, z wiekiem blaknące do kremowożółtej lub szarożółtej.",
+        "stipe": "Wysokość 1–4 cm (sporadycznie do 5 cm) i grubość 0,2–0,8 cm (rzadko do 1 cm), krótki, walcowaty lub lekko wygięty, zwężający się ku podstawie i płynnie rozszerzający ku górze w kapelusz, za młodu pełny, z wiekiem pusty. Jednobarwny, pomarańczowożółty do bledszego żółtopomarańczowego, gładki do delikatnie filcowatego, u podstawy często nieco jaśniejszy, po uciśnięciu ciemniejący do intensywniej żółtopomarańczowego.",
+        "flesh": "Cienki, delikatny i lekko elastyczny do włóknistego, w trzonie białawy do bladożółtawego, a w kapeluszu bladopomarańczowy. Ma łagodny do wyraźnie owocowego zapach przypominający morele lub mirabelki oraz łagodny do lekko kwaskowatego, pikantnego lub słabo pieprznego smaku.",
+        "sporePrint": "Bladożółty do żółtoochrowego (niekiedy opisywany jako biały do bladokremowego). Bazydiospory elipsoidalne, gładkie, 8–12 × 4–6 µm.",
+        "habitat": "Grzyb ektomikoryzowy na kwaśnych, ubogich w wapń i azot glebach piaszczystych, gliniastych lub ilastych — często na nagich lub skąpo porośniętych mchem skarpach i ścieżkach leśnych o ubogim runie zielnym — w starszych lasach liściastych i mieszanych, przede wszystkim pod bukiem (Fagus) i dębem (Quercus), rzadziej pod grabem (Carpinus), brzozą (Betula), leszczyną (Corylus), lipą (Tilia) lub kasztanem jadalnym (Castanea), a sporadycznie także pod drzewami iglastymi, takimi jak jodła (Abies) i świerk (Picea). Owocnikuje pojedynczo, w grupach lub w małych kępkach od czerwca do października.",
+        "uses": "Jadalny i ceniony jako dobry, smaczny grzyb, jednak ze względu na małe rozmiary i ogólną rzadkość w Europie bywa zbierany sporadycznie i zazwyczaj pozostawia się go w lesie.",
+        "confusion": "Pieprznik jadalny (Cantharellus cibarius) jest znacznie większy i masywniejszy, jednolicie żółtkowożółty bez łososiowopomarańczowych czy czerwonopomarańczowych odcieni oraz ma grubszy miąższ. Pieprznik ametystowy (Cantharellus amethysteus) jest większy i ma na kapeluszu liliowe do fioletowych łuseczki. Cantharellus romagnesianus ma jaśniejszy, ochrowożółty do białawego kapelusz i zwykle czerwonawą podstawę trzonu. Lejkowiec fioletowawy (Craterellus ianthinoxanthus) ma różowofioletowe listewki i rośnie w kępach na glebach wapiennych. Lisówka pomarańczowa (Hygrophoropsis aurantiaca) ma gęste, cienkie, widełkowato rozwidlone prawdziwe blaszki zamiast grubych, tępych listewek, bardziej miękki miąższ i licznie rośnie w lasach iglastych. Trujący kępkowiak oliwkowy (Omphalotus olearius) jest znacznie większy, rośnie w gęstych kępach na drewnie drzew liściastych i ma ostre, gęste prawdziwe blaszki.",
+        "notes": "Globalna ocena z 2024 roku klasyfikuje go jako gatunek najmniejszej troski (Least Concern), co odzwierciedla jego szeroki zasięg ogólny mimo rzadkości w wielu regionach. Widnieje na licznych europejskich krajowych czerwonych listach, w tym jako gatunek zagrożony w Polsce i Bułgarii, narażony w Czechach oraz o nieokreślonym stopniu zagrożenia w Niemczech."
+      },
+      "pt": {
+        "description": "Um pequeno e delicado fungo ectomicorrízico do género Cantharellus que frutifica isoladamente, em grupos dispersos ou em pequenos tufos em solos florestais ácidos e pobres em nutrientes. Nativo da Europa e do norte da Ásia, encontra-se amplamente distribuído pelas regiões temperadas de florestas caducifólias e mistas, mas permanece raro e localizado em grande parte da sua área de distribuição.",
+        "cap": "1–5 cm de diâmetro (ocasionalmente até 0,5 cm), inicialmente convexo com margem enrolada, rapidamente aplanado, tornando-se deprimido no centro e finalmente infundibuliforme, com margem fina, ondulada, lobada e encrespada ou recortada. A superfície seca e mate é finamente aveludada na juventude e torna-se lisa com a idade, de cor amarelo-alaranjada viva, laranja-damasco ou laranja-salmão a laranja-avermelhada, frequentemente mais escura no centro e mais pálida no bordo, desbotando para castanho-alaranjado ou bege-alaranjado pálido com o envelhecimento.",
+        "hymenium": "Pregas espessas, obtusas, relativamente espaçadas e decorrentes em vez de lâminas verdadeiras, descendo amplamente pelo estipe, irregularmente bifurcadas e ligadas por nervuras transversais (anastomosadas). De cor rosa-salmão pálido, amarelo-alaranjado pálido ou amarelada, nitidamente mais clara do que o chapéu, desbotando para amarelo-creme ou amarelo-acinzentado com a idade.",
+        "stipe": "1–4 cm de altura (ocasionalmente até 5 cm) e 0,2–0,8 cm de espessura (raramente até 1 cm), curto, cilíndrico ou ligeiramente encurvado, atenuado em direção à base e alargando-se suavemente para cima até ao chapéu, maciço na juventude e oco com a idade. Da mesma cor amarelo-alaranjada a laranja-amarelada mais pálida, liso a finamente aveludado, frequentemente ligeiramente mais claro na base e adquirindo um tom amarelo-alaranjado mais intenso quando manuseado.",
+        "flesh": "Fina, tenra e ligeiramente elástica a fibrosa, esbranquiçada a amarelado-pálida no estipe e laranja-pálida no chapéu. Possui um aroma suave a nitidamente frutado, que lembra damascos ou ameixas mirabela, e um sabor suave a ligeiramente ácido, vivo ou tenuemente apimentado.",
+        "sporePrint": "Amarelo-pálido a amarelo-ocre (por vezes descrita como branca a creme-pálido). Basidiósporos elipsoides, lisos, 8–12 × 4–6 µm.",
+        "habitat": "Ectomicorrízico em solos arenosos, argilo-arenosos ou argilosos ácidos, pobres em calcário e azoto — frequentemente em taludes e caminhos florestais nus ou esparsamente cobertos de musgo e com pouca vegetação herbácea — em florestas caducifólias e mistas maduras, sobretudo sob faia (Fagus) e carvalho (Quercus), com menor frequência sob cárpino (Carpinus), bétula (Betula), aveleira (Corylus), tília (Tilia) ou castanheiro (Castanea), e ocasionalmente sob coníferas como abeto (Abies) e espruce (Picea). Frutifica isoladamente, em grupos ou em pequenos tufos de junho a outubro.",
+        "uses": "Comestível e considerado um cogumelo bom e saboroso, embora o seu tamanho reduzido e a raridade geral na Europa façam com que seja raramente colhido e habitualmente deixado no local.",
+        "confusion": "Cantharellus cibarius é consideravelmente maior e mais robusto, de cor amarelo-gema uniforme sem tons laranja-salmão nem laranja-avermelhados, e tem carne mais espessa. Cantharellus amethysteus é maior e apresenta escamas lilases a violáceas no chapéu. Cantharellus romagnesianus tem chapéu amarelo-ocráceo mais pálido a esbranquiçado e tipicamente a base do estipe avermelhada. Craterellus ianthinoxanthus possui pregas rosa-violáceas e cresce em tufos sobre solos calcários. Hygrophoropsis aurantiaca apresenta lâminas verdadeiras apertadas, finas, em forma de lâmina e bifurcadas em vez de pregas espessas e obtusas, carne mais mole e cresce abundantemente em florestas de coníferas. O venenoso Omphalotus olearius é muito maior, cresce em tufos densos sobre madeira de folhosas e possui lâminas verdadeiras afiadas e apertadas.",
+        "notes": "Uma avaliação global de 2024 classifica-o como pouco preocupante (Least Concern), refletindo a sua ampla distribuição global apesar da escassez em muitas regiões. Consta de numerosas listas vermelhas nacionais europeias, incluindo como em perigo na Polónia e na Bulgária, vulnerável na República Checa e com estatuto de ameaça incerto na Alemanha."
+      },
+      "ro": {
+        "description": "O ciupercă ectomicorizică mică și delicată, care fructifică solitar, în grupuri răsfirate sau în buchete mici pe soluri forestiere acide și sărace în nutrienți. Originară din Europa și nordul Asiei, este larg răspândită în regiunile temperate cu păduri de foioase și de amestec, dar rămâne rară și localizată în cea mai mare parte a arealului său.",
+        "cap": "1–5 cm în diametru (ocazional chiar de la 0,5 cm), inițial convex cu marginea răsfrântă spre interior, apoi curând aplatizat, adâncit în centru și în cele din urmă în formă de pâlnie, cu marginea subțire, ondulată, lobată și încrețită sau festonată. Suprafața uscată și mată este fin catifelată la tinerețe și devine netedă cu vârsta, colorată galben-portocaliu viu, portocaliu-caisiu sau portocaliu-somon până la roșu-portocaliu, adesea mai închisă spre centru și mai palidă la margine, decolorându-se spre portocaliu-brun sau bej-portocaliu pal la bătrânețe.",
+        "hymenium": "Pliuri groase, obtuze, destul de distanțate, lung decurente pe picior în locul unor lamele adevărate, bifurcate neregulat și unite prin nervuri transversale (anastomozate). Sunt de culoare roz-somon pal, galben-portocaliu pal sau gălbuie, vizibil mai deschise decât pălăria, decolorându-se spre galben-crem sau galben-cenușiu cu vârsta.",
+        "stipe": "Înalt de 1–4 cm (ocazional până la 5 cm) și gros de 0,2–0,8 cm (rar până la 1 cm), scurt, cilindric sau ușor curbat, subțiat spre bază și lărgit treptat în sus spre pălărie, plin la tinerețe și gol în interior la bătrânețe. De aceeași culoare galben-portocalie până la galben-portocaliu mai pal, neted până la fin pâslos, adesea puțin mai deschis la bază și căpătând o nuanță mai intensă de galben-portocaliu la atingere.",
+        "flesh": "Subțire, fragedă și ușor elastică până la fibroasă, albicioasă până la galben-pal în picior și portocaliu-pal în pălărie. Are un miros slab până la pronunțat fructat, amintind de caise sau corcodușe galbene (mirabele), și un gust blând până la ușor acrișor, picant sau slab piperat.",
+        "sporePrint": "Galben-pal până la galben-ocru (uneori descrisă ca albă până la crem-pal). Bazidiosporii sunt elipsoidali, netezi, de 8–12 × 4–6 µm.",
+        "habitat": "Ectomicorizică pe soluri acide nisipoase, lutoase sau argiloase, sărace în calcar și azot — adesea pe taluzuri și poteci de pădure golașe sau acoperite rar cu mușchi și cu strat ierbos sărac — în păduri bătrâne de foioase și de amestec, în principal sub fag (Fagus) și stejar (Quercus), mai rar sub carpen (Carpinus), mesteacăn (Betula), alun (Corylus), tei (Tilia) sau castan comestibil (Castanea) și ocazional sub conifere precum bradul (Abies) și molidul (Picea). Fructifică solitar, în grupuri sau în mici buchete din iunie până în octombrie.",
+        "uses": "Comestibilă și considerată o ciupercă bună și gustoasă, însă dimensiunile mici și raritatea generală în Europa fac ca ea să fie culeasă rar și de obicei lăsată neatinsă.",
+        "confusion": "Gălbiorul (Cantharellus cibarius) este semnificativ mai mare și mai robust, uniform galben ca gălbenușul de ou, fără nuanțe portocaliu-somon sau roșu-portocalii, și are carnea mai groasă. Cantharellus amethysteus este mai mare și prezintă solzișori liliachii până la violeți pe pălărie. Cantharellus romagnesianus are pălăria mai palidă, galben-ocru până la albicioasă, și de regulă baza piciorului roșiatică. Craterellus ianthinoxanthus are pliuri roz-violacee și crește în buchete pe soluri calcaroase. Gălbiorul fals (Hygrophoropsis aurantiaca) are lamele adevărate dese, subțiri, ascuțite și bifurcate în locul pliurilor groase și obtuze, carne mai moale și crește din abundență în pădurile de conifere. Otrăvitoarea ciupercă a măslinului (Omphalotus olearius) este mult mai mare, crește în buchete dense pe lemn de foioase și are lamele adevărate ascuțite și dese.",
+        "notes": "O evaluare globală din 2024 o încadrează în categoria cu îngrijorare redusă (Least Concern), reflectând arealul său general extins în ciuda rarității din numeroase regiuni. Apare pe numeroase liste roșii naționale europene, inclusiv ca specie periclitată în Polonia și Bulgaria, vulnerabilă în Republica Cehă și cu statut de amenințare incert în Germania."
+      },
+      "ru": {
+        "description": "Небольшой изящный эктомикоризный гриб из рода лисичек, плодоносящий одиночно, рассеянными группами или небольшими сростками на кислых, бедных питательными веществами лесных почвах. Распространен в Европе и Северной Азии в зоне умеренных лиственных и смешанных лесов, однако на большей части своего ареала остается редким и встречается локально.",
+        "cap": "Диаметром 1–5 см (изредка до 0,5 см), сначала выпуклая с подвернутым краем, вскоре распростертая, с вдавленным центром и затем воронковидная, с тонким, волнистым, лопастным, курчавым или городчатым краем. Поверхность сухая, матовая, в молодости тонкобархатистая, с возрастом становится гладкой, ярко-желто-оранжевой, абрикосово-оранжевой или лососево-оранжевой до красновато-оранжевой, часто более темной в центре и светлее по краю, с возрастом выцветает до оранжево-коричневой или бледно-оранжево-бежевой.",
+        "hymenium": "Толстые, тупые, довольно редко расположенные складковидные нисходящие жилки (а не настоящие пластинки), далеко спускающиеся по ножке, неравномерно вильчато разветвленные и соединенные поперечными перемычками (анастомозами). Окрашены в бледно-лососево-розовый, бледно-оранжево-желтый или желтоватый цвет, заметно светлее шляпки, с возрастом выцветают до кремово-желтого или серовато-желтого.",
+        "stipe": "Высотой 1–4 см (изредка до 5 см) и толщиной 0,2–0,8 см (редко до 1 см), короткая, цилиндрическая или слегка изогнутая, сужающаяся книзу к основанию и плавно расширяющаяся кверху в шляпку, в молодости сплошная, с возрастом становится полой. Одноцветная со шляпкой, оранжево-желтая до более бледной желто-оранжевой, гладкая или тонковойлочная, часто слегка светлее у основания, при прикосновении приобретает более насыщенный желто-оранжевый оттенок.",
+        "flesh": "Тонкая, нежная, слегка упругая до волокнистой, беловато- или бледно-желтоватая в ножке и бледно-оранжевая в шляпке. Обладает мягким или отчетливым фруктовым ароматом, напоминающим абрикосы или мирабель, и мягким до слегка кисловатого, пикантного или слабо-перечного вкуса.",
+        "sporePrint": "Бледно-желтый до желто-охристого (иногда описывается как белый или бледно-кремовый). Базидиоспоры эллипсоидные, гладкие, 8–12 × 4–6 мкм.",
+        "habitat": "Эктомикоризный вид, произрастающий на кислых, бедных известью и азотом песчаных, суглинистых или глинистых почвах — нередко на оголенных или слабо поросших мхом лесных склонах и вдоль троп со скудным травяным покровом — в старых лиственных и смешанных лесах, преимущественно с буком (Fagus) и дубом (Quercus), реже с грабом (Carpinus), березой (Betula), лещиной (Corylus), липой (Tilia) или каштаном посевным (Castanea), а иногда и с хвойными породами, такими как пихта (Abies) и ель (Picea). Плодоносит одиночно, группами или небольшими сростками с июня по октябрь.",
+        "uses": "Съедобный и ценимый как хороший, ароматный гриб, однако из-за малых размеров и общей редкости в Европе его собирают редко и обычно оставляют в лесу.",
+        "confusion": "Cantharellus cibarius значительно крупнее и крепче, равномерно яично-желтого цвета без лососево-оранжевых или красновато-оранжевых оттенков и имеет более толстую мякоть. Cantharellus amethysteus крупнее и несет сиреневые или фиолетовые чешуйки на шляпке. Cantharellus romagnesianus имеет более бледную охристо-желтую или беловатую шляпку и обычно красноватое основание ножки. Craterellus ianthinoxanthus отличается розовато-фиолетовыми жилками и растет сростками на известковых почвах. Hygrophoropsis aurantiaca имеет частые, тонкие, лезвиевидные разветвленные настоящие пластинки вместо толстых тупых жилок, более мягкую мякоть и обильно растет в хвойных лесах. Ядовитый Omphalotus olearius намного крупнее, растет плотными пучками на древесине лиственных пород и имеет острые частые настоящие пластинки.",
+        "notes": "По глобальной оценке 2024 года виду присвоен статус «вызывающий наименьшие опасения» (Least Concern), что отражает его широкий общий ареал, несмотря на редкость во многих регионах. Он включен в многочисленные национальные красные списки Европы, в том числе как находящийся под угрозой исчезновения в Польше и Болгарии, уязвимый в Чехии и с неопределенным статусом угрозы в Германии."
+      },
+      "sk": {
+        "description": "Malá, jemná ektomykorízna huba, ktorá rastie jednotlivo, v roztrúsených skupinách alebo v malých trsoch na kyslých, živinami chudobných lesných pôdach. Pôvodná je v Európe a severnej Ázii; v miernom pásme listnatých a zmiešaných lesov má široké rozšírenie, no na väčšine svojho areálu zostáva zriedkavá a lokálna.",
+        "cap": "Priemer 1–5 cm (ojedinele len 0,5 cm), spočiatku klenutý s podvinutým okrajom, čoskoro plochý, v strede vtlačený a napokon lievikovitý s tenkým, zvlneným, laločnatým a zúbkatým alebo kučeravým okrajom. Suchý, matný povrch je za mladi jemne zamatový a vekom olysieva; sfarbený je žiarivo žltooranžovo, marhuľovooranžovo alebo lososovooranžovo až červenooranžovo, v strede často tmavšie a pri okraji bledšie, v starobe bledne do oranžovohneda alebo bledo oranžovobéžova.",
+        "hymenium": "Hrubé, tupé, pomerne riedke, zbiehavé lišty namiesto pravých lupeňov, siahajúce ďaleko po hlúbiku, nepravidelne vidlicovito rozvetvené a priečne pospájané (anastomózujúce). Majú bledo lososovoružovú, bledo oranžovožltú alebo žltkastú farbu, sú zreteľne bledšie než klobúk a vekom blednú do krémovožlta alebo sivožlta.",
+        "stipe": "Vysoký 1–4 cm (ojedinele do 5 cm) a hrubý 0,2–0,8 cm (zriedkavo do 1 cm), krátky, valcovitý alebo mierne prehnutý, smerom k báze sa zužuje a hore plynulo prechádza do klobúka, za mladi plný a v starobe dutý. Sfarbený je rovnako oranžovožlto až bledo žltooranžovo, hladký až jemne plstnatý, na báze často o niečo bledší a na otlačených miestach tmavne do sýtejšej žltooranžovej.",
+        "flesh": "Tenká, jemná a mierne pružná až vláknitá, v hlúbiku belavá až bledožltkastá a v klobúku bledooranžová. Vôňa je slabá až výrazne ovocná, pripomínajúca marhule alebo mirabelky, chuť mierna až slabo kyslastá, pikantná alebo jemne štipľavá.",
+        "sporePrint": "Bledožltý až žltookrový (niekedy uvádzaný ako biely až bledokrémový). Bazídiospóry sú elipsoidné, hladké, 8–12 × 4–6 µm.",
+        "habitat": "Ektomykorízna huba na kyslých, na vápnik a dusík chudobných piesočnatých, hlinitých alebo ílovitých pôdach — často na holých alebo riedko machom porastených lesných svahoch a chodníkoch s chudobným bylinným podrastom — v starších listnatých a zmiešaných lesoch, predovšetkým pod bukom (Fagus) a dubom (Quercus), menej často pod hrabom (Carpinus), brezou (Betula), lieskou (Corylus), lipou (Tilia) alebo gaštanom jedlým (Castanea) a ojedinele aj pod ihličnanmi, ako je jedľa (Abies) a smrek (Picea). Plodnice rastú jednotlivo, v skupinách alebo v malých trsoch od júna do októbra.",
+        "uses": "Jedlá a považovaná za dobrú, chuťovo výraznú hubu, no pre svoju malú veľkosť a celkovú vzácnosť v Európe sa zbiera len zriedka a zvyčajne sa ponecháva v lese.",
+        "confusion": "Kuriatko jedlé (Cantharellus cibarius) je výrazne väčšie a mäsitejšie, rovnomerne žĺtkovožlté bez lososovooranžových či červenooranžových tónov a má hrubšiu dužinu. Kuriatko ametystové (Cantharellus amethysteus) je väčšie a na klobúku má lilavé až fialové šupinky. Kuriatko Romagnesiho (Cantharellus romagnesianus) má bledší okrovožltý až belavý klobúk a zvyčajne červenkastú bázu hlúbika. Lievikovec fialovohnedý (Craterellus ianthinoxanthus) má ružovofialové lišty a rastie v trsoch na vápenatých pôdach. Líška oranžová (Hygrophoropsis aurantiaca) má husté, tenké, vidlicovito rozvetvené pravé lupene namiesto hrubých tupých líšt, mäkšiu dužinu a hojne rastie v ihličnatých lesoch. Jedovatá hliva olivová (Omphalotus olearius) je oveľa väčšia, rastie v hustých trsoch na dreve listnáčov a má ostré, husté pravé lupene.",
+        "notes": "Globálne hodnotenie z roku 2024 ju zaraďuje medzi málo dotknuté druhy (Least Concern), čo odráža jej široký celkový areál napriek vzácnosti v mnohých regiónoch. Figuruje v mnohých európskych národných červených zoznamoch vrátane kategórie ohrozený druh v Poľsku a Bulharsku, zraniteľný druh v Českej republike a druh s neistým stupňom ohrozenia v Nemecku."
+      },
+      "sl": {
+        "description": "Majhna, nežna ektomikorizna lisička, ki raste posamično, v razpršenih skupinah ali v manjših šopkih na kislih, s hranili revnih gozdnih tleh. Doma je v Evropi in severni Aziji ter je razširjena v zmernem pasu listnatih in mešanih gozdov, vendar je na večjem delu svojega območja razširjenosti redka in se pojavlja le lokalno.",
+        "cap": "Premera 1–5 cm (občasno tudi le 0,5 cm), sprva izbočen s podvihanim robom, kmalu se zravna, v sredini udrt in končno lijakast s tankim, valovitim, krpastim ter nakodranim ali nazobčanim robom. Suha, nesvetleča površina je v mladosti drobno žametasta in s starostjo postane gladka; obarvana je živo rumeno-oranžno, marelično oranžno ali lososovo oranžno do rdečkasto oranžno, pogosto temnejša proti sredini in svetlejša ob robu, v starosti pa obledi v oranžno-rjavo ali bledo oranžno-bež.",
+        "hymenium": "Debele, tope, precej redko razporejene, gubaste poraščene letvice namesto pravih lističev, ki segajo globoko po betu navzdol, neenakomerno viličasto razvejane in prečno povezane (anastomozirane). Obarvane so bledo lososovo rožnato, bledo oranžno-rumeno ali rumenkasto, opazno svetlejše od klobuka, s starostjo pa obledijo v kremno rumeno ali sivkasto rumeno.",
+        "stipe": "Visok 1–4 cm (občasno do 5 cm) in debel 0,2–0,8 cm (redko do 1 cm), kratek, valjast ali rahlo ukrivljen, proti dnišču zožen in navzgor gladko razširjen v klobuk, v mladosti poln, s starostjo pa postane votel. Enake oranžno-rumene do svetlejše rumeno-oranžne barve kot klobuk, gladek do drobno polsten, pri dnišču pogosto nekoliko svetlejši, na mestih dotika pa postane globlje rumeno-oranžen.",
+        "flesh": "Tanko, nežno in rahlo prožno do vlaknato, belkasto do bledo rumenkasto v betu in bledo oranžno v klobuku. Ima blag do izrazito saden vonj, ki spominja na marelice ali mirabele, ter blag do rahlo kiselkast, pikanten ali šibko poprast okus.",
+        "sporePrint": "Bledo rumen do rumeno-okrast (včasih opisan kot bel do bledo kremen). Bazidiospore so elipsoidne, gladke, velike 8–12 × 4–6 µm.",
+        "habitat": "Ektomikorizna vrsta na kislih, z apnencem in dušikom revnih peščenih, ilovnatih ali glinastih tleh — pogosto na golih ali z mahom redko poraslih gozdnih brežinah in poteh s skromno zeliščno podrastjo — v starejših listnatih in mešanih gozdovih, predvsem z bukvijo (Fagus) in hrastom (Quercus), redkeje z gabrom (Carpinus), brezo (Betula), lesko (Corylus), lipo (Tilia) ali pravim kostanjem (Castanea), občasno pa tudi z iglavci, kot sta jelka (Abies) in smreka (Picea). Raste posamično, v skupinah ali manjših šopkih od junija do oktobra.",
+        "uses": "Užitna in cenjena kot dobra, okusna goba, vendar jo zaradi majhnosti in splošne redkosti po Evropi nabirajo le redko in jo običajno pustijo v naravi.",
+        "confusion": "Cantharellus cibarius je precej večji in čvrstejši, enakomerno jajčno rumen brez lososovo oranžnih ali rdečkasto oranžnih odtenkov ter ima debelejše meso. Cantharellus amethysteus je večji in ima na klobuku lila do vijoličaste luske. Cantharellus romagnesianus ima svetlejši okrasto rumen do belkast klobuk in običajno rdečkasto dnišče beta. Craterellus ianthinoxanthus ima rožnato-vijoličaste letvice in raste v šopkih na apnenčastih tleh. Hygrophoropsis aurantiaca ima goste, tanke, ostrorobe viličaste prave lističe namesto debelih topih letvic, mehkejše meso in obilno raste v iglastih gozdovih. Strupeni Omphalotus olearius je veliko večji, raste v gostih šopkih na lesu listavcev in ima ostre, goste prave lističe.",
+        "notes": "Globalna ocena iz leta 2024 jo uvršča v kategorijo najmanj ogrožene vrste (Least Concern), kar odraža njeno široko splošno razširjenost kljub redkosti v številnih regijah. Uvrščena je na številne evropske nacionalne rdeče sezname, med drugim kot ogrožena na Poljskem in v Bolgariji, ranljiva na Češkem ter z negotovim statusom ogroženosti v Nemčiji."
+      },
+      "sr": {
+        "description": "Мала, нежна ектомикоризна лисичарка која плодоноси појединачно, у раштрканим групама или у мањим бусенима на киселим, хранљивим материјама сиромашним шумским земљиштима. Природно је распрострањена у Европи и северној Азији у умереним листопадним и мешовитим шумама, али је на већем делу свог ареала ретка и јавља се локално.",
+        "cap": "Пречника 1–5 цм (повремено и само 0,5 цм), испрва испупчен са подвијеним рубом, убрзо се заравњује, у средини удубљује и на крају постаје левкаст са танким, таласастим, режњевитим и набораним или назубљеним рубом. Сува, мат површина је у младости фино сомотаста, а са старошћу постаје глатка; обојена је живо жутонаранџасто, кајсијонаранџасто или лососнаранџасто до црвенкастонаранџасто, често тамнија према средини и светлија при рубу, а у старости бледи у наранџастосмеђу или бледонаранџастобеж.",
+        "hymenium": "Дебеле, тупе, прилично ретко распоређене, наборасте силазне жилице уместо правих листића, које се спуштају дубоко низ дршку, неправилно рачвасте и попречно повезане (анастомозиране). Бледолососружичасте, бледонаранџастожуте или жућкасте боје, приметно светлије од шешира, а са старошћу бледе у кремастожуту или сивкастожуту.",
+        "stipe": "Висине 1–4 цм (повремено до 5 цм) и дебљине 0,2–0,8 цм (ретко до 1 цм), кратка, ваљкаста или благо савијена, сужава се према основи и глатко шири нагоре у шешир, у младости пуна, а са старошћу постаје шупља. Истобојна са шеширом, наранџастожута до светлије жутонаранџаста, глатка до фино пустенаста, при основи често нешто светлија, а на додир добија дубљу жутонаранџасту нијансу.",
+        "flesh": "Танко, нежно и благо еластично до влакнасто, беличасто до бледожућкасто у дршци и бледонаранџасто у шеширу. Има благ до изразито воћни мирис који подсећа на кајсије или мирабеле, и благ до благо киселкаст, пикантан или слабо папрен укус.",
+        "sporePrint": "Бледожут до жутоокер (понекад се описује као бео до бледокрем). Базидиоспоре су елипсоидне, глатке, 8–12 × 4–6 мкм.",
+        "habitat": "Ектомикоризна врста на киселим, кречњаком и азотом сиромашним песковитим, иловастим или глиновитим земљиштима — често на голим или оскудно маховином обраслим шумским падинама и стазама са слабим зељастим покривачем — у старијим листопадним и мешовитим шумама, првенствено са буквом (Fagus) и храстом (Quercus), ређе са грабом (Carpinus), брезом (Betula), леском (Corylus), липом (Tilia) или питомим кестеном (Castanea), а повремено и са четинарима попут јеле (Abies) и смрче (Picea). Плодоноси појединачно, у групама или мањим бусенима од јуна до октобра.",
+        "uses": "Јестива и цењена као добра, укусна гљива, али се због малих димензија и опште реткости широм Европе ретко бере и обично остаје неубрана.",
+        "confusion": "Cantharellus cibarius је знатно већи и чвршћи, једнолико жуманцастожут без лососнаранџастих или црвенкастонаранџастих тонова и има дебље месо. Cantharellus amethysteus је већи и има лила до љубичасте љуспице на шеширу. Cantharellus romagnesianus има светлији окерастожут до беличаст шешир и обично црвенкасту основу дршке. Craterellus ianthinoxanthus има ружичастољубичасте жилице и расте у бусенима на кречњачким земљиштима. Hygrophoropsis aurantiaca има густе, танке, оштре рачвасте праве листиће уместо дебелих тупих жилица, мекше месо и обилно расте у четинарским шумама. Отровни Omphalotus olearius је много већи, расте у густим бусенима на дрвету лишћара и има оштре, густе праве листиће.",
+        "notes": "Глобална процена из 2024. године сврстава је у категорију најмање бриге (Least Concern), што одражава њену широку укупну распрострањеност упркос реткости у многим регионима. Налази се на бројним европским националним црвеним листама, укључујући категорију угрожене врсте у Пољској и Бугарској, рањиве у Чешкој и врсте са неизвесним статусом угрожености у Немачкој."
+      },
+      "sv": {
+        "description": "En liten, späd ektomykorrhizabildande kantarell som fruktificerar enstaka, i spridda grupper eller i små tuvor på sur, näringsfattig skogsmark. Den hör hemma i Europa och norra Asien och är utbredd i tempererade löv- och blandskogsområden, men är sällsynt och lokal i stora delar av sitt utbredningsområde.",
+        "cap": "1–5 cm i diameter (ibland ner till 0,5 cm), först välvd med inrullad kant, snart utbredd, nedsänkt i mitten och slutligen trattformad med en tunn, vågig, flikig och krusig eller naggad kant. Den torra, matta ytan är fint sammetsluden som ung och blir slät med åldern, färgad intensivt gulorange, aprikosorange eller laxorange till rödorange, ofta mörkare mot mitten och ljusare vid kanten, och bleknar med åldern till orangebrun eller blekt orangebeige.",
+        "hymenium": "Tjocka, trubbiga, ganska glest ställda, veckliknande nedlöpande åsar i stället för egentliga skivor, som löper långt ner på foten, oregelbundet gaffelgrenade och förbundna med tvärådror (anastomoserande). Färgade blekt laxrosa, blekt orangegula eller gulaktiga, tydligt ljusare än hatten, och bleknar med åldern till gräddgula eller grågula.",
+        "stipe": "1–4 cm hög (ibland upp till 5 cm) och 0,2–0,8 cm tjock (sällan upp till 1 cm), kort, cylindrisk eller svagt böjd, avsmalnande nedåt mot basen och jämnt vidgad uppåt i hatten, kompakt som ung och blir ihålig med åldern. Samma orangegula till ljusare gulorange färg som hatten, slät till fint filtad, ofta något ljusare vid basen, och mörknar till djupare gulorange vid beröring.",
+        "flesh": "Tunt, mört och svagt elastiskt till trådigt, vitaktigt till blekt gulaktigt i foten och blekt orange i hatten. Det har en mild till tydligt fruktig doft som påminner om aprikoser eller mirabeller, och en mild till lätt syrlig, pikant eller svagt pepprig smak.",
+        "sporePrint": "Blekgult till gulockra (ibland beskrivet som vitt till blekt gräddvitt). Basidiesporer ellipsoida, släta, 8–12 × 4–6 µm.",
+        "habitat": "Ektomykorrhizabildande på sur, kalk- och kvävefattig sand-, ler- eller mulljord — ofta på bara eller glest mossklädda skogsslänter och stigar med sparsam örtvegetation — i äldre löv- och blandskogar, främst med bok (Fagus) och ek (Quercus), mer sällan med avenbok (Carpinus), björk (Betula), hassel (Corylus), lind (Tilia) eller äkta kastanj (Castanea), samt ibland med barrträd som ädelgran (Abies) och gran (Picea). Den fruktificerar enstaka, i grupper eller i små tuvor från juni till oktober.",
+        "uses": "Ätlig och ansedd som en god, smakrik svamp, men dess ringa storlek och allmänna sällsynthet i Europa gör att den sällan plockas och vanligtvis lämnas orörd.",
+        "confusion": "Cantharellus cibarius är betydligt större och kraftigare, jämnt äggulegul utan laxorange eller rödorange toner, och har tjockare kött. Cantharellus amethysteus är större och har lila till violetta fjäll på hatten. Cantharellus romagnesianus har en ljusare ockragul till vitaktig hatt och vanligen en rödaktig fotbas. Craterellus ianthinoxanthus har rosavioletta åsar och växer tuvig på kalkrik mark. Hygrophoropsis aurantiaca har täta, tunna, knivskarpa gaffelgrenade egentliga skivor i stället för tjocka, trubbiga åsar, mjukare kött och växer rikligt i barrskogar. Den giftiga Omphalotus olearius är mycket större, växer i täta tuvor på lövved och har vassa, täta egentliga skivor.",
+        "notes": "En global bedömning från 2024 klassificerar den som Livskraftig (Least Concern), vilket speglar dess breda totala utbredning trots att den är sällsynt i många regioner. Den finns upptagen på ett flertal europeiska nationella rödlistor, bland annat som starkt hotad i Polen och Bulgarien, sårbar i Tjeckien och med osäker hotstatus i Tyskland."
+      },
+      "tr": {
+        "description": "Asidik ve besin açısından fakir orman topraklarında tek tek, dağınık gruplar hâlinde veya küçük kümeler oluşturarak meyve veren küçük ve narin bir ektomikorizal mantardır. Avrupa ve Kuzey Asya'ya özgü olan tür, ılıman geniş yapraklı ve karışık orman bölgelerinde geniş bir yayılım gösterse de dağılım alanının büyük bölümünde nadir ve yerel kalır.",
+        "cap": "1–5 cm çapında (bazen 0,5 cm'ye kadar düşebilir); başlangıçta kenarı içe kıvrık ve dışbükeydir, kısa sürede düzleşir, ortası çukurlaşır ve sonunda ince, dalgalı, loplu ve fırfırlı veya oymalı kenarlı huni biçimini alır. Kuru ve mat yüzeyi gençken ince kadifemsidir, yaşlandıkça pürüzsüzleşir; canlı sarı-turuncu, kayısı turuncusu veya somon turuncusundan kırmızımsı turuncuya kadar değişen renklerdedir, genellikle ortaya doğru daha koyu, kenarda daha soluktur ve yaşlandıkça turuncu-kahverengiye veya soluk turuncu-beje döner.",
+        "hymenium": "Gerçek lameller yerine sap boyunca belirgin biçimde aşağıya uzanan, kalın, küt, oldukça seyrek aralıklı, düzensiz çatallanan ve enine damarlarla birbirine bağlanan (anastomozlu) katlantı benzeri kıvrımlar taşır. Soluk somon pembesi, soluk turuncu-sarı veya sarımsı renktedir; şapkadan belirgin biçimde daha açıktır ve yaşlandıkça krem-sarı veya grimsi sarıya solar.",
+        "stipe": "1–4 cm boyunda (bazen 5 cm'ye kadar) ve 0,2–0,8 cm kalınlığında (nadiren 1 cm'ye kadar), kısa, silindirik veya hafifçe eğri, tabana doğru incelen ve yukarıya doğru şapkayla yumuşakça birleşecek biçimde genişleyen yapıdadır; gençken içi doludur, yaşlandıkça içi boşalır. Şapkayla uyumlu turuncu-sarıdan daha soluk sarı-turuncuya kadar renklenir, pürüzsüz veya ince keçemsidir, tabanda çoğu zaman biraz daha açıktır ve dokunulduğunda daha koyu sarı-turuncuya döner.",
+        "flesh": "İnce, yumuşak ve hafif elastikten lifliye kadar değişen yapıdadır; sapta beyazımsı ila soluk sarımsı, şapkada ise soluk turuncudur. Kayısı veya mirabel eriğini andıran hafiften belirgine uzanan meyvemsi bir kokuya ve hafiften hafifçe ekşimsi, keskin veya belirsiz biberimsi bir tada sahiptir.",
+        "sporePrint": "Soluk sarıdan sarı-okraya (bazen beyazdan soluk kreme olarak tanımlanır). Bazidiyosporlar elipsoit, pürüzsüz, 8–12 × 4–6 µm.",
+        "habitat": "Yaşlı geniş yapraklı ve karışık ormanlarda, çoğu zaman otsu örtünün az olduğu çıplak veya seyrek yosunlu orman yamaçları ve patikalarında, kireç ve azot bakımından fakir asidik kumlu, tınlı veya killi topraklarda ektomikorizal olarak yetişir; başlıca kayın (Fagus) ve meşe (Quercus), daha seyrek olarak gürgen (Carpinus), huş (Betula), fındık (Corylus), ıhlamur (Tilia) veya kestane (Castanea), zaman zaman da göknar (Abies) ve ladin (Picea) gibi ibrelilerle ilişkilidir. Haziran ayından ekim ayına kadar tek tek, gruplar hâlinde veya küçük demetler biçiminde meyve verir.",
+        "uses": "Yenilebilir ve iyi, lezzetli bir mantar olarak değerlendirilir; ancak küçük boyutu ve Avrupa genelindeki nadirliği nedeniyle nadiren toplanır ve çoğunlukla doğada bırakılır.",
+        "confusion": "Cantharellus cibarius belirgin biçimde daha büyük ve daha sağlam yapılıdır, somon turuncusu veya kırmızımsı turuncu tonlar taşımadan tekdüze yumurta sarısı renktedir ve etli kısmı daha kalındır. Cantharellus amethysteus daha büyüktür ve şapkasında leylak renginden mora kadar değişen pullar bulunur. Cantharellus romagnesianus daha soluk okra-sarıdan beyazımsıya kadar değişen bir şapkaya ve tipik olarak kırmızımsı bir sap tabanına sahiptir. Craterellus ianthinoxanthus pembemsi mor kıvrımlara sahiptir ve kireçli topraklarda kümeler hâlinde büyür. Hygrophoropsis aurantiaca kalın küt kıvrımlar yerine sık, ince, bıçak benzeri çatallı gerçek lamellere ve daha yumuşak bir etli kısma sahiptir; ibreli ormanlarda bolca yetişir. Zehirli Omphalotus olearius çok daha büyüktür, geniş yapraklı ağaç odunları üzerinde sık kümeler oluşturur ve keskin, sık dizili gerçek lameller taşır.",
+        "notes": "2024 tarihli küresel bir değerlendirme, birçok bölgedeki nadirliğine rağmen geniş genel dağılım alanını yansıtacak biçimde türü Asgari Endişe (Least Concern) kategorisinde sınıflandırır. Polonya ve Bulgaristan'da tehlikede, Çekya'da hassas ve Almanya'da tehdit durumu belirsiz olmak üzere çok sayıda Avrupa ulusal kırmızı listesinde yer alır."
+      },
+      "uk": {
+        "description": "Невеликий тендітний ектомікоризний гриб із роду лисичок, який плодоносить поодиноко, розсіяними групами або невеликими зростками на кислих, бідних на поживні речовини лісових ґрунтах. Поширений у Європі та Північній Азії в зоні помірних листяних і мішаних лісів, проте на більшій частині свого ареалу залишається рідкісним і трапляється локально.",
+        "cap": "Діаметром 1–5 см (зрідка до 0,5 см), спочатку опукла із загнутим усередину краєм, невдовзі розпростерта, з увігнутим центром і згодом лійкоподібна, з тонким, хвилястим, лопатевим, кучерявим або городчастим краєм. Суха матова поверхня в молодості тонкооксамитова, з віком стає гладенькою, яскраво-жовто-оранжевою, абрикосово-оранжевою або лососево-оранжевою до червонувато-оранжевої, часто темнішою в центрі та світлішою по краю, з віком вицвітає до оранжево-коричневої або блідо-оранжево-бежевої.",
+        "hymenium": "Товсті, тупі, досить рідко розташовані складкоподібні збіжні жилки (а не справжні пластинки), що далеко спускаються по ніжці, нерівномірно вилчасто розгалужені та з'єднані поперечними перемичками (анастомозами). Забарвлені в блідо-лососево-рожевий, блідо-оранжево-жовтий або жовтуватий колір, помітно світліші за шапинку, з віком вицвітають до кремово-жовтого чи сірувато-жовтого.",
+        "stipe": "Висотою 1–4 см (зрідка до 5 см) і товщиною 0,2–0,8 см (рідко до 1 см), коротка, циліндрична або злегка вигнута, звужується донизу до основи і плавно розширюється догори в шапинку, у молодості суцільна, з віком стає порожнистою. Одноколірна з шапинкою, оранжево-жовта до блідішої жовто-оранжевої, гладенька або тонкоповстиста, часто трохи світліша біля основи, у місцях дотику набуває глибшого жовто-оранжевого відтінку.",
+        "flesh": "Тонка, ніжна, злегка пружна до волокнистої, білувата або блідо-жовтувата в ніжці та блідо-оранжева в шапинці. Має м'який або виразний фруктовий аромат, що нагадує абрикоси чи мирабель, і м'який до злегка кислуватого, пікантного або слабко перцевого смак.",
+        "sporePrint": "Блідо-жовтий до жовто-вохристого (іноді описується як білий або блідо-кремовий). Базидіоспори еліпсоїдні, гладенькі, 8–12 × 4–6 мкм.",
+        "habitat": "Ектомікоризний вид, що росте на кислих, бідних на вапно та азот піщаних, суглинкових або глинистих ґрунтах — часто на оголених або слабо вкритих мохом лісових схилах і вздовж стежок зі скупим трав'яним покривом — у старих листяних і мішаних лісах, переважно з буком (Fagus) та дубом (Quercus), рідше з грабом (Carpinus), березою (Betula), ліщиною (Corylus), липою (Tilia) або каштаном їстівним (Castanea), а інколи з хвойними породами, як-от ялиця (Abies) та ялина (Picea). Плодоносить поодиноко, групами або невеликими пучками з червня по жовтень.",
+        "uses": "Їстівний гриб, який цінується за добрий смак і аромат, однак через невеликі розміри та загальну рідкісність у Європі його збирають зрідка і зазвичай залишають незібраним.",
+        "confusion": "Cantharellus cibarius значно більший і міцніший, рівномірно яєчно-жовтого кольору без лососево-оранжевих чи червонувато-оранжевих відтінків і має товстіший м'якуш. Cantharellus amethysteus більший і має бузкові чи фіолетові лусочки на шапинці. Cantharellus romagnesianus має блідішу вохристо-жовту або білувату шапинку і зазвичай червонувату основу ніжки. Craterellus ianthinoxanthus має рожевувато-фіолетові жилки й росте зростками на вапняних ґрунтах. Hygrophoropsis aurantiaca має густі, тонкі, лезоподібні розгалужені справжні пластинки замість товстих тупих жилок, м'якший м'якуш і рясно росте у хвойних лісах. Отруйний Omphalotus olearius набагато більший, росте щільними пучками на деревині листяних порід і має гострі густі справжні пластинки.",
+        "notes": "За глобальною оцінкою 2024 року вид віднесено до категорії найменшого ризику (Least Concern), що відображає його широкий загальний ареал попри рідкісність у багатьох регіонах. Він фігурує в численних європейських національних червоних списках, зокрема як вид під загрозою зникнення в Польщі та Болгарії, вразливий у Чехії та з невизначеним статусом загрози в Німеччині."
+      },
+      "zh": {
+        "description": "一種小型、纖細的外生菌根菇類，單生、散生或成小叢生於酸性、貧瘠的林地土壤上。原產於歐洲與亞洲北部，廣泛分布於溫帶闊葉林及針闊混交林區，但在其大部分分布範圍內仍屬罕見且呈局部分布。",
+        "cap": "菌蓋直徑1–5 cm（偶爾小至0.5 cm），初時半球形至凸鏡形且邊緣內捲，不久展平、中央下凹，最終呈漏斗狀，邊緣薄、波狀、裂瓣狀且呈皺褶或扇貝狀。表面乾燥、無光澤，幼時具細緻絨毛，老後轉為平滑；色澤呈鮮明的黃橙色、杏橙色或鮭魚橙色至紅橙色，中央常較深而邊緣較淡，老熟後褪為橙褐色或淡橙米色。",
+        "hymenium": "具厚實、鈍圓、排列較疏且呈褶狀的延生脈狀褶，而非真正的菌褶，明顯沿菌柄向下延伸，不規則分叉並具橫脈相連。呈淡鮭魚粉紅色、淡橙黃色或淡黃色，明顯較菌蓋淺淡，老後褪為乳黃色或灰黃色。",
+        "stipe": "菌柄高1–4 cm（偶爾可達5 cm）、粗0.2–0.8 cm（罕見達1 cm），短小，圓柱形或微彎，向基部漸細，向上平滑擴展並與菌蓋相連，幼時實心，老後轉為中空。與菌蓋同色，呈橙黃色至較淡的黃橙色，平滑至具細絨毛，基部常略淺，觸碰處會轉為較深的黃橙色。",
+        "flesh": "菌肉薄而柔嫩，微具彈性至纖維質，菌柄內呈類白色至淡黃色，菌蓋內呈淡橙色。具溫和至明顯的果香氣味，類似杏桃或黃香李；味道溫和至微酸、帶清新酸意或微辛辣。",
+        "sporePrint": "孢子印呈淡黃色至黃赭色（有時描述為白色至淡乳白色）。擔孢子橢圓形，平滑，大小8–12 × 4–6 µm。",
+        "habitat": "外生菌根菌，生長於酸性、缺乏石灰質與氮素的砂質、壤質或黏質土壤上——常見於草本植物稀少的裸露或稀疏長苔的林間坡坎與小徑旁——棲息於成熟闊葉林與混交林中，主要與山毛櫸（Fagus）和櫟樹（Quercus）共生，較少見於鵝耳櫪（Carpinus）、樺木（Betula）、榛木（Corylus）、椴樹（Tilia）或栗樹（Castanea）林下，偶爾亦與冷杉（Abies）及雲杉（Picea）等針葉樹共生。6月至10月間單生、群生或成小叢出菇。",
+        "uses": "可食且被視為風味良好的優質食用菌，但由於子實體細小且在歐洲各地普遍罕見，極少被採集，通常任其留在林間而不予採收。",
+        "confusion": "Cantharellus cibarius體型明顯更大且更粗壯，通體呈均勻的蛋黃色而無鮭魚橙色或紅橙色調，菌肉亦較厚。Cantharellus amethysteus體型較大，菌蓋表面具淡紫至紫色鱗片。Cantharellus romagnesianus菌蓋色澤較淡，呈赭黃色至類白色，且菌柄基部通常帶紅色。Craterellus ianthinoxanthus具粉紫色脈狀褶，叢生於鈣質土壤上。Hygrophoropsis aurantiaca具密集、薄而呈刀片狀分叉的真正菌褶而非厚鈍的脈狀褶，菌肉較柔軟，且大量生長於針葉林中。有毒的Omphalotus olearius體型大得多，成密叢生長於落葉樹木材上，並具有鋒利且密集的真正菌褶。",
+        "notes": "2024年的一項全球評估將其列為無危 (Least Concern)，反映出儘管在許多地區相當罕見，其整體分布範圍仍相當廣泛。本種名列多個歐洲國家紅皮書，包括在波蘭與保加利亞列為瀕危、在捷克列為易危，以及在德國列為受威脅狀態不明。"
+      },
+      "zh-hans": {
+        "description": "一种小型、纤细的外生菌根菌类，单生、散生或成小丛生于酸性、贫瘠的林地土壤上。原产于欧洲和亚洲北部，广泛分布于温带阔叶林及针阔混交林区，但在其大部分分布范围内仍属罕见且呈局部分布。",
+        "cap": "菌盖直径1–5 cm（偶尔小至0.5 cm），初时呈凸镜形且边缘内卷，不久展平、中央下凹，最终呈漏斗状，边缘薄、波状、裂瓣状且具皱褶或扇贝状起伏。表面干燥、无光泽，幼时具细腻绒毛，老后转为平滑；呈鲜艳的黄橙色、杏橙色或鲑鱼橙色至红橙色，中央常较深而边缘较淡，老熟后褪为橙褐色或淡橙米色。",
+        "hymenium": "具厚实、钝圆、排列较疏且呈褶状的延生脉状褶，而非真正的菌褶，明显沿菌柄向下延伸，不规则分叉并具横脉相连。呈淡鲑鱼粉红色、淡橙黄色或淡黄色，明显较菌盖浅淡，老后褪为乳黄色或灰黄色。",
+        "stipe": "菌柄高1–4 cm（偶尔可达5 cm）、粗0.2–0.8 cm（罕见达1 cm），短小，圆柱形或微弯，向基部渐细，向上平滑扩展并与菌盖相连，幼时实心，老后转为空心。与菌盖同色，呈橙黄色至较淡的黄橙色，平滑至具细绒毛，基部常略浅，触碰处会转为更深的黄橙色。",
+        "flesh": "菌肉薄而柔嫩，微具弹性至纤维质，菌柄内呈类白色至淡黄色，菌盖内呈淡橙色。具温和至明显的果香气味，类似杏或黄香李；味道温和至微酸、带清新酸意或微辛辣。",
+        "sporePrint": "孢子印呈淡黄色至黄赭色（有时描述为白色至淡乳白色）。担孢子椭圆形，平滑，大小8–12 × 4–6 µm。",
+        "habitat": "外生菌根菌，生长于酸性、缺乏石灰质和氮素的砂质、壤质或黏质土壤上——常见于草本植物稀少的裸露或稀疏长苔的林间坡坎与小径旁——栖息于成熟阔叶林与混交林中，主要与水青冈（Fagus）和栎树（Quercus）共生，较少见于鹅耳枥（Carpinus）、桦树（Betula）、榛树（Corylus）、椴树（Tilia）或栗树（Castanea）林下，偶尔也与冷杉（Abies）和云杉（Picea）等针叶树共生。6月至10月间单生、群生或成小丛出菇。",
+        "uses": "可食且被视为风味良好的优质食用菌，但由于子实体细小且在欧洲各地普遍罕见，极少被采集，通常任其留在林间而不予采收。",
+        "confusion": "Cantharellus cibarius体型明显更大且更粗壮，通体呈均匀的蛋黄色而无鲑鱼橙色或红橙色调，菌肉也较厚。Cantharellus amethysteus体型较大，菌盖表面具淡紫至紫色鳞片。Cantharellus romagnesianus菌盖色泽较淡，呈赭黄色至类白色，且菌柄基部通常带红色。Craterellus ianthinoxanthus具粉紫色脉状褶，丛生于钙质土壤上。Hygrophoropsis aurantiaca具密集、薄而呈刀片状分叉的真正菌褶而非厚钝的脉状褶，菌肉较柔软，且大量生长于针叶林中。有毒的Omphalotus olearius体型大得多，成密丛生长于落叶树木材上，并具有锋利且密集的真正菌褶。",
+        "notes": "2024年的一项全球评估将其列为无危 (Least Concern)，反映出尽管在许多地区相当罕见，其整体分布范围仍相当广泛。本种名列多个欧洲国家红皮书，包括在波兰和保加利亚列为濒危、在捷克列为易危，以及在德国列为受威胁状态不明。"
+      }
+    },
+    "synonyms": [
+      {
+        "name": "Craterellus friesii",
+        "author": "(Quél.) Quél.",
+        "year": 1888,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Merulius friesii",
+        "author": "(Quél.) Kuntze",
+        "year": 1891,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Cantharellus ignescens",
+        "author": "Fayod",
+        "year": 1889,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Cantharellus miniatus",
+        "author": "Fayod",
+        "year": 1893,
+        "rank": "species",
+        "type": "heterotypic"
+      }
+    ],
+    "reserved": false
+  }
 ];
