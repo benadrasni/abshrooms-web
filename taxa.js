@@ -1442,5 +1442,8 @@ export const TAXA = {
   },
   Imperator: {
     rank: "genus"
+  },
+  Porpolomopsis: {
+    rank: "genus"
   }
 };
