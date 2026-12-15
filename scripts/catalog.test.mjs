@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { COPY, LANGS, CATALOG as siteCatalog, countLabel, parse, recordsLabel, resultsHtml, viewModel } from '../catalog.js';
+import { COPY, LANGS, CATALOG as siteCatalog, countLabel, parse, recordsLabel, resultsHtml, setCatalog, viewModel } from '../catalog.js';
 import { TAXA } from '../taxa.js';
 import { EN_GB, prefersBritishEnglish } from '../copy.js';
 import { CATALOG } from '../species.js';
+
+setCatalog(CATALOG);
 
 const WHERE = new Set(['wood', 'ground', 'grass']);
 const COLOR = new Set(['white', 'yellow', 'red', 'brown', 'green', 'purple', 'dark']);

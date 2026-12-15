@@ -1,6 +1,6 @@
 import { LISTS } from "./lists.js";
-import { CATALOG, STORAGE } from "./species.js";
 import { COPY, EN_GB, LANGS, MONTHS, prefersBritishEnglish } from "./copy.js";
+import { loadDetail, loadIndex } from "./src/remoteCatalog.mjs";
 import { TAXA } from "./taxa.js";
 import {
   allowAnalytics,
@@ -39,6 +39,16 @@ import {
 var PATH_LANGS = LANGS.map(function (item) { return item.code; }).filter(function (code) {
   return code !== "en";
 });
+var CATALOG = [];
+var STORAGE = "https://storage.googleapis.com/abshrooms-resources/";
+var offlineBook = false;
+
+function setCatalog(rows) {
+  CATALOG = rows || [];
+  offlineBook = true;
+  lookalikeAccepted = null;
+  lookalikeSynonyms = null;
+}
 
 function browserLanguage() {
   if (typeof navigator !== "undefined" && navigator.language) {
@@ -662,8 +672,8 @@ function parse(pathname) {
 function go(url) {
   var here = location.pathname + location.search;
   if (url !== here) history.pushState(null, "", url);
-  render();
   window.scrollTo(0, 0);
+  render({ scrollTop: 0 });
 }
 
 function writeSelection(selection) {
@@ -1974,17 +1984,59 @@ function paintConsent(lang) {
   consentObserver.observe(bar);
 }
 
-function render() {
-  var pathname = location.pathname;
-  var search = location.search;
+function routeSpeciesName(route) {
+  if (route.view === "mushroom") return route.key || "";
+  if (route.view === "about") return "Boletus edulis";
+  return "";
+}
+
+function ensureRoute(route) {
+  if (offlineBook) return Promise.resolve();
+  return loadIndex(route.lang).then(function (rows) {
+    if (CATALOG !== rows) {
+      CATALOG = rows;
+      lookalikeAccepted = null;
+      lookalikeSynonyms = null;
+    }
+    var name = routeSpeciesName(route);
+    if (!name) return null;
+    var species = findSpecies(name);
+    if (!species || (species.text && species.text[route.lang])) return null;
+    return loadDetail(species, route.lang).then(function () {
+      lookalikeAccepted = null;
+      lookalikeSynonyms = null;
+    });
+  });
+}
+
+function render(options) {
+  var token = ++renderToken;
+  var scrollTop = options && Object.prototype.hasOwnProperty.call(options, "scrollTop") ? options.scrollTop : null;
+  var y = scrollTop == null ? window.scrollY : scrollTop;
   var filters = document.querySelector(".identify-filters");
   var filterScroll = filters ? filters.scrollTop : 0;
-  var y = window.scrollY;
-  closeLightbox();
+  var pathname = location.pathname;
+  var search = location.search;
   var seasonPanel = document.getElementById("identify-season-panel");
   var route = parse(pathname);
   route.search = search;
   route.seasonOpen = !!(seasonPanel && seasonPanel.open);
+  if (!offlineBook && !CATALOG.length) {
+    var host = document.getElementById("app");
+    if (host && !host.innerHTML) host.innerHTML = '<p class="center-msg" role="status">' + esc(t(route.lang).app) + "</p>";
+  }
+  ensureRoute(route).then(function () {
+    if (token !== renderToken) return;
+    paint(pathname, search, route, y, filterScroll);
+  }).catch(function () {
+    if (token !== renderToken || typeof document === "undefined") return;
+    var host = document.getElementById("app");
+    if (host) host.innerHTML = '<p class="center-msg" role="status">' + esc(t(route.lang).app) + "</p>";
+  });
+}
+
+function paint(pathname, search, route, y, filterScroll) {
+  closeLightbox();
   var model = viewModel(route);
   document.getElementById("app").innerHTML = appBannerHtml(route.lang) + model.html;
   setMeta(model, route.lang, pathname);
@@ -2034,6 +2086,7 @@ var listenersBound = false;
 var started = false;
 var searchTimer = 0;
 var seenToken = 0;
+var renderToken = 0;
 
 function paintSeen(host, rows, lang) {
   if (!host) return;
@@ -2276,8 +2329,8 @@ function start() {
   bindListeners();
   render();
   window.addEventListener("popstate", function () {
-    render();
     window.scrollTo(0, 0);
+    render({ scrollTop: 0 });
   });
   subscribeAnalytics(function () {
     if (parse().view === "privacy") render();
@@ -2304,6 +2357,7 @@ function listSpecies(id) {
 
 export {
   CATALOG,
+  setCatalog,
   COPY,
   LANGS,
   viewModel,

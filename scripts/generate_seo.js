@@ -6,16 +6,19 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { CATALOG as speciesCatalog } from '../species.js';
 import {
   CATALOG,
   COPY,
   LANGS,
   findSpecies,
+  setCatalog,
   speciesVernacular,
   taxonNames,
   viewModel,
   visibleListIds,
 } from '../catalog.js';
+setCatalog(speciesCatalog);
 import { appleSmartBanner } from '../src/appLink.mjs';
 
 const SITE = 'https://whatsthatmushroom.app';

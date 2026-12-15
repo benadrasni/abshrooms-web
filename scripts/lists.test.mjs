@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { CATALOG, LANGS, findSpecies, listSpecies, parse, viewModel, visibleListIds } from '../catalog.js';
+import { CATALOG as speciesCatalog } from '../species.js';
+import { CATALOG, LANGS, findSpecies, listSpecies, parse, setCatalog, viewModel, visibleListIds } from '../catalog.js';
+
+setCatalog(speciesCatalog);
 import { LISTS } from '../lists.js';
 
 test('the home page shows the lists for that language', () => {
