@@ -1445,5 +1445,14 @@ export const TAXA = {
   },
   Porpolomopsis: {
     rank: "genus"
+  },
+  Lyophyllum: {
+    rank: "genus"
+  },
+  Pseudoclitocybaceae: {
+    rank: "family"
+  },
+  Pseudoclitocybe: {
+    rank: "genus"
   }
 };
