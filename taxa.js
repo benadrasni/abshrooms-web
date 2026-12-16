@@ -1454,5 +1454,8 @@ export const TAXA = {
   },
   Pseudoclitocybe: {
     rank: "genus"
+  },
+  Mycetinis: {
+    rank: "genus"
   }
 };
