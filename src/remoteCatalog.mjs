@@ -301,7 +301,7 @@ function attachLanguage(rows, lang, fetchImpl) {
     ).then((docs) => {
       const byName = new Map(rows.map((species) => [species.name, species]));
       docs.forEach((doc) => {
-        const species = byName.get(doc.id) || byName.get(doc.data.name);
+        const species = byName.get(doc.id);
         if (species) applyLanguage(species, lang, doc.data);
       });
     }).catch((err) => {
@@ -320,7 +320,7 @@ function fetchIndex(fetchImpl) {
     const rows = speciesDocs.map((doc) => speciesFromDoc(doc.id, doc.data));
     const byName = new Map(rows.map((species) => [species.name, species]));
     synonymDocs.forEach((doc) => {
-      const species = byName.get(doc.id) || byName.get(doc.data && doc.data.name);
+      const species = byName.get(doc.id);
       if (species) species.synonyms = synonymsFrom(doc.data);
     });
     return rows;
