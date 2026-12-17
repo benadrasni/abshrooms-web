@@ -1457,5 +1457,8 @@ export const TAXA = {
   },
   Mycetinis: {
     rank: "genus"
+  },
+  Xerula: {
+    rank: "genus"
   }
 };
