@@ -222,6 +222,19 @@ function plateFigure(figures, currentPlate) {
   return plates.find((figure) => figure.role === 'plate') || plates[0];
 }
 
+// Older species use role "photo". Later publishes use photo1…photo5,
+// and two species use "photograph". A thumbnail is not a field photo.
+function isFieldPhoto(figure) {
+  if (!figure || !figure.path) return false;
+  const role = String(figure.role || '');
+  return role === 'photograph' || /^photo\d*$/.test(role);
+}
+
+function photoOrder(figure, index) {
+  const match = /^photo(\d+)$/.exec(String(figure.role || ''));
+  return match ? Number(match[1]) : index;
+}
+
 export function applySpeciesBody(species, data) {
   if (!species || !data) return;
   const figures = Array.isArray(data.figures) ? data.figures : [];
@@ -239,8 +252,10 @@ export function applySpeciesBody(species, data) {
     }
   }
   species.photos = figures
-    .filter((figure) => figure && figure.role === 'photo' && figure.path)
-    .map((figure) => ({
+    .map((figure, index) => ({ figure, index }))
+    .filter(({ figure }) => isFieldPhoto(figure))
+    .sort((a, b) => photoOrder(a.figure, a.index) - photoOrder(b.figure, b.index) || a.index - b.index)
+    .map(({ figure }) => ({
       src: mediaUrl(figure.path),
       author: figure.author || '',
       license: figure.license || '',

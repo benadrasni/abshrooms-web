@@ -120,6 +120,39 @@ test('a species page takes the plate, the photos, and one language', () => {
   assert.equal(illustrated.plateCredit.author, 'Adrian Benko (Gemini)');
   assert.equal(species.photos.length, 1);
   assert.equal(species.photos[0].src, mediaUrl('photos/be1.webp'));
+
+  const numbered = speciesFromDoc('Fuscopostia fragilis', {
+    name: 'Fuscopostia fragilis',
+    illustrationUrl: 'photos/x@1600.webp',
+  });
+  applySpeciesBody(numbered, {
+    figures: [
+      { role: 'illustration', path: 'photos/x@1600.webp', author: 'Adrian Benko (Gemini)' },
+      { role: 'illustration_thumbnail', path: 'photos/x@400.webp', author: 'Thumb' },
+      { role: 'photo2', path: 'photos/p2.webp', author: 'Two', license: 'CC BY-SA 4.0' },
+      { role: 'photo10', path: 'photos/p10.webp', author: 'Ten' },
+      { role: 'photo1', path: 'photos/p1.webp', author: 'One' },
+      { role: 'photo', path: '', author: 'Missing' },
+    ],
+  });
+  assert.deepEqual(numbered.photos.map((photo) => photo.author), ['One', 'Two', 'Ten']);
+  assert.equal(numbered.photos[1].license, 'CC BY-SA 4.0');
+  assert.equal(numbered.plateCredit.author, 'Adrian Benko (Gemini)');
+
+  const photographed = speciesFromDoc('Climacodon septentrionalis', {
+    name: 'Climacodon septentrionalis',
+  });
+  applySpeciesBody(photographed, {
+    figures: [
+      { role: 'illustration', path: 'photos/c@1600.webp' },
+      { role: 'photograph', path: 'photos/c1.webp', author: 'A' },
+      { role: 'photograph', path: 'photos/c2.webp', author: 'B' },
+    ],
+  });
+  assert.deepEqual(
+    photographed.photos.map((photo) => photo.src),
+    [mediaUrl('photos/c1.webp'), mediaUrl('photos/c2.webp')]
+  );
   assert.equal(species.text.en.description, 'A large mushroom.');
   assert.equal(species.text.sk.description, 'Veľká huba.');
   assert.ok(species.sources.en.includes('https://en.wikipedia.org/wiki/Boletus_edulis'));
