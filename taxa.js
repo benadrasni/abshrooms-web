@@ -1460,5 +1460,11 @@ export const TAXA = {
   },
   Xerula: {
     rank: "genus"
+  },
+  Rickenella: {
+    rank: "genus"
+  },
+  Rickenellaceae: {
+    rank: "family"
   }
 };
