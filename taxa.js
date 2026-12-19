@@ -1466,5 +1466,8 @@ export const TAXA = {
   },
   Rickenellaceae: {
     rank: "family"
+  },
+  Asterophora: {
+    rank: "genus"
   }
 };
