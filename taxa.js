@@ -385,7 +385,8 @@ export const TAXA = {
     sk: "strapcovka"
   },
   Pholiota: {
-    rank: "genus"
+    rank: "genus",
+    sk: "šupinovka"
   },
   Agaricus: {
     rank: "genus",
