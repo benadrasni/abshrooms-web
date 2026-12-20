@@ -1469,5 +1469,8 @@ export const TAXA = {
   },
   Asterophora: {
     rank: "genus"
+  },
+  Conocybe: {
+    rank: "genus"
   }
 };
