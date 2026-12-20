@@ -1477,5 +1477,8 @@ export const TAXA = {
   },
   Phellinus: {
     rank: "genus"
+  },
+  Limacellopsis: {
+    rank: "genus"
   }
 };
