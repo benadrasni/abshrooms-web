@@ -1474,5 +1474,8 @@ export const TAXA = {
   },
   Conocybe: {
     rank: "genus"
+  },
+  Phellinus: {
+    rank: "genus"
   }
 };
