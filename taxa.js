@@ -986,7 +986,8 @@ export const TAXA = {
     rank: "family",
     cs: "hlívovníkovité",
     fr: "omphalotacées",
-    pl: "kielichowcowate"
+    pl: "kielichowcowate",
+    sk: "kališníkovité"
   },
   Omphalotus: {
     rank: "genus",
