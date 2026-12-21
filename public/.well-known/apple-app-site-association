@@ -7,8 +7,16 @@
         "paths": [
           "NOT /mushroom/",
           "NOT /*/mushroom/",
+          "NOT /genus/",
+          "NOT /*/genus/",
+          "NOT /family/",
+          "NOT /*/family/",
           "/mushroom/*",
-          "/*/mushroom/*"
+          "/*/mushroom/*",
+          "/genus/*",
+          "/*/genus/*",
+          "/family/*",
+          "/*/family/*"
         ],
         "components": [
           {
@@ -35,6 +43,56 @@
           {
             "/": "/*/mushroom/*",
             "comment": "Species page with a language prefix"
+          },
+          {
+            "/": "/genus/",
+            "exclude": true,
+            "comment": "Genus index"
+          },
+          {
+            "/": "/genus",
+            "exclude": true
+          },
+          {
+            "/": "/*/genus/",
+            "exclude": true
+          },
+          {
+            "/": "/*/genus",
+            "exclude": true
+          },
+          {
+            "/": "/genus/*",
+            "comment": "English genus page"
+          },
+          {
+            "/": "/*/genus/*",
+            "comment": "Genus page with a language prefix"
+          },
+          {
+            "/": "/family/",
+            "exclude": true,
+            "comment": "Family index"
+          },
+          {
+            "/": "/family",
+            "exclude": true
+          },
+          {
+            "/": "/*/family/",
+            "exclude": true
+          },
+          {
+            "/": "/*/family",
+            "exclude": true
+          },
+          {
+            "/": "/family/*",
+            "comment": "English family page"
+          },
+          {
+            "/": "/*/family/*",
+            "comment": "Family page with a language prefix"
           }
         ]
       }

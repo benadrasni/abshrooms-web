@@ -7,13 +7,29 @@ import { appleSmartBanner } from '../src/appLink.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
-test('the Smart App Banner names a species and nothing else', () => {
+test('the Smart App Banner names a species, genus, or family and nothing else', () => {
   const species = 'app-id=6826707489, app-argument=https://whatsthatmushroom.app/mushroom/Boletus%20edulis/';
   assert.equal(appleSmartBanner('https://whatsthatmushroom.app/'), 'app-id=6826707489');
   assert.equal(
     appleSmartBanner('https://whatsthatmushroom.app/family/Boletaceae/'),
-    'app-id=6826707489',
+    'app-id=6826707489, app-argument=https://whatsthatmushroom.app/family/Boletaceae/',
   );
+  assert.equal(
+    appleSmartBanner('https://whatsthatmushroom.app/sk/family/Boletaceae/'),
+    'app-id=6826707489, app-argument=https://whatsthatmushroom.app/sk/family/Boletaceae/',
+  );
+  assert.equal(
+    appleSmartBanner('https://whatsthatmushroom.app/genus/Boletus/'),
+    'app-id=6826707489, app-argument=https://whatsthatmushroom.app/genus/Boletus/',
+  );
+  assert.equal(
+    appleSmartBanner('https://whatsthatmushroom.app/sk/genus/Boletus/'),
+    'app-id=6826707489, app-argument=https://whatsthatmushroom.app/sk/genus/Boletus/',
+  );
+  assert.equal(appleSmartBanner('https://whatsthatmushroom.app/genus/'), 'app-id=6826707489');
+  assert.equal(appleSmartBanner('https://whatsthatmushroom.app/family/'), 'app-id=6826707489');
+  assert.equal(appleSmartBanner('https://whatsthatmushroom.app/genera/'), 'app-id=6826707489');
+  assert.equal(appleSmartBanner('https://whatsthatmushroom.app/families/'), 'app-id=6826707489');
   assert.equal(
     appleSmartBanner('https://whatsthatmushroom.app/mushroom/Boletus%20edulis/'),
     species,
@@ -71,7 +87,7 @@ test('the Smart App Banner names a species and nothing else', () => {
   assert.equal(appleSmartBanner('not a url /mushroom/Boletus%20edulis/'), 'app-id=6826707489');
 });
 
-test('association files claim only this app and species pages', () => {
+test('association files claim only this app and species, genus, and family pages', () => {
   const assetlinks = JSON.parse(
     fs.readFileSync(path.join(root, 'public/.well-known/assetlinks.json'), 'utf8'),
   );
@@ -89,9 +105,24 @@ test('association files claim only this app and species pages', () => {
   assert.equal(detail.appID, '7T8SX9VBGV.sk.ab.shrooms');
   assert.ok(detail.paths.includes('/mushroom/*'));
   assert.ok(detail.paths.includes('/*/mushroom/*'));
+  assert.ok(detail.paths.includes('NOT /genus/'));
+  assert.ok(detail.paths.includes('NOT /*/genus/'));
+  assert.ok(detail.paths.includes('/genus/*'));
+  assert.ok(detail.paths.includes('/*/genus/*'));
+  assert.ok(detail.paths.includes('NOT /family/'));
+  assert.ok(detail.paths.includes('NOT /*/family/'));
+  assert.ok(detail.paths.includes('/family/*'));
+  assert.ok(detail.paths.includes('/*/family/*'));
   assert.equal(detail.paths.includes('/*'), false);
   const open = detail.components.filter((item) => !item.exclude).map((item) => item['/']);
-  assert.deepEqual(open, ['/mushroom/*', '/*/mushroom/*']);
+  assert.deepEqual(open, [
+    '/mushroom/*',
+    '/*/mushroom/*',
+    '/genus/*',
+    '/*/genus/*',
+    '/family/*',
+    '/*/family/*',
+  ]);
 
   const hosting = JSON.parse(fs.readFileSync(path.join(root, 'firebase.json'), 'utf8')).hosting;
   const types = new Map();
