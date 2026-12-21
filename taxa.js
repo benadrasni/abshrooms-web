@@ -1480,5 +1480,11 @@ export const TAXA = {
   },
   Limacellopsis: {
     rank: "genus"
+  },
+  Leucocybe: {
+    rank: "genus"
+  },
+  Baeospora: {
+    rank: "genus"
   }
 };
