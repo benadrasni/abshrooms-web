@@ -130,6 +130,42 @@ test('the content security policy allows json-ld, list styles, and self-hosted f
   assert.doesNotMatch(css, /fonts\.googleapis\.com|fonts\.gstatic\.com/);
 });
 
+test('a species, genus, or family shell hands its URL to the Smart App Banner', () => {
+  const template = TEMPLATE.replace(
+    '<title>',
+    '<meta name="apple-itunes-app" content="app-id=6826707489">\n  <title>',
+  );
+  function banner(parts, url) {
+    const shell = inject(template, {
+      lang: 'en',
+      parts,
+      langs: ['en'],
+      url,
+      title: 'Title',
+      description: 'Text',
+    });
+    const match = shell.match(/apple-itunes-app" content="([^"]*)"/);
+    assert.ok(match);
+    return match[1];
+  }
+  assert.equal(
+    banner(['genus', 'Boletus'], 'https://whatsthatmushroom.app/genus/Boletus/'),
+    'app-id=6826707489, app-argument=https://whatsthatmushroom.app/genus/Boletus/',
+  );
+  assert.equal(
+    banner(['family', 'Boletaceae'], 'https://whatsthatmushroom.app/family/Boletaceae/'),
+    'app-id=6826707489, app-argument=https://whatsthatmushroom.app/family/Boletaceae/',
+  );
+  assert.equal(
+    banner(
+      ['mushroom', 'Boletus edulis'],
+      'https://whatsthatmushroom.app/mushroom/Boletus%20edulis/',
+    ),
+    'app-id=6826707489, app-argument=https://whatsthatmushroom.app/mushroom/Boletus%20edulis/',
+  );
+  assert.equal(banner([], 'https://whatsthatmushroom.app/'), 'app-id=6826707489');
+});
+
 test('Simplified Chinese uses BCP 47 zh-hans in html lang, hreflang, and json-ld', () => {
   assert.equal(langTag('zh-hans'), 'zh-hans');
   assert.equal(langTag('en'), 'en');
