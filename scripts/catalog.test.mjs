@@ -516,13 +516,12 @@ test('a Latin host links to the plant species or genus', () => {
   const birch = viewModel({ lang: 'en', view: 'mushroom', key: 'Leccinum scabrum', search: '' });
   const habitat = sectionParagraph(birch.html, 'Habitat');
   assert.match(habitat, /<a class="latin" data-sister-place="host" href="https:\/\/whatsthatflower.com\/plant\/Betula%20pendula\/"><bdi dir="ltr">Betula pendula<\/bdi><\/a>/);
-  assert.match(habitat, /<a class="latin" data-sister-place="host" href="https:\/\/whatsthatflower.com\/genus\/Betula\/"><bdi dir="ltr">Betula<\/bdi><\/a> pubescens/);
-  assert.equal(habitat.includes('Betula%20pubescens'), false);
+  assert.match(habitat, /<a class="latin" data-sister-place="host" href="https:\/\/whatsthatflower.com\/plant\/Betula%20pubescens\/"><bdi dir="ltr">Betula pubescens<\/bdi><\/a>/);
 
   const slovak = viewModel({ lang: 'sk', view: 'mushroom', key: 'Leccinum scabrum', search: '' });
   const skHabitat = sectionParagraph(slovak.html, COPY.sk.habitat);
   assert.match(skHabitat, /href="https:\/\/whatsthatflower.com\/sk\/plant\/Betula%20pendula\/"/);
-  assert.match(skHabitat, /href="https:\/\/whatsthatflower.com\/sk\/genus\/Betula\/"><bdi dir="ltr">Betula<\/bdi><\/a> pubescens/);
+  assert.match(skHabitat, /href="https:\/\/whatsthatflower.com\/sk\/plant\/Betula%20pubescens\/"/);
 
   const arabic = viewModel({ lang: 'ar', view: 'mushroom', key: 'Leccinum scabrum', search: '' });
   const arHabitat = sectionParagraph(arabic.html, COPY.ar.habitat);

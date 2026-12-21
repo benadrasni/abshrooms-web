@@ -1,6 +1,6 @@
 // Accepted names from the What's that flower catalog (web/catalog on abherbs-backend).
 // A mushroom page links a Latin host to the species page when the name is here,
-// and to the genus page when only the genus is. Snapshot 2026-12-21, 1830 species.
+// and to the genus page when only the genus is. Snapshot 2026-12-21, 1832 species.
 export const PLANT_SPECIES = [
   "Abies alba",
   "Abies concolor",
@@ -207,6 +207,7 @@ export const PLANT_SPECIES = [
   "Betonica officinalis",
   "Betula nigra",
   "Betula pendula",
+  "Betula pubescens",
   "Bidens aristosa",
   "Bidens frondosa",
   "Bidens pilosa",
@@ -494,6 +495,7 @@ export const PLANT_SPECIES = [
   "Daucus carota",
   "Davallia canariensis",
   "Davidia involucrata",
+  "Delonix regia",
   "Delphinium ajacis",
   "Delphinium consolida",
   "Delphinium elatum",
