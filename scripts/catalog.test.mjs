@@ -504,6 +504,49 @@ test('lookalikes link a species that is in the book', () => {
   assert.match(train, /href="\/mushroom\/Cerioporus%20squamosus\/"><bdi dir="ltr">Polyporus squamosus<\/bdi>/);
 });
 
+function sectionParagraph(html, heading) {
+  const marker = `<div class="k">${heading}</div><p>`;
+  const start = html.indexOf(marker);
+  assert.ok(start >= 0, heading);
+  const from = start + marker.length;
+  return html.slice(from, html.indexOf('</p>', from));
+}
+
+test('a Latin host links to the plant species or genus', () => {
+  const birch = viewModel({ lang: 'en', view: 'mushroom', key: 'Leccinum scabrum', search: '' });
+  const habitat = sectionParagraph(birch.html, 'Habitat');
+  assert.match(habitat, /<a class="latin" data-sister-place="host" href="https:\/\/whatsthatflower.com\/plant\/Betula%20pendula\/"><bdi dir="ltr">Betula pendula<\/bdi><\/a>/);
+  assert.match(habitat, /<a class="latin" data-sister-place="host" href="https:\/\/whatsthatflower.com\/genus\/Betula\/"><bdi dir="ltr">Betula<\/bdi><\/a> pubescens/);
+  assert.equal(habitat.includes('Betula%20pubescens'), false);
+
+  const slovak = viewModel({ lang: 'sk', view: 'mushroom', key: 'Leccinum scabrum', search: '' });
+  const skHabitat = sectionParagraph(slovak.html, COPY.sk.habitat);
+  assert.match(skHabitat, /href="https:\/\/whatsthatflower.com\/sk\/plant\/Betula%20pendula\/"/);
+  assert.match(skHabitat, /href="https:\/\/whatsthatflower.com\/sk\/genus\/Betula\/"><bdi dir="ltr">Betula<\/bdi><\/a> pubescens/);
+
+  const arabic = viewModel({ lang: 'ar', view: 'mushroom', key: 'Leccinum scabrum', search: '' });
+  const arHabitat = sectionParagraph(arabic.html, COPY.ar.habitat);
+  assert.match(arHabitat, /href="https:\/\/whatsthatflower.com\/ar\/plant\/Betula%20pendula\/"><bdi dir="ltr">Betula pendula<\/bdi>/);
+
+  const penny = viewModel({ lang: 'en', view: 'mushroom', key: 'Boletus edulis', search: '' });
+  assert.equal(penny.html.includes('whatsthatflower.com/plant/'), false);
+  assert.equal(penny.html.includes('whatsthatflower.com/genus/'), false);
+
+  const king = viewModel({ lang: 'en', view: 'mushroom', key: 'Pleurotus eryngii', search: '' });
+  assert.match(king.html, /<p class="lede">[\s\S]*href="https:\/\/whatsthatflower.com\/plant\/Eryngium%20campestre\/"/);
+  assert.match(king.html, /href="https:\/\/whatsthatflower.com\/plant\/Eryngium%20maritimum\/"/);
+
+  const cushion = viewModel({ lang: 'en', view: 'mushroom', key: 'Phellinus pomaceus', search: '' });
+  const wood = sectionParagraph(cushion.html, 'Habitat');
+  assert.match(wood, /href="https:\/\/whatsthatflower.com\/genus\/Prunus\/"><bdi dir="ltr">Prunus<\/bdi><\/a> trees/);
+  assert.equal(wood.includes('Prunus%20trees'), false);
+
+  const slippery = viewModel({ lang: 'en', view: 'mushroom', key: 'Suillus luteus', search: '' });
+  const pine = sectionParagraph(slippery.html, 'Habitat');
+  assert.match(pine, /href="https:\/\/whatsthatflower.com\/plant\/Pinus%20sylvestris\/"/);
+  assert.match(pine, /href="https:\/\/whatsthatflower.com\/plant\/Pinus%20nigra\/"/);
+});
+
 test('a species page has Seen in the wild and store badges', () => {
   const page = viewModel({ lang: 'en', view: 'mushroom', key: 'Boletus edulis', search: '' });
   assert.match(page.html, /id="seen" data-latin="Boletus edulis"/);

@@ -35,6 +35,7 @@ import {
   relatedAppInstalled,
   writeDismissed
 } from "./src/appBanner.mjs";
+import { PLANT_SPECIES } from "./src/plantCatalog.mjs";
 
 var PATH_LANGS = LANGS.map(function (item) { return item.code; }).filter(function (code) {
   return code !== "en";
@@ -141,6 +142,57 @@ function flowerUrl(lang) {
 
 function flowerIdentifyUrl(lang) {
   return flowerUrl(lang) + "identify/";
+}
+
+var plantSpecies = new Set(PLANT_SPECIES);
+var plantGenera = new Set(PLANT_SPECIES.map(function (name) {
+  return name.split(" ")[0];
+}));
+
+function flowerTaxonUrl(lang, kind, name) {
+  return flowerUrl(lang) + kind + "/" + encodeURIComponent(name) + "/";
+}
+
+function hostLink(lang, kind, name) {
+  return '<a class="latin" data-sister-place="host" href="' +
+    esc(flowerTaxonUrl(lang, kind, name)) +
+    '"><bdi dir="ltr">' + esc(name) + "</bdi></a>";
+}
+
+// A Latin host in the prose. The species page wins when the plants guide has
+// that binomial. Otherwise the genus page is used when the guide has the genus.
+// A vernacular tree name stays plain text.
+function linkedHosts(text, lang) {
+  if (!text) return "";
+  var re = /\b([A-Z][A-Za-z-]{2,})(?: ([a-z][a-z-]{2,}))?/g;
+  var out = "";
+  var last = 0;
+  var match;
+  while ((match = re.exec(text)) !== null) {
+    var genus = match[1];
+    var epithet = match[2] || "";
+    var binomial = epithet ? genus + " " + epithet : "";
+    var speciesHit = binomial && plantSpecies.has(binomial);
+    var genusHit = plantGenera.has(genus);
+    if (!speciesHit && !genusHit) continue;
+    out += esc(text.slice(last, match.index));
+    if (speciesHit) {
+      out += hostLink(lang, "plant", binomial);
+      last = match.index + binomial.length;
+    } else {
+      out += hostLink(lang, "genus", genus);
+      last = match.index + genus.length;
+      re.lastIndex = last;
+    }
+  }
+  out += esc(text.slice(last));
+  return out;
+}
+
+function hostSection(lang, label, text) {
+  if (!text) return "";
+  return '<div class="sec"><div class="k">' + esc(label) + "</div><p>" +
+    linkedHosts(text, lang) + "</p></div>";
 }
 
 var relatedInstalled = false;
@@ -1744,14 +1796,14 @@ function mushroomPage(lang, key) {
             '<div class="fact"><div class="k">' + esc(copy.season) + '</div><div class="v">' + esc(season(species, lang)) + "</div></div>" +
             '<div class="fact"><div class="k">' + esc(copy.edibility) + '</div><div class="v">' + esc(copy[species.edibility] || "") + "</div></div>" +
           "</div>" +
-          '<p class="lede">' + esc(text.description) + "</p>" +
+          '<p class="lede">' + linkedHosts(text.description, lang) + "</p>" +
           (text.notes ? '<aside class="note"><div class="k">' + esc(copy.notes) + "</div><p>" + esc(text.notes) + "</p></aside>" : "") +
           section(copy.cap, text.cap) +
           section(copy[species.hymenium] || copy.tubes, text.hymenium) +
           section(copy.stipe, text.stipe) +
           section(copy.flesh, text.flesh) +
           section(copy.spore, text.sporePrint) +
-          section(copy.habitat, text.habitat) +
+          hostSection(lang, copy.habitat, text.habitat) +
           (text.uses ? '<aside class="note uses"><div class="k">' + esc(copy.uses) + '</div><p class="disclaimer">' + esc(edible ? copy.usesNote : copy.usesCaution) + "</p><p>" + esc(text.uses) + "</p></aside>" : "") +
           (text.confusion ? lookalikesHtml(lang, copy.lookalikes, text.confusion, species.name) : "") +
         "</div>" +
