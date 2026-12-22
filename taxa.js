@@ -1486,5 +1486,8 @@ export const TAXA = {
   },
   Baeospora: {
     rank: "genus"
+  },
+  Phlegmacium: {
+    rank: "genus"
   }
 };
