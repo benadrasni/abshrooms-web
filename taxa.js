@@ -1489,5 +1489,8 @@ export const TAXA = {
   },
   Phlegmacium: {
     rank: "genus"
+  },
+  Cystoderma: {
+    rank: "genus"
   }
 };
