@@ -1495,5 +1495,8 @@ export const TAXA = {
   },
   Myriostoma: {
     rank: "genus"
+  },
+  Tulostoma: {
+    rank: "genus"
   }
 };
