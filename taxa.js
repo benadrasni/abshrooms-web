@@ -1492,5 +1492,8 @@ export const TAXA = {
   },
   Cystoderma: {
     rank: "genus"
+  },
+  Myriostoma: {
+    rank: "genus"
   }
 };
