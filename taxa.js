@@ -1498,5 +1498,23 @@ export const TAXA = {
   },
   Tulostoma: {
     rank: "genus"
+  },
+  Tuber: {
+    rank: "genus"
+  },
+  Eurotiomycetes: {
+    rank: "class"
+  },
+  Eurotiomycetidae: {
+    rank: "subclass"
+  },
+  Eurotiales: {
+    rank: "order"
+  },
+  Elaphomycetaceae: {
+    rank: "family"
+  },
+  Elaphomyces: {
+    rank: "genus"
   }
 };
