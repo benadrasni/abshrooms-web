@@ -1512,9 +1512,14 @@ export const TAXA = {
     rank: "order"
   },
   Elaphomycetaceae: {
-    rank: "family"
+    rank: "family",
+    sk: "srnkovité"
   },
   Elaphomyces: {
+    rank: "genus",
+    sk: "srnka"
+  },
+  Phaeotremella: {
     rank: "genus"
   }
 };
