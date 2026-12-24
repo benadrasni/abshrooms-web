@@ -1527,5 +1527,8 @@ export const TAXA = {
   },
   Crepidotus: {
     rank: "genus"
+  },
+  Pisolithus: {
+    rank: "genus"
   }
 };
