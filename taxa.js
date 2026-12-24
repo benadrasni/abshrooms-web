@@ -1521,5 +1521,11 @@ export const TAXA = {
   },
   Phaeotremella: {
     rank: "genus"
+  },
+  Crepidotaceae: {
+    rank: "family"
+  },
+  Crepidotus: {
+    rank: "genus"
   }
 };
