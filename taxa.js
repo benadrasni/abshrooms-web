@@ -1500,7 +1500,8 @@ export const TAXA = {
     rank: "genus"
   },
   Tuber: {
-    rank: "genus"
+    rank: "genus",
+    sk: "hľuzovka"
   },
   Eurotiomycetes: {
     rank: "class"
@@ -1529,6 +1530,9 @@ export const TAXA = {
     rank: "genus"
   },
   Pisolithus: {
+    rank: "genus"
+  },
+  Pseudosperma: {
     rank: "genus"
   }
 };
