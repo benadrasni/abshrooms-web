@@ -1534,5 +1534,8 @@ export const TAXA = {
   },
   Pseudosperma: {
     rank: "genus"
+  },
+  Britzelmayria: {
+    rank: "genus"
   }
 };
