@@ -1540,5 +1540,11 @@ export const TAXA = {
   },
   Lanmaoa: {
     rank: "genus"
+  },
+  Rhizopogonaceae: {
+    rank: "family"
+  },
+  Rhizopogon: {
+    rank: "genus"
   }
 };
