@@ -1537,5 +1537,8 @@ export const TAXA = {
   },
   Britzelmayria: {
     rank: "genus"
+  },
+  Lanmaoa: {
+    rank: "genus"
   }
 };
