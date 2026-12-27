@@ -1546,5 +1546,8 @@ export const TAXA = {
   },
   Rhizopogon: {
     rank: "genus"
+  },
+  Scutellinia: {
+    rank: "genus"
   }
 };
