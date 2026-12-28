@@ -965,6 +965,9 @@ export const LISTS = [
       },
       {
         "name": "Cortinarius orellanus"
+      },
+      {
+        "name": "Claviceps purpurea"
       }
     ],
     "coverSpecies": "Amanita phalloides"

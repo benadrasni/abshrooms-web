@@ -1557,7 +1557,8 @@ export const TAXA = {
     rank: "genus"
   },
   Clavicipitaceae: {
-    rank: "family"
+    rank: "family",
+    sk: "kyjaničkovité"
   },
   Claviceps: {
     rank: "genus"
