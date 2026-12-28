@@ -1555,5 +1555,11 @@ export const TAXA = {
   },
   Discina: {
     rank: "genus"
+  },
+  Clavicipitaceae: {
+    rank: "family"
+  },
+  Claviceps: {
+    rank: "genus"
   }
 };
