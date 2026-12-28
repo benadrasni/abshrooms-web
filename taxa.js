@@ -1549,5 +1549,11 @@ export const TAXA = {
   },
   Scutellinia: {
     rank: "genus"
+  },
+  Kretzschmaria: {
+    rank: "genus"
+  },
+  Discina: {
+    rank: "genus"
   }
 };
