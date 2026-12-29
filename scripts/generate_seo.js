@@ -20,6 +20,8 @@ import {
 } from '../catalog.js';
 setCatalog(speciesCatalog);
 import { appleSmartBanner } from '../src/appLink.mjs';
+import { TAXA } from '../taxa.js';
+import { buildTaxonomyTree, renderTreeOutline } from '../src/taxonomyTree.mjs';
 
 const SITE = 'https://whatsthatmushroom.app';
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -215,12 +217,13 @@ function main() {
     const image = model.image || (route.view === 'mushroom' ? '' : defaultImage);
     const description = String(model.description || '').slice(0, 240);
     const url = pageUrl(lang, parts);
-    const noscript =
+    let noscript =
       '<h1>' +
       escapeHtml(model.title) +
       '</h1><p>' +
       escapeHtml(description) +
       '</p>';
+    if (route.view === 'tree' && route.outline) noscript += route.outline;
     const html = inject(template, {
       lang,
       parts,
@@ -256,16 +259,31 @@ function main() {
     entries.push({ lang, parts, langs });
   }
 
+  const classification = buildTaxonomyTree(CATALOG, TAXA);
+  function outlineFor(lang) {
+    return renderTreeOutline(
+      classification,
+      (node) => {
+        if (node.rank === 'family') return pageUrl(lang, ['family', node.name]);
+        if (node.rank === 'genus') return pageUrl(lang, ['genus', node.name]);
+        if (node.rank === 'species') return pageUrl(lang, ['mushroom', node.name]);
+        return '';
+      },
+      escapeHtml
+    );
+  }
+
   INDEXED.forEach((lang) => {
     emit(lang, [], { view: 'home' });
     [
       ['families', 'families'],
       ['genera', 'genera'],
+      ['tree', 'tree'],
       ['identify', 'identify'],
       ['about', 'about'],
       ['privacy', 'privacy'],
     ].forEach(([slug, view]) => {
-      emit(lang, [slug], { view });
+      emit(lang, [slug], { view, outline: view === 'tree' ? outlineFor(lang) : '' });
     });
 
     CATALOG.forEach((species) => {

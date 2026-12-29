@@ -270,9 +270,6 @@ export const TAXA = {
   Trogia: {
     rank: "genus"
   },
-  "Incertae sedis": {
-    rank: "subclass"
-  },
   Polyporales: {
     rank: "order",
     lv: "poliporu rinda",
@@ -1561,6 +1558,9 @@ export const TAXA = {
     sk: "kyjaničkovité"
   },
   Claviceps: {
+    rank: "genus"
+  },
+  Cystolepiota: {
     rank: "genus"
   }
 };

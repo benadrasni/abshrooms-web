@@ -125,11 +125,15 @@ export function mergeUrls(left, right) {
   return out;
 }
 
+function isPlaceholderTaxon(value) {
+  return /^incertae\s+sedis$/i.test(String(value || '').trim());
+}
+
 export function speciesFromDoc(id, data) {
   const body = data || {};
   const tax = body.taxonomy && typeof body.taxonomy === 'object' ? body.taxonomy : {};
   const illustration = mediaUrl(body.illustrationUrl);
-  const path = RANK_ORDER.map((rank) => tax[rank]).filter(Boolean);
+  const path = RANK_ORDER.map((rank) => tax[rank]).filter((value) => value && !isPlaceholderTaxon(value));
   return {
     id: typeof body.id === 'number' ? body.id : 0,
     name: body.name || id,

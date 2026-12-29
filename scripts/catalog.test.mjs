@@ -528,8 +528,9 @@ test('a Latin host links to the plant species or genus', () => {
   assert.match(arHabitat, /href="https:\/\/whatsthatflower.com\/ar\/plant\/Betula%20pendula\/"><bdi dir="ltr">Betula pendula<\/bdi>/);
 
   const penny = viewModel({ lang: 'en', view: 'mushroom', key: 'Boletus edulis', search: '' });
+  const pennyHabitat = sectionParagraph(penny.html, 'Habitat');
+  assert.match(pennyHabitat, /href="https:\/\/whatsthatflower.com\/genus\/Pinus\/"><bdi dir="ltr">Pinus<\/bdi>/);
   assert.equal(penny.html.includes('whatsthatflower.com/plant/'), false);
-  assert.equal(penny.html.includes('whatsthatflower.com/genus/'), false);
 
   const king = viewModel({ lang: 'en', view: 'mushroom', key: 'Pleurotus eryngii', search: '' });
   assert.match(king.html, /<p class="lede">[\s\S]*href="https:\/\/whatsthatflower.com\/plant\/Eryngium%20campestre\/"/);
@@ -572,7 +573,7 @@ test('a species page has Seen in the wild and store badges', () => {
   assert.match(slovak.html, /<h3 class="seen-count" hidden>0 verejných záznamov<\/h3>/);
   const order = page.html.indexOf('In the field');
   const seen = page.html.indexOf('Seen in the wild');
-  const taxonomy = page.html.indexOf('>Taxonomy<');
+  const taxonomy = page.html.indexOf('<h2>Taxonomy</h2>');
   assert.ok(order > 0 && order < seen && seen < taxonomy);
 });
 
@@ -719,6 +720,26 @@ test('a bad percent-encoding is the missing page, including lists', () => {
   assert.equal(parse('/list/deadly-poisonous/').key, 'deadly-poisonous');
   assert.equal(parse('/mushroom/Boletus%20edulis/').key, 'Boletus edulis');
   assert.equal(parse('/mushroom/Boletus_edulis/').key, 'Boletus edulis');
+  assert.equal(parse('/tree/').view, 'tree');
+  assert.equal(parse('/sk/tree/').view, 'tree');
+  assert.equal(parse('/sk/tree/').lang, 'sk');
+});
+
+test('the taxonomy page lists the book and links a species into the tree', () => {
+  const page = viewModel({ lang: 'en', view: 'tree', search: '' });
+  assert.equal(page.title, "Taxonomy — What's that mushroom?");
+  assert.match(page.html, /class="tree-page"/);
+  assert.match(page.html, /class="tree-canvas"/);
+  assert.match(page.html, /placeholder="Search families, genera, and species"/);
+  assert.match(page.html, /href="\/tree\/"/);
+  assert.doesNotMatch(page.html, /class="site-foot"/);
+  assert.doesNotMatch(page.html, /\son\w+=/);
+  const species = viewModel({ lang: 'en', view: 'mushroom', key: 'Boletus edulis', search: '' });
+  assert.match(species.html, /href="\/tree\/#Boletus%20edulis"/);
+  assert.match(species.html, />Show in taxonomy</);
+  const family = viewModel({ lang: 'sk', view: 'family', key: 'Boletaceae', search: '' });
+  assert.match(family.html, /href="\/sk\/tree\/#Boletaceae"/);
+  assert.match(family.html, />Zobraziť v taxonómii</);
 });
 
 test('every species edibility has a localized label, including unknown', () => {

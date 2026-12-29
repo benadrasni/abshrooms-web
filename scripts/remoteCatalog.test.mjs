@@ -47,6 +47,7 @@ test('a species document becomes a catalog card', () => {
       mapValue: {
         fields: {
           kingdom: { stringValue: 'Fungi' },
+          subclass: { stringValue: 'Incertae sedis' },
           order: { stringValue: 'Boletales' },
           family: { stringValue: 'Boletaceae' },
           genus: { stringValue: 'Boletus' },
@@ -56,6 +57,7 @@ test('a species document becomes a catalog card', () => {
   }));
   assert.equal(species.id, 0);
   assert.equal(species.family, 'Boletaceae');
+  assert.deepEqual(species.path, ['Fungi', 'Boletales', 'Boletaceae', 'Boletus']);
   assert.deepEqual(species.where, ['ground']);
   assert.equal(species.capFrom, 5);
   assert.equal(species.stipeThickFrom, 0.5);

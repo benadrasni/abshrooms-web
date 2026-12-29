@@ -316,7 +316,23 @@ export function trackFilterResult({ under, where, color, season, count }) {
   if (mode === 'on') sendFilter(queuedFilter);
 }
 
-/** A species opened from search, the key, a list, or a lookalike. Matches the app event. */
+/** A taxon focused or opened from the taxonomy tree. */
+export function trackTreeSelect(name, rank, source) {
+  if (!ready()) return;
+  const itemId = String(name || '').trim().slice(0, 100);
+  if (!itemId) return;
+  const contentType = String(rank || 'taxon').trim().slice(0, 24);
+  const from = String(source || '').trim().slice(0, 24);
+  window.gtag('event', 'select_content', {
+    content_type: contentType,
+    item_id: itemId,
+    ...(from ? { source: from } : {}),
+    transport_type: 'beacon',
+    send_to: GA_ID,
+  });
+}
+
+/** A species opened from search, the key, a list, a lookalike, or the taxonomy tree. */
 export function trackMushroom(name, source) {
   if (!ready()) return;
   const itemId = String(name || '').trim().slice(0, 100);

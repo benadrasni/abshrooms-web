@@ -12,7 +12,8 @@ import {
   trackMushroom,
   trackSearch,
   trackSister,
-  trackStore
+  trackStore,
+  trackTreeSelect
 } from "./src/analytics.js";
 import {
   KEY_COLOR,
@@ -36,6 +37,8 @@ import {
   writeDismissed
 } from "./src/appBanner.mjs";
 import { PLANT_SPECIES } from "./src/plantCatalog.mjs";
+import { buildTaxonomyTree, treeCounts } from "./src/taxonomyTree.mjs";
+import { mountTree } from "./src/treeView.mjs";
 
 var PATH_LANGS = LANGS.map(function (item) { return item.code; }).filter(function (code) {
   return code !== "en";
@@ -119,6 +122,12 @@ function href(path, lang) {
   if (lang && lang !== "en") clean = clean === "/" ? "/" + lang : "/" + lang + clean;
   if (clean === "/") return "/";
   return clean + "/";
+}
+
+function treeHref(name, lang) {
+  var base = href("/tree", lang);
+  if (!name) return base;
+  return base + "#" + encodeURIComponent(name);
 }
 
 var FLOWER_ORIGIN = "https://whatsthatflower.com";
@@ -712,6 +721,7 @@ function parse(pathname) {
   if (parts[0] === "privacy" && parts.length === 1) return { lang: lang, view: "privacy" };
   if (parts[0] === "families" && parts.length === 1) return { lang: lang, view: "families" };
   if (parts[0] === "genera" && parts.length === 1) return { lang: lang, view: "genera" };
+  if (parts[0] === "tree" && parts.length === 1) return { lang: lang, view: "tree" };
   if (KEYED[parts[0]] && parts[1]) {
     var key = decodeSegment(parts[1]);
     if (key == null) return { lang: lang, view: "missing" };
@@ -722,7 +732,7 @@ function parse(pathname) {
 }
 
 function go(url) {
-  var here = location.pathname + location.search;
+  var here = location.pathname + location.search + location.hash;
   if (url !== here) history.pushState(null, "", url);
   window.scrollTo(0, 0);
   render({ scrollTop: 0 });
@@ -734,13 +744,22 @@ function writeSelection(selection) {
   render();
 }
 
-function shell(lang, page, active) {
+function shell(lang, page, active, opts) {
   var copy = t(lang);
+  var foot = opts && opts.foot === false
+    ? ""
+    : '<footer class="site-foot"><span>' + esc(countLabel(CATALOG.length, lang)) + "</span><span>" +
+      '<a href="' + href("/identify", lang) + '">' + esc(copy.keyTitle) + "</a> · " +
+      '<a href="' + href("/about", lang) + '">' + esc(copy.about) + "</a> · " +
+      '<a href="' + href("/privacy", lang) + '">' + esc(copy.privacy) + "</a> · " +
+      '<a href="' + flowerUrl(lang) + '">' + esc(copy.sisterSite) + "</a>" +
+    "</span></footer>";
   return (
     '<header class="site-bar">' +
       '<a class="mark" href="' + href("/", lang) + '">' + esc(copy.app) + "</a>" +
       '<nav class="site-nav">' +
         '<a class="' + (active === true ? "on" : "") + '" href="' + href("/", lang) + '">' + esc(copy.nav) + "</a>" +
+        '<a class="' + (active === "tree" ? "on" : "") + '" href="' + href("/tree", lang) + '">' + esc(copy.classification) + "</a>" +
         '<a class="' + (active === "identify" ? "on" : "") + '" href="' + href("/identify", lang) + '">' + esc(copy.keyTitle) + "</a>" +
         '<a class="optional' + (active === "about" ? " on" : "") + '" href="' + href("/about", lang) + '">' + esc(copy.about) + "</a>" +
         '<select class="lang-select" aria-label="' + esc(copy.language) + '">' +
@@ -751,12 +770,7 @@ function shell(lang, page, active) {
       "</nav>" +
     "</header>" +
     page +
-    '<footer class="site-foot"><span>' + esc(countLabel(CATALOG.length, lang)) + "</span><span>" +
-      '<a href="' + href("/identify", lang) + '">' + esc(copy.keyTitle) + "</a> · " +
-      '<a href="' + href("/about", lang) + '">' + esc(copy.about) + "</a> · " +
-      '<a href="' + href("/privacy", lang) + '">' + esc(copy.privacy) + "</a> · " +
-      '<a href="' + flowerUrl(lang) + '">' + esc(copy.sisterSite) + "</a>" +
-    "</span></footer>"
+    foot
   );
 }
 
@@ -1221,7 +1235,8 @@ function taxonPage(lang, kind, key) {
   var page =
     '<div class="page">' +
       '<div class="home-hero"><div>' +
-        '<div class="kicker"><a href="' + href(parent, lang) + '">' + esc(parentLabel) + "</a> · " + esc(kind === "family" ? copy.family : copy.genus) + "</div>" +
+        '<div class="kicker"><a href="' + href(parent, lang) + '">' + esc(parentLabel) + "</a> · " + esc(kind === "family" ? copy.family : copy.genus) +
+          ' · <a href="' + esc(treeHref(key, lang)) + '">' + esc(copy.treeShow) + "</a></div>" +
         '<h1 class="common' + (!spoken && kind === "genus" ? " latin" : "") + '">' + esc(title) + "</h1>" +
         (spoken ? '<div class="binomen latin">' + esc(key) + "</div>" : "") +
       "</div><p class=\"lede\">" + esc(lede) + "</p></div>" +
@@ -1338,8 +1353,10 @@ function rankBody(lang, name) {
 }
 
 function rankLine(lang, name, full) {
+  if (!name || /^incertae\s+sedis$/i.test(String(name).trim())) return "";
   var copy = t(lang);
   var row = TAXA[name];
+  if (!row) return "";
   var label = (copy.ranks && copy.ranks[row.rank]) || row.rank;
   return '<div class="' + (full ? "rank-full" : "rank") + '"><div class="rk">' + esc(label) + "</div><div>" + rankBody(lang, name) + "</div></div>";
 }
@@ -1788,7 +1805,8 @@ function mushroomPage(lang, key) {
       '<section class="spread">' +
         '<div class="plate"><img src="' + esc(species.plate) + '" alt="' + plateAlt + '"><div class="cap">' + esc(copy.plate) + creditHtml(species.plateCredit) + "</div></div>" +
         '<div class="copy">' +
-          '<div class="kicker">' + esc(species.family) + " · " + esc(species.order) + "</div>" +
+          '<div class="kicker">' + esc(species.family) + " · " + esc(species.order) +
+            ' · <a href="' + esc(treeHref(species.name, lang)) + '">' + esc(copy.treeShow) + "</a></div>" +
           heading +
           (aka.length ? '<div class="aka">' + esc(copy.also) + " " + esc(aka.join(", ")) + "</div>" : "") +
           '<div class="facts">' +
@@ -1949,8 +1967,44 @@ function missing(lang) {
   return { title: copy.app, description: copy.missing, html: shell(lang, page, false) };
 }
 
+function treePage(lang) {
+  var copy = t(lang);
+  var counts = treeCounts(buildTaxonomyTree(CATALOG, TAXA));
+  var locale = languageOf(lang).locale;
+  var page =
+    '<div class="tree-page">' +
+      '<div class="tree-toolbar">' +
+        '<div class="tree-titles"><h1>' + esc(copy.classification) + "</h1></div>" +
+        '<div class="tree-search">' +
+          '<label class="tree-search-box"><span class="sr-only">' + esc(copy.treeSearch) + "</span>" +
+            '<input value="" placeholder="' + esc(copy.treeSearch) + '" role="combobox" aria-expanded="false" aria-controls="tree-search-list" aria-autocomplete="list">' +
+          "</label>" +
+          '<ul class="tree-search-list" id="tree-search-list" role="listbox" hidden></ul>' +
+        "</div>" +
+        '<div class="tree-meta">' + esc(countLabel(counts.species, lang)) + " · " +
+          counts.families.toLocaleString(locale) + " " + esc(copy.families) + " · " +
+          counts.genera.toLocaleString(locale) + " " + esc(copy.genera) +
+        "</div>" +
+        '<div class="tree-zoom">' +
+          '<button type="button" class="tree-zoom-out" aria-label="' + esc(copy.treeZoomOut) + '">−</button>' +
+          '<span class="tree-pct">100%</span>' +
+          '<button type="button" class="tree-zoom-in" aria-label="' + esc(copy.treeZoomIn) + '">+</button>' +
+          '<button type="button" class="tree-fit">' + esc(copy.treeFit) + "</button>" +
+        "</div>" +
+      "</div>" +
+      '<nav class="tree-crumb" aria-label="' + esc(copy.classification) + '" hidden></nav>' +
+      '<div class="tree-canvas" dir="ltr"></div>' +
+    "</div>";
+  return {
+    title: copy.classification + " — " + copy.app,
+    description: copy.treeSeo,
+    html: shell(lang, page, "tree", { foot: false })
+  };
+}
+
 function viewModel(route) {
   if (route.view === "home") return home(route.lang);
+  if (route.view === "tree") return treePage(route.lang);
   if (route.view === "identify") return identifyPage(route.lang, route.search || "", route.seasonOpen);
   if (route.view === "about") return aboutPage(route.lang);
   if (route.view === "privacy") return privacyPage(route.lang);
@@ -2087,7 +2141,38 @@ function render(options) {
   });
 }
 
+var unmountTree = function () {};
+
+function treeNodeHref(node, lang) {
+  if (!node) return "";
+  if (node.rank === "family") return href("/family/" + encodeURIComponent(node.name), lang);
+  if (node.rank === "genus") return href("/genus/" + encodeURIComponent(node.name), lang);
+  if (node.rank === "species") return href("/mushroom/" + encodeURIComponent(node.name), lang);
+  return "";
+}
+
+function treeSpoken(node, lang) {
+  if (!node) return "";
+  if (node.rank === "species" && node.species) return speciesVernacular(node.species, lang);
+  var spoken = taxonLabel(node.name, lang);
+  return spoken ? displayName(spoken, "", lang) : "";
+}
+
+function treeMatchNames(node, lang) {
+  var names = [];
+  var spoken = treeSpoken(node, lang);
+  if (spoken) names.push(spoken);
+  if (node.rank === "species" && node.species && node.species.names && node.species.names[lang]) {
+    node.species.names[lang].forEach(function (name) {
+      if (name) names.push(name);
+    });
+  }
+  return names;
+}
+
 function paint(pathname, search, route, y, filterScroll) {
+  unmountTree();
+  unmountTree = function () {};
   closeLightbox();
   var model = viewModel(route);
   document.getElementById("app").innerHTML = appBannerHtml(route.lang) + model.html;
@@ -2126,6 +2211,25 @@ function paint(pathname, search, route, y, filterScroll) {
     }, 1000);
   });
   var copy = t(route.lang);
+  if (route.view === "tree") {
+    var treeHost = document.querySelector(".tree-page");
+    if (treeHost) {
+      unmountTree = mountTree(treeHost, {
+        lang: route.lang,
+        locale: languageOf(route.lang).locale,
+        copy: copy,
+        tree: buildTaxonomyTree(CATALOG, TAXA),
+        hrefOf: function (node) { return treeNodeHref(node, route.lang); },
+        spokenOf: function (node) { return treeSpoken(node, route.lang); },
+        namesOf: function (node) { return treeMatchNames(node, route.lang); },
+        rankWord: function (rank) { return (copy.ranks && copy.ranks[rank]) || rank; },
+        countOf: function (n) { return countLabel(n, route.lang); },
+        onSelect: trackTreeSelect,
+        onSearch: trackSearch,
+        treeHref: function (name) { return treeHref(name, route.lang); }
+      });
+    }
+  }
   pageview({ pathname: pathname, search: search }, {
     appName: copy.app,
     lang: route.lang,
@@ -2301,6 +2405,8 @@ document.addEventListener("click", function (event) {
       trackSearch(field.value, searchHits(field.value, parse().lang).length);
     }
   }
+  var taxon = link.getAttribute("data-taxon");
+  if (taxon) trackTreeSelect(taxon, link.getAttribute("data-rank") || "", link.getAttribute("data-tree") || "tree_label");
   var mushroomPath = url.pathname.match(/\/mushroom\/([^/]+)\/?$/);
   if (mushroomPath && url.origin === location.origin) {
     var speciesName = mushroomPath[1];
@@ -2308,7 +2414,7 @@ document.addEventListener("click", function (event) {
     speciesName = speciesName.replace(/_/g, " ");
     var source = link.getAttribute("data-source") === "lookalike"
       ? "lookalike"
-      : results ? "search" : link.closest(".identify-page") ? "key" : "list";
+      : results ? "search" : link.closest(".identify-page") ? "key" : link.closest(".tree-page") ? "tree" : "list";
     trackMushroom(speciesName, source);
   }
   var store = link.getAttribute("data-store");
@@ -2322,9 +2428,9 @@ document.addEventListener("click", function (event) {
   }
   if (url.origin !== location.origin) return;
   if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
-  if (url.pathname === location.pathname && url.hash) return;
+  if (url.pathname === location.pathname && url.search === location.search && url.hash) return;
   event.preventDefault();
-  go(url.pathname + url.search);
+  go(url.pathname + url.search + url.hash);
 });
 
 document.addEventListener("change", function (event) {
@@ -2332,7 +2438,8 @@ document.addEventListener("change", function (event) {
   var route = parse();
   var path = stripLang(location.pathname, route.lang);
   var search = route.view === "identify" ? location.search : "";
-  go(href(path, event.target.value) + search);
+  var hash = route.view === "tree" ? location.hash : "";
+  go(href(path, event.target.value) + search + hash);
 });
 
 document.addEventListener("keydown", function (event) {
