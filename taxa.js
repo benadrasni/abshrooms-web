@@ -1572,5 +1572,32 @@ export const TAXA = {
   },
   Climacocystis: {
     rank: "genus"
+  },
+  Gelatinodiscaceae: {
+    rank: "family"
+  },
+  Neobulgaria: {
+    rank: "genus"
+  },
+  Caloscyphaceae: {
+    rank: "family"
+  },
+  Caloscypha: {
+    rank: "genus"
+  },
+  Urnula: {
+    rank: "genus"
+  },
+  Geoglossomycetes: {
+    rank: "class"
+  },
+  Geoglossales: {
+    rank: "order"
+  },
+  Geoglossaceae: {
+    rank: "family"
+  },
+  Trichoglossum: {
+    rank: "genus"
   }
 };
