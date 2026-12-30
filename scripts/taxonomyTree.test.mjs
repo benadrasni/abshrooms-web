@@ -132,6 +132,26 @@ test('a name missing from the rank list still keeps its place in the path', () =
   assert.equal(named(root, 'Boletus', 'genus').parent.name, 'Newaceae');
 });
 
+test('a species with both family and genus missing from taxa keeps family and genus ranks', () => {
+  const path = [
+    'Fungi', 'Dikarya', 'Basidiomycota', 'Agaricomycotina', 'Agaricomycetes',
+    'Boletales', 'Incrustoporiaceae', 'Tyromyces',
+  ];
+  for (const species of [row('Tyromyces chioneus', path), { name: 'Tyromyces chioneus', path }]) {
+    const root = buildTaxonomyTree([species], TAXA);
+    assert.equal(named(root, 'Incrustoporiaceae', 'family').parent.name, 'Boletales');
+    assert.equal(named(root, 'Tyromyces', 'genus').parent.name, 'Incrustoporiaceae');
+    assert.equal(named(root, 'Tyromyces chioneus', 'species').parent.name, 'Tyromyces');
+    const html = renderTreeOutline(root, (node) => {
+      if (node.rank === 'family') return '/family/' + node.name + '/';
+      if (node.rank === 'genus') return '/genus/' + node.name + '/';
+      return '';
+    }, (value) => String(value));
+    assert.match(html, /href="\/family\/Incrustoporiaceae\/"/);
+    assert.match(html, /href="\/genus\/Tyromyces\/"/);
+  }
+});
+
 test('an empty path is left out of the tree', () => {
   const root = buildTaxonomyTree([{ name: 'Orphan spec', path: [] }, BOLETE], TAXA);
   assert.equal(root.count, 1);

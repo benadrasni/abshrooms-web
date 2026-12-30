@@ -770,3 +770,42 @@ test('search shows only the Latin name when the stored label repeats it', () => 
   const english = resultsHtml('Amanita phalloides', 'en');
   assert.match(english, /<b>death cap<\/b> <span class="latin">Amanita phalloides<\/span>/);
 });
+
+test('search and taxonomy band handle a family and genus missing from taxa.js', () => {
+  const sample = {
+    ...CATALOG[0],
+    id: 99999,
+    name: 'Novagenus novus',
+    order: 'Boletales',
+    family: 'Novafamiliaceae',
+    genus: 'Novagenus',
+    summary: ['Boletales', 'Novafamiliaceae', 'Novagenus'],
+    path: ['Fungi', 'Dikarya', 'Basidiomycota', 'Agaricomycotina', 'Agaricomycetes', 'Boletales', 'Novafamiliaceae', 'Novagenus'],
+    sources: {
+      sk: [
+        'https://sk.wikipedia.org/wiki/Hr%C3%ADb_smrekov%C3%BD',
+        'Hagara, Ladislav, a kol. Ottova encyklopédia húb. Praha: Ottovo nakladatelství, 2015.',
+        'javascript:alert(1)',
+      ],
+    },
+  };
+  setCatalog(CATALOG.concat([sample]));
+  try {
+    const familyHits = resultsHtml('Novafam', 'en');
+    assert.match(familyHits, /href="\/family\/Novafamiliaceae\/"/);
+    const genusHits = resultsHtml('Novagen', 'en');
+    assert.match(genusHits, /href="\/genus\/Novagenus\/"/);
+
+    const page = viewModel({ lang: 'sk', view: 'mushroom', key: 'Novagenus novus', search: '' });
+    assert.match(page.html, /<div class="rank"><div class="rk">čeľaď<\/div><div><a href="\/sk\/family\/Novafamiliaceae\/">Novafamiliaceae<\/a><\/div><\/div>/);
+    assert.match(page.html, /<div class="rank"><div class="rk">rod<\/div><div><a class="latin" href="\/sk\/genus\/Novagenus\/">Novagenus<\/a><\/div><\/div>/);
+    assert.match(page.html, /<div class="rank-full"><div class="rk">čeľaď<\/div><div><a href="\/sk\/family\/Novafamiliaceae\/">Novafamiliaceae<\/a><\/div><\/div>/);
+    assert.match(page.html, /<div class="rank-full"><div class="rk">rod<\/div><div><a class="latin" href="\/sk\/genus\/Novagenus\/">Novagenus<\/a><\/div><\/div>/);
+
+    const items = sourceItems(page.html);
+    assert.ok(items.some((item) => item.includes('Ottova encyklopédia húb') && !item.includes('<a ')));
+    assert.equal(items.some((item) => item.includes('javascript:')), false);
+  } finally {
+    setCatalog(CATALOG);
+  }
+});

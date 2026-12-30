@@ -166,6 +166,21 @@ test('a species page takes the plate, the photos, and one language', () => {
     { name: 'Leccinum edule', author: '(Bull.) Gray' },
     'Agaricus russula Schaeff. ex Fr.',
   ]);
+  assert.deepEqual(synonymsFrom({
+    homotypic: ['Agaricus chrysodon Batsch'],
+    heterotypic: [],
+    all: ['Agaricus chrysodon Batsch', 'Hygrophorus chrysodon var. leucodon Alb. & Schwein.'],
+  }), [
+    'Agaricus chrysodon Batsch',
+    'Hygrophorus chrysodon var. leucodon Alb. & Schwein.',
+  ]);
+  assert.deepEqual(synonymsFrom({
+    homotypic: [],
+    heterotypic: [],
+    unclassified: ['Polyporus chioneus Fr.'],
+  }), [
+    'Polyporus chioneus Fr.',
+  ]);
 });
 
 test('the index lists masked documents and a species page reads one record', async () => {

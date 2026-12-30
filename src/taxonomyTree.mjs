@@ -46,6 +46,14 @@ function knownRank(taxa, name) {
   return rank && RANK_ORDER.indexOf(rank) >= 0 ? rank : '';
 }
 
+function speciesRank(species, name) {
+  if (!species || !name) return '';
+  if (species.genus === name) return 'genus';
+  if (species.family === name) return 'family';
+  if (species.order === name) return 'order';
+  return '';
+}
+
 function isPlaceholder(name) {
   return /^incertae\s+sedis$/i.test(name);
 }
@@ -57,17 +65,20 @@ function chainOf(species, taxa) {
   const out = [];
   let cursor = 0;
   path.forEach((name, index) => {
-    let rank = knownRank(taxa, name);
+    let rank = knownRank(taxa, name) || speciesRank(species, name);
     if (!rank) {
       let next = RANK_ORDER.length;
+      let nextIndex = path.length;
       for (let i = index + 1; i < path.length; i++) {
-        const ahead = knownRank(taxa, path[i]);
+        const ahead = knownRank(taxa, path[i]) || speciesRank(species, path[i]);
         if (ahead) {
           next = RANK_ORDER.indexOf(ahead);
+          nextIndex = i;
           break;
         }
       }
-      const slot = Math.min(Math.max(cursor, next - 1), RANK_ORDER.length - 1);
+      const remaining = nextIndex - index;
+      const slot = Math.min(Math.max(cursor, next - remaining), RANK_ORDER.length - 1);
       rank = RANK_ORDER[slot];
     }
     cursor = RANK_ORDER.indexOf(rank) + 1;

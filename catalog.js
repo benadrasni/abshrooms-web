@@ -357,7 +357,7 @@ function taxonNames(kind, lang) {
   var locale = languageOf(code).locale;
   CATALOG.forEach(function (species) {
     var name = kind === "family" ? species.family : species.genus;
-    if (seen[name]) return;
+    if (!name || seen[name]) return;
     seen[name] = true;
     names.push(name);
   });
@@ -1075,16 +1075,17 @@ function searchHits(query, lang) {
   var needle = fold(query);
   if (needle.length < 2) return [];
   var hits = [];
-  taxonNames("family", lang).concat(taxonNames("genus", lang)).forEach(function (name) {
-    var kind = TAXA[name].rank === "family" ? "family" : "genus";
-    var spoken = taxonLabel(name, lang);
-    var folded = fold(name);
-    var spokenFold = fold(spoken);
-    var score = 99;
-    if (folded === needle || spokenFold === needle) score = 0;
-    else if (folded.indexOf(needle) === 0 || spokenFold.indexOf(needle) === 0) score = 1;
-    else if (folded.indexOf(needle) >= 0 || spokenFold.indexOf(needle) >= 0) score = 2;
-    if (score < 99) hits.push({ kind: kind, name: name, label: spoken, score: score });
+  ["family", "genus"].forEach(function (kind) {
+    taxonNames(kind, lang).forEach(function (name) {
+      var spoken = taxonLabel(name, lang);
+      var folded = fold(name);
+      var spokenFold = fold(spoken);
+      var score = 99;
+      if (folded === needle || spokenFold === needle) score = 0;
+      else if (folded.indexOf(needle) === 0 || spokenFold.indexOf(needle) === 0) score = 1;
+      else if (folded.indexOf(needle) >= 0 || spokenFold.indexOf(needle) >= 0) score = 2;
+      if (score < 99) hits.push({ kind: kind, name: name, label: spoken, score: score });
+    });
   });
   CATALOG.forEach(function (species) {
     var names = [species.name].concat((species.label && species.label[lang]) ? [species.label[lang]] : [], (species.names && species.names[lang]) || [], synonymLines(species));
@@ -1344,21 +1345,32 @@ function gloss(name, lang) {
   return spoken ? ' <span class="taxon-gloss">· ' + esc(spoken) + "</span>" : "";
 }
 
-function rankBody(lang, name) {
-  var body = esc(name);
+function taxonRank(name, species) {
   var row = TAXA[name];
-  if (row && row.rank === "family" && taxonCount("family", name)) body = '<a href="' + href("/family/" + encodeURIComponent(name), lang) + '">' + body + "</a>";
-  else if (row && row.rank === "genus" && taxonCount("genus", name)) body = '<a class="latin" href="' + href("/genus/" + encodeURIComponent(name), lang) + '">' + body + "</a>";
+  if (row && row.rank) return row.rank;
+  if (species) {
+    if (species.genus === name) return "genus";
+    if (species.family === name) return "family";
+    if (species.order === name) return "order";
+  }
+  return "";
+}
+
+function rankBody(lang, name, rank) {
+  var body = esc(name);
+  var kind = rank || (TAXA[name] && TAXA[name].rank) || "";
+  if (kind === "family" && taxonCount("family", name)) body = '<a href="' + href("/family/" + encodeURIComponent(name), lang) + '">' + body + "</a>";
+  else if (kind === "genus" && taxonCount("genus", name)) body = '<a class="latin" href="' + href("/genus/" + encodeURIComponent(name), lang) + '">' + body + "</a>";
   return body + gloss(name, lang);
 }
 
-function rankLine(lang, name, full) {
+function rankLine(lang, name, full, species) {
   if (!name || /^incertae\s+sedis$/i.test(String(name).trim())) return "";
   var copy = t(lang);
-  var row = TAXA[name];
-  if (!row) return "";
-  var label = (copy.ranks && copy.ranks[row.rank]) || row.rank;
-  return '<div class="' + (full ? "rank-full" : "rank") + '"><div class="rk">' + esc(label) + "</div><div>" + rankBody(lang, name) + "</div></div>";
+  var rank = taxonRank(name, species);
+  if (!rank) return "";
+  var label = (copy.ranks && copy.ranks[rank]) || rank;
+  return '<div class="' + (full ? "rank-full" : "rank") + '"><div class="rk">' + esc(label) + "</div><div>" + rankBody(lang, name, rank) + "</div></div>";
 }
 
 // Newer catalog rows store {name, author}. Older rows store one citation string.
@@ -1497,8 +1509,13 @@ function sourceTitle(url) {
 
 function sourceEntry(item) {
   if (typeof item === "string") {
-    var url = httpUrl(item);
-    if (!url) return null;
+    var text = item.trim();
+    if (!text) return null;
+    var url = httpUrl(text);
+    if (!url) {
+      if (/^[a-z][a-z0-9+.-]*:/i.test(text)) return null;
+      return { group: "text", name: text, href: "", detail: "" };
+    }
     var titled = sourceTitle(url);
     return { group: titled.group, name: titled.name, href: url, detail: titled.detail };
   }
@@ -1536,7 +1553,7 @@ function sourcesColumn(species, lang) {
   sources.forEach(function (item) {
     var entry = sourceEntry(item);
     if (!entry) return;
-    if (!entry.detail && typeof item === "string") {
+    if (!entry.detail && typeof item === "string" && entry.href) {
       var wiki = sourceHost(entry.href).match(/^([a-z-]+)\.wikipedia\.org$/);
       if (wiki && wiki[1] !== lang && WIKI_LANGUAGE[wiki[1]]) entry.detail = WIKI_LANGUAGE[wiki[1]];
     }
@@ -1567,8 +1584,8 @@ function sourcesColumn(species, lang) {
 
 function taxonomyBand(species, lang) {
   var copy = t(lang);
-  var summary = species.summary.map(function (name) { return rankLine(lang, name, false); }).join("");
-  var full = species.path.map(function (name) { return rankLine(lang, name, true); }).join("") + speciesLine(species, lang, true);
+  var summary = species.summary.map(function (name) { return rankLine(lang, name, false, species); }).join("");
+  var full = species.path.map(function (name) { return rankLine(lang, name, true, species); }).join("") + speciesLine(species, lang, true);
   return (
     '<section class="band"><div class="tax-grid">' +
       '<div class="tax-col">' +

@@ -197,7 +197,10 @@ export function applyText(species, lang, data) {
 export function synonymsFrom(data) {
   const out = [];
   if (!data) return out;
-  ['homotypic', 'heterotypic'].forEach((group) => {
+  const groups = Array.isArray(data.all) && data.all.length
+    ? ['all']
+    : ['homotypic', 'heterotypic', 'unclassified'];
+  groups.forEach((group) => {
     const list = data[group];
     if (!Array.isArray(list)) return;
     list.forEach((item) => {
@@ -334,7 +337,7 @@ function attachLanguage(rows, lang, fetchImpl) {
 function fetchIndex(fetchImpl) {
   return Promise.all([
     listDocuments('species', SPECIES_FIELDS, fetchImpl),
-    listDocuments('synonyms', ['homotypic', 'heterotypic'], fetchImpl),
+    listDocuments('synonyms', ['all', 'homotypic', 'heterotypic', 'unclassified'], fetchImpl),
   ]).then(([speciesDocs, synonymDocs]) => {
     const rows = speciesDocs.map((doc) => speciesFromDoc(doc.id, doc.data));
     const byName = new Map(rows.map((species) => [species.name, species]));
