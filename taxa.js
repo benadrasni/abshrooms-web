@@ -1580,7 +1580,8 @@ export const TAXA = {
     rank: "genus"
   },
   Caloscyphaceae: {
-    rank: "family"
+    rank: "family",
+    sk: "pohárovkovité"
   },
   Caloscypha: {
     rank: "genus"
