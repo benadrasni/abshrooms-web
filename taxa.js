@@ -1596,9 +1596,40 @@ export const TAXA = {
     rank: "order"
   },
   Geoglossaceae: {
-    rank: "family"
+    rank: "family",
+    sk: "jazýčkovité"
   },
   Trichoglossum: {
+    rank: "genus"
+  },
+  Rhytismataceae: {
+    rank: "family"
+  },
+  Rhytisma: {
+    rank: "genus"
+  },
+  Taphrinomycotina: {
+    rank: "subphylum"
+  },
+  Taphrinomycetes: {
+    rank: "class"
+  },
+  Taphrinales: {
+    rank: "order",
+    sk: "grmanníkotvaré"
+  },
+  Taphrinaceae: {
+    rank: "family",
+    sk: "grmanníkovité"
+  },
+  Taphrina: {
+    rank: "genus",
+    sk: "grmanník"
+  },
+  Ophiocordycipitaceae: {
+    rank: "family"
+  },
+  Tolypocladium: {
     rank: "genus"
   }
 };
