@@ -1,5 +1,5 @@
-export const TREE_ROW = 22;
-export const TREE_COL = 210;
+const TREE_ROW = 22;
+const TREE_COL = 210;
 const BUS = 28;
 const LABEL_GAP = 16;
 
@@ -92,7 +92,7 @@ export function labelInView(node, cam, viewW, viewH) {
 }
 
 /** Screen box of a label. Width is an overestimate so near-misses still count as collisions. */
-export function labelBox(node, cam) {
+function labelBox(node, cam) {
   const kx = cam.kx ?? cam.k;
   const x = node.x * kx + cam.x;
   const y = node.y * cam.k + cam.y;

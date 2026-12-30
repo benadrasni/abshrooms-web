@@ -176,7 +176,7 @@ export function buildTaxonomyTree(speciesList, taxa) {
   return root;
 }
 
-export function flattenTree(root) {
+function flattenTree(root) {
   const out = [];
   function walk(node) {
     if (!node) return;
