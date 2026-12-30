@@ -1074,7 +1074,8 @@ export const TAXA = {
     rank: "genus"
   },
   Fomitopsidaceae: {
-    rank: "family"
+    rank: "family",
+    sk: "práchnovčekovité"
   },
   Fomitopsis: {
     rank: "genus",
@@ -1561,6 +1562,15 @@ export const TAXA = {
     rank: "genus"
   },
   Cystolepiota: {
+    rank: "genus"
+  },
+  Incrustoporiaceae: {
+    rank: "family"
+  },
+  Tyromyces: {
+    rank: "genus"
+  },
+  Climacocystis: {
     rank: "genus"
   }
 };
