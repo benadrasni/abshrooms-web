@@ -1631,5 +1631,26 @@ export const TAXA = {
   },
   Tolypocladium: {
     rank: "genus"
+  },
+  Ascocoryne: {
+    rank: "genus"
+  },
+  Humaria: {
+    rank: "genus"
+  },
+  Neofavolus: {
+    rank: "genus"
+  },
+  Xylobolus: {
+    rank: "genus"
+  },
+  Pseudohydnum: {
+    rank: "genus"
+  },
+  Thaxterogaster: {
+    rank: "genus"
+  },
+  Pithya: {
+    rank: "genus"
   }
 };
